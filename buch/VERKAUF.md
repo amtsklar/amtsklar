@@ -33,6 +33,7 @@ Später möglich: **Apple Books** direkt (70 %, KI-Kennzeichnung nötig).
 
 - [ ] Beide Texte selbst ganz lesen und freigeben
 - [ ] `config.sh` ausfüllen (Autorname, Name, Adresse, E-Mail) und `./build.sh` starten, oder mir die Daten geben
+- [ ] Künstlername „Leo Haltaus“ bei KDP und tolino als Autorenname eintragen; Konto, Steuer und Impressum laufen auf deinen echten Namen (Name bleibt im Impressum sichtbar)
 - [ ] Impressum: echter Name und zustellbare Adresse, kein Postfach
 - [ ] ISBN: für KDP nicht nötig, bei tolino gratis. Eigene österreichische ISBN: 83 € für eine, 170 € für zehn (zzgl. USt), Agentur bis 7.1.2027 geschlossen. EPUB und PDF brauchen getrennte Nummern
 - [ ] Titel auf Amazon.de und Amazon.com suchen, dazu Marken bei DPMA, Österreichischem Patentamt und USPTO. Geprüft wurden nur Websuche, Deutsche Nationalbibliothek und Open Library, das ist keine Rechtsfreigabe
@@ -60,7 +61,7 @@ Weihnachten 2026 ist vorbei. Sinnvoll: jetzt hochladen und mit echten Lesern tes
 > - Die ZAHM-Formel: vier Schritte in zwanzig Sekunden
 > - Wie du dein Gesicht wahrst, auch wenn dir die Ohren glühen
 > - Acht Minenfelder von Politik bis Erbe, mit fertigen Antworten
-> - 30 Sätze für alle Fälle, Checkliste, Notfallkarte fürs Klo
+> - 33 Sätze für alle Fälle, Checkliste, Notfallkarte fürs Klo
 > - Und der peinliche Test: Bist vielleicht du das Arschloch?
 >
 > In gut einer Stunde gelesen. Rechtzeitig vor dem nächsten Fest.
@@ -76,7 +77,7 @@ Weihnachten 2026 ist vorbei. Sinnvoll: jetzt hochladen und mit echten Lesern tes
 > - The TAME formula: four steps, twenty seconds
 > - How to save face even when your ears are burning
 > - Eight minefields, from politics to inheritance, with ready-made answers
-> - 30 lines for every occasion, a checklist, and an emergency card for the bathroom
+> - 33 lines for every occasion, a checklist, and an emergency card for the bathroom
 > - And the awkward test: Are you the asshole?
 >
 > Reads in about an hour. Just in time for the next holiday.

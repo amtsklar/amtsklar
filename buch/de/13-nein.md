@@ -55,9 +55,25 @@ Es gibt etwas zwischen „ein bisschen taktlos“ und einem Schlag. Wenn dich je
 
 Du musst dafür keinen passenden Satz finden. Du hast es nicht ausgelöst, indem du falsch reagiert hast. Abstand ist dann keine Strafe, sondern Schutz. Die Beratungsstellen am Ende des Buches sind auch dafür da, nicht erst, wenn jemand zuschlägt.
 
+So kann Abstand klingen: „Ich melde mich, wenn ich so weit bin. Bis dahin bitte keine Anrufe.“ Du musst ihn nicht begründen und nicht beweisen, dass es schlimm genug war.
+
 ## Wenn es nicht mehr um Benehmen geht
 
 Bei Gewalt, Drohungen, Übergriffen oder Angst gelten die Tipps in diesem Buch **nicht**. Kein Zähmsatz, kein Anerkennen, kein „für die Oma“. Dann ist es richtig, wegzugehen und Hilfe zu holen, auch am 24. Dezember, auch mitten im Essen. Wenn du Angst hast, was beim Weggehen passiert, plan es nach Möglichkeit vorher mit einer Beratungsstelle. Bei akuter Gefahr ruf die Polizei. Die Nummern stehen am Ende.
+
+## Einmal im Ganzen: Nora fährt nicht hin
+
+Heiligabend, 16 Uhr. Um diese Zeit steht Nora sonst im Flur ihrer Mutter und hört: „So gehst du auf die Straße?“ Dieses Jahr steht sie in ihrer eigenen Küche und schneidet Zwiebeln.
+
+Um halb fünf kommt die Nachricht ihres Bruders. *Mama weint. Bist du jetzt zufrieden?*
+
+Nora setzt sich hin. Es sticht, genau da, wo es immer sticht. Sie schreibt: *Ich weiß, dass das für dich gerade schwer ist. Ich komme heute nicht. Frohe Weihnachten.* Dann legt sie das Handy in die Schublade mit den Geschirrtüchern.
+
+Danach weint sie zehn Minuten. Ein bisschen wegen der Zwiebeln.
+
+Um sechs klingelt ihre Nachbarin, die auch allein ist, mit einem Kuchen, der in der Mitte eingefallen ist. Sie essen ihn trotzdem. Niemand sagt etwas über Noras Pullover. Um neun fällt Nora auf, dass ihre Schultern unten sind. Sie hatte gar nicht gewusst, dass sie sonst oben sind.
+
+Es war kein perfekter Abend. Es war ihrer.
 
 ## Allein feiern
 

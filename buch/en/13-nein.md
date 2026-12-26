@@ -35,7 +35,7 @@ Feeling guilty is normal. It doesn't prove you're doing something wrong. It only
 
 ## When Contact Ends Completely
 
-This is more common than anyone admits at the holidays. In a US survey of more than 1,300 adults, 27 percent said they had cut off contact with a relative.[^pillemer] In another large American study, which counts more than total silence, about 6 percent of adult children had been estranged from their mothers at some point and 26 percent from their fathers. Most of them later reconnected: 81 percent with their mothers, 69 percent with their fathers.[^reczek] So you're not alone in this, and it doesn't have to be forever. But it can be.
+This is more common than anyone admits at the holidays. In a US survey of more than 1,300 adults, 27 percent said they had cut off contact with a relative.[^pillemer] In another large American study, which used a broader definition than zero contact, about 6 percent of adult children had been estranged from their mothers at some point and 26 percent from their fathers. Most of them later reconnected: 81 percent with their mothers, 69 percent with their fathers.[^reczek] So you're not alone in this, and it doesn't have to be forever. But it can be.
 
 Sometimes going no-contact is the healthiest way out, and sometimes it's a door you wish you'd left open a crack. Often you don't find out which until later. If you're thinking about it, talk first with someone outside the family: a friend, a counselor, a therapist.
 
@@ -51,13 +51,29 @@ And there will be messengers. Your brother, your aunt, your dad: "She doesn't me
 
 ## When Words Are Abuse
 
-There's something between "a little tactless" and being hit. If someone puts you down for years, shames you, makes you small in front of others, or convinces you that you imagined it all, that's emotional abuse. It doesn't leave bruises, which is why so many people spend years wondering if they're overreacting.
+There's something between "a little tactless" and being hit. If someone puts you down for years, shames you, humiliates you in front of others, or convinces you that you imagined it all, that's emotional abuse. It doesn't leave bruises, which is why so many people spend years wondering if they're overreacting.
 
 You don't have to find the right line for that. You didn't cause it by reacting the wrong way. Keeping your distance isn't punishment. It's protection. The hotlines in the back of this book are there for this, too, not only once somebody gets hit.
+
+Distance can sound like this: "I'll be in touch when I'm ready. Until then, please don't call." You don't have to give reasons, and you don't have to prove it was bad enough.
 
 ## When It's Not About Manners Anymore
 
 With violence, threats, assault, or fear, the tips in this book do **not** apply. No taming line, no acknowledging, no "for Grandma's sake." Then leaving and getting help is right, even on Christmas Eve, even in the middle of dinner. If you're afraid of what happens when you leave, call a hotline first if you can. They'll help you plan a safe way out. In immediate danger, call 911. The numbers are in the back.
+
+## The Whole Thing in Action: Nora Stays Home
+
+Christmas Eve, 4 p.m. This is usually when Nora's standing in her mother's hallway, hearing, "You went out in that?" This year she's in her own kitchen, chopping onions.
+
+At four thirty, her brother texts. *Mom's crying. Happy now?*
+
+Nora sits down. It stings, right where it always stings. She writes: *I know this is hard on you. I'm not coming today. Merry Christmas.* Then she puts her phone in the drawer with the dish towels.
+
+After that, she cries for ten minutes. Some of it's the onions.
+
+At six, her neighbor rings the bell. She's alone tonight, too, and she's holding a cake that has collapsed in the middle. They eat it anyway. Nobody says a word about Nora's sweater. Around nine, Nora notices that her shoulders are down. She'd never realized they were usually up.
+
+It wasn't a perfect evening. It was hers.
 
 ## Celebrating Alone
 

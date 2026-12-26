@@ -29,7 +29,7 @@ For everybody else: Count how often you think, "Well, yeah, actually." This isn'
 
 ## Why We Don't See Ourselves
 
-With other people, we see the behavior. With ourselves, we see the intention. When Greg is late, he's inconsiderate. When you're late, there was traffic. That's been studied, too: we give ourselves credit for good intentions more readily than we give it to others, and so we think we're a little better than we are.[^intent]
+With other people, we see the behavior. With ourselves, we see the intention. When Greg is late, he's inconsiderate. When you're late, there was traffic. That's been studied, too: we give ourselves credit for good intentions more readily than we give it to others, and so we come out looking better than they do, at least in our own eyes.[^intent]
 
 Flip it around for once. Assume Greg hit traffic, too. And with yourself, don't ask how you meant it. Ask how it landed.
 
@@ -60,4 +60,8 @@ That explains it. It doesn't excuse hurting someone. But you can do something wi
 2. **Tell stories instead of explaining.** Everyone knows your opinion on the state of the world. Probably no one knows what your first day at work was like.
 3. **Say what you need.** "Call me more often" is a sentence somebody may be waiting to hear.
 
+Here's how that can look: In January, Lena's phone rings. "That thing I said about your writing was dumb," says Pete. "What do you write, anyway?" Lena tells him. Pete only interrupts twice. For Pete, that's a record.
+
 And one more thing: people rarely give a book like this to someone they don't care about.
+
+There's one exception: if it comes from someone who's been cutting you down for years, it's not a hint. It's the next jab. Put it away, or read Chapter 13.

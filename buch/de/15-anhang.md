@@ -1,4 +1,4 @@
-# 30 Sätze für alle Fälle
+# 33 Sätze für alle Fälle
 
 **Wenn jemand stichelt**
 
@@ -16,37 +16,43 @@
 9. „Nächste Frage, bitte.“
 10. „Darüber rede ich nicht. Wie war dein Urlaub?“
 
+**Wenn es um Job und Geld geht**
+
+11. „Reicht für die Knödel.“
+12. „Heute hab ich frei. Themenwechsel.“
+13. „Fragen darfst du. Ich sag nur nichts dazu.“
+
 **Wenn jemand alles besser weiß**
 
-11. „Danke, ich denk drüber nach.“
-12. „Bei uns machen wir das so.“
-13. „Da bin ich anderer Meinung, und das ist in Ordnung.“
-14. „Du hast dich da eingelesen, das merkt man.“
-15. „Möchtest du recht haben oder Nachtisch?“ *(Nur bei Leuten mit Humor.)*
+14. „Danke, ich denk drüber nach.“
+15. „Bei uns machen wir das so.“
+16. „Da bin ich anderer Meinung, und das ist in Ordnung.“
+17. „Erzähl mir das nachher in Ruhe. Jetzt will ich essen.“
+18. „Möchtest du recht haben oder Nachtisch?“ *(Nur bei Leuten mit Humor.)*
 
 **Wenn es laut wird**
 
-16. „Ich will heute nicht streiten.“
-17. „Das ist wichtig. Reden wir am Donnerstag in Ruhe.“
-18. „Ich hör dir zu, wenn du leiser redest.“
-19. „Machen wir zehn Minuten Pause.“
-20. „So reden wir hier nicht über Menschen.“
+19. „Ich will heute nicht streiten.“
+20. „Das ist wichtig. Reden wir am Donnerstag in Ruhe.“
+21. „Ich hör dir zu, wenn du leiser redest.“
+22. „Machen wir zehn Minuten Pause.“
+23. „So reden wir hier nicht über Menschen.“
 
 **Wenn du gehen willst**
 
-21. „Wir fahren jetzt. Schön, dass wir euch gesehen haben.“
-22. „Ich bin müde und fahr jetzt.“
-23. „Nein, wirklich nicht. Aber danke.“
-24. „Den Rest vom Kuchen nehm ich gern mit.“
-25. „Wir telefonieren.“ *(Nur sagen, wenn es stimmt.)*
+24. „Wir fahren jetzt. Schön, dass wir euch gesehen haben.“
+25. „Ich bin müde und fahr jetzt.“
+26. „Nein, wirklich nicht. Aber danke.“
+27. „Den Rest vom Kuchen nehm ich gern mit.“
+28. „Wir telefonieren.“ *(Nur sagen, wenn es stimmt.)*
 
 **Wenn du es warst**
 
-26. „Das war unfair von mir.“
-27. „Du hast recht.“ *(Der seltenste Satz jedes Familienfestes.)*
-28. „Kann ich noch einmal von vorn anfangen?“
-29. „Das hab ich nicht gewusst. Danke, dass du es mir sagst.“
-30. „Es tut mir leid.“ *(Punkt. Kein „aber“.)*
+29. „Das war unfair von mir.“
+30. „Du hast recht.“ *(Der seltenste Satz jedes Familienfestes.)*
+31. „Kann ich noch einmal von vorn anfangen?“
+32. „Das hab ich nicht gewusst. Danke, dass du es mir sagst.“
+33. „Es tut mir leid.“ *(Punkt. Kein „aber“.)*
 
 # Familienfest-Bingo
 
@@ -76,11 +82,11 @@
 **Zwei Wochen vorher**
 
 - ☐ Verbündete angerufen, Codewort vereinbart
-- ☐ Den schwierigen Menschen selbst angerufen
+- ☐ Den schwierigen Menschen selbst angerufen (nur Nervensägen, niemanden, der dir Angst macht oder dich kleinmacht)
 
 **Eine Woche vorher**
 
-- ☐ Drei Wenn-dann-Sätze aufgeschrieben
+- ☐ Wenn-dann-Sätze aufgeschrieben (höchstens drei)
 
 **Am Vorabend**
 

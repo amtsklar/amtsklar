@@ -6,7 +6,7 @@ So far we've been preventing the worst. That's necessary, but it's not a vision.
 
 For every get-together, plan on **one** good conversation with **one** person. That's it. With the cousin you only ever talk to while saying goodbye. With your grandfather, before it's too late.
 
-If that one conversation happened, the holiday was a success. No matter what Pete said.
+If that one conversation happened, the holiday was a success. No matter what Pete said. Maybe it was even the one with Pete.
 
 ## Questions That Open Doors
 
@@ -20,7 +20,7 @@ Write them on slips of paper, put them in a bowl, everybody draws one:
 - What are you really good at that nobody ever asks you about?
 - Who do you wish the kids could have met?
 
-The last one may make people cry. It's usually the good kind.
+The last one may make people cry. Usually the good kind of crying.
 
 ## New Traditions That Cost Next to Nothing
 

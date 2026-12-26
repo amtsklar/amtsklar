@@ -1,4 +1,4 @@
-# 30 Lines for Every Occasion
+# 33 Lines for Every Occasion
 
 **When someone takes a dig**
 
@@ -16,37 +16,43 @@
 9. "Next question, please."
 10. "I don't discuss that. How was your vacation?"
 
+**When it's about your job or your money**
+
+11. "Enough to bring the pie."
+12. "It's my day off. New topic."
+13. "You can ask. I'm just not answering."
+
 **When someone knows better**
 
-11. "Thanks, I'll think about it."
-12. "That's how we do it at our house."
-13. "I see it differently, and that's okay."
-14. "You've really read up on this. I can tell."
-15. "Do you want to be right, or do you want pie?" *(Only for people with a sense of humor.)*
+14. "Thanks, I'll think about it."
+15. "That's how we do it at our house."
+16. "I see it differently, and that's okay."
+17. "Tell me about it later. Right now I want to eat."
+18. "Do you want to be right, or do you want pie?" *(Only for people with a sense of humor.)*
 
 **When it gets loud**
 
-16. "I don't want to fight today."
-17. "That's important. Let's talk about it Sunday."
-18. "I'll listen when you lower your voice."
-19. "Let's take ten minutes."
-20. "We don't talk about people that way here."
+19. "I don't want to fight today."
+20. "That's important. Let's talk about it Sunday."
+21. "I'll listen when you lower your voice."
+22. "Let's take ten minutes."
+23. "We don't talk about people that way here."
 
 **When you want to leave**
 
-21. "We're heading out. It was good to see you."
-22. "I'm tired, and I'm going home now."
-23. "No, really, we have to go. But thank you."
-24. "I'd love to take some of that pie with me."
-25. "Let's talk on the phone." *(Only if you mean it.)*
+24. "We're heading out. It was good to see you."
+25. "I'm tired, and I'm going home now."
+26. "No, really, we have to go. But thank you."
+27. "I'd love to take some of that pie with me."
+28. "Let's talk on the phone." *(Only if you mean it.)*
 
 **When it was you**
 
-26. "That was unfair of me."
-27. "You're right." *(The rarest sentence at any family holiday.)*
-28. "Can I start over?"
-29. "I didn't know that. Thank you for telling me."
-30. "I'm sorry." *(Period. No "but.")*
+29. "That was unfair of me."
+30. "You're right." *(The rarest sentence at any family holiday.)*
+31. "Can I start over?"
+32. "I didn't know that. Thank you for telling me."
+33. "I'm sorry." *(Period. No "but.")*
 
 # Family Holiday Bingo
 
@@ -76,7 +82,7 @@
 **Two weeks out**
 
 - ☐ Allies called, code phrase agreed on
-- ☐ Called the difficult one
+- ☐ Called the difficult one (only the annoying kind, never someone who scares you or cuts you down)
 
 **One week out**
 

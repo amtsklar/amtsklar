@@ -48,7 +48,9 @@ It's hard. You'll barely be able to stand it. But one screwup everybody notices 
 
 **With the person you live with,** have a different talk. Not on the day itself but weeks ahead, sitting down: "I want us to do this holiday together. You take the shopping and the dishes, all of it, including the remembering. If that's too much, we'll have a smaller holiday. I'm not doing it alone anymore."
 
-And one question only you can answer: What if nobody needed you anymore and they all came anyway? Some people never hand anything over because they're afraid of exactly that answer. Most of them would come anyway. For you.
+And if all you get is "Yeah, yeah," and nothing happens? Then that last sentence counts. A week ahead, you text everyone: "It's soup and bread this year." Not as a punishment. As an announcement you meant.
+
+And one question only you can answer: What if nobody needed you anymore and they all came anyway? Some people never hand anything over because they're afraid of exactly that answer. I don't know how it would turn out at your house. You'll only find out if you stay in your chair for once.
 
 ## How to Retire as Host
 

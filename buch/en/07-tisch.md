@@ -33,6 +33,10 @@ If you'd rather have peace, remember the 72 percent from Chapter 1: most people 
 >
 > **Pete:** "Because you've got nothing!"
 >
+> **Pete:** "People like your friend Dana are what's wrong with this country."
+>
+> **You:** "Dana's my friend. We don't talk about people that way here."
+>
 > **Greg:** "Well, actually, Pete…"
 
 And now Greg's in the ring, Linda is crying, and somebody says "Constitution." You did nothing wrong. No sentence can stop two people who both want to fight. So stop trying. Take the kids, the dog, and the pie, and move the party one room over. You'd be amazed how fast a debate dies when dessert leaves the room.
@@ -41,7 +45,7 @@ And now Greg's in the ring, Linda is crying, and somebody says "Constitution." Y
 
 **The exception:** When someone gets put down for where they come from, their religion, their gender, or who they love, it's no longer a difference of opinion. Say something. "We don't talk about people that way here" is enough. To the person it's aimed at, your silence is louder than the remark.
 
-**And religion?** Same rules. If you don't pray, sit quietly while others do; it takes thirty seconds and costs you nothing. If you do pray, keep grace a blessing and not a sermon aimed at the third chair on the left.
+**And religion?** Same rules. If you don't pray, sit quietly while others do; it takes thirty seconds and costs you nothing. If you do pray, keep grace a blessing and not a sermon aimed at the third chair on the left. And if someone won't come because your son is bringing his boyfriend: "He's invited. So are you. We eat at one."
 
 ## 2. Your Body and Your Plate
 
@@ -71,7 +75,7 @@ Sometimes there's a worry behind the crack: Is my daughter going to be okay? And
 
 **Dry:**
 
-- "Enough for the pie."
+- "Enough to bring the pie."
 - "You don't have to worry about us."
 - "It's my day off. New topic."
 - "Next time your power's out, you know who to call."
@@ -79,7 +83,7 @@ Sometimes there's a worry behind the crack: Is my daughter going to be okay? And
 **Serious:**
 
 - "I like my job and I'm good at it. That's all I'm going to say."
-- "You make that joke every year. It's off every year."
+- "You make that joke every year. It hasn't been funny yet."
 
 And if he keeps going?
 
@@ -95,7 +99,7 @@ And if he keeps going?
 >
 > **You:** "About this, yes. I'm getting more rolls."
 
-You don't win when he runs out of cracks. You win when the evening moves on without your defense speech. The next step doesn't happen at the table. It happens beforehand, and somebody else does it: see Chapter 9.
+You don't win when he runs out of cracks. You win when the evening moves on without you defending yourself. The next step doesn't happen at the table. It happens beforehand, and somebody else does it: see Chapter 9.
 
 ## 5. Parenting
 

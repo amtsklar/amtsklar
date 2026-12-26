@@ -32,6 +32,10 @@ Du bist mit dem Wunsch nach Ruhe in guter Gesellschaft: In den USA hofften 2024 
 >
 > **Peter:** „Weil dir nichts einfällt!“
 >
+> **Peter:** „Leute wie deine Freundin Dana sind doch das Problem.“
+>
+> **Du:** „Dana ist meine Freundin. So reden wir hier nicht über Menschen.“
+>
 > **Jürgen:** „Also, Peter, da muss ich jetzt schon sagen …“
 
 Und schon steht Jürgen im Ring, Tante Gerda weint, und jemand sagt „Grundgesetz“. Du hast nichts falsch gemacht. Kein Satz der Welt hält zwei Leute auf, die beide streiten wollen. Also versuch es nicht. Nimm die Kinder, den Hund und den Nachtisch und verleg das Fest ins Nebenzimmer. Du wirst staunen, wie schnell eine Debatte stirbt, wenn der Kuchen den Raum verlässt.

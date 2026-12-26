@@ -6,7 +6,7 @@ Bis hierher ging es darum, das Schlimmste zu verhindern. Das ist nötig, aber es
 
 Nimm dir für jedes Treffen **ein** gutes Gespräch mit **einem** Menschen vor. Mehr nicht. Mit der Cousine, die du immer nur beim Verabschieden sprichst. Mit dem Opa, bevor es zu spät ist.
 
-Wenn dieses eine Gespräch gelungen ist, war das Fest ein Erfolg. Egal, was Peter gesagt hat.
+Wenn dieses eine Gespräch gelungen ist, war das Fest ein Erfolg. Egal, was Peter gesagt hat. Vielleicht war es sogar das mit Peter.
 
 ## Fragen, die Türen öffnen
 

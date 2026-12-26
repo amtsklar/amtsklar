@@ -14,6 +14,8 @@ And the line that does **not** work: "You know how she is, she doesn't mean it."
 
 That call can be short: "Dad, the jokes about Mark's job are done. They bother me. Can't wait to see you."
 
+**What if your partner won't call?** Then say beforehand what **you'll** do: "If that joke comes up again, I'm taking a walk. You can stay put. Just don't laugh along."
+
 ## The Five-Minute Briefing
 
 Before you leave, in the car or, better, the night before, go over this:

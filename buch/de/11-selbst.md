@@ -29,7 +29,7 @@ Für alle anderen: Zähl, wie oft du „Ja, eigentlich schon“ denkst. Das ist 
 
 ## Warum wir uns selbst nicht sehen
 
-Bei anderen sehen wir das Verhalten. Bei uns sehen wir die Absicht. Wenn Jürgen zu spät kommt, ist er rücksichtslos. Wenn du zu spät kommst, war Stau. Das ist sogar untersucht: Wir rechnen uns gute Absichten eher an als anderen und halten uns deshalb für ein bisschen besser, als wir sind.[^absicht]
+Bei anderen sehen wir das Verhalten. Bei uns sehen wir die Absicht. Wenn Jürgen zu spät kommt, ist er rücksichtslos. Wenn du zu spät kommst, war Stau. Das ist sogar untersucht: Wir rechnen uns gute Absichten eher an als anderen und schneiden deshalb im eigenen Urteil besser ab als sie.[^absicht]
 
 Dreh es einmal um. Gib Jürgen einen Stau. Und frag dich bei dir selbst nicht, wie es gemeint war, sondern wie es angekommen ist.
 
@@ -42,7 +42,7 @@ Dreh es einmal um. Gib Jürgen einen Stau. Und frag dich bei dir selbst nicht, w
 
 ## „So bin ich halt“
 
-Nein. So **machst** du halt. Eine Schuhgröße ist man. Unterbrechen tut man.
+Nein. So **machst** du halt. Eine Schuhgröße hat man. Unterbrechen tut man.
 
 Das ist eine gute Nachricht. An einer Schuhgröße kann man nichts ändern. Am Unterbrechen schon.
 
@@ -60,4 +60,8 @@ Das erklärt es. Es entschuldigt nicht, wenn du jemandem wehtust. Aber man kann 
 2. **Erzähl statt zu erklären.** Deine Meinung zur Weltlage kennen alle. Wie dein erster Arbeitstag war, weiß vermutlich keiner.
 3. **Sag, was du brauchst.** „Ruft mich öfter an“ ist ein Satz, auf den vielleicht jemand wartet.
 
+So kann das aussehen: Im Januar klingelt bei Lena das Telefon. „Das mit dem Schreiben war blöd von mir“, sagt Peter. „Was schreibst du eigentlich?“ Lena erzählt. Peter unterbricht sie nur zweimal. Für Peter ist das Rekord.
+
 Und noch etwas: Man verschenkt so ein Buch selten an Leute, die einem egal sind.
+
+Eine Ausnahme gibt es: Kommt es von jemandem, der dich seit Jahren kleinmacht, dann ist es kein Wink, sondern der nächste Stich. Leg es weg oder lies Kapitel 13.

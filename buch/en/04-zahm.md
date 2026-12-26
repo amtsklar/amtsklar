@@ -90,7 +90,7 @@ It would be nice if everyone gave up after two sentences. Some people are just w
 
 **Lena:** *(stands up, takes two plates)* "I'll be in the kitchen. Who wants coffee?"
 
-Three times is enough. After that you don't talk anymore, you **move**. If he keeps going, he keeps going without you. And if it starts all over after coffee: coat, thank you, home. You don't need the last word. You have the car keys.
+Three times is enough. After that you don't talk anymore, you **move**. If he keeps going, he keeps going without you. And if it starts all over after coffee: coat, thank you, home. Your partner wants to stay? Then one of you goes now and the other one follows. Work that out beforehand. You don't need the last word. You have the car keys. (That's why you didn't drink. Or picked a driver.)
 
 ## What If It Doesn't Work?
 

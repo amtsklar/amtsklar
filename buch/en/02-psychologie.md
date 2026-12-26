@@ -14,11 +14,11 @@ Someone who constantly brags, lectures, and has to be right looks like a person 
 
 Back in the nineties, researchers went through the studies on aggression and came to a surprising conclusion: the touchy case isn't so much low self-esteem as **inflated self-esteem that somebody just poked**.[^ego] They were looking at real violence, not dinner conversation. But the pattern sounds familiar: the loudest person in the room is often the one a small correction hurts the most.
 
-**How to spot it:** He can laugh about anything except himself.
+**How to spot it:** He can laugh about anything except himself. Comes in every age group, including the one with the master's degree and the vegan turkey.
 
 **What helps:** Don't poke it in front of an audience. You don't have to flatter him. You just have to stop proving him wrong in front of everyone.
 
-## 2. Envy: It Likes to Sit Close By
+## 2. Envy: It Starts Close to Home
 
 Hardly anyone is truly envious of the billionaire on TV. The brother with the new kitchen is another story.
 
@@ -39,15 +39,15 @@ Envy also comes in two varieties.[^envy] One says, *I want to get there, too.* T
 
 ## 3. The Favorite: "They Always Liked You Better"
 
-Two siblings, both over fifty, are fighting over a cuckoo clock. Neither of them likes cuckoo clocks.
+Two siblings, both over fifty, are fighting over Grandma's gravy boat. Neither of them makes gravy.
 
 In a study of 708 adult children from 274 American families, siblings were less close when they felt their mother played favorites. And that was true **no matter who the favorite was.** When it came to tension, memories of childhood mattered even more than what was going on now.[^favorite]
 
-So the fight about the clock may really be about 1983.
+So the fight about the gravy boat may really be about 1983.
 
 **How to spot it:** the words "always," "never," and "you got to."
 
-**What helps:** Don't audit who got more. Say what you see: "I think you got the short end of the stick a lot." It costs you nothing, and somebody may have been waiting forty years to hear it.
+**What helps:** Don't audit who got more. Say what you see: "I think you got the short end of the stick a lot." Or: "You're right, I had it easier sometimes." Somebody may have been waiting forty years to hear it. Only say it if you mean it. And if you were the kid who got shortchanged, it's not your job to comfort anyone here.
 
 **If you're the parent:** Don't compare your kids, not even the grown ones, not even as a compliment. "Your sister calls every Sunday" has never made anyone pick up a phone.
 
@@ -57,7 +57,7 @@ For forty years, Dad carved the turkey. Now his son-in-law is standing there wit
 
 It isn't about the turkey. Families rearrange themselves: kids become bosses, parents get old, new people join. Every change asks the same quiet question: *Do I still matter here?*
 
-Psychologists consider the need to belong one of the strongest human motives there is.[^belong] People who are afraid of losing their place defend it. Some do it by fussing over everyone, some by giving orders, and some with a lecture on the correct carving angle.
+Everybody needs to belong somewhere.[^belong] People who are afraid of losing their place defend it. Some do it by fussing over everyone, some by giving orders, and some with a lecture on the correct carving angle.
 
 **What helps:** Give him a place before he takes one. "Would you carve? Nobody does it like you."
 
@@ -69,7 +69,7 @@ That's why "Would you shut up about politics!" so often makes everything worse.
 
 **What helps:** Leave them a choice. "Do you want to talk about it after coffee, just us, or skip it today?" You're fine with either one. He made the call.
 
-## The Little Translation Bureau
+## The Family Phrasebook
 
 No guarantees, but often worth a try:
 
@@ -87,4 +87,4 @@ And sometimes there's nothing behind it, and somebody just behaved badly. Then y
 
 Caught you. Maybe what bugs you about your sister isn't *how* she talks about her vacation. Maybe it's that you haven't had one in three years.
 
-Envy isn't a character flaw. It's a signpost, and it points pretty precisely at what you're missing. So ask it: *What does she have that I want, too?* And then go take care of that. Of your life. Not hers.
+So stop griping about her vacation. Book yours.

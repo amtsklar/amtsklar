@@ -4,7 +4,7 @@ Du kennst den Moment. Der Spruch sitzt, alle schauen auf ihre Teller, und deine 
 
 Der Soziologe Erving Goffman hat dieses „Gesicht“ schon 1955 beschrieben: das Bild von uns, das wir vor anderen aufrechterhalten wollen. Zusammen am Tisch zu sitzen heißt, dass jeder ständig sein eigenes Gesicht schützt und meistens auch das der anderen.[^gesicht]
 
-Daraus folgt die wichtigste Regel dieses Kapitels: **Wer sein Gesicht zu verlieren droht, gibt nicht nach. Er legt nach.** Das gilt für Peter. Und für dich.
+Meine wichtigste Regel für dieses Kapitel: **Wer sein Gesicht zu verlieren droht, gibt selten nach. Meistens legt er nach.** Das gilt für Peter. Und für dich.
 
 ## Dein Gesicht: sieben Wege, würdevoll zu bleiben
 
@@ -28,7 +28,7 @@ Daraus folgt die wichtigste Regel dieses Kapitels: **Wer sein Gesicht zu verlier
 
 Dann hast du nicht dein Gesicht verloren, sondern kurz deine Nerven. Der Unterschied liegt in den nächsten zehn Minuten.
 
-> „Das war zu laut. In der Sache bleib ich dabei, aber der Ton tut mir leid.“
+> „Das war zu laut. Der Ton tut mir leid. In der Sache bleib ich dabei.“
 
 Eine Entschuldigung für den Ton ist kein Rückzug in der Sache. Wer zurückkommt und das sagen kann, steht am Ende besser da als der, der nie laut wurde und seit Mai schmollt.
 
@@ -36,7 +36,7 @@ Eine Entschuldigung für den Ton ist kein Rückzug in der Sache. Wer zurückkomm
 
 Das klingt ungerecht. *Er* war gemein, und *du* sollst ihn schonen? Nicht ihm zuliebe. Dir zuliebe. Ein Mensch, der aus einer Sache noch halbwegs elegant herauskommt, geht heraus. Einer in der Ecke beißt.
 
-- **Lass ihm einen Ausgang.** „Vielleicht hast du es anders gemeint.“ Neun von zehn Gemeinheiten waren in diesem Moment plötzlich anders gemeint. Nimm es an. *(Die Zahl ist geschätzt. Aber du weißt, was ich meine.)*
+- **Lass ihm einen Ausgang.** „Vielleicht hast du es anders gemeint.“ Neun von zehn Gemeinheiten waren in diesem Moment plötzlich anders gemeint. *(Die Zahl ist geschätzt. Du weißt, was ich meine.)* Du musst es nicht glauben. Du lässt ihm nur die Tür offen. Kommt derselbe Spruch wieder, ist die Tür zu.
 - **Triff den Satz, nicht den Menschen.** „Der Spruch war daneben“ kann man schlucken. „Du bist unmöglich“ nicht.
 - **Unter vier Augen.** Dieselbe Kritik ist im Flur ein Hinweis und am Tisch eine Hinrichtung.
 - **Kein Triumph.** Wenn er einlenkt, sag „Danke“ und reich ihm den Salat. Nicht: „Na also!“

@@ -18,7 +18,7 @@ flakes=''.join(f'<circle cx="{(i*i*137+i*211)%1600}" cy="{(i*509)%2500}" r="{5+i
 a = '' if autor.startswith('[') else html.escape(autor)
 svg=f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 2560" width="1600" height="2560" font-family="Inter, sans-serif">
 <rect width="1600" height="2560" fill="#A3182B"/>{flakes}
-<g id="kaktus" transform="translate(120 480) scale(.85)">
+<g id="kaktus" transform="translate(120 420) scale(.85)">
  <ellipse cx="800" cy="2235" rx="430" ry="34" fill="#6E0E1C"/>
  <path d="M560 1650 q-190 0 -190 -190 v-70 a62 62 0 0 1 124 0 v60 q0 76 90 76 z" fill="#1F6B4A"/>
  <path d="M1040 1740 q190 0 190 -190 v-130 a62 62 0 0 0 -124 0 v120 q0 76 -90 76 z" fill="#1F6B4A"/>

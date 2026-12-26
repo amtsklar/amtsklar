@@ -75,5 +75,7 @@ If you're hosting, or you have some pull with whoever is, don't rearrange the pe
 ## The Day Of
 
 - Eat something before you leave. On an empty stomach, everybody is a difficult relative.
-- Park where nobody can block you in. This is the most important practical advice in this book.
+- Park where nobody can block you in. This is the most important practical advice in this book. Flew in? Stuck at your parents' for four days? Then your exit is a rental car, a ride app, or a cousin with a couch. Set it up before you land.
 - Sit in the car for two minutes. Read your note. Then go in and hug the people you like first.
+
+**If the party's at your place:** Ten minutes before the doorbell rings, apron off, sit down, door closed. Whatever isn't done by then goes to the first person who asks if they can help.

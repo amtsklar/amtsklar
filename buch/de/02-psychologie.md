@@ -14,7 +14,7 @@ Wer dauernd prahlt, belehrt und recht haben muss, wirkt, als hätte er zu viel S
 
 Forscher haben schon in den Neunzigern die Studien zu Aggression durchgesehen und kamen zu einem überraschenden Schluss: Heikel ist weniger ein kleines Selbstwertgefühl als ein **aufgeblasenes, an dem jemand kratzt**.[^ego] Dort ging es um echte Gewalt und nicht um Tischgespräche. Aber das Muster kommt einem bekannt vor: Der Lauteste im Raum ist oft der, den eine kleine Korrektur am tiefsten trifft.
 
-**Daran erkennst du es:** Er kann über alles lachen, nur nicht über sich.
+**Daran erkennst du es:** Er kann über alles lachen, nur nicht über sich. Das gibt es in jedem Alter, auch mit Studienabschluss und veganem Braten.
 
 **Was hilft:** Kratz nicht vor Publikum daran. Du musst ihn nicht loben. Du musst nur aufhören, ihn vor allen zu widerlegen.
 
@@ -35,7 +35,7 @@ Neid gibt es außerdem in zwei Sorten.[^neid] Die eine sagt: *Das will ich auch 
 - **Zeig auch den Preis.** „Die Beförderung freut mich. Meine Kinder seh ich dafür zu selten.“ Aber nur, wenn es stimmt.
 - **Frag nach dem, was der andere kann.** Ehrlich, nicht als Trostpreis.
 
-**Und was du nie sagen solltest:** „Du bist ja nur neidisch.“ Selbst wenn es stimmt. Dann erst recht.
+**Und was du nie sagen solltest:** „Du bist ja nur neidisch.“ Selbst wenn es stimmt. Dann erst recht nicht.
 
 ## 3. Das Lieblingskind: „Dich hatten sie immer lieber“
 
@@ -47,7 +47,7 @@ Der Streit um die Uhr handelt also vielleicht von 1983.
 
 **Daran erkennst du es:** an den Wörtern „immer“, „nie“ und „du durftest ja“.
 
-**Was hilft:** Rechne nicht nach, wer mehr bekommen hat. Sag, was du siehst: „Ich glaub, du bist da oft zu kurz gekommen.“ Das kostet dich nichts, und vielleicht wartet jemand seit vierzig Jahren darauf.
+**Was hilft:** Rechne nicht nach, wer mehr bekommen hat. Sag, was du siehst: „Ich glaub, du bist da oft zu kurz gekommen.“ Oder: „Stimmt, bei manchem hab ich's leichter gehabt.“ Vielleicht wartet jemand seit vierzig Jahren darauf. Sag es nur, wenn du es ehrlich meinst. Und warst du selbst das Kind, das zu kurz kam, musst du hier niemanden trösten.
 
 **Falls du selbst Mutter oder Vater bist:** Vergleiche deine Kinder nicht, auch nicht die erwachsenen, auch nicht lobend. „Deine Schwester ruft jeden Sonntag an“ hat noch niemanden zum Telefon gebracht.
 
@@ -57,7 +57,7 @@ Vierzig Jahre lang hat Vater den Braten angeschnitten. Jetzt steht der Schwieger
 
 Es geht nicht um den Braten. Familien sortieren sich um: Kinder werden Chefs, Eltern werden alt, neue Leute kommen dazu. Jede Veränderung stellt dieselbe leise Frage: *Bin ich hier noch wichtig?*
 
-Dazugehören zu wollen, gilt in der Psychologie als eines der stärksten menschlichen Bedürfnisse.[^dazu] Wer fürchtet, seinen Platz zu verlieren, verteidigt ihn. Manche mit Fürsorge, manche mit Kommandos und manche mit einem Vortrag über den richtigen Winkel beim Tranchieren.
+Jeder Mensch muss irgendwo dazugehören.[^dazu] Wer fürchtet, seinen Platz zu verlieren, verteidigt ihn. Manche mit Fürsorge, manche mit Kommandos und manche mit einem Vortrag über den richtigen Winkel beim Tranchieren.
 
 **Was hilft:** Gib ihm einen Platz, bevor er sich einen nimmt. „Schneidest du an? Keiner kann das wie du.“
 
@@ -79,7 +79,7 @@ Keine Garantie, aber oft einen Versuch wert:
 | „Früher hat das keinen gestört.“ | Ich kenne mich nicht mehr aus. | „Wie war das bei euch damals?“ |
 | „Mich fragt ja keiner.“ | Fragt mich bitte. | „Ich frag dich jetzt. Was meinst du?“ |
 | „Lass nur, ich mach das schon.“ | Seht ihr, was ich tue? | „Ich seh, was du alles machst. Rutsch rüber.“ |
-| „Du hast dich verändert.“ | Ich habe Angst, dich zu verlieren. | „Stimmt. Sonntags anrufen tu ich aber noch immer.“ |
+| „Du hast dich verändert.“ | Ich habe Angst, dich zu verlieren. | „Stimmt. Und am Sonntag ruf ich dich trotzdem an.“ |
 
 Manchmal steckt auch nichts dahinter, und jemand hat sich einfach nur schlecht benommen. Dann brauchst du keine Übersetzung, sondern eine Grenze. Die kommt in Kapitel 4.
 
@@ -87,4 +87,4 @@ Manchmal steckt auch nichts dahinter, und jemand hat sich einfach nur schlecht b
 
 Erwischt. Vielleicht ärgert dich an deiner Schwester gar nicht, *wie* sie von ihrem Urlaub erzählt. Vielleicht ärgert dich, dass du seit drei Jahren keinen hattest.
 
-Neid ist kein Charakterfehler, sondern ein Wegweiser. Er zeigt ziemlich genau auf das, was dir fehlt. Frag ihn einmal: *Was hat sie, das ich auch will?* Und dann kümmere dich darum. Um dein Leben. Nicht um ihres.
+Dann schimpf nicht über ihren Urlaub. Buch deinen.

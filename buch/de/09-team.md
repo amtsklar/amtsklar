@@ -14,6 +14,8 @@ Und der Satz, der **nicht** geht: „Du kennst sie ja, sie meint es nicht so.“
 
 Dieser Anruf kann kurz sein: „Papa, die Witze über Markus' Job sind vorbei. Mich stört das. Ich freu mich auf euch.“
 
+**Und wenn dein Partner nicht anrufen will?** Dann sag vorher, was **du** tust: „Kommt der Spruch wieder, geh ich eine Runde raus. Bleib ruhig sitzen. Aber lach nicht mit.“
+
 ## Das Fünf-Minuten-Briefing
 
 Bevor ihr losfahrt, klärt im Auto oder besser am Vorabend:

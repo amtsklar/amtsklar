@@ -48,13 +48,15 @@ Das ist schwer. Du wirst es kaum aushalten. Aber eine Panne, die alle spüren, e
 
 **Mit dem Menschen, der mit dir wohnt,** redest du anders. Nicht am 24., sondern Anfang Dezember, im Sitzen: „Ich will, dass wir das Fest gemeinsam machen. Du übernimmst Einkauf und Abwasch, komplett, auch das Drandenken. Wenn dir das zu viel ist, machen wir ein kleineres Fest. Allein mach ich es nicht mehr.“
 
-Und eine Frage, die nur du beantworten kannst: Was wäre, wenn dich keiner mehr bräuchte und trotzdem alle kämen? Manche geben nichts ab, weil sie Angst vor genau dieser Antwort haben. Die meisten kämen trotzdem. Und zwar deinetwegen.
+Und wenn als Antwort nur „Ja, ja“ kommt und nichts passiert? Dann gilt der letzte Satz. Eine Woche vorher schreibst du allen: „Dieses Jahr gibt es Suppe und Brot.“ Nicht als Strafe. Als Ansage, die du ernst gemeint hast.
+
+Und eine Frage, die nur du beantworten kannst: Was wäre, wenn dich keiner mehr bräuchte und trotzdem alle kämen? Manche geben nichts ab, weil sie Angst vor genau dieser Antwort haben. Ich weiß nicht, wie sie bei dir ausfällt. Du erfährst es nur, wenn du einmal sitzen bleibst.
 
 ## So hört man als Gastgeber auf
 
 Du darfst nach zehn, zwanzig oder dreißig Jahren aufhören. Sag es im Sommer und biete keine Lösung an, denn sonst bist du schon wieder zuständig:
 
-> „Dieses Jahr richte ich Weihnachten nicht aus. Ich komme gern als Gast. Macht euch aus, wer übernimmt, oder wir gehen ins Gasthaus.“
+> „Dieses Jahr richte ich Weihnachten nicht aus. Ich komme gern als Gast. Klärt untereinander, wer übernimmt, oder wir gehen ins Gasthaus.“
 
 Dann wird es still im Familienchat. Halt die Stille aus. Irgendwann schreibt jemand. Und falls nicht: Ein ruhiger Abend mit den Menschen, die du wirklich sehen willst, ist auch ein Fest.
 

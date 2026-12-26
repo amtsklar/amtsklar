@@ -75,5 +75,7 @@ Wenn du Gastgeber bist oder auf die Gastgeber Einfluss hast, stell nicht die Men
 ## Am Tag selbst
 
 - Iss etwas, bevor du losfährst. Hungrig ist jeder Mensch ein schwieriger Verwandter.
-- Park so, dass du nicht zugeparkt wirst. Das ist der wichtigste praktische Rat in diesem Buch.
+- Park so, dass du nicht zugeparkt wirst. Das ist der wichtigste praktische Rat in diesem Buch. Mit der Bahn da oder für vier Tage bei den Eltern einquartiert? Dann such dir vorher deinen Ausgang: die Zugverbindung, das Taxi, die Cousine mit dem Sofa.
 - Bleib zwei Minuten im Auto sitzen. Lies deinen Zettel. Dann geh rein und umarm die, die du magst, zuerst.
+
+**Und wenn das Fest bei dir ist:** Zehn Minuten, bevor es klingelt, Schürze runter, hinsetzen, Tür zu. Was bis dahin nicht fertig ist, macht der Erste, der fragt, ob er helfen kann.

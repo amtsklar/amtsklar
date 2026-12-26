@@ -90,7 +90,7 @@ Schön wär's, wenn alle nach zwei Sätzen Ruhe gäben. Manche legen erst richti
 
 **Lena:** *(steht auf, nimmt zwei Teller)* „Ich bin kurz in der Küche. Wer mag Kaffee?“
 
-Dreimal reicht. Danach redest du nicht mehr, du **bewegst** dich. Wer weitermacht, macht es ohne dich. Und wenn es nach dem Kaffee von vorn losgeht: Jacke, danke, heim. Du musst nicht das letzte Wort haben. Du hast den Autoschlüssel.
+Dreimal reicht. Danach redest du nicht mehr, du **bewegst** dich. Wer weitermacht, macht es ohne dich. Und wenn es nach dem Kaffee von vorn losgeht: Jacke, danke, heim. Will dein Partner noch bleiben? Dann fährt einer, und der andere kommt nach. Das macht ihr vorher aus. Du musst nicht das letzte Wort haben. Du hast den Autoschlüssel. (Darum hast du nichts getrunken. Oder jemand anders fährt.)
 
 ## Und wenn es nicht klappt?
 

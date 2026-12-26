@@ -157,4 +157,4 @@ Now pick **one** person. Not four. Write down:
 3. What makes it bigger, and which part of that is mine?
 4. Which taming line will I try?
 
-About number 3: **food is not fault.** The person responsible for a mean remark is the person who makes it. You're only looking for the lever that belongs to you.
+About number 3: **food is not fault.** The person responsible for a mean remark is the person who makes it. You're only looking for the part you control.

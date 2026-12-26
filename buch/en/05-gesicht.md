@@ -4,7 +4,7 @@ You know the moment. The remark lands, everybody studies their plate, and your e
 
 The sociologist Erving Goffman described this "face" back in 1955: the image of ourselves we try to keep up in front of others. Sitting around a table together means everyone is constantly protecting their own face, and usually other people's, too.[^face]
 
-Which leads to the most important rule in this chapter: **People who are about to lose face don't back down. They double down.** That goes for Pete. And for you.
+My most important rule for this chapter: **People who are about to lose face rarely back down. Mostly, they double down.** That goes for Pete. And for you.
 
 ## Your Face: Seven Ways to Keep Your Dignity
 
@@ -28,7 +28,7 @@ Which leads to the most important rule in this chapter: **People who are about t
 
 Then you didn't lose face. You lost your temper for a minute. The difference is what you do in the next ten.
 
-> "That was too loud. I stand by what I said, but I'm sorry about how I said it."
+> "That was too loud. I'm sorry about my tone. I stand by what I said."
 
 Apologizing for your tone isn't backing down on the substance. Someone who can come back and say that ends up looking better than the person who never raised their voice and has been sulking since May.
 
@@ -36,7 +36,7 @@ Apologizing for your tone isn't backing down on the substance. Someone who can c
 
 It sounds unfair. *They* were mean, and *you're* supposed to go easy on them? Not for their sake. For yours. A person who can still get out of something semi-gracefully will get out. A person in a corner bites.
 
-- **Leave them an exit.** "Maybe you didn't mean it that way." At this point, nine out of ten mean remarks turn out to have been meant differently. Take it. *(That number is a wild guess. But you know what I mean.)*
+- **Leave them an exit.** "Maybe you didn't mean it that way." At this point, nine out of ten mean remarks turn out to have been meant differently. *(That number is a wild guess. You know what I mean.)* You don't have to believe it. You're just leaving the door open. If the same crack comes back, the door's closed.
 - **Go after the sentence, not the person.** "That comment was out of line" can be swallowed. "You're impossible" can't.
 - **In private.** The same criticism is a heads-up in the hallway and a public execution at the table.
 - **No victory lap.** If they back off, say "Thanks" and pass the salad. Not: "There, was that so hard?"
@@ -51,16 +51,16 @@ Tom's first thought: *You're just jealous.* His second: *At least I have one.* B
 
 **Tom** *(pause, sip of water)*: "That's true. You're the one who fixed my bike."
 
-Silence. Greg was braced for a counterpunch, and now he's standing there with his fists up, facing a compliment.
+Silence. Greg was braced for a counterpunch, and now he's sitting there with his fists up, facing a compliment.
 
 **Tom:** "But lay off the showing-off stuff, okay? That one stings. Want to take it for a drive later?"
 
 **Greg:** "…Does it have heated seats?"
 
-Look at what happened. Tom admitted the true part, named his boundary, and opened a door for Greg. Nobody won. Both kept their face. And Greg has his part back: the big brother who fixes bikes.
+Look at what happened. Tom admitted the true part, named his boundary, and opened a door for Greg. Nobody won. Both saved face. And Greg gets his old job back: the big brother who fixes bikes.
 
 ## Saving Face Doesn't Mean Swallowing Everything
 
-Don't confuse dignity with holding still. Smiling while somebody makes you small isn't the high road. Saying "No, not like this" and leaving is every bit as dignified as a clever answer. Often more.
+Don't confuse dignity with just taking it. Smiling while somebody cuts you down isn't the high road. Saying "No, not like this" and leaving is every bit as dignified as a clever answer. Often more.
 
-And you don't owe a bridge to someone who humiliates you systematically. That one you're allowed to pull up behind you.
+And you don't owe a bridge to someone who humiliates you systematically. That bridge, you're allowed to burn.
