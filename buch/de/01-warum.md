@@ -30,6 +30,8 @@ Keine dieser Zutaten ist für sich schlimm. Alle sechs in einem überheizten Rau
 
 ## Der Teufelskreis mit Soße
 
+![Ein Teufelskreis um einen Teller Soße, mit einem Ausgang bei „Du verteidigst dich“.](bilder/{L}/kreis.png)
+
 So läuft es meistens ab:
 
 > Jemand stichelt. → Du verteidigst dich. → Er fühlt sich angegriffen. → Er legt nach. → Du wirst laut. → Und am Ende heißt es, **du** hättest das Fest ruiniert.

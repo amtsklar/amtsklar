@@ -64,4 +64,4 @@ Here's how that can look: In January, Lena's phone rings. "That thing I said abo
 
 And one more thing: people rarely give a book like this to someone they don't care about.
 
-There's one exception: if it comes from someone who's been cutting you down for years, it's not a hint. It's the next jab. Put it away, or read Chapter 13.
+There's one exception: if it comes from someone who's been cutting you down for years, it's not a hint. It's the next jab. Put it away, or read Chapter 14.

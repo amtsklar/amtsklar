@@ -64,4 +64,4 @@ So kann das aussehen: Im Januar klingelt bei Lena das Telefon. „Das mit dem Sc
 
 Und noch etwas: Man verschenkt so ein Buch selten an Leute, die einem egal sind.
 
-Eine Ausnahme gibt es: Kommt es von jemandem, der dich seit Jahren kleinmacht, dann ist es kein Wink, sondern der nächste Stich. Leg es weg oder lies Kapitel 13.
+Eine Ausnahme gibt es: Kommt es von jemandem, der dich seit Jahren kleinmacht, dann ist es kein Wink, sondern der nächste Stich. Leg es weg oder lies Kapitel 14.

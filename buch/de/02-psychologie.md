@@ -81,7 +81,7 @@ Keine Garantie, aber oft einen Versuch wert:
 | „Lass nur, ich mach das schon.“ | Seht ihr, was ich tue? | „Ich seh, was du alles machst. Rutsch rüber.“ |
 | „Du hast dich verändert.“ | Ich habe Angst, dich zu verlieren. | „Stimmt. Und am Sonntag ruf ich dich trotzdem an.“ |
 
-Manchmal steckt auch nichts dahinter, und jemand hat sich einfach nur schlecht benommen. Dann brauchst du keine Übersetzung, sondern eine Grenze. Die kommt in Kapitel 4.
+Manchmal steckt auch nichts dahinter, und jemand hat sich einfach nur schlecht benommen. Dann brauchst du keine Übersetzung, sondern eine Grenze. Die kommt in Kapitel 5.
 
 ## Und dein eigener Neid?
 

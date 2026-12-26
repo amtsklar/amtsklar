@@ -30,6 +30,8 @@ None of these is terrible by itself. All six in one overheated room is a chemist
 
 ## The Vicious Cycle, with Gravy
 
+![A vicious cycle around a plate of gravy, with an exit at “You defend yourself.”](bilder/{L}/kreis.png)
+
 It usually goes like this:
 
 > Someone takes a dig. → You defend yourself. → They feel attacked. → They double down. → You get loud. → And in the end, everyone says **you** ruined Thanksgiving.

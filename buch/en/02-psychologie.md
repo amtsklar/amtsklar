@@ -81,7 +81,7 @@ No guarantees, but often worth a try:
 | "No, no, sit. I'll do it." | Do you see what I do? | "I see everything you're doing. Scoot over." |
 | "You've changed." | I'm afraid of losing you. | "I have. I'm still going to call you on Sundays, though." |
 
-And sometimes there's nothing behind it, and somebody just behaved badly. Then you don't need a translation, you need a boundary. That's in Chapter 4.
+And sometimes there's nothing behind it, and somebody just behaved badly. Then you don't need a translation, you need a boundary. That's in Chapter 5.
 
 ## What About Your Own Envy?
 

@@ -41,9 +41,11 @@ It sounds unfair. *They* were mean, and *you're* supposed to go easy on them? No
 - **In private.** The same criticism is a heads-up in the hallway and a public execution at the table.
 - **No victory lap.** If they back off, say "Thanks" and pass the salad. Not: "There, was that so hard?"
 
-## The Whole Thing in Action: Two Brothers and a Truck
+## The Whole Thing in Action: Two Brothers and a Car
 
-Tom has a new truck. His older brother, Greg, walks around it in the driveway like a customs officer.
+![Two brothers stand on either side of a red car.](bilder/{L}/brueder.png)
+
+Tom has a new car. His older brother, Greg, walks around it in the driveway like a customs officer.
 
 **Greg** *(later, at the table, loudly)*: "Tommy needs something to show off with. The guy couldn't even fix a bike."
 

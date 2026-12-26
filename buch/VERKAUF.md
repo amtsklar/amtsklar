@@ -33,7 +33,7 @@ Später möglich: **Apple Books** direkt (70 %, KI-Kennzeichnung nötig).
 
 - [ ] Beide Texte selbst ganz lesen und freigeben
 - [ ] `config.sh` ausfüllen (Autorname, Name, Adresse, E-Mail) und `./build.sh` starten, oder mir die Daten geben
-- [ ] Künstlername „Leo Haltaus“ bei KDP und tolino als Autorenname eintragen; Konto, Steuer und Impressum laufen auf deinen echten Namen (Name bleibt im Impressum sichtbar)
+- [ ] Künstlername „Noel Truce“ bei KDP und tolino als Autorenname eintragen; Konto, Steuer und Impressum laufen auf deinen echten Namen (Name bleibt im Impressum sichtbar)
 - [ ] Impressum: echter Name und zustellbare Adresse, kein Postfach
 - [ ] ISBN: für KDP nicht nötig, bei tolino gratis. Eigene österreichische ISBN: 83 € für eine, 170 € für zehn (zzgl. USt), Agentur bis 7.1.2027 geschlossen. EPUB und PDF brauchen getrennte Nummern
 - [ ] Titel auf Amazon.de und Amazon.com suchen, dazu Marken bei DPMA, Österreichischem Patentamt und USPTO. Geprüft wurden nur Websuche, Deutsche Nationalbibliothek und Open Library, das ist keine Rechtsfreigabe
@@ -56,15 +56,16 @@ Weihnachten 2026 ist vorbei. Sinnvoll: jetzt hochladen und mit echten Lesern tes
 >
 > Du siehst deine Familie nur an den Feiertagen, und genau dann kracht es? Dieses Buch hilft dir, ruhiger hinzufahren, klarer zu antworten und früher heimzukommen. Ohne Psychogeschwafel, dafür mit Sätzen, die du wörtlich benutzen kannst.
 >
-> - Der Feldführer: zehn Arten schwieriger Verwandter und wie man sie nicht füttert
+> - Der Feldführer: zehn Arten schwieriger Verwandter, mit Karikaturen, Hintergründen und Zähmsätzen
 > - Warum sie so ticken: Ego, Neid, Lieblingskinder und die alte Rangordnung
+> - Wenn einer ausflippt: was in ihm passiert, was in dir passiert und was dann hilft
 > - Die ZAHM-Formel: vier Schritte in zwanzig Sekunden
 > - Wie du dein Gesicht wahrst, auch wenn dir die Ohren glühen
 > - Acht Minenfelder von Politik bis Erbe, mit fertigen Antworten
 > - 33 Sätze für alle Fälle, Checkliste, Notfallkarte fürs Klo
 > - Und der peinliche Test: Bist vielleicht du das Arschloch?
 >
-> In gut einer Stunde gelesen. Rechtzeitig vor dem nächsten Fest.
+> 17 Karikaturen. In gut eineinhalb Stunden gelesen. Rechtzeitig vor dem nächsten Fest.
 
 **English**
 
@@ -72,14 +73,15 @@ Weihnachten 2026 ist vorbei. Sinnvoll: jetzt hochladen und mit echten Lesern tes
 >
 > You only see your family on the holidays, and that's exactly when it blows up? This book helps you show up calmer, answer more clearly, and get home earlier. No psychobabble, just lines you can use word for word.
 >
-> - The field guide: ten species of difficult relatives and how not to feed them
+> - The field guide: ten species of difficult relatives, with cartoons, what's behind them, and taming lines
 > - Why they're like that: ego, envy, favorites, and the old pecking order
+> - When somebody blows up: what happens in them, what happens in you, and what helps
 > - The TAME formula: four steps, twenty seconds
 > - How to save face even when your ears are burning
 > - Eight minefields, from politics to inheritance, with ready-made answers
 > - 33 lines for every occasion, a checklist, and an emergency card for the bathroom
 > - And the awkward test: Are you the asshole?
 >
-> Reads in about an hour. Just in time for the next holiday.
+> 17 cartoons. Reads in about an hour and a half. Just in time for the next holiday.
 
 **Kategorien:** Ratgeber/Familie & Beziehungen, Humor · **Suchbegriffe:** Familienstreit, Weihnachten Stress, Schwiegereltern, Grenzen setzen, schwierige Verwandte, Geschenk Weihnachten lustig · family holidays, difficult relatives, setting boundaries, in-laws, Thanksgiving survival, funny gift

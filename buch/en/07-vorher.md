@@ -44,7 +44,7 @@ One nice thing, one request, one job. He doesn't lose face in front of anyone. A
 
 Good intentions ("This year I'll stay calm") last until roughly the appetizers. A plan with a trigger works better:
 
-- **If** Greg starts in on politics, **then** I'll ask him about his truck.
+- **If** Greg starts in on politics, **then** I'll ask him about his car.
 - **If** my mother comments on what I'm eating, **then** I'll say, "I don't discuss that."
 - **If** I notice my voice getting louder, **then** I'll step outside for ten minutes.
 

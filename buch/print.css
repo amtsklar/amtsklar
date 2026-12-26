@@ -1,7 +1,8 @@
 @page{size:148mm 210mm;margin:18mm 17mm 20mm;@bottom-center{content:counter(page);font:9pt Caladea,serif;color:#555}}
 @page cover{margin:0;@bottom-center{content:none}}
-.cover{page:cover;width:148mm;height:210mm;background:#A3182B;text-align:center;overflow:hidden}
-.cover img{height:210mm;width:auto}
+html,body{margin:0!important;padding:0!important;max-width:none!important}
+.cover{page:cover;width:149mm;height:210mm;margin:0;background:#A3182B;text-align:center;overflow:hidden}
+.cover img{height:210mm;width:auto;display:block;margin:0 auto}
 html{font:11pt/1.5 Caladea,Georgia,serif;color:#1a1a1a}
 h1,h2,th{font-family:Inter,sans-serif}
 h1{font-size:21pt;line-height:1.2;margin:14mm 0 8mm;color:#A3182B;break-before:page;text-wrap:balance}
@@ -16,3 +17,4 @@ nav#TOC{break-before:page}nav#TOC ul{list-style:none;padding:0}nav#TOC li{margin
 .footnotes,section.footnotes{font-size:9pt}
 header#title-block-header{display:none}
 thead:has(th:empty){display:none}
+p>img{display:block;width:80mm;margin:3mm auto;border-radius:3mm}p:has(>img){break-inside:avoid;break-after:avoid}

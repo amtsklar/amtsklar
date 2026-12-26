@@ -43,6 +43,8 @@ Das klingt ungerecht. *Er* war gemein, und *du* sollst ihn schonen? Nicht ihm zu
 
 ## Einmal im Ganzen: Zwei Brüder und ein Auto
 
+![Zwei Brüder stehen links und rechts von einem roten Auto.](bilder/{L}/brueder.png)
+
 Tom hat ein neues Auto. Jürgen, sein älterer Bruder, umrundet es in der Einfahrt wie ein Zollbeamter.
 
 **Jürgen** *(später, bei Tisch, laut)*: „Unser Tom braucht halt was zum Angeben. Früher hat er nicht einmal ein Fahrrad reparieren können.“

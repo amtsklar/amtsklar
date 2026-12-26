@@ -40,6 +40,8 @@ Maybe he'll be a man who talks too loud right to the end. But maybe he's also th
 
 Taming doesn't mean he stops growling. It means you can sit down without your left eyelid twitching. And that you can get up whenever you want.
 
+![The cactus from the cover is smiling and wearing a flower.](bilder/{L}/kaktus.png)
+
 Happy holidays.
 
 And park where nobody can block you in.

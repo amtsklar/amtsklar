@@ -18,20 +18,21 @@ So here's the uncomfortable news up front: You're not taming your uncle. You're 
 
 In this book, "asshole" is not a diagnosis and not a personality type. It's a **behavior**: someone treats other people badly, notices or could notice, and keeps going.
 
-That definition has two advantages. First, a behavior can stop. A personality, not so much. Second, it can happen to anyone. Including you. That's what Chapter 11 is for.
+That definition has two advantages. First, a behavior can stop. A personality, not so much. Second, it can happen to anyone. Including you. That's what Chapter 12 is for.
 
 ## Where to Start
 
 - **You still have weeks?** Start at the beginning.
-- **Somebody gave you this book, and you're not sure how they meant it?** Read the end of Chapter 11 first. There's something in there just for you.
+- **Somebody gave you this book, and you're not sure how they meant it?** Read the end of Chapter 12 first. There's something in there just for you.
 - **You want to know why they're like that?** Chapter 2: ego, envy, and the old pecking order.
-- **It's tomorrow?** Read Chapter 4 (the TAME formula) and find your suspect in Chapter 3.
+- **Somebody just knocked over a chair?** Chapter 3: what's going on in them, what's going on in you, and what helps right now.
+- **It's tomorrow?** Read Chapter 5 (the TAME formula) and find your suspect in Chapter 4.
 - **You're hiding in your in-laws' bathroom right now?** Go straight to the emergency card, right after this introduction. Breathe. Flush for cover.
 
 ## When This Is the Wrong Book
 
 This book is about digs, know-it-alls, old grudges, and bad manners. It is not about violence. If you're afraid of someone in your family, if someone hits, threatens, controls, or sexually harasses you, you don't need a clever comeback. You need safety and people who know how to help. The numbers are in the back of the book. You don't have to prove anything to be allowed to call.
 
-**Words can be abuse, too.** If someone has been belittling or shaming you for years, or keeps telling you it's all in your head, that's not bad manners anymore. In that case, you don't have to tame anything. Read Chapter 13 first.
+**Words can be abuse, too.** If someone has been belittling or shaming you for years, or keeps telling you it's all in your head, that's not bad manners anymore. In that case, you don't have to tame anything. Read Chapter 14 first.
 
 Every scene and person in this book is made up. If you recognize your brother-in-law: there are a lot of brothers-in-law.

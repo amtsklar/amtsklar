@@ -2,15 +2,21 @@
 
 Kein Mensch ist nur eine Art. Die meisten sind Mischlinge, und viele sind den Rest des Jahres ganz in Ordnung. Der Feldführer hilft dir beim Wichtigsten: das Muster zu erkennen, **bevor** du drinsteckst.
 
-Zu jeder Art findest du das Futter (was das Verhalten größer macht) und den Zähmsatz (was es kleiner macht). Den Zähmsatz sagst du ruhig, ohne Begründung, und dann nimmst du dir Kartoffeln.
+Zu jeder Art findest du, was dahinterstecken kann, was sie in dir auslöst, das Futter (was das Verhalten größer macht) und den Zähmsatz (was es kleiner macht). Das Dahinter ist geraten, keine Diagnose und keine Entschuldigung. Den Zähmsatz sagst du ruhig, ohne Begründung, und dann nimmst du dir Kartoffeln.
 
 ## 1. Der Welterklärer
+
+![Ein Mann mit riesigem Mund hält einen Vortrag und hebt den Zeigefinger.](bilder/{L}/welterklaerer.png)
 
 **Ruf:** „Da muss man sich halt einmal richtig informieren.“
 
 **Lebensraum:** Kopfende des Tisches, Grillstation, WhatsApp.
 
 Er hat ein Video gesehen, und jetzt hat er einen Vortrag. Bevor du ihn abschreibst: Vielleicht haben ihn vierzig Jahre lang Leute um Rat gefragt. Dann kam der Ruhestand, und das Telefon blieb still. Oft sucht er keinen Streit. Er sucht jemanden, der noch etwas von ihm wissen will.
+
+**Was dahinterstecken kann:** Gebraucht zu werden war sein halbes Leben. Recht zu haben ist der Ersatz dafür. Widerspruch hört er deshalb nicht als andere Meinung, sondern als „Dich brauchen wir nicht mehr“.
+
+**Was es in dir macht:** Du wirst klein und trotzig, wie damals bei den Hausaufgaben. Dein Puls steigt bei jedem „Pass auf“. Und plötzlich verteidigst du eine Zahl, die dir vor zehn Minuten noch egal war.
 
 **Futter:** Gegenbeweise. Jede Zahl, die du nennst, verlängert den Abend um zwanzig Minuten.
 
@@ -20,11 +26,17 @@ Er hat ein Video gesehen, und jetzt hat er einen Vortrag. Bevor du ihn abschreib
 
 ## 2. Die Stichlerin
 
+![Eine lächelnde Frau mit Kaktusfrisur und einer Stecknadel in der Hand.](bilder/{L}/stichlerin.png)
+
 **Ruf:** „Mutig, dass du das anziehst.“
 
 **Lebensraum:** Türrahmen, Küche, immer knapp außerhalb der Hörweite von Zeugen.
 
 Ihre Spezialität ist das vergiftete Kompliment. Wehrst du dich, bist du empfindlich. Wehrst du dich nicht, kommt das nächste.
+
+**Was dahinterstecken kann:** Offen zu sagen, was sie stört, hat sie vermutlich nie gelernt, oder es hat nie etwas gebracht. Also kommt es seitlich heraus. Oft steckt ein Vergleich dahinter, bei dem sie sich selbst zu kurz gekommen fühlt.
+
+**Was es in dir macht:** Erst ein kleiner Stich. Dann Zweifel: War das jetzt gemein, oder bin ich komisch? Genau dieses Grübeln macht so müde. Merke: Wenn es sticht, war da vermutlich eine Nadel.
 
 **Futter:** Lange Rechtfertigungen. Du schuldest niemandem eine Erklärung für deine Bluse.
 
@@ -36,11 +48,17 @@ Ihre Spezialität ist das vergiftete Kompliment. Wehrst du dich, bist du empfind
 
 ## 3. Der Verhörspezialist
 
+![Ein Mann beugt sich mit einer Schreibtischlampe weit vor und leuchtet ins Gesicht.](bilder/{L}/verhoer.png)
+
 **Ruf:** „Und, wann ist es bei euch so weit?“
 
 **Lebensraum:** neben dir. Immer genau neben dir.
 
 Kinder, Hochzeit, Gehalt, Gewicht, Hausbau. Manchmal ist es Neugier, manchmal Unbeholfenheit: Wer dich zweimal im Jahr sieht, kennt nur noch die großen Fragen. Manchmal ist es Kontrolle. Der Zähmsatz ist derselbe.
+
+**Was dahinterstecken kann:** Er hakt Stationen ab. Heirat, Haus, Kind: Daran hat er selbst gemessen, ob ein Leben gelingt. Wer andere Stationen hat, macht ihn nervös.
+
+**Was es in dir macht:** Du fühlst dich wie bei einer Prüfung, für die du dich nicht angemeldet hast. Bei manchen Fragen, etwa nach Kindern, kann es richtig wehtun. Du darfst das zeigen. Du musst es aber nicht erklären.
 
 **Futter:** Auskunft. Jede Antwort bringt drei Folgefragen.
 
@@ -50,11 +68,17 @@ Kinder, Hochzeit, Gehalt, Gewicht, Hausbau. Manchmal ist es Neugier, manchmal Un
 
 ## 4. Die Märtyrerin
 
+![Eine Frau mit Heiligenschein balanciert einen turmhohen Stapel Teller.](bilder/{L}/maertyrerin.png)
+
 **Ruf:** „Lass nur, ich mach das schon.“ (Seufzen. Teller klappern.)
 
 **Lebensraum:** Küche. Auch dann, wenn alle sie bitten, sich zu setzen.
 
 Sie macht seit sechs Uhr früh alles allein, will keine Hilfe und verzeiht dir nie, dass du nicht geholfen hast. Bevor du die Augen verdrehst: Oft stimmt es. Oft macht sie wirklich alles allein.
+
+**Was dahinterstecken kann:** Sie hat gelernt, dass man geliebt wird, wenn man nützlich ist. Darum kann sie nicht aufhören und auch nicht bitten. Das Seufzen ist ihre Bitte. Sie hofft, dass es endlich jemand übersetzt.
+
+**Was es in dir macht:** Schuld. Sofort. Du sitzt da mit deinem Kaffee und fühlst dich wie ein Dieb. Aus der Schuld wird schnell Ärger, und dann schimpft ihr beide leise in verschiedenen Zimmern.
 
 **Futter:** „Setz dich doch endlich einmal!“ Von Leuten, die selbst sitzen.
 
@@ -64,11 +88,17 @@ Sie macht seit sechs Uhr früh alles allein, will keine Hilfe und verzeiht dir n
 
 ## 5. Die Brandstifterin
 
+![Eine Frau mit Popcorn schnippt vergnügt ein brennendes Streichholz.](bilder/{L}/brandstifterin.png)
+
 **Ruf:** „Ich sag ja nur.“
 
 **Lebensraum:** überall, wo gerade Frieden war.
 
 Sie wirft ein Thema in die Runde wie andere Leute ein Streichholz, lehnt sich zurück und schaut zu. Das Thema ist ihr ziemlich egal. Ihr war langweilig.
+
+**Was dahinterstecken kann:** Streit ist auch eine Form von Aufmerksamkeit. Wenn es kracht, ist sie die Einzige, die ruhig bleibt. Das fühlt sich ein bisschen nach Macht an. Und wer das Feuer legt, wird wenigstens nicht übersehen.
+
+**Was es in dir macht:** Hitze. Du weißt genau, dass es ein Köder ist, und willst trotzdem hineinbeißen. Danach ärgerst du dich doppelt: über sie und darüber, dass sie schon wieder gewonnen hat.
 
 **Futter:** Dein roter Kopf.
 
@@ -78,11 +108,17 @@ Du benennst das Spiel, ohne mitzuspielen. Das geht am besten, wenn vorher zwei L
 
 ## 6. Der Buchhalter
 
+![Ein Mann mit Rechenmaschine hält eine Liste, die bis über den Boden rollt.](bilder/{L}/buchhalter.png)
+
 **Ruf:** „2009 habt ihr auch nichts mitgebracht.“
 
 **Lebensraum:** Vergangenheit.
 
 Er führt Buch über Geschenke, Besuche und Kränkungen, auf den Cent genau und nur auf einer Seite des Kontos.
+
+**Was dahinterstecken kann:** Hinter der Liste steht meistens ein einziger Posten, der nie bezahlt wurde: „Damals wart ihr nicht da.“ Weil er den nicht ausspricht, rechnet er dir Weinflaschen vor.
+
+**Was es in dir macht:** Du beginnst im Kopf sofort deine eigene Liste. Das Herz klopft, das Gedächtnis läuft auf Hochtouren, und auf einmal weißt du wieder, wer 2011 die Getränke bezahlt hat.
 
 **Futter:** Die Gegenrechnung. Du hast vermutlich recht mit 2011. Es hilft nichts.
 
@@ -92,11 +128,17 @@ Echte Verletzungen verdienen ein echtes Gespräch, bloß nicht zwischen Suppe un
 
 ## 7. Der Trinker auf Betriebstemperatur
 
+![Ein Mann mit roter Nase, neben ihm ein Thermometer kurz vor dem Anschlag.](bilder/{L}/trinker.png)
+
 **Ruf:** „Eins geht noch.“
 
 **Lebensraum:** Nähe Kühlschrank.
 
 Bis 18 Uhr charmant, ab 20 Uhr laut, ab 22 Uhr entweder sentimental oder gemein. Diesen Fahrplan hält er seit Jahren ein, pünktlicher als jede Bahn.
+
+**Was dahinterstecken kann:** Das erste Glas nimmt ihm die Anspannung, das vierte die Bremse. Was dann herauskommt, ist nicht „die Wahrheit“, wie viele glauben. Es ist das, was gerade am lautesten war, ohne den Rest.
+
+**Was es in dir macht:** Wachsamkeit. Du zählst Gläser und hörst auf die Tonlage, während du so tust, als würdest du Salat essen. Wer mit so jemandem aufgewachsen ist, macht das oft, ohne es zu merken. Das ist anstrengend, und du darfst Feierabend machen.
 
 **Futter:** Diskussionen nach dem Umschlagpunkt. Mit dem Alkohol kann man nicht reden.
 
@@ -106,11 +148,17 @@ Bis 18 Uhr charmant, ab 20 Uhr laut, ab 22 Uhr entweder sentimental oder gemein.
 
 ## 8. Die Regisseurin
 
+![Eine Frau ruft durch ein Megafon und hält eine meterlange Checkliste.](bilder/{L}/regisseurin.png)
+
 **Ruf:** „Bei uns wird um Punkt sechs gesungen.“
 
 **Lebensraum:** eine Checkliste.
 
 Sie hat ein perfektes Fest im Kopf, und ihr seid alle falsch besetzt. Den Onkel Regisseur gibt es übrigens auch: Er dirigiert die Autos in der Einfahrt.
+
+**Was dahinterstecken kann:** Wenn alles nach Plan läuft, kann nichts wehtun. Oft versucht sie, ein Fest von früher zurückzuholen, mit Menschen, die nicht mehr am Tisch sitzen. Und das geht mit keiner Checkliste der Welt.
+
+**Was es in dir macht:** Du fühlst dich wie eine Schachfigur und willst aus reinem Trotz die Serviette falsch falten. Dein Trotz ist verständlich. Die Serviette kann nichts dafür.
 
 **Futter:** Sabotage. Und der Satz „Entspann dich“, der in der Geschichte der Menschheit noch niemanden entspannt hat.
 
@@ -120,11 +168,17 @@ Wer eine Sache sicher hat, kann zehn andere leichter loslassen.
 
 ## 9. Das Handtuch
 
+![Ein junger Mann hängt wie ein Handtuch über der Sofalehne und starrt aufs Telefon.](bilder/{L}/handtuch.png)
+
 **Ruf:** (keiner)
 
 **Lebensraum:** Sofa, hinter einem Handy.
 
 Kommt spät, hilft nicht, sagt nichts, geht früh. Kein Arschloch durch Tat, sondern durch Unterlassung. Oder jemand, dem das alles gerade viel zu viel ist. Von außen sieht beides gleich aus.
+
+**Was dahinterstecken kann:** Manche machen zu, wenn es zu viel wird: zu laut, zu eng, zu viele Fragen. Was wie Gleichgültigkeit aussieht, ist oft Selbstschutz. Und manchmal, ganz ehrlich, ist es Bequemlichkeit.
+
+**Was es in dir macht:** Du fühlst dich nicht gesehen. Schweigen ist wie eine leere Wand, und auf leere Wände malt man das Schlimmste: „Wir sind ihm egal.“ Frag, bevor du malst.
 
 **Futter:** Öffentliche Kommentare. „Schau, der Herr Sohn ist auch noch da!“
 
@@ -134,11 +188,17 @@ Kommt spät, hilft nicht, sagt nichts, geht früh. Kein Arschloch durch Tat, son
 
 ## 10. Der Witzbold auf fremde Kosten
 
+![Ein Mann mit Narrenkappe lacht laut und zeigt mit dem Finger auf jemanden.](bilder/{L}/witzbold.png)
+
 **Ruf:** „War doch nur Spaß!“
 
 **Lebensraum:** Mitte des Raumes.
 
 Sein Witz hat immer eine Zielscheibe, und die ist nie er selbst.
+
+**Was dahinterstecken kann:** Lachen war vermutlich einmal seine Eintrittskarte: Wer witzig ist, darf dableiben. Und wer das Ziel aussucht, wird selbst nicht zum Ziel. Ernst zu sein macht ihm mehr Angst als dir.
+
+**Was es in dir macht:** Du lachst mit, obwohl es wehtut, und schämst dich danach für beides. Das ist kein Verrat an dir selbst. Das war dein Beschwichtigungsprogramm. Beim nächsten Mal reicht es, wenn du einfach nicht lachst.
 
 **Futter:** Höfliches Mitlachen. Das Mitlachen der anderen ist sein Applaus.
 

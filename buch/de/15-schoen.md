@@ -40,6 +40,8 @@ Vielleicht bleibt er bis zum Schluss ein Mann, der zu laut redet. Vielleicht ist
 
 Zähmen heißt nicht, dass er nicht mehr knurrt. Es heißt, dass du dich hinsetzen kannst, ohne dass dein linkes Augenlid zuckt. Und dass du aufstehen kannst, wann immer du willst.
 
+![Der Kaktus aus dem Titelbild lächelt und trägt eine Blume.](bilder/{L}/kaktus.png)
+
 Frohes Fest.
 
 Und park so, dass du rauskommst.

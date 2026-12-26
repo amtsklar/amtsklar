@@ -18,20 +18,21 @@ Das ist die unbequeme Nachricht gleich zu Beginn: Du zähmst nicht den Onkel. Du
 
 In diesem Buch ist „Arschloch“ keine Diagnose und kein Charakter, sondern ein **Verhalten**: Jemand tritt anderen auf die Zehen, merkt es oder könnte es merken, und macht weiter.
 
-Das hat zwei Vorteile. Erstens kann ein Verhalten aufhören, ein Charakter eher nicht. Zweitens kann es jedem passieren. Auch dir. Dafür gibt es Kapitel 11.
+Das hat zwei Vorteile. Erstens kann ein Verhalten aufhören, ein Charakter eher nicht. Zweitens kann es jedem passieren. Auch dir. Dafür gibt es Kapitel 12.
 
 ## So benutzt du das Buch
 
 - **Du hast noch Wochen Zeit?** Lies von vorn.
-- **Dir hat jemand dieses Buch geschenkt, und du bist nicht sicher, wie das gemeint war?** Lies zuerst das Ende von Kapitel 11. Da steht etwas nur für dich.
+- **Dir hat jemand dieses Buch geschenkt, und du bist nicht sicher, wie das gemeint war?** Lies zuerst das Ende von Kapitel 12. Da steht etwas nur für dich.
 - **Du willst wissen, warum sie so sind?** Kapitel 2: Ego, Neid und die alte Rangordnung.
-- **Es ist morgen?** Lies Kapitel 4 (die ZAHM-Formel) und such dir in Kapitel 3 deinen Kandidaten.
+- **Bei euch hat gerade jemand einen Stuhl umgeworfen?** Kapitel 3: was in ihm passiert, was in dir passiert und was jetzt hilft.
+- **Es ist morgen?** Lies Kapitel 5 (die ZAHM-Formel) und such dir in Kapitel 4 deinen Kandidaten.
 - **Du sitzt gerade auf dem Klo der Schwiegereltern?** Blättere zur Notfallkarte gleich nach dieser Gebrauchsanweisung. Atme. Spül zur Tarnung.
 
 ## Wann dieses Buch das falsche ist
 
 Hier geht es um Sticheleien, Besserwisserei, alte Rechnungen und schlechtes Benehmen. Es geht nicht um Gewalt. Wenn du vor jemandem in deiner Familie Angst hast, wenn jemand schlägt, droht, dich kontrolliert oder dich sexuell bedrängt, dann brauchst du keinen schlagfertigen Satz, sondern Schutz und Menschen, die sich auskennen. Die Nummern stehen am Ende des Buches. Du musst dort nichts beweisen, um anrufen zu dürfen.
 
-**Auch Worte können Gewalt sein.** Wenn dich jemand seit Jahren kleinmacht, beschämt oder dir einredet, du würdest dir alles nur einbilden, dann ist das kein schlechtes Benehmen mehr. Dann musst du nichts zähmen. Lies Kapitel 13 zuerst.
+**Auch Worte können Gewalt sein.** Wenn dich jemand seit Jahren kleinmacht, beschämt oder dir einredet, du würdest dir alles nur einbilden, dann ist das kein schlechtes Benehmen mehr. Dann musst du nichts zähmen. Lies Kapitel 14 zuerst.
 
 Alle Szenen und Personen in diesem Buch sind erfunden. Falls du deinen Schwager wiedererkennst: Es gibt sehr viele Schwäger.

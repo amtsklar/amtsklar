@@ -4,7 +4,7 @@ It happened. Someone yelled, someone cried, someone slammed a door that was neve
 
 A fight doesn't prove a family is broken. The interesting part is what comes next.
 
-This chapter is for fights between equals. If someone got hit or threatened, if you're afraid of the other person, or if you're the one who gets all the blame every time, there's nothing here for you to repair. Go to Chapter 13 instead.
+This chapter is for fights between equals. If someone got hit or threatened, if you're afraid of the other person, or if you're the one who gets all the blame every time, there's nothing here for you to repair. Go to Chapter 14 instead.
 
 ## The First Twenty Minutes
 

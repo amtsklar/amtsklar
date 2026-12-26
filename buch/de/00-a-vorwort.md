@@ -1,6 +1,8 @@
 # Vorab: Wer schreibt hier eigentlich?
 
-Leo Haltaus heiße ich nicht wirklich. Das ist ein Künstlername, und er ist zugleich die Kurzfassung dieses Buches: Halt aus!
+Noel Truce heiße ich nicht wirklich. Das ist ein Künstlername. *Noël* ist Französisch für Weihnachten, *truce* ist Englisch für Waffenstillstand.
+
+Den hat es wirklich gegeben. Im Dezember 1914 legten Soldaten an Teilen der Westfront über Weihnachten die Waffen nieder, sangen Lieder und tauschten Tabak. Wenn das im Schützengraben ging, muss es auch zwischen Suppe und Braten gehen.
 
 Den Künstlernamen gibt es aus einem einfachen Grund. Ich möchte zu Weihnachten weiterhin eingeladen werden. Wer es unbedingt wissen will, findet meinen echten Namen im Impressum. Aber wer in der Familie liest schon das Impressum?
 
@@ -16,4 +18,4 @@ Dieses Buch ist kein Fachbuch und keine Therapie. Wo ich mich auf Forschung stü
 
 Falls du trotzdem jemanden erkennst: Mir geht es genauso.
 
-*Leo Haltaus*
+*Noel Truce*

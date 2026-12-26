@@ -4,7 +4,7 @@ Es ist passiert. Jemand hat gebrüllt, jemand hat geweint, jemand hat eine Tür 
 
 Streit ist kein Beweis, dass eine Familie kaputt ist. Interessant ist, was danach kommt.
 
-Dieses Kapitel gilt für Streit auf Augenhöhe. Wenn jemand geschlagen oder bedroht wurde, wenn du vor dem anderen Angst hast oder nach jedem Knall du allein die Schuld bekommst, musst du hier nichts reparieren. Dann lies Kapitel 13.
+Dieses Kapitel gilt für Streit auf Augenhöhe. Wenn jemand geschlagen oder bedroht wurde, wenn du vor dem anderen Angst hast oder nach jedem Knall du allein die Schuld bekommst, musst du hier nichts reparieren. Dann lies Kapitel 14.
 
 ## Die ersten zwanzig Minuten
 

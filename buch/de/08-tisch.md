@@ -96,7 +96,7 @@ Und wenn er nachlegt?
 >
 > **Du:** „Bei dem Thema schon. Ich hol noch Brot.“
 
-Du gewinnst hier nicht, wenn ihm die Sprüche ausgehen. Du gewinnst, wenn der Abend ohne deine Verteidigungsrede weitergeht. Der nächste Schritt passiert dann nicht am Tisch, sondern vorher und durch jemand anderen: siehe Kapitel 9.
+Du gewinnst hier nicht, wenn ihm die Sprüche ausgehen. Du gewinnst, wenn der Abend ohne deine Verteidigungsrede weitergeht. Der nächste Schritt passiert dann nicht am Tisch, sondern vorher und durch jemand anderen: siehe Kapitel 10.
 
 ## 5. Erziehung
 

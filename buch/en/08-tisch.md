@@ -99,7 +99,7 @@ And if he keeps going?
 >
 > **You:** "About this, yes. I'm getting more rolls."
 
-You don't win when he runs out of cracks. You win when the evening moves on without you defending yourself. The next step doesn't happen at the table. It happens beforehand, and somebody else does it: see Chapter 9.
+You don't win when he runs out of cracks. You win when the evening moves on without you defending yourself. The next step doesn't happen at the table. It happens beforehand, and somebody else does it: see Chapter 10.
 
 ## 5. Parenting
 
