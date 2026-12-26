@@ -14,6 +14,20 @@ Dieses Buch ist für genau diesen Moment und für die vier Wochen davor.
 
 Das ist die unbequeme Nachricht gleich zu Beginn: Du zähmst nicht den Onkel. Du zähmst die Situation. Du bestimmst, was du fütterst, wie lange du bleibst und wo die Tür ist. Erstaunlich oft reicht das.
 
+## Kurzer Test: Brauchst du das überhaupt?
+
+- ☐ Du hast im Auto schon geübt, was du diesmal sagst.
+- ☐ Du hast „Stehen im Stau“ geschrieben und auf einem Parkplatz ein Fischbrötchen gegessen.
+- ☐ Du räumst bei den Schwiegereltern gern die Spülmaschine ein. Zu Hause nicht.
+- ☐ Du hast an einem einzigen Abend dreimal den Müll rausgebracht.
+- ☐ Du hast bei einem dieser Punkte gerade einen Namen gemurmelt.
+
+**Vier oder fünf Kreuze:** Setz dich. Du bist unter Freunden.
+
+**Eins bis drei:** Du hast eine Familie.
+
+**Kein einziges:** Dann achte beim nächsten Fest darauf, wer ständig den Müll rausbringt. Es könnte an dir liegen.
+
 ## Was ist hier eigentlich ein Arschloch?
 
 In diesem Buch ist „Arschloch“ ein **Verhalten**: Jemand tritt anderen auf die Zehen, merkt es oder könnte es merken, und macht weiter.

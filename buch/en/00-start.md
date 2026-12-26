@@ -14,6 +14,20 @@ This book is for that exact moment. And for the four weeks before it.
 
 So here's the uncomfortable news up front: You're not taming your uncle. You're taming the situation. You decide what you feed, how long you stay, and where the door is. It's surprising how often that's enough.
 
+## Quick Quiz: Do You Even Need This Book?
+
+- ☐ You've rehearsed a comeback in the car. Out loud. At a red light.
+- ☐ You've texted "Traffic is crazy!" from a Wendy's.
+- ☐ You love doing the dishes, but only at your in-laws'.
+- ☐ You've walked their dog four times in one afternoon. It's a cat.
+- ☐ While reading this list, you muttered a name.
+
+**Four or five checks:** Sit down. You're among friends.
+
+**One to three:** You have a family.
+
+**None:** Next time, notice who keeps volunteering to walk the cat. It could be because of you.
+
 ## So What's an Asshole, Exactly?
 
 In this book, "asshole" is a **behavior**: someone treats other people badly, notices or could notice, and keeps going.

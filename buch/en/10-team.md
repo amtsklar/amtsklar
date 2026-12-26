@@ -44,7 +44,7 @@ Around eight, something slips out anyway, about daycare. This time Mark puts dow
 
 "Dad."
 
-That's all he says. Kim has rarely found her husband so attractive.
+One word. Kim has rarely found her husband so attractive.
 
 ## "Honey, Just Let It Go"
 

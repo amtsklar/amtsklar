@@ -67,6 +67,24 @@ Now fill this out. Use a pen. It looks more serious.
 
 The last line is the hard one. If nothing comes to mind, ask the person next to you. They've already got the pen out.
 
+## And Then Comes Next Year
+
+Here's the good thing about the holidays: they come back. You don't have to get it all done in one. In my office, we'd call this a five-year plan.
+
+**Year one.** You change one line. One. Nobody notices. You do.
+
+**Year two.** You leave at seven, like you said you would. Three people are offended. Two are jealous.
+
+**Year three.** The two jealous ones leave at seven, too.
+
+**Year four.** Pete makes his crack and looks over at you. You pass the rolls. He seems a little let down.
+
+**Year five.** Your cousin's new boyfriend is at the table. He's pale. He corners you by the coats and whispers, "How do you *do* this?"
+
+Hand him the book.
+
+And if year two is a disaster, then year three is year one again. It's the only test in the world where you get the same questions every time and still have to study. There's a logbook in the back, so you can keep track.
+
 ## The Driveway: The Fourth of July
 
 Ninety-one degrees, and Megan's late. Linda's street is parked solid on both sides, all the way down to the stop sign. The driveway is a used-car lot. The Kia is back, at the same angle. It has learned nothing.

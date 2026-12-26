@@ -68,6 +68,24 @@ Und jetzt bitte ausfüllen. Mit Kugelschreiber, das wirkt ernster:
 
 Die letzte Zeile ist die schwerste. Falls dir nichts einfällt, frag die Person, die neben dir sitzt. Sie hat den Stift schon in der Hand.
 
+## Und nächstes Jahr wieder
+
+Das Gute an Weihnachten ist: Es kommt wieder. Du musst also nicht alles auf einmal schaffen. In der Personalabteilung nennt man das Fünfjahresplan.
+
+**Erstes Jahr.** Du sagst einen einzigen Satz anders als sonst. Keiner merkt es. Du schon.
+
+**Zweites Jahr.** Du fährst um neun, wie angekündigt. Drei sind beleidigt. Zwei sind neidisch.
+
+**Drittes Jahr.** Die zwei Neidischen fahren auch um neun.
+
+**Viertes Jahr.** Peter macht seinen Spruch und schaut zu dir. Du kaust. Er wirkt fast ein bisschen enttäuscht.
+
+**Fünftes Jahr.** Am Tisch sitzt der neue Freund der Cousine. Er ist blass. In der Küche fragt er dich leise, wie du das aushältst.
+
+Gib ihm das Buch.
+
+Und falls im zweiten Jahr alles schiefgeht, fängst du im dritten wieder beim ersten an. Es ist ja jedes Jahr dieselbe Prüfung, mit denselben Prüfern und denselben Fragen. Hinten im Buch ist ein Logbuch, da trägst du ein, wie es gelaufen ist.
+
 ## Der Stuhl: Im Juli
 
 Gerdas Garten, achtundzwanzig Grad. Gleiche Leute, Grillwürstchen. Die Getränke hat Jürgen gebracht, und zwar vor elf. Gerda sitzt. Alle tun so, als wäre das normal.

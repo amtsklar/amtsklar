@@ -88,6 +88,31 @@ That doesn't make it fifty-fifty. Pete started it, and his crack was mean. But i
 
 And if something is on fire, meaning somebody threatens, throws things, hits, blocks your way, or scares you: then your alarm is right. Get yourself and the kids to safety and get help. That's what Chapter 14 and the numbers in the back are for.
 
+## The Family Storm Scale
+
+Hurricanes get a number, so people know when to board up the windows. The big ones even get a name. At Linda's, it's "the Turkey Thing."
+
+But dining rooms never had a scale. Until now.
+
+| Level | What you'll notice |
+|---|---|
+| **Clear skies** | Everybody's chewing. Somebody compliments the rolls. |
+| **Storm watch** | "Huh. That's an interesting way to do it." |
+| **Storm warning** | "I'm just saying." |
+| **Category 1** | Somebody mentions a year. |
+| **Category 2** | "You're just like your mother." Your mother is right there. |
+| **Category 3** | Three people talking, nobody listening, and Greg has gone to check on the grill. It's November. There is no grill. |
+| **Category 4** | "Fine! We'll just go, then!" |
+| **Category 5** | The driveway. |
+
+Up to a storm warning, keep eating. At Category 1, change the subject. At Category 2, no more jokes, just short sentences. At Category 3, go get some air.
+
+And don't wait till everybody agrees it's a storm. By then you're the guy on the Weather Channel, in a parka, holding on to a stop sign.
+
+It works for couples, too. One of you mumbles "two," and the other one gets the coats.
+
+(Threatening, hitting, and throwing things aren't on the scale. That's not weather. That's somebody doing it.)
+
 ## How Long Does It Last?
 
 Longer than anybody thinks. That's why making up after five minutes goes wrong so often: you're both talking nicely again, and you're both still loaded. You can be back in your chair in ten minutes. Give the topic a good half hour, or better yet, the whole evening. Nobody has to have a heart-to-heart at 5:05. At 5:05, the most anybody has to do is move a car.

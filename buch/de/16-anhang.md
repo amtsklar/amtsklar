@@ -66,6 +66,21 @@
 
 *Das letzte Feld zählt doppelt.*
 
+# Das Logbuch
+
+*An Bord schreibt man auf, wie das Wetter war und was passiert ist. Nicht, um recht zu behalten, sondern damit man die Stelle beim nächsten Mal wiedererkennt. Die Windstärken stehen in Kapitel 3.*
+
+| Jahr | Windstärke | Satz des Abends | Gefahren um | Das Schöne |
+|---|---|---|---|---|
+| *Muster* | *12* | *„Kommt der wieder?“ (Emil)* | *19.52 Uhr (Peter, zu Fuß)* | *Die Würstchen* |
+| 20\_\_ | | | | |
+| 20\_\_ | | | | |
+| 20\_\_ | | | | |
+| 20\_\_ | | | | |
+| 20\_\_ | | | | |
+
+*Die letzte Spalte ist Pflicht. Notfalls schreibst du „Heimfahrt“.*
+
 # Checkliste zum Abhaken
 
 **Vier Wochen vorher**
@@ -102,7 +117,7 @@
 **Danach**
 
 - ☐ Donnerstagsanruf
-- ☐ Drei Zeilen in die Kiste mit dem Weihnachtsschmuck
+- ☐ Drei Zeilen in die Kiste mit dem Weihnachtsschmuck, eine ins Logbuch
 
 # Hier bekommst du Hilfe
 

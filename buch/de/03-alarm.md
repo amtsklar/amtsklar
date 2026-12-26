@@ -88,6 +88,29 @@ Damit ist nicht alles gleich verteilt. Peter hat angefangen, und sein Spruch war
 
 Und wenn es doch brennt, wenn also jemand droht, wirft, schlägt, dir den Weg versperrt oder du Angst vor ihm hast: Dann gilt dein Alarm. Bring dich und die Kinder in Sicherheit und hol Hilfe. Kapitel 14 und die Nummern am Ende sind dafür da.
 
+## Windstärke am Tisch
+
+Auf See misst man den Wind in Beaufort, von 0 bis 12. Denn „ganz schön windig“ ist keine Auskunft. Und an Bord gilt: Segel kleiner machen, sobald du zum ersten Mal daran denkst. Wer wartet, bis alle dafür sind, macht es im Sturm.
+
+Für Esstische fehlte so eine Skala bisher.
+
+| Stärke | Heißt | Woran du es merkst |
+|---|---|---|
+| **0** | Windstille | Alle kauen. Jemand lobt das Rotkraut. |
+| **2** | Leichte Brise | „Interessant, wie ihr das macht.“ |
+| **4** | Mäßige Brise | „Ich sag ja nur.“ |
+| **5** | Frische Brise | Eine Jahreszahl fällt. |
+| **7** | Steifer Wind | „Du bist genau wie deine Mutter.“ Die Mutter sitzt daneben. |
+| **9** | Sturm | Drei reden, keiner hört zu, und Jürgen schaut nach dem Braten. Es gibt Würstchen. |
+| **10** | Schwerer Sturm | „Wir können ja auch fahren!“ |
+| **12** | Orkan | Der Stuhl. |
+
+Bis 4 isst du weiter. Ab 5 wechselst du das Thema. Ab 7 keine Witze mehr, nur kurze Sätze. Ab 9 gehst du an die Luft.
+
+Das geht auch zu zweit. Einer murmelt „sieben“, der andere holt die Mäntel.
+
+(Drohen, Schlagen und Werfen stehen nicht auf der Skala. Das ist kein Wetter. Das macht jemand.)
+
 ## Wie lange dauert das?
 
 Länger, als alle glauben. Darum geht die Versöhnung nach fünf Minuten so oft schief: Beide reden schon wieder nett, und beide sind noch geladen. Gebt euch eine gute halbe Stunde, besser den Abend. (Zehn Minuten frische Luft reichen zum Abkühlen. Zum Aussprechen reichen sie nicht.) Niemand muss um 20.05 Uhr eine Aussprache führen. Um 20.05 Uhr muss man höchstens den Stuhl aufheben.

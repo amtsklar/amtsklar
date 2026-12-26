@@ -66,6 +66,21 @@
 
 *The last square counts double.*
 
+# The Logbook
+
+*On a boat, you write down the weather and what happened. Not to prove you were right, but so you'll know the spot when you come around again. The storm categories are in Chapter 3.*
+
+| Year | Category | Line of the night | Left at | The good part |
+|---|---|---|---|---|
+| *Sample* | *5* | *"Does Uncle Pete live in the driveway now?" (Eli)* | *4:52. Then 5:03. (Pete)* | *The stuffing* |
+| 20\_\_ | | | | |
+| 20\_\_ | | | | |
+| 20\_\_ | | | | |
+| 20\_\_ | | | | |
+| 20\_\_ | | | | |
+
+*The last column is mandatory. If you're stuck, write "the drive home."*
+
 # The Checklist
 
 **Four weeks out**
@@ -102,7 +117,7 @@
 **Afterward**
 
 - ☐ Sunday call
-- ☐ Three lines in the decorations box
+- ☐ Three lines in the decorations box, one in the logbook
 
 # Where to Get Help
 
