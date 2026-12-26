@@ -63,7 +63,7 @@ Your line leaves a hole in the conversation. Don't leave it open, or someone wil
 2. **Do something.** Clear plates, walk the dog, get more ice. Moving is the most elegant way to change the subject.
 3. **Leave.** For ten minutes or for the day. Without slamming a door.
 
-## The Whole Thing in Action
+## The Driveway: This Year, 4:40 p.m.
 
 Let's fast-forward. This year, Thanksgiving, back at Linda's. At a quarter to two, a pickup rolled past the house, slowly. Then it rolled past again. Five minutes later, Pete came up the sidewalk on foot, carrying a homemade pecan pie and no explanation. The pie had seen better days. Now it's 4:40, dinner is late again, and he says across the table to Megan: "Nobody makes a living from writing. Get a real job."
 

@@ -5,7 +5,7 @@ Most holiday disasters aren't surprises. They're reruns. That's the good news: i
 ## Four Weeks Out: Three Honest Questions
 
 1. **Do I want to go?** Not: Do I have to? "Partly" is an acceptable answer.
-2. **What would make this a good holiday for me?** One sentence. "Take a walk with Dad and not fight with Greg" is a good goal. "Everybody finally loves each other" is a Hallmark movie.
+2. **What would make this a good holiday for me?** One sentence. "Take a walk with Dad and not fight with Greg" is a good goal. "Everybody finally loves each other" takes Hallmark ninety minutes, a snowstorm, and a golden retriever, and those people are paid.
 3. **How many hours can I do before I become unbearable?** That number is the length of your visit.
 
 About question 3: shorter is often better. Four good hours beat three grim days. Nobody has ever said, "That was lovely, but I wish we'd had one more day of not speaking to each other."
@@ -20,13 +20,49 @@ Notice what's missing: an apology, an explanation, and the question of whether t
 
 **Sleep somewhere else if you can.** A hotel room costs money. Lying on an air mattress next to the furnace at midnight, winning the dinner argument in your head, costs more. The line for this: "We got a hotel, so everyone has more room."
 
+## Meanwhile, in the Group Text
+
+**Linda:** OK who's bringing what!!
+
+**Greg:** I can do chips
+
+**Linda:** Greg it's Thanksgiving
+
+**Greg:** nice chips
+
+**Cousin Barb:** I'll do my marshmallow thing
+
+*(Eleven people see this. Nobody types.)*
+
+**Josh:** wow great
+
+**Cousin Barb:** I heard some people didn't finish it last year
+
+**Grandma:** Who is this
+
+**Linda:** Mom it's the family group
+
+**Grandma:** I am at the store
+
+**Greg:** Should I Venmo someone for the turkey
+
+**Grandma:** Who is Venmo. Is he coming
+
+**Pete:** *(thumbs-down on "marshmallow thing")*
+
+**Pete:** That was an accident
+
+**Pete:** How do I take it off
+
+Forty-one messages, and nobody's in charge of the potatoes. In hiring, you learn this early: a job that belongs to everybody is a vacancy. So don't ask the group who's bringing what. Send a list with names on it, and leave Greg the chips.
+
 ## Two Weeks Out: Find Your Allies
 
 Every family has at least one person who rolls their eyes at the same moment you do. Call them.
 
 Agree on three things:
 
-- **A code phrase** for "rescue me." Subtle but unmistakable. "Have you seen my keys?" is good. "Mayday" is not.
+- **A code phrase** for "rescue me." Subtle but unmistakable. "Have you seen my keys?" is good. "Mayday" is not. Neither is "Have you seen my keys?" while you're holding them.
 - **Who steps in** when you're the target? It's much easier to defend someone else than yourself.
 - **Which bait do you both ignore,** no matter what?
 

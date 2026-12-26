@@ -8,7 +8,7 @@ Du wirst heute niemanden überzeugen. Ihr habt schon beim letzten Mal niemanden 
 
 Viele machen deshalb vorher einen Bogen: In einer Umfrage von 2023 wollten 30 Prozent nicht über aktuelle Kriege reden, 27 Prozent ließen Klimaschutz und Energiewende weg. Ebenfalls 27 Prozent sagten: „In meiner Familie können wir über alles reden.“[^chrismon] Man wüsste gern, was der Rest dieser Familien dazu sagt.
 
-**Vorher:** „Bei uns ist der Tisch heute politikfreie Zone. Wer diskutieren will: Der Balkon hat zehn Grad minus und ist frei.“
+**Vorher:** „Bei uns ist der Tisch heute politikfreie Zone. Wer diskutieren will: Der Balkon hat drei Grad und Nieselregen und ist frei.“
 
 **Mittendrin:** „Da kommen wir zwei heute nicht zusammen. Muss auch nicht sein.“
 
@@ -51,6 +51,8 @@ Und schon steht Jürgen im Ring, jemand weint, und jemand anders sagt „Verfass
 „Na, dir schmeckt's aber.“ „Du bist ja nur noch Haut und Knochen.“ „Eine Portion geht doch noch!“
 
 **Satz:** „Über meinen Körper reden wir nicht. Gibst du mir das Salz?“
+
+**Bei vegan oder vegetarisch:** „Da ist doch nur ein bisschen Speck drin.“ Satz: „Ich hab mir was mitgebracht. Es reicht auch für dich.“ An alle anderen: Niemand nimmt euch die Gans weg. Und an alle, die gern bekehren: Wenn sie schon auf dem Tisch steht, ist es für die Gans zu spät.
 
 **Bei Nötigung zum Essen:** „Es war sehr gut, und ich bin satt.“ Wiederholen, bis die Schüssel weiterzieht. Das „sehr gut“ ist wichtig. Oft geht es gar nicht um deinen Hunger, sondern um die Frage, ob die Arbeit gesehen wurde.
 
@@ -140,7 +142,7 @@ Du bist nicht die Feuerwehr. Du darfst helfen, du musst nicht. Drei Dinge, die g
 
 - **Trennen:** „Papa, hilfst du mir kurz mit dem Auto?“
 - **Benennen:** „Das wird grad ziemlich laut. Die Kinder sind nebenan.“
-- **Beenden:** Aufstehen, abräumen, lüften. Kalte Luft hat schon mehr Familien gerettet als mancher Ratgeber.
+- **Beenden:** Aufstehen, abräumen, Fenster auf. Wer „Ich lüfte mal kurz durch“ sagt, bekommt in Deutschland keinen Widerspruch. Es ist das Einzige, worin sich alle einig sind.
 
 Wird jemand handgreiflich, geh nicht dazwischen. Bring die Kinder hinaus und ruf die Polizei.
 
@@ -152,7 +154,7 @@ Du brauchst für den Abgang keine Ausrede. Du brauchst ein Wort und zwei Obersch
 
 Jeder in diesem Land weiß, was das heißt. Es lässt sich nicht diskutieren, denn es wurde ja nichts behauptet.
 
-Danach kommen noch drei Prüfungen:
+Das erste „So“ ist allerdings nur die Vorwarnung. Zwischen ihm und dem Auto liegen noch drei Prüfungen:
 
 - **Die Tupperdose.** Nimm sie. Widerstand kostet zehn Minuten, und den Salat bekommst du trotzdem.
 - **Der Flur.** Hier fallen die schlimmsten Sätze, weil alle schon die Jacke anhaben und glauben, es zählt nicht mehr. Zieh die Schuhe an und rede vom Wetter.

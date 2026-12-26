@@ -6,7 +6,7 @@ Falls du das kennst: Dieses Kapitel ist für dich. Falls du derjenige im Wohnzim
 
 ## Die unsichtbare Liste
 
-Ein Fest besteht nicht nur aus Kochen. Jemand hat daran gedacht, dass Emil keine Nüsse verträgt, dass der Baumständer beim Nachbarn steht, dass Oma im Zug einen Sitzplatz braucht und dass Batterien im Haus sind. Dieses Drandenken ist Arbeit, und meistens macht sie eine Person.
+Ein Fest besteht nicht nur aus Kochen. Jemand hat daran gedacht, dass Emil Rosinen für tote Fliegen hält, dass der Baumständer beim Nachbarn steht, dass Oma im Zug einen Sitzplatz braucht und dass Batterien im Haus sind. Dieses Drandenken ist Arbeit, und meistens macht sie eine Person.
 
 Schreib die Liste einmal vollständig auf. Alles, auch „daran denken, dass“. Dann häng sie dorthin, wo alle sie sehen. Nenn es Inventur.
 
@@ -18,7 +18,7 @@ Besser: **ein Name, eine Aufgabe, eine Uhrzeit.**
 
 - „Jürgen, du bringst die Getränke, bitte bis 11.“
 - „Lena und Tom, ihr macht den Abwasch nach dem Hauptgang.“
-- „Mama, du machst den Rotkohl. Den kann keiner wie du.“
+- „Mama, du machst den Rotkohl. Und nur den Rotkohl.“
 
 Und jetzt der schwere Teil: **Lass sie es auf ihre Art machen.** Wenn du hinter Jürgen herräumst, weil er die falschen Servietten gekauft hat, hast du die Aufgabe zurück und ihn nie wieder. Eine Aufgabe abgeben heißt, auch die Servietten abgeben.
 
@@ -35,7 +35,7 @@ Frag jeden: „Wenn wir dieses Jahr nur drei Dinge machen, welche sind dir wicht
 Erlaubt sind ausdrücklich:
 
 - Suppe und Brot
-- gekaufte Kekse, die man auf einen schönen Teller legt
+- gekaufte Plätzchen auf Omas gutem Teller (die Packung kommt in die Gelbe Tonne, ganz nach unten)
 - ein Essen im Restaurant, bei dem niemand abwäscht
 - jedes zweite Jahr woanders
 - ein Fest am 28., wenn alle entspannter sind
@@ -113,3 +113,7 @@ Gerda spült. Peter trocknet ab.
 „Weiß Lena das?“, fragt Gerda. „Warum du bei dem Salat so wirst?“
 
 „Ist doch nur Salat“, sagt Peter.
+
+Gerda zieht sich einen Küchenstuhl heran und setzt sich. Der große Topf steht noch in der Spüle. Sie wartet, was passiert.
+
+Peter nimmt den Schwamm.

@@ -14,7 +14,7 @@ If you'd rather have peace, remember the 72 percent from Chapter 1: most people 
 
 **Lines for the usual suspects:**
 
-- *Cable news is blaring:* "I'm switching to the game. You'll live."
+- *Cable news is blaring:* "I'm putting the Lions on. Let's all yell at the same thing for once."
 - *The hat, the shirt, the button:* Say nothing. It was put on for your reaction.
 - *"You people always…":* "There's no 'you people' here. It's just me."
 - *The meme in the family chat:* Mute. Not a comment, not a thumbs-down. Mute.
@@ -117,7 +117,7 @@ In families, money is rarely just money. It's also: who was loved more?
 
 **Inheritance:** "Let's sit down with everyone it affects and set a separate date." And then really do it, with its own date, its own agenda, and if needed a lawyer or a mediator. Never over pie.
 
-**The gift exchange:** Somebody will bring a candle, and somebody will bring a chain saw. That's not a crisis, that's White Elephant. Steal the chain saw.
+**The gift exchange:** Somebody will bring a candle, and somebody will bring a chain saw. That's White Elephant. Steal the chain saw.
 
 ## 7. "Remember When You…?"
 
@@ -143,7 +143,7 @@ You're not the fire department. You can help, but you don't have to. Three thing
 
 - **Separate:** "Dad, can you give me a hand with the car for a second?"
 - **Name it:** "This is getting pretty loud. The kids are in the next room."
-- **End it:** Stand up, clear the table, open a window. Cold air has saved more families than some self-help books.
+- **End it:** Stand up, clear the table, open a window. Within ten seconds somebody's dad will ask if you're trying to heat the whole neighborhood, and now everyone's fighting about that. It's an improvement.
 
 If it gets physical, don't step in between. Get the kids out and call 911.
 
@@ -155,7 +155,7 @@ There are two American ways to leave a family dinner, and you should know both.
 
 **The Midwest goodbye.** You slap your knees and say "Welp." This starts a process. There's the goodbye in the living room, the goodbye in the hallway, the leftovers, the goodbye on the porch, and finally one through the car window, with the engine running. Allow forty-five minutes. A lot of fights start in the hallway, when everybody has their coat on and figures there's nothing left to lose. So hug the difficult one *first*, in the living room, while there are still witnesses and pie.
 
-**The Irish goodbye.** You're gone, and you text from the car: *Had to get the kids home. Thank you for everything. Best stuffing yet.* It's a little rude. It's a lot less rude than what you were about to say.
+**The Irish goodbye.** You're gone, and you text from the car: *Had to get the kids home. Thank you for everything. Best stuffing yet.* It's a little rude. It's a lot less rude than what you were about to say. Just remember the Ring doorbell. It heard what you said on the porch.
 
 ## The Driveway: This Year, 4:52 p.m.
 
@@ -165,7 +165,7 @@ Eli shrieks with laughter. Grandma says it was cider. She was there. Pete wasn't
 
 It's been twelve minutes since Pete made the crack about writing, phone call or no phone call. Twelve minutes since Megan said her line, twice, and then asked about the turkey. Her heart is still pounding.
 
-Then Eli looks out the window, at the driveway, at all the cars, and does some thinking.
+Then Eli, who's six now, looks out the window, at the driveway, at all the cars, and does some thinking.
 
 "Uncle Pete? Did you park on the street so you can leave when you get mad?"
 
@@ -181,13 +181,13 @@ For a while it's very quiet.
 
 Grandma laughs first.
 
-At eight o'clock, Greg's Subaru won't start. It's sitting at the very end of the driveway, so nobody else is going anywhere, either. Eight people stand on the porch with foil-covered plates and look at it.
+At eight o'clock, Greg's Subaru won't start. Linda had vetoed the lawn, so he'd backed in at the very end of the driveway, pointed at the street for a quick getaway. Now nobody else is going anywhere, either. Eight people stand on the porch with foil-covered plates and look at it.
 
-One person can leave. Pete zips up his jacket and walks down to the street, and everybody hears the truck start on the first try. The headlights swing around. Then they come up the driveway, slowly, and stop nose to nose with the Subaru.
+One person can leave. Pete, who's been nursing ginger ale all day and letting people think it was bourbon, zips up his jacket and walks down to the street, and everybody hears the truck start on the first try. The headlights swing around. Then they come up the driveway, slowly, and stop nose to nose with the Subaru.
 
 Of course he has jumper cables.
 
-"Red on the dead one," he tells Eli, who gets to hold the flashlight. "Red on the good one. Black on the good one. And the last one on bare metal. Not on the battery! Bare metal!" He explains it four times, and for the first time in years, somebody wants to know.
+"Red on the dead one," he tells Eli, who gets to hold the flashlight from three steps back. "Red on the good one. Black on the good one. And the last one on Greg's engine block. Not on the battery! Bare metal!" He explains it four times, and for the first time in years, somebody wants to know.
 
 When the Subaru's running, Linda comes down the steps with his old reading glasses. He sticks them on his cap, next to the new ones. Then he turns around to Megan.
 

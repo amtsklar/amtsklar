@@ -14,7 +14,7 @@ And the line that does **not** work: "You know how she is, she doesn't mean it."
 
 **What if your partner won't call?** Then say beforehand what **you'll** do: "If that joke comes up again, I'm taking a walk. You can stay put. Just don't laugh along."
 
-## The Whole Thing in Action: Kim and the Part-Time Joke
+## Kim and the Part-Time Joke
 
 Christmas at the in-laws'. Kim works twenty-five hours a week. The rest is two kids, laundry, and the PTA, which is a job with cupcakes. Her father-in-law raises his glass in her direction.
 
@@ -70,7 +70,7 @@ Number 3 is worth its weight in gold. On the drive home, a lot of couples aren't
 You can't be perfectly fair, but you can be clear. Three models that work:
 
 - **Alternate:** Thanksgiving there, Christmas here, and swap next year. The upside: you never have to negotiate again.
-- **Split the day:** Only if it's a short drive. Christmas on the interstate isn't a tradition, it's a traffic report.
+- **Split the day:** Only if it's a short drive. Nobody's favorite Christmas memory is a Wendy's off I-71.
 - **Host it yourself:** Everyone's invited. Nobody's subpoenaed.
 
 Decide as a couple first, then announce it. "We've decided" is a complete sentence. "Josh doesn't want to" is throwing Josh under the bus.
@@ -86,6 +86,6 @@ The holiday belongs to the kid, not to the score between the two of you. (This i
 
 ## New to the Pack
 
-When someone new joins, whether a new partner, a stepchild, or your daughter's girlfriend, give them three pieces of information up front (who's who, what's the touchy subject, where's the bathroom) and one job. Someone with something to do doesn't stand around like a lost coat.
+When someone new joins, whether a new partner, a stepchild, or your daughter's girlfriend, give them three pieces of information up front (who's who, what's the touchy subject, where's the bathroom) and one job. Nobody feels like a stranger while they're in charge of the ice.
 
 And please, no interrogation at the door. That'll come soon enough. See species number 3.

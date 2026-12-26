@@ -1,6 +1,6 @@
 # Warum ausgerechnet an Feiertagen alle durchdrehen
 
-Dieselben Menschen, die das ganze Jahr den Müll trennen, an roten Ampeln warten und in Mails „Mit freundlichen Grüßen“ schreiben, können sich am 24. Dezember um 17.30 Uhr wegen eines Kartoffelsalats entzweien.
+Dieselben Menschen, die das ganze Jahr den Müll trennen, an roten Ampeln warten und in Mails „Mit freundlichen Grüßen“ schreiben, können sich am 24. Dezember so über einen Kartoffelsalat zerstreiten, dass am Ende ein Mantel übrig bleibt.
 
 Das liegt selten am Kartoffelsalat.
 
@@ -24,7 +24,7 @@ Man kann das auch umgekehrt lesen: Bei der Mehrheit kracht es nicht jedes Jahr. 
 
 **6. Seltenheit.** Wer sich nur zwei-, dreimal im Jahr sieht, kennt den anderen in einer veralteten Version. Tante Gerda redet mit der Person, die du 2014 warst. Und du mit der Gerda von damals.
 
-Keine dieser Zutaten ist für sich schlimm. Alle sechs in einem überheizten Raum sind ein Chemieexperiment.
+Keine dieser Zutaten ist für sich schlimm. Alle sechs zusammen in einem Raum mit Fußbodenheizung, und es fehlt nur noch jemand, der „Ich sag ja nur“ sagt.
 
 ## Der Teufelskreis mit Soße
 

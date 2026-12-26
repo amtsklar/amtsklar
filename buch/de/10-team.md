@@ -14,7 +14,7 @@ Und der Satz, der **nicht** geht: „Du kennst sie ja, sie meint es nicht so.“
 
 **Und wenn dein Partner nicht anrufen will?** Dann sag vorher, was **du** tust: „Kommt der Spruch wieder, geh ich eine Runde raus. Bleib ruhig sitzen. Aber lach nicht mit.“
 
-## Einmal im Ganzen: Sandra und der Teilzeitwitz
+## Sandra und der Teilzeitwitz
 
 Heiligabend bei den Schwiegereltern. Sandra arbeitet 25 Stunden, der Rest ist zwei Kinder, Wäsche und ein Elternbeirat. Der Schwiegervater hebt sein Glas in ihre Richtung.
 
@@ -73,7 +73,7 @@ Man kann nicht gerecht sein, aber man kann klar sein. Drei Modelle, die funktion
 - **Aufteilen:** Heiligabend hier, am zweiten Feiertag dort. Nur wenn die Strecke kurz ist. Weihnachten auf der Autobahn ist keine Tradition, sondern eine Verkehrsmeldung.
 - **Selbst einladen:** Eingeladen sind alle. Vorgeladen ist keiner.
 
-Entscheidet zuerst zu zweit, dann teilt es mit. „Wir haben entschieden“ ist ein kompletter Satz. „Thomas will nicht“ ist Verrat.
+Entscheidet zuerst zu zweit, dann teilt es mit. „Wir haben entschieden“ ist ein kompletter Satz. „Stefan will nicht“ ist Verrat.
 
 ## Mit dem Ex-Partner
 

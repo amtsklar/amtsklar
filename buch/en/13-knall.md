@@ -37,6 +37,22 @@ These do **not** work:
 
 And then you have to live with the fact that the other person doesn't say "It's fine" right away. An apology is a gift. You don't stand there waiting to get one back.
 
+## The Sliding Door
+
+Christmas night. Rachel is so mad at her sister that she wants to slam a door. The only one available is the slider to the deck. It takes her four seconds, it goes *shhhhhh*, and at the end it bounces back open two inches.
+
+So now she's standing on the deck in her socks, in December, and through the gap she can hear everybody not laughing.
+
+After ten minutes she's cold. After fifteen, she's right about everything and very cold. After twenty she knocks, because it has now locked itself.
+
+Her sister opens it. They look at each other through the screen, which is also stuck.
+
+"I yelled at you in front of the kids," says Rachel. "That was wrong. Next time I'll go out before I yell."
+
+"Next time take shoes," says her sister.
+
+That's not forgiveness. It's a pair of slippers, held out through a gap. Take them.
+
 ## If You're Waiting for an Apology
 
 You can wait a very long time. Some people apologize with words, some with a casserole, and some never.

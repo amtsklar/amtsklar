@@ -154,7 +154,7 @@ And you? You're counting glasses and listening for the change in tone while you 
 
 **Food:** arguing after six.
 
-**Taming line:** You say it before he's had any: "We're eating at one and heading out at five." By 7:15 you're on your own couch. And line up his ride before dinner, not in the driveway.
+**Taming line:** You say it before he's had any: "We're eating at one and heading out at five." By 7:15 you're on your own couch. And line up his ride before dinner, not in the driveway. If he's been drinking and reaches for his keys anyway, forget the taming line. Offer the ride, offer the couch, lose the keys in a casserole dish. If he drives off, call 911. He can be mad at you tomorrow. That's the point.
 
 If the drinking runs the show every single year, no line will fix it. There's support for families, too, not only for the person drinking. And if he gets threatening when he drinks, go to Chapter 14.
 
@@ -166,7 +166,7 @@ If the drinking runs the show every single year, no line will fix it. There's su
 
 **Habitat:** a checklist.
 
-She has a perfect holiday in her head, and none of you got the script. There's an Uncle Director too, by the way: he's out front directing the parking.
+She has a perfect holiday in her head, and none of you got the script. There's an Uncle Director, too. He's out front in a reflective vest nobody has ever asked him about, waving in cars that were already parking.
 
 **What may be behind it:** If everything goes according to plan, nothing can hurt. Often she's trying to bring back a holiday from long ago, with people who aren't at the table anymore. And no checklist in the world can do that.
 
@@ -214,9 +214,9 @@ His jokes always have a target, and it's never him.
 
 **Taming line:** "I don't think that's funny." No trembling, no lecture. If the target is someone else, even better: "Leave her alone, Pete."
 
-The sentence is so short there's nothing to argue with.
+Five words. By the time he interrupts, you're done.
 
-**And if everyone keeps laughing?** Don't laugh along. One straight face at the table ruins a punch line more thoroughly than any speech. And people never forget the person who stood up for them.
+**And if everyone keeps laughing?** Don't laugh along. And people never forget the person who stood up for them.
 
 ## What If He Never Used to Be Like This?
 
@@ -239,7 +239,7 @@ Megan writes *Pete* at the top of the page and fills in the four lines.
 
 *He runs down my work.*
 
-*After the second drink. Always when everyone's listening. Never when it's just us.*
+*Around the second helping. Always when everyone's listening. Never when it's just us.*
 
 She gets stuck on that last part. When was it last just them?
 
@@ -265,7 +265,7 @@ The next evening, she calls him. It takes three tries. On the third one, he pick
 
 There's a game on in the background. Then there isn't.
 
-"Is it your grandma?"
+"Is it Mom?"
 
 "No, she's fine. I just wanted to call you."
 

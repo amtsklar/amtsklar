@@ -114,6 +114,8 @@
 - Hilfetelefon „Gewalt gegen Frauen“: **116 016** (rund um die Uhr, kostenlos)
 - Hilfetelefon „Gewalt an Männern“: **0800 1239900** (kostenlos, nicht rund um die Uhr)
 - Telefonseelsorge: **0800 111 0 111**, **0800 111 0 222** oder **116 123** (rund um die Uhr, kostenlos)
+- Nummer gegen Kummer für Kinder und Jugendliche: **116 111** (kostenlos, nicht rund um die Uhr)
+- Elterntelefon: **0800 111 0 550** (kostenlos, nicht rund um die Uhr)
 
 **Österreich**
 
@@ -121,12 +123,14 @@
 - Frauenhelpline gegen Gewalt: **0800 222 555** (rund um die Uhr, kostenlos)
 - Männerinfo: **0800 400 777** (rund um die Uhr, kostenlos)
 - Telefonseelsorge: **142** (rund um die Uhr, kostenlos)
+- Rat auf Draht für Kinder und Jugendliche: **147** (rund um die Uhr, kostenlos)
 
 **Schweiz**
 
 - Polizei: **117**, Euronotruf: **112**
 - Opferhilfe: **142** (rund um die Uhr, kostenlos)
 - Die Dargebotene Hand: **143** (rund um die Uhr)
+- Pro Juventute für Kinder und Jugendliche: **147** (rund um die Uhr)
 
 **Für Angehörige von Menschen, die trinken:** Al-Anon Familiengruppen, al-anon.at, al-anon.de und al-anon.ch
 

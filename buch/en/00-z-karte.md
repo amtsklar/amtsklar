@@ -14,4 +14,4 @@
 
 **When you're scared:** No formula. Get out, get safe, call 911.
 
-**When it's really enough:** "I'm done for today. Thank you for dinner. I'll be in touch."
+**When you've had it:** "I'm done for today. Thank you for dinner. I'll be in touch."

@@ -12,7 +12,7 @@ Rede jetzt nicht. Du bist randvoll mit Adrenalin und hast in diesem Zustand noch
 
 Sag aber dazu, **dass du wiederkommst:** „Ich brauch eine Pause. In einer halben Stunde bin ich wieder da.“ Eine Pause mit Rückkehr ist eine Pause. Ohne Ankündigung ist es Davonlaufen.
 
-Und bitte: keine Sprachnachricht. Kein Familienchat. Nichts, was man um drei Uhr früh weiterleiten kann.
+Und bitte: keine Sprachnachricht. Kein Familienchat. Nichts, was man nachts um drei an elf Leute weiterleiten kann.
 
 ## Der Kamerablick
 
@@ -36,6 +36,22 @@ Diese hier funktionieren **nicht:**
 - „Ich hab mich doch schon entschuldigt!“ (Offenbar nicht erfolgreich.)
 
 Und dann musst du aushalten, dass der andere nicht sofort sagt: „Schon gut.“ Eine Entschuldigung ist ein Geschenk. Man steht nicht daneben und wartet auf das Gegengeschenk.
+
+## Die Schiebetür
+
+Zweiter Feiertag. Katrin ist so wütend auf ihre Schwester, dass sie eine Tür zuknallen will. Zur Verfügung steht nur die Schiebetür zur Terrasse. Es dauert vier Sekunden, macht *schhhhh*, und am Ende rollt sie wieder einen Spalt auf.
+
+Jetzt steht Katrin in Socken auf der Terrasse, und durch den Spalt hört sie, wie drinnen alle nicht lachen.
+
+Nach zehn Minuten ist ihr kalt. Nach fünfzehn hat sie in allem recht, und ihr ist sehr kalt. Nach zwanzig klopft sie, denn der Wind hat die Tür inzwischen doch zugeschoben.
+
+Ihre Schwester macht auf.
+
+„Ich hab dich vor den Kindern angeschrien“, sagt Katrin. „Das war falsch. Nächstes Mal geh ich raus, bevor ich schreie.“
+
+„Nächstes Mal mit Schuhen“, sagt ihre Schwester.
+
+Verziehen ist damit noch nichts. Aber sie hält ihr ein Paar Hausschuhe hin. Nimm die Hausschuhe.
 
 ## Wenn du auf eine Entschuldigung wartest
 

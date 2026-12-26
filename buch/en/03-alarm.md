@@ -63,7 +63,7 @@ Here's last year again, right before the storm door. Megan brings out the turkey
 
 **Inside Pete:** *That was funny. Why is nobody laughing? They used to laugh. "No idea." She says that in front of the kids. Forty years I worked, and I have no idea. They're all staring at me. I need to get out of here. Hat. Door. Truck. Why is there a Subaru.*
 
-Two people who both feel small. And each one is sure the other one's the big one right now.
+Two people, one turkey, and each of them is sure the other one's winning.
 
 That doesn't make it fifty-fifty. Pete started it, and his crack was mean. But if you know there may be an embarrassed person inside the loud one, you've got a half-second head start. Often that's all it takes.
 
@@ -76,8 +76,8 @@ That doesn't make it fifty-fifty. Pete started it, and his crack was mean. But i
 1. **Don't explain.** The professor can't come to the phone. Every argument goes to the guard, and to him it's an attack.
 2. **Get quieter, get slower.** Short sentences. "I hear you." "Let's take a break."
 3. **Break up the audience.** "Kids, who wants to help me in the kitchen?" With nobody watching, there's less to defend.
-4. **Give him room.** Don't block his way, don't grab his arm, don't follow him.
-5. **Never say:** "Calm down!" It works like gasoline.
+4. **Give him room.** Don't block his way, don't grab his arm, don't follow him. (If he's been drinking and he's got his keys, somebody he likes offers him a ride. If he drives anyway, call 911.)
+5. **Never say:** "Calm down!" Anybody calm enough to take that advice doesn't need it.
 
 **With yourself:**
 

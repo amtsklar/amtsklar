@@ -61,7 +61,7 @@ Distance can sound like this: "I'll be in touch when I'm ready. Until then, plea
 
 With violence, threats, assault, or fear, the tips in this book do **not** apply. No taming line, no acknowledging, no "for Grandma's sake." Then leaving and getting help is right, even on Christmas Eve, even in the middle of dinner. If you're afraid of what happens when you leave, call a hotline first if you can. They'll help you plan a safe way out. In immediate danger, call 911. The numbers are in the back.
 
-## The Whole Thing in Action: Nicole Stays Home
+## Nicole Stays Home
 
 Christmas Eve, 4 p.m. This is usually when Nicole's standing in her mother's hallway, hearing, "You went out in that?" This year she's in her own kitchen, chopping onions.
 

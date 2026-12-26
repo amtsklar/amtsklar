@@ -1,8 +1,6 @@
 # Why They're Like That: Ego, Envy, and the Old Pecking Order
 
-You can pick your friends, but you can't pick your family. Everybody knows that line, and it already explains half of it.
-
-You chose your friends because you fit together. And when you stop fitting, you just stop calling. Family is a table full of people who never would have picked each other but know way too much about each other. They know where your buttons are because they were there when the buttons got installed.
+You chose your friends because you fit together. And when you stop fitting, you just stop calling. Family is a table full of lifetime hires nobody interviewed, and every one of them has read your file. They know where your buttons are because they were there when the buttons got installed.
 
 So why do they do what they do? Usually it isn't malice. Usually they're protecting something.
 
@@ -14,7 +12,7 @@ Someone who constantly brags, lectures, and has to be right looks like a person 
 
 Back in the nineties, researchers went through the studies on aggression and came to a surprising conclusion: the touchy case isn't so much low self-esteem as **inflated self-esteem that somebody just poked**.[^ego] They were looking at real violence, not dinner conversation. But the pattern sounds familiar: the loudest person in the room is often the one a small correction hurts the most.
 
-**How to spot it:** He can laugh about anything except himself. Comes in every age group, including the one with the master's degree and the vegan turkey.
+**How to spot it:** He can laugh about anything except himself. Comes in every age group, including the one that just got back from a semester in Barcelona.
 
 **What helps:** Don't poke it in front of an audience. You don't have to flatter him. You just have to stop proving him wrong in front of everyone.
 
@@ -67,7 +65,7 @@ Tell people they can't, and they want to. Psychologists call it reactance: we pu
 
 That's why "Would you shut up about politics!" so often makes everything worse.
 
-**What helps:** Leave them a choice. "Do you want to talk about it after coffee, just us, or skip it today?" You're fine with either one. He made the call.
+**What helps:** Leave them a choice. "Do you want to talk about it after coffee, just us, or skip it today?" You're fine with either one. He gets to be captain. You picked the harbor.
 
 ## The Family Phrasebook
 

@@ -1,8 +1,8 @@
 # Warum sie so ticken: Ego, Neid und die alte Rangordnung
 
-Freunde kann man sich aussuchen, Familie nicht. Den Spruch kennt jeder, und er erklärt schon die Hälfte.
+Freunde sucht man sich aus. Verwandte stehen um halb drei vor der Tür, obwohl drei abgemacht war.
 
-Freunde hast du gewählt, weil ihr zusammenpasst. Und wenn es nicht mehr passt, meldet ihr euch einfach nicht mehr. In der Familie sitzen Menschen am selben Tisch, die einander nie ausgesucht hätten, die aber zu viel voneinander wissen. Sie kennen deine wunden Punkte, denn sie waren dabei, als sie entstanden sind.
+Freunde hast du gewählt, weil ihr zusammenpasst. Und wenn es nicht mehr passt, meldet ihr euch einfach nicht mehr. Familie, das sind lauter unbefristete Verträge ohne Vorstellungsgespräch, und jeder kennt deine Personalakte. Sie kennen deine wunden Punkte, denn sie waren dabei, als sie entstanden sind.
 
 Warum also tun sie, was sie tun? Meistens nicht aus Bosheit. Meistens beschützen sie etwas.
 
@@ -26,7 +26,7 @@ Der Psychologe Abraham Tesser hat das gut erklärt: Der Erfolg eines anderen tut
 
 Neid gibt es außerdem in zwei Sorten.[^neid] Die eine sagt: *Das will ich auch schaffen.* Die andere sagt: *Das soll er nicht haben.* Die erste kauft sich ein Kochbuch. Die zweite sagt bei Tisch: „Na ja, wenn man das Geld dafür hat.“
 
-**Daran erkennst du ihn:** Auf eine gute Nachricht folgt kein „Gratuliere“, sondern ein „Aber“. „Schönes Haus. Aber viel zu putzen.“
+**Daran erkennst du ihn:** Auf eine gute Nachricht folgt kein „Glückwunsch“, sondern ein „Aber“. „Schönes Haus. Aber viel zu putzen.“
 
 **Was hilft:**
 
@@ -57,7 +57,7 @@ Vierzig Jahre lang hat Vater den Braten angeschnitten. Jetzt steht der Schwieger
 
 Familien sortieren sich um: Kinder werden Chefs, Eltern werden alt, neue Leute kommen dazu. Jede Veränderung stellt dieselbe leise Frage: *Bin ich hier noch wichtig?*
 
-Jeder Mensch muss irgendwo dazugehören.[^dazu] Wer fürchtet, seinen Platz zu verlieren, verteidigt ihn. Manche mit Fürsorge, manche mit Kommandos und manche mit einem Vortrag über den richtigen Winkel beim Tranchieren.
+Jeder Mensch muss irgendwo dazugehören.[^dazu] Wer fürchtet, seinen Platz zu verlieren, verteidigt ihn. Zur Not mit einem Vortrag über den richtigen Winkel beim Tranchieren.
 
 **Was hilft:** Gib ihm einen Platz, bevor er sich einen nimmt. „Schneidest du an? Keiner kann das wie du.“
 

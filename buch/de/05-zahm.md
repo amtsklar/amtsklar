@@ -63,7 +63,7 @@ Nach deinem Satz entsteht ein Loch. Lass es nicht offen, sonst fällt jemand hin
 2. **Etwas tun.** Teller abräumen, mit dem Hund raus, Flaschen in den Keller bringen. Bewegung ist der eleganteste Themenwechsel.
 3. **Gehen.** Für zehn Minuten oder für heute. Ohne Türenknallen.
 
-## Einmal im Ganzen
+## Der Stuhl: Dieses Jahr, 19.40 Uhr
 
 Spulen wir vor. Dieses Jahr, Heiligabend, wieder bei Gerda. Um Viertel vor fünf hat es geklingelt, und da stand Peter, ohne ein Wort, mit einem Christstollen. Selbst gebacken. Man sah es ihm an. Jetzt ist es 19.40 Uhr, und er sagt quer über den Tisch zu Lena: „Vom Schreiben kann man doch nicht leben. Such dir was Richtiges.“
 

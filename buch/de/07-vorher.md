@@ -20,6 +20,38 @@ Beachte, was fehlt: eine Entschuldigung, eine Begründung und die Frage, ob das 
 
 **Schlaf nach Möglichkeit woanders.** Ein Hotelzimmer kostet Geld. Um Mitternacht auf der Luftmatratze neben dem Heizungskeller zu liegen und innerlich die Diskussion vom Abendessen zu gewinnen, kostet mehr. Der Satz dazu: „Wir schlafen im Hotel, dann haben alle mehr Platz.“
 
+## Währenddessen im Familienchat
+
+**Gerda:** Wer bringt was mit? 🎄
+
+**Jürgen:** Ich kann Chips
+
+**Gerda:** Jürgen es ist Heiligabend
+
+**Jürgen:** gute Chips
+
+**Cousine Birgit:** Ich mach meinen Schichtsalat
+
+*(Elf Leute haben das gelesen. Niemand schreibt.)*
+
+**Tom:** Super 👍
+
+**Cousine Birgit:** Letztes Jahr ist ja einiges übrig geblieben
+
+**Oma:** Wer ist das
+
+**Gerda:** Mama das ist die Familiengruppe
+
+**Oma:** Ich bin bei Edeka
+
+**Peter:** *(Sprachnachricht, 4 Minuten 12)*
+
+**Tom:** Kann das jemand zusammenfassen
+
+**Peter:** Nein
+
+Einundvierzig Nachrichten, und keiner ist für die Getränke zuständig. Aus dem Personalwesen kann ich dazu nur sagen: Eine Aufgabe, die allen gehört, ist eine unbesetzte Stelle. Frag also nicht die Gruppe, wer was mitbringt. Schick eine Liste mit Namen. Und lass Jürgen die Chips.
+
 ## Zwei Wochen vorher: Verbündete suchen
 
 Es gibt in jeder Familie mindestens eine Person, die an derselben Stelle die Augen verdreht wie du. Ruf sie an.
@@ -62,6 +94,7 @@ Andere Länder haben einen Weihnachtstag. Wir haben zweieinhalb, und jeder ist a
 
 **Und sonst im Jahr:**
 
+- **Silvester:** Raclette. Vier Stunden lang bewacht jeder sein Pfännchen, und trotzdem isst es ein anderer. Klärt vor dem Sekt, wer die Raketen anzündet: der Nüchternste, nicht der Lauteste.
 - **Ostern:** Weihnachten ohne Druck, dafür mit Garten. Wer nur ein Fest schafft, nimmt dieses.
 - **Omas Achtzigster:** Restaurant, lange Tafel, eine Rede. Setz dich in die Nähe der Tür und weit weg vom Beamer.
 - **Konfirmation und Kommunion:** Es geht einen Tag lang um ein Kind. Merk dir das, falls du über das Erbe reden willst.
@@ -85,7 +118,7 @@ Wenn du Gastgeber bist oder auf die Gastgeber Einfluss hast, stell nicht die Men
 1. **Die Uhrzeit.** Mittagessen statt Abendessen. Tageslicht macht vernünftiger, und es gibt ein natürliches Ende.
 2. **Die Sitzordnung.** Streithähne nicht gegenüber, sondern auf dieselbe Seite mit Abstand. Sich anzufauchen ist mühsam, wenn man sich dafür über drei Leute beugen muss. Von Kindern gemalte Namenskärtchen sind unangreifbar.
 3. **Der Alkohol.** Nicht verbieten, sondern verlangsamen: Essen von Anfang an, gutes Alkoholfreies sichtbar auf dem Tisch, Schnaps nicht. Dass Alkohol Aggression fördern kann, ist in Experimenten belegt, nicht nur in deinem Wohnzimmer.[^alk]
-4. **Die Beschäftigung.** Reines Sitzen ist gefährlich. Kekse verzieren, Karten spielen, alte Fotos sortieren, eine Runde um den Block. Wer die Hände voll hat, hat weniger Zeit für Grundsätzliches.
+4. **Die Beschäftigung.** Reines Sitzen ist gefährlich. Plätzchen verzieren, Karten spielen, alte Fotos sortieren, eine Runde um den Block. Wer die Hände voll hat, hat weniger Zeit für Grundsätzliches.
 5. **Das Ende.** Steht auf der Einladung. „Von 12 bis 17 Uhr“ ist nicht unhöflich, sondern für viele eine Erlösung.
 
 ## Am Tag selbst

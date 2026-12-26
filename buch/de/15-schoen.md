@@ -62,7 +62,7 @@ Neben dem Grill stehen zwei Schüsseln Kartoffelsalat. Peter nimmt sich aus der 
 
 ## Und jetzt du
 
-Er wird wieder knurren. Aber du kannst dich hinsetzen, ohne dass dein linkes Augenlid zuckt, und aufstehen, wann immer du willst.
+Dein Peter fängt wieder an, vermutlich noch vor den Würstchen. Aber du kannst dich hinsetzen, ohne dass dein linkes Augenlid zuckt, und aufstehen, wann immer du willst.
 
 ![Der Kaktus aus dem Titelbild lächelt und trägt eine Blume.](bilder/{L}/kaktus.png)
 

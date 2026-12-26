@@ -8,7 +8,7 @@ Wegen Mayonnaise steht niemand so auf. Da sind zwei Alarmanlagen losgegangen: ei
 
 Stell dir vor, in deinem Kopf arbeiten zwei Leute. Eine **Professorin**: klug, geduldig, etwas langsam. Sie kennt Folgen, Zusammenhänge und den Satz „Lass gut sein“. Und ein **Wachmann**: schnell, laut und immer im Dienst. Er kennt nur eine Frage: *Gefahr oder nicht?*
 
-Normalerweise hat die Professorin das Sagen. Unter Stress ändert sich das. Schon milder Stress, den man nicht im Griff hat, kann genau jenen Teil des Gehirns rasch ausbremsen, der für Überlegung und Selbstkontrolle zuständig ist.[^stirn] Der Wachmann schubst die Professorin vom Stuhl und greift zum Mikrofon.
+Normalerweise hat die Professorin das Sagen. Unter Stress ändert sich das. Schon milder Stress, den man nicht im Griff hat, kann genau jenen Teil des Gehirns rasch ausbremsen, der für Überlegung und Selbstkontrolle zuständig ist.[^stirn] Der Wachmann schiebt die Professorin in die Besenkammer, dreht den Schlüssel um und greift zum Mikrofon.
 
 ![Im Kopf übernimmt der Alarmwächter das Steuer, die Vernunft sitzt gefesselt daneben.](bilder/{L}/zentrale.png)
 
@@ -76,7 +76,7 @@ Damit ist nicht alles gleich verteilt. Peter hat angefangen, und sein Spruch war
 1. **Nicht erklären.** Die Professorin ist nicht am Apparat. Jedes Argument landet beim Wachmann, und für den ist es ein Angriff.
 2. **Leiser werden, langsamer werden.** Kurze Sätze. „Ich hör dich.“ „Wir machen eine Pause.“
 3. **Das Publikum auflösen.** „Kinder, wer hilft mir in der Küche?“ Ohne Zuschauer gibt es weniger zu verteidigen.
-4. **Platz lassen.** Nicht in den Weg stellen, nicht am Arm nehmen, nicht nachlaufen.
+4. **Platz lassen.** Nicht in den Weg stellen, nicht am Arm nehmen, nicht nachlaufen. (Hat er getrunken und den Autoschlüssel in der Hand, bietet ihm jemand, den er mag, ein Taxi oder das Sofa an. Fährt er trotzdem, ruft ihr die Polizei.)
 5. **Nie sagen:** „Beruhig dich!“ Es wirkt wie Benzin.
 
 **Bei dir:**

@@ -26,7 +26,7 @@ Which leaves the fights nobody polls about. Who's hosting. Who hosted last time.
 
 **6. Rarity.** If you see each other two or three times a year, you only know an outdated version of each other. Aunt Linda is talking to the person you were in 2014. And you're talking to 2014 Linda.
 
-None of these is terrible by itself. All six in one overheated room is a chemistry experiment.
+None of these is terrible by itself. All six at once is called Thanksgiving.
 
 ## The Vicious Cycle, with Gravy
 

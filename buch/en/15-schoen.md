@@ -40,7 +40,7 @@ Maybe he'll be a man who talks too loud right to the end. But maybe he's also th
 
 ## The Driveway: The Fourth of July
 
-Ninety-one degrees, and Megan's late. Linda's street is parked solid on both sides, all the way down to the stop sign. The driveway is a used-car lot.
+Ninety-one degrees, and Megan's late. Linda's street is parked solid on both sides, all the way down to the stop sign. The driveway is a used-car lot. The Kia is back, at the same angle. It has learned nothing.
 
 Right in front of the house, there's one empty space. There's a lawn chair in it. Next to the lawn chair stands Uncle Pete with his arms crossed, like a man guarding a bank.
 
@@ -56,7 +56,7 @@ She looks at him.
 
 "It's good," says Pete.
 
-Josh gets the cooler out of the trunk. Eli's already around the back of the house. Pete's still standing there with his lawn chair, looking up the street, where there's nothing but open road in front of her bumper.
+Josh gets the cooler out of the trunk. Eli's already around the back of the house. Pete's still standing there with his lawn chair, admiring the six feet of empty curb in front of her bumper. He made the neighbor pull up. Twice.
 
 "This way you can get out whenever you want," he says.
 
@@ -64,7 +64,7 @@ She stays till the fireworks.
 
 ## Now It's Your Turn
 
-He's going to growl again. But you can sit down without your left eyelid twitching, and you can get up whenever you want.
+Your Pete will start in again, probably before the rolls. But you can sit down without your left eyelid twitching, and you can get up whenever you want.
 
 ![The cactus from the cover is smiling and wearing a flower.](bilder/{L}/kaktus.png)
 

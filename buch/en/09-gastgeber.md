@@ -32,7 +32,7 @@ You officially have permission for:
 - store-bought pie on a nice plate
 - a holiday at a restaurant, where nobody does the dishes
 - somewhere else every other year
-- celebrating the Saturday after, when everyone's calmer
+- celebrating the Saturday after, when everyone's calmer (void in Ohio and Michigan, where that's the day of The Game)
 
 ## If You're the Martyr
 
@@ -105,3 +105,7 @@ It'll be three years in March. There's still an index card on his refrigerator, 
 "Does Megan know that?" asks Linda. "Why you get like that about the turkey?"
 
 "It's just a turkey," says Pete.
+
+Linda pulls out a kitchen chair and sits down. The roasting pan is still in the sink. She waits to see what happens.
+
+Pete picks up the sponge.

@@ -92,7 +92,7 @@ Sie macht seit sechs Uhr früh alles allein, will keine Hilfe und verzeiht dir n
 
 **Was es in dir macht:** Schuld. Sofort. Du sitzt da mit deinem Kaffee und fühlst dich wie ein Dieb. Aus der Schuld wird schnell Ärger, und dann schimpft ihr beide leise in verschiedenen Zimmern.
 
-**Futter:** „Setz dich doch endlich einmal!“ Von Leuten, die selbst sitzen.
+**Futter:** „Jetzt setz dich doch endlich mal hin!“ Von Leuten, die seit dem Mittagessen sitzen.
 
 **Zähmsatz:** Kein Satz, sondern eine Tat. Nicht „Kann ich helfen?“, sondern „Ich mach jetzt den Abwasch, du bekommst einen Kaffee“, und schon läuft das Wasser.
 
@@ -140,7 +140,7 @@ Schau auf die letzte Zeile. Um die geht es. Weil er sie nicht ausspricht, rechne
 
 **Ruf:** „Eins geht noch.“
 
-Diesen Fahrplan hält er seit Jahren ein. Die Bahn könnte von ihm lernen:
+Diesen Fahrplan hält er seit Jahren ein. Als Einziger in Deutschland:
 
 - **17.00** charmant
 - **18.30** sehr charmant
@@ -155,6 +155,8 @@ Und du? Zählst Gläser und hörst auf die Tonlage, während du so tust, als wü
 **Futter:** Diskutieren nach 20 Uhr.
 
 **Zähmsatz:** Den sagst du, bevor er trinkt: „Wir essen um eins und fahren um fünf.“ Um 21.15 Uhr sitzt du dann schon auf deinem eigenen Sofa.
+
+Will er noch selbst fahren, wird nicht diskutiert: Taxi oder Sofa. Setzt er sich trotzdem ans Steuer, ruf die Polizei. Er darf morgen sauer auf dich sein. Genau darum geht's.
 
 Wenn das Trinken jedes Jahr den Abend bestimmt, hilft kein Satz mehr. Suchtberatungsstellen beraten auch Angehörige. Und wenn er betrunken bedrohlich wird, lies Kapitel 14.
 
@@ -172,7 +174,7 @@ Sie hat ein perfektes Fest im Kopf, mit echter Blockflöte, und ihr seid alle fa
 
 **Was es in dir macht:** Du fühlst dich wie eine Schachfigur und willst aus reinem Trotz die Serviette falsch falten.
 
-**Futter:** Sabotage. Und der Satz „Jetzt entspann dich doch einmal“.
+**Futter:** Sabotage. Und der Satz „Jetzt entspann dich doch mal“.
 
 **Zähmsatz:** „Was ist dir heute das Allerwichtigste? Das machen wir. Beim Rest lassen wir's laufen.“
 
@@ -216,9 +218,9 @@ Sein Witz hat immer eine Zielscheibe, und die ist nie er selbst.
 
 **Zähmsatz:** „Ich find's nicht lustig.“ Ohne Zittern, ohne Vortrag. Trifft es jemand anderen, noch besser: „Lass sie in Ruhe, Peter.“
 
-Der Satz ist so kurz, dass man nichts daran aufhängen kann.
+Und falls er fragt, ob du zum Lachen in den Keller gehst: Ja. Da stehen auch die Getränke.
 
-**Und wenn alle weiterlachen?** Dann lach nicht mit. Ein einziges ernstes Gesicht am Tisch verdirbt eine Pointe gründlicher als jede Rede.
+**Und wenn alle weiterlachen?** Dann lach nicht mit.
 
 ## Und wenn er früher ganz anders war?
 
@@ -259,7 +261,7 @@ Einen Satz gäbe es, der ihn sofort zum Schweigen bringen würde. Sie hat ihn se
 
 ## Der Stuhl: Zwei Minuten achtunddreißig
 
-Am nächsten Abend ruft sie ihn an. Sie braucht drei Anläufe. Beim dritten hebt er ab.
+Am nächsten Abend ruft sie ihn an. Sie braucht drei Anläufe. Beim dritten lässt sie es klingeln.
 
 „Ja?“
 
@@ -291,4 +293,4 @@ Sie will gerade auflegen, da sagt er: „Der Stuhl. Wackelt der?“
 
 „Hm“, sagt Peter, und dann hat er plötzlich etwas auf dem Herd.
 
-Zwei Minuten achtunddreißig. Lena isst danach im Stehen eine halbe Tafel Schokolade. Entschuldigt hat sich keiner. Zugesagt auch nicht. Gerda deckt trotzdem für ihn mit.
+Zwei Minuten achtunddreißig. Lena isst danach im Stehen eine halbe Tafel Schokolade. Entschuldigt hat sich keiner. Zugesagt auch nicht. Gerda bestellt beim Metzger trotzdem Würstchen für zehn.

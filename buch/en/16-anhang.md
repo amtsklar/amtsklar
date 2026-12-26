@@ -111,6 +111,8 @@
 - **National Domestic Violence Hotline: 800-799-7233** (24/7, for people of any gender), or text START to 88788. Website: thehotline.org
 - **RAINN National Sexual Assault Hotline: 800-656-4673** (24/7), or text HOPE to 64673. Website: rainn.org
 - **988 Suicide & Crisis Lifeline: call or text 988** (24/7). Website: 988lifeline.org. You don't have to be suicidal to reach out.
+- **Childhelp National Child Abuse Hotline: 800-422-4453** (24/7, call or text), for advice if you're worried about a child. To file a report, they'll point you to your state's line. Website: childhelphotline.org
+- **SAMHSA National Helpline: 800-662-4357** (24/7, free and confidential), for help with drinking or drugs, yours or somebody else's. Website: samhsa.gov
 - **Al-Anon Family Groups:** for families and friends of people who drink. Website: al-anon.org
 
 *Outside the US, please check your local emergency and crisis numbers.*

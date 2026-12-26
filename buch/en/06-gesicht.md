@@ -12,7 +12,7 @@ My most important rule for this chapter: **People who are about to lose face rar
 
 **2. Say less.** By the third sentence, you're defending yourself.
 
-**3. Admit the true part.** "It's true, I'm always late." That lets the air right out. Nobody can trip you with something you already said yourself.
+**3. Admit the true part.** "It's true, I'm always late." That takes the air right out of it. Nobody can trip you with something you already said yourself.
 
 **4. Laugh at yourself, not at them.** "I really can't cook. The smoke alarm is my timer." But only about things that don't hurt. You don't have to be the court jester.
 
@@ -36,12 +36,12 @@ Apologizing for your tone isn't backing down on the substance. Someone who can c
 
 It sounds unfair. *They* were mean, and *you're* supposed to go easy on them? Not for their sake. For yours. A person who can still get out of something semi-gracefully will get out. A person in a corner bites.
 
-- **Leave them an exit.** "Maybe you didn't mean it that way." At this point, nine out of ten mean remarks turn out to have been meant differently. *(That number is a wild guess. You know what I mean.)* You don't have to believe it. You're just leaving the door open. If the same crack comes back, the door's closed.
+- **Leave them an exit.** "Maybe you didn't mean it that way." Watch how fast he takes it. "No, no, I just meant the *color*." You don't have to believe it. You're just leaving the door open. If the same crack comes back, the door's closed.
 - **Go after the remark, not the person.** "That comment was out of line" can be swallowed. "You're impossible" can't.
 - **In private.** The same criticism is a heads-up in the hallway and a public execution at the table.
 - **No victory lap.** If they back off, say "Thanks" and pass the salad. Not: "There, was that so hard?"
 
-## The Whole Thing in Action: Two Brothers and a Car
+## Two Brothers and a Car
 
 ![Two brothers stand on either side of a red car.](bilder/{L}/brueder.png)
 
@@ -59,7 +59,7 @@ Silence. Greg was braced for a counterpunch, and now he's sitting there with his
 
 **Greg:** "…Does it have heated seats?"
 
-It does. They go around the block three times.
+It does. Half an hour later, two grown men are sitting in a parked car in the driveway, going nowhere, comparing level two to level three. For those two, that's a hug.
 
 ## Saving Face Doesn't Mean Swallowing Everything
 

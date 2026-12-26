@@ -12,6 +12,8 @@ Ein Kind darf entscheiden, wen es umarmt. Das ist nicht unhöflich, sondern etwa
 
 **Alternativen für Emil:** winken, abklatschen, Geheimhandschlag. Die meisten Omas gewinnt man mit dem Geheimhandschlag sofort.
 
+Macht dein Kind um eine bestimmte Person plötzlich einen Bogen, frag später in Ruhe nach. Und wenn es etwas erzählt, glaub ihm.
+
 ## Das Gedicht vor der Bescherung
 
 Zwischen dem Kind und den Geschenken stehen elf Erwachsene und erwarten Blockflöte. Manche Kinder lieben das. Andere verstummen, und dann sagt jemand: „Gestern konnte er's noch.“

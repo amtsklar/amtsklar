@@ -12,9 +12,11 @@ A child gets to decide who they hug. That isn't rude. It's something they're goi
 
 **Alternatives for Eli:** a wave, a high five, a secret handshake. Most grandmas can be won over instantly with a secret handshake.
 
+If your child suddenly steers clear of one particular person, ask about it later, when it's quiet. And if they tell you something, believe them.
+
 ## Needs Before Schedule
 
-- **Food when they're hungry.** A sandwich at five saves the dinner at seven.
+- **Food when they're hungry.** If dinner's called for two, make them a sandwich at two. You know when dinner's going to be.
 - **A place to retreat.** A room, a blanket, an audiobook. Also suitable for introverted adults.
 - **Outside.** Half an hour, whatever the weather.
 - **An end.** "The kids are exhausted" is the best exit line there is. Use it while they're small.
@@ -43,7 +45,7 @@ It wobbles, it's in another room, and it's the best seat in the house. Nobody th
 
 - There's no graduation ceremony. If you're thirty-one and still sitting there, count your blessings and pass the rolls.
 - One grown-up sits with them. This is not a punishment. It's a promotion, and people will figure that out by the second year.
-- What's said at the kids' table stays at the kids' table. Unless somebody swallowed something.
+- What's said at the kids' table stays at the kids' table. Unless somebody swallowed something, or somebody got hurt or scared. Then it goes straight to a grown-up.
 
 ## Teenagers
 

@@ -36,18 +36,18 @@ Eine Entschuldigung für den Ton ist kein Rückzug in der Sache. Wer zurückkomm
 
 Das klingt ungerecht. *Er* war gemein, und *du* sollst ihn schonen? Nicht ihm zuliebe. Dir zuliebe. Ein Mensch, der aus einer Sache noch halbwegs elegant herauskommt, geht heraus. Einer in der Ecke beißt.
 
-- **Lass ihm einen Ausgang.** „Vielleicht hast du es anders gemeint.“ Neun von zehn Gemeinheiten waren in diesem Moment plötzlich anders gemeint. *(Die Zahl ist geschätzt. Du weißt, was ich meine.)* Du musst es nicht glauben. Du lässt ihm nur die Tür offen. Kommt derselbe Spruch wieder, ist die Tür zu.
+- **Lass ihm einen Ausgang.** „Vielleicht hast du es anders gemeint.“ Schau, wie schnell er zugreift: „Nein, nein, ich mein ja nur die *Farbe*.“ Du musst es nicht glauben. Du lässt ihm nur die Tür offen. Kommt derselbe Spruch wieder, ist die Tür zu.
 - **Triff den Satz, nicht den Menschen.** „Der Spruch war daneben“ kann man schlucken. „Du bist unmöglich“ nicht.
 - **Unter vier Augen.** Dieselbe Kritik ist im Flur ein Hinweis und am Tisch eine Hinrichtung.
 - **Kein Triumph.** Wenn er einlenkt, sag „Danke“ und reich ihm den Salat. Nicht: „Na also!“
 
-## Einmal im Ganzen: Zwei Brüder und ein Auto
+## Zwei Brüder und ein Auto
 
 ![Zwei Brüder stehen links und rechts von einem roten Auto.](bilder/{L}/brueder.png)
 
 Tom hat ein neues Auto. Jürgen, sein älterer Bruder, umrundet es in der Einfahrt wie der TÜV.
 
-**Jürgen** *(später, bei Tisch, laut)*: „Unser Tom braucht halt was zum Angeben. Früher hat er nicht einmal ein Fahrrad reparieren können.“
+**Jürgen** *(später, bei Tisch, laut)*: „Unser Tom braucht halt was zum Angeben. Früher konnte er nicht mal ein Fahrrad flicken.“
 
 Toms erster Gedanke: *Du bist ja nur neidisch.* Sein zweiter: *Meins springt wenigstens an.* Beide sind gut. Beide kosten ihn den Abend.
 
@@ -59,7 +59,7 @@ Stille. Jürgen hat mit einem Gegenschlag gerechnet und steht jetzt mit erhobene
 
 **Jürgen:** „… Hat der Sitzheizung?“
 
-Hat er. Sie fahren dreimal um den Block.
+Hat er. Eine halbe Stunde später sitzen zwei erwachsene Männer in der Einfahrt im Auto, fahren nirgendwohin und vergleichen Stufe zwei mit Stufe drei. Bei den beiden ist das eine Umarmung.
 
 ## Gesicht wahren heißt nicht, alles zu schlucken
 

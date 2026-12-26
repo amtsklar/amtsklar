@@ -14,15 +14,15 @@ Pete was blocked in. Behind his pickup was Greg's Subaru. Behind the Subaru was 
 
 So he sat there with the headlights on. They shone straight into the dining room, where nine people held their forks and squinted. Nobody got up. Getting up meant having the keys, and having the keys meant going out there.
 
-"Does anybody want more stuffing?" asked Linda.
+"Does anybody want more stuffing?" asked Linda. It was her house, and Pete was her brother, so she'd had practice.
 
-Megan's son, Eli, was five, and he asked the only sensible question of the day.
+Eli, the youngest, was five, and he asked the only sensible question of the day.
 
 "Does Uncle Pete live in the driveway now?"
 
 It took eleven minutes. Then Greg stood up without a word, collected three sets of keys, and went outside to play Tetris. Nobody waved.
 
-Megan was still holding the carving knife. It was her turkey that had started it.
+Megan, his niece, was still holding the carving knife. It was her turkey that had started it.
 
 So why does a grown man walk out on a turkey? What could Megan have done differently, and what could Pete? And how do you sit down at that table again a year later, when everybody can see the driveway from their chair?
 

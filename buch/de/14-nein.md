@@ -2,7 +2,7 @@
 
 Nein.
 
-Du darfst. Es steht in keinem Gesetz, dass erwachsene Menschen Feiertage mit Leuten verbringen müssen, nach denen sie drei Tage Kopfweh haben.
+Du darfst. Es steht in keinem Gesetz, dass erwachsene Menschen Feiertage mit Leuten verbringen müssen, nach denen sie drei Tage Kopfschmerzen haben.
 
 ## Der Test vor dem Absagen
 
@@ -61,7 +61,7 @@ So kann Abstand klingen: „Ich melde mich, wenn ich so weit bin. Bis dahin bitt
 
 Bei Gewalt, Drohungen, Übergriffen oder Angst gelten die Tipps in diesem Buch **nicht**. Kein Zähmsatz, kein Anerkennen, kein „für die Oma“. Dann ist es richtig, wegzugehen und Hilfe zu holen, auch am 24. Dezember, auch mitten im Essen. Wenn du Angst hast, was beim Weggehen passiert, plan es nach Möglichkeit vorher mit einer Beratungsstelle. Bei akuter Gefahr ruf die Polizei. Die Nummern stehen am Ende.
 
-## Einmal im Ganzen: Nora fährt nicht hin
+## Nora fährt nicht hin
 
 Heiligabend, 16 Uhr. Um diese Zeit steht Nora sonst im Flur ihrer Mutter und hört: „So gehst du auf die Straße?“ Dieses Jahr steht sie in ihrer eigenen Küche und schneidet Zwiebeln.
 
