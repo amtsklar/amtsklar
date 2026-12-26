@@ -14,7 +14,7 @@ My most important rule for this chapter: **People who are about to lose face rar
 
 **3. Admit the true part.** "It's true, I'm always late." That takes the air right out of it. Nobody can trip you with something you already said yourself.
 
-**4. Laugh at yourself, not at them.** "I really can't cook. The fire department has a key." But only about things that don't hurt. You don't have to be the court jester.
+**4. Laugh at yourself, not at them.** "I followed the recipe. It's not speaking to me, either." But only about things that don't hurt. You don't have to be the court jester.
 
 **5. If it shows, say so.** Turned red? Tears? "Wow, that one got me. I'm going to get some water." You don't lose face by having feelings.
 

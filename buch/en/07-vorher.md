@@ -1,8 +1,8 @@
 # Before: The Holiday Is Won Before the Doorbell Rings
 
-Most holiday disasters aren't surprises. They're reruns. And you can plan for a rerun.
+Most holiday disasters are reruns, and you can plan for a rerun.
 
-On a boat, you talk through the docking before you're in the harbor. Who takes which line, who jumps, who keeps quiet. You can always spot the couples who put that talk off until later. They're the ones screaming at the dock. Thanksgiving is the dock.
+On a boat, you talk through the docking before you're in the harbor. Who takes which line, who jumps, who keeps quiet. You can always spot the couples who put that talk off until later. They're the ones screaming at the dock.
 
 ## Four Weeks Out: Three Honest Questions
 
@@ -84,7 +84,7 @@ One nice thing, one request, one job. That's how Megan did it, too, back in Chap
 
 Good intentions ("This year I'll stay calm") last until roughly the appetizers. A plan with a trigger works better:
 
-- **If** Greg starts in on politics, **then** I'll ask him about his car.
+- **If** Uncle Pete starts in on politics, **then** I'll ask him about his truck.
 - **If** my mother comments on what I'm eating, **then** I'll say, "I don't discuss that."
 - **If** I notice my voice getting louder, **then** I'll step outside for ten minutes.
 
@@ -104,8 +104,7 @@ Three-day visits are where good intentions go to die. A few rules from people wh
 ## Not Just Thanksgiving
 
 - **Christmas:** Thanksgiving with an invoice. Settle the gift rules before Black Friday, not after.
-- **Easter:** Brunch. Short, sunny, kids outside. If your family can only handle one holiday a year, make it this one.
-- **Weddings:** Assigned seats and an open bar. Find out your table number early, and get up for every slow song.
+- **Weddings:** Assigned seats and an open bar. Find your table before your uncle finds the bar.
 
 ## The Conversation That Has to Happen First
 

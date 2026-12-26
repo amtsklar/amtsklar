@@ -39,7 +39,7 @@ Maybe he'll be a man who talks too loud right to the end. But maybe he's also th
 
 And if none of that ever happens at your house: it hasn't at mine, either. The two from the quiche story have yet to pleasantly surprise me even once. Some people you don't change. I'd settle for quiche.
 
-On the drive home, you think: Man. Those two still have a lot to learn in life. It's a wonderful feeling, being above it all. While you're up there, take a quick look at the speedometer. People who are truly above it all don't do ninety-five.
+On the drive home, I think: Man. Those two still have a lot to learn in life. It's a wonderful feeling, being above it all. You can check it on the speedometer, by the way. People who are truly above it all don't do ninety-five.
 
 ## Your Goals for Next Year
 
@@ -69,7 +69,7 @@ The last line is the hard one. If nothing comes to mind, ask the person next to 
 
 ## And Then Comes Next Year
 
-Here's the good thing about the holidays: they come back. You don't have to get it all done in one. In my office, we'd call this a five-year plan.
+Here's the good thing about the holidays: they come back. You don't have to get it all done in one. Give it five years. There's a logbook in the back, so you can keep track.
 
 **Year one.** You change one line. One. Nobody notices. You do.
 
@@ -82,8 +82,6 @@ Here's the good thing about the holidays: they come back. You don't have to get 
 **Year five.** Your cousin's new boyfriend is at the table. He's pale. He corners you by the coats and whispers, "How do you *do* this?"
 
 Hand him the book.
-
-And if year two is a disaster, then year three is year one again. It's the only test in the world where you get the same questions every time and still have to study. There's a logbook in the back, so you can keep track.
 
 ## The Driveway: The Fourth of July
 

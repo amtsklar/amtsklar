@@ -82,15 +82,13 @@ You're allowed to stop after ten, twenty, or thirty years. Do it in writing, do 
 
 Then the family chat will go quiet. Eleven people have seen it. After two hours the first reply comes in, and it says, "So who's making the stuffing?" Don't answer. You don't work there anymore.
 
-And if nobody steps up: a calm evening with the people you really want to see is a holiday, too.
-
 ## House Rules for Grown-Ups
 
 If you do the inviting, you get to set the frame. Say it ahead of time, kindly, and the same for everyone:
 
 > "We're so glad you're coming. Two requests: politics stays outside, and smoking's on the patio. We'll wrap up around five. At five fifteen, I start vacuuming."
 
-If someone ignores that, it works like any office. First the private talk ("Hey, we agreed on this"), then the written warning, minus the writing ("If this keeps going, we're calling it a night"), and then the Uber. You order it calmly, no speech. There's no severance package, but they can take some stuffing.
+If someone ignores that, it works like any office. First the private talk ("Hey, we agreed on this"), then the written warning, minus the writing ("If this keeps going, we're calling it a night"), and then the Uber. You order it calmly, no speech.
 
 ## The Driveway: The Morning After
 

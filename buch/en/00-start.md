@@ -43,7 +43,7 @@ That definition has two advantages. First, a behavior can stop. A personality, n
 - **It's tomorrow?** Read Chapter 5 (the TAME formula) and find your suspect in Chapter 4.
 - **You're hiding in your in-laws' bathroom right now?** Go straight to the emergency card, right after this introduction. Breathe. Flush for cover.
 
-And what about Uncle Pete? His story continues between the chapters. Look for the heading "The Driveway." So you don't spend the whole dinner guessing, like somebody's new boyfriend:
+And what about Uncle Pete? His story runs through the whole book. Look for the heading "The Driveway." So you don't spend the whole dinner guessing, like somebody's new boyfriend:
 
 - **Grandma:** mother of Linda and Pete. Hears everything, unless you need something.
 - **Aunt Linda:** has hosted since 1994.

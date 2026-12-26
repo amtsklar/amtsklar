@@ -2,7 +2,7 @@
 
 Kein Mensch ist nur eine Art. Die meisten sind Mischlinge, und viele sind den Rest des Jahres ganz in Ordnung. Der Feldführer hilft dir beim Wichtigsten: das Muster zu erkennen, **bevor** du drinsteckst.
 
-Zwei Dinge stehen bei jeder Art: das **Futter** (was das Verhalten größer macht) und der **Zähmsatz** (was es kleiner macht). Den Zähmsatz sagst du ruhig, ohne Begründung, und dann nimmst du dir Kartoffelsalat. Was hinter dem Verhalten steckt, ist geraten. Es ist keine Diagnose und auch keine Entschuldigung.
+Zwei Dinge stehen bei jeder Art: das **Futter** (was das Verhalten größer macht) und der **Zähmsatz** (was es kleiner macht). Den Zähmsatz sagst du ruhig, ohne Begründung, und dann nimmst du dir Kartoffelsalat. Was hinter dem Verhalten steckt, ist geraten.
 
 ## 1. Der Welterklärer
 
@@ -82,7 +82,7 @@ Lass ihn überlegen. Das hat ihn seit Jahren keiner gefragt.
 
 **Futter:** Jede Antwort, in der ein Datum vorkommt.
 
-**Zähmsatz:** „Wenn es was zu erzählen gibt, erzähl ich es. Und bei dir?“ Ab da führst du die Vernehmung.
+**Zähmsatz:** Steht schon im Protokoll. Wichtig sind die drei Wörter „Und bei dir?“. Ab da führst du die Vernehmung.
 
 ## 4. Die Märtyrerin
 
@@ -233,8 +233,6 @@ Der Künstler tritt in der Mitte des Raumes auf und beherrscht vier Witze. In dr
 **Futter:** Applaus. Dazu zählt auch höfliches Mitlachen.
 
 **Zähmsatz:** „Ich find's nicht lustig.“ Ohne Zittern, ohne Vortrag. Trifft es jemand anderen, noch besser: „Lass sie in Ruhe, Peter.“
-
-Und falls er fragt, ob du zum Lachen in den Keller gehst: Ja. Da stehen auch die Getränke.
 
 ## Und wenn er früher ganz anders war?
 

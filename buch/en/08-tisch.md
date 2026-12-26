@@ -19,7 +19,6 @@ When researchers looked at phone location data from Thanksgiving 2016, right aft
 - *"You people always…":* "There's no 'you people' here. It's just me."
 - *The meme in the family chat:* Mute. Not a comment, not a thumbs-down. Mute.
 - *"So who did you vote for?":* "Secret ballot. Greatest thing about this country."
-- *"You just can't handle the truth":* "Not on an empty stomach."
 
 **When the formula fails.** For this we need a different uncle. Let's call him Ray. Next to Ray, Pete is a spa day:
 
@@ -65,18 +64,10 @@ And now Greg's in the ring, somebody's crying, and somebody else says "Constitut
 
 Your father-in-law tops off his glass. "So, are you making any money yet?"
 
-Sometimes there's a worry behind the crack: Is my daughter going to be okay? And sometimes there's nothing behind it, except that it worked so well last year. You just need a line that sounds like you.
+Sometimes there's a worry behind the crack: Is my daughter going to be okay? And sometimes there's nothing behind it, except that it worked so well last year.
 
-**Dry:**
-
-- "Enough to bring the pie."
-- "You don't have to worry about us."
-- "It's my day off. New topic."
-
-**Serious:** "You make that joke every year. It hasn't been funny yet."
-
-And if he keeps going?
-
+> **You:** "Enough to bring the pie."
+>
 > **Him:** "My neighbor's boy, now, he went to college."
 >
 > **You:** "Good for him. Could you pass the gravy?"
@@ -129,7 +120,7 @@ These three travel in a pack. A main course takes twenty-two minutes, which is p
 
 ## 7. "Remember When You…?"
 
-In every family you stay who you were at twelve: the lazy one, the good one, the sensitive one. You run a department now, but at this table you're the kid who fell in the pond. No employer on earth would judge you by your second-grade report card. In your family, it's the only one on file.
+In every family you stay who you were at twelve: the lazy one, the good one, the sensitive one. To this day, you're the kid who fell in the pond. No employer on earth would judge you by your second-grade report card. In your family, it's the only one on file.
 
 **Line:** "That's an old one. Want to hear a new one?" And then have one ready.
 
@@ -159,7 +150,7 @@ Fifteen people laughed. I looked for a comeback. I'm still looking.
 
 You should know that my wife is the quiet one. She can go a whole evening without saying much. She's not being shy. She's reloading.
 
-The thing is, I loved it. We've been together sixteen years. So only try this with people who love you. With Uncle Pete, it costs you a dinner. And if you dish it out, you have to laugh when it comes back. If you can't, keep the joke to yourself.
+The thing is, I loved it. We've been together sixteen years. So only try this with people who love you, and only if you can laugh when it comes back. With Uncle Pete, it costs you a dinner.
 
 ## When Other People Fight
 

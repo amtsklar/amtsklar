@@ -92,6 +92,4 @@ Wenn jemand neu dazukommt, ob als neuer Partner, Stiefkind oder Freundin der Toc
 
 Übertreib es aber nicht gleich. Wir hatten einmal einen, der hat den Arbeitsvertrag unterschrieben und die komplette Ausstattung bekommen: Arbeitskleidung, nagelneue Schuhe, Helm, Kappe, Regenschirm, Sonnenbrille. Am nächsten Tag war er weg. Handy tot, das Bett in der Unterkunft unberührt. Vermutlich saß er noch am selben Abend im Zug nach Hause, für jedes Wetter gerüstet. Wir haben ihn nie wieder gesehen. Den Regenschirm auch nicht.
 
-Seitdem finde ich: Selbst gestrickte Socken mit Namen gibt es für den neuen Freund der Tochter erst im zweiten Jahr.
-
 Und bitte kein Verhör zur Begrüßung. Das übernimmt Art Nummer 3 schon früh genug.

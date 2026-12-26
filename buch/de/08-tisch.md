@@ -17,8 +17,7 @@ Viele machen deshalb vorher einen Bogen: In einer Umfrage von 2023 wollten 30 Pr
 - *Der Fernseher läuft, und alle regen sich auf:* „Ich schalt das jetzt aus. Ihr überlebt das.“
 - *„Ihr seid ja alle gleich“:* „Hier sitzt kein ‚ihr‘. Hier sitze nur ich.“
 - *Das Video im Familienchat:* Stumm schalten. Kein Kommentar, kein Daumen nach unten.
-- *„Und, wen hast du gewählt?“:* „Wahlgeheimnis. Das haben sie extra für Weihnachten erfunden.“
-- *„Die Wahrheit hältst du halt nicht aus“:* „Wahrscheinlich. Nachtisch halt ich aus.“
+- *„Und, wen hast du gewählt?“:* „Wahlgeheimnis. Gilt auch bei Gans.“
 
 **Wenn die Formel nicht reicht.** Dafür brauchen wir einen anderen Onkel, sagen wir Dieter. Neben Dieter ist Peter ein Kurkonzert:
 
@@ -64,18 +63,10 @@ Und wenn du weißt, was jemand isst, dann stell es ihm hin und lass es dort steh
 
 Der Schwiegervater schenkt sich nach. „Und, verdienst du inzwischen was?“
 
-Hinter dem Spruch steckt manchmal eine Sorge: Ist meine Tochter versorgt? Und manchmal steckt gar nichts dahinter, außer dass es letztes Jahr so gut funktioniert hat. Du brauchst nur einen Satz, der zu dir passt.
+Hinter dem Spruch steckt manchmal eine Sorge: Ist meine Tochter versorgt? Und manchmal steckt gar nichts dahinter, außer dass es letztes Jahr so gut funktioniert hat.
 
-**Trocken:**
-
-- „Reicht für die Würstchen.“
-- „Um uns musst du dir keine Sorgen machen.“
-- „Heute hab ich frei. Themenwechsel.“
-
-**Ernst:** „Den Spruch bringst du jedes Jahr. Er ist jedes Jahr daneben.“
-
-Und wenn er nachlegt?
-
+> **Du:** „Reicht für die Würstchen.“
+>
 > **Er:** „Mein Nachbar, der hat ja studiert.“
 >
 > **Du:** „Schön für ihn. Gibst du mir den Senf?“
@@ -128,7 +119,7 @@ Diese drei kommen im Rudel. Ein Hauptgang dauert zweiundzwanzig Minuten, das rei
 
 ## 7. „Weißt du noch, damals?“
 
-In jeder Familie bleibt man das, was man mit zwölf war: der Faule, die Brave, das Sensibelchen. Du leitest eine Abteilung, aber am Tisch bist du der, der in den Gartenteich gefallen ist. Keine Firma der Welt würde dich nach dem Zeugnis der zweiten Klasse beurteilen. In der Familie ist es das einzige, das vorliegt.
+In jeder Familie bleibt man das, was man mit zwölf war: der Faule, die Brave, das Sensibelchen. Du bist bis heute der, der in den Gartenteich gefallen ist. Keine Firma der Welt würde dich nach dem Zeugnis der zweiten Klasse beurteilen. In der Familie ist es das einzige, das vorliegt.
 
 **Satz:** „Die Geschichte ist alt. Willst du eine neue hören?“ Und dann hab eine parat.
 
@@ -142,9 +133,7 @@ Manchmal geht es um gar nichts. Zum Beispiel darum, wie man die Spülmaschine ri
 
 Das ist kein Beschluss. Das ist eine Falle, und sie schnappt jedes Jahr zu. Zwei halten sich daran, drei haben „nur eine Kleinigkeit“, und Tante Gerda hat für alle gestrickt.
 
-Übersetzt heißt der Satz: *Ich will nicht, dass du dir Stress machst, aber ich wäre traurig, wenn du es wirklich nicht tust.* Frag deshalb einmal nach: „Wirklich nichts? Auch keine Kleinigkeit?“ Lautet die Antwort „Na ja, vielleicht eine Kleinigkeit“, dann wichtelt.
-
-Und falls du mit leeren Händen dastehst: „Wir hatten nichts gesagt, und ich hab's geglaubt. Danke, ich freu mich.“
+Frag deshalb einmal nach: „Wirklich nichts? Auch keine Kleinigkeit?“ Lautet die Antwort „Na ja, vielleicht eine Kleinigkeit“, dann wichtelt. Und falls du mit leeren Händen dastehst: „Wir hatten nichts gesagt, und ich hab's geglaubt. Danke, ich freu mich.“
 
 ## Aus meiner Ehe: Das Tauschgeschäft
 
@@ -160,7 +149,7 @@ Fünfzehn Leute haben gelacht. Ich habe nach einer Antwort gesucht. Ich suche no
 
 Man muss dazu wissen: Meine Frau ist die Ruhigere von uns beiden. Sie sagt lange nichts. Sie lädt.
 
-Gefallen hat es mir trotzdem, sogar sehr. Wir sind seit sechzehn Jahren zusammen. Nachmachen bitte nur bei Leuten, die dich gernhaben. Bei Onkel Peter fliegt dafür ein Stuhl. Und wer selbst austeilt, muss mitlachen können, wenn es zurückkommt. Kannst du das nicht, dann lass den Spruch stecken.
+Gefallen hat es mir trotzdem, sogar sehr. Wir sind seit sechzehn Jahren zusammen. Nachmachen bitte nur bei Leuten, die dich gernhaben. Bei Onkel Peter fliegt dafür ein Stuhl. Und wer austeilt, muss mitlachen können, wenn es zurückkommt.
 
 ## Wenn andere streiten
 

@@ -80,7 +80,7 @@ Eine Freude, eine Bitte, eine Aufgabe. So hat es auch Lena in Kapitel 4 gemacht.
 
 Gute Vorsätze („Dieses Jahr bleib ich ruhig“) halten ungefähr bis zur Vorspeise. Besser ist ein Plan mit Auslöser:
 
-- **Wenn** Jürgen von der Politik anfängt, **dann** frag ich ihn nach dem Garten.
+- **Wenn** Onkel Peter von der Politik anfängt, **dann** frag ich ihn nach unserem Dach.
 - **Wenn** meine Mutter meinen Teller kommentiert, **dann** sag ich: „Darüber rede ich nicht.“
 - **Wenn** ich merke, dass meine Stimme lauter wird, **dann** geh ich zehn Minuten raus.
 
@@ -99,7 +99,6 @@ In Amerika ist Weihnachten nach einem Tag vorbei. Wir haben zweieinhalb, und jed
 **Und sonst im Jahr:**
 
 - **Silvester:** Raclette. Vier Stunden lang bewacht jeder sein Pfännchen, und trotzdem isst es ein anderer. Klärt vor dem Sekt, wer die Raketen anzündet. Der bekommt keinen Sekt.
-- **Ostern:** Weihnachten ohne Druck, dafür mit Garten. Wer nur ein Fest schafft, nimmt dieses.
 - **Omas Achtzigster:** Restaurant, lange Tafel, eine Rede. Setz dich in die Nähe der Tür und weit weg vom Beamer.
 - **Konfirmation und Kommunion:** Es geht einen Tag lang um ein Kind. Merk dir das, falls du über das Erbe reden willst.
 - **Hochzeiten:** Die offiziellen Reden sind um zehn vorbei. Nach Mitternacht kommen die inoffiziellen. Geh um halb zwölf.

@@ -208,7 +208,7 @@ Out of pure spite, you want to fold the napkin wrong. Take another look at the c
 >
 > **Cousin Tammy:** OMG perfect
 
-Last year it was leggings. The year before that, essential oils. Her brother has the male version, which is crypto. Somewhere between the pie and the coffee, there will be an opportunity, and you're it. (I trade options myself, so I know what a pitch feels like from the inside. It feels like doing everybody a favor. That's the warning sign.)
+Last year it was leggings. The year before that, essential oils. Her brother does the same thing with crypto, minus the hearts. Somewhere between the pie and the coffee, there will be an opportunity, and you're it. (I trade options myself, so I know what a pitch feels like from the inside. It feels like doing everybody a favor. That's the warning sign.)
 
 She may be in for more money than she's told anyone, with a garage full of inventory to prove it. The more exclamation points, the worse the month. She's selling to family because family is who's left. Knowing that makes you feel cheap for saying no, and feeling cheap is how people end up with forty dollars' worth of lavender.
 

@@ -48,7 +48,7 @@ Und wenn es nichts anzuerkennen gibt, weil der Satz schlicht gemein war? Dann ü
 Jetzt kommt dein Satz. Einer. Er handelt von dir, enthält keine Diagnose des Gegenübers und passt auf einen Bierdeckel.
 
 - „Über mein Gewicht rede ich nicht.“
-- „Ich möchte nicht, dass du so mit den Kindern sprichst.“
+- „Wenn du so mit den Kindern redest, geh ich mit ihnen nach nebenan.“
 - „Da bin ich anderer Meinung, und das bleibt heute so.“
 
 Begründe ihn nicht. Jede Begründung ist ein Haken, an dem der andere seine Gegenrede aufhängt. „Weil ich gerade eine Diät mache“ führt zu vierzig Minuten Diätberatung. „Darüber rede ich nicht“ führt zu Stille.

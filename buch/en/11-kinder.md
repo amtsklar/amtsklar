@@ -48,3 +48,19 @@ It wobbles, it's in another room, and it's the best seat in the house. Nobody th
 ## Teenagers
 
 Treat a teenager like a hard-to-find hire with other offers: don't demand enthusiasm, negotiate the hours. "Two hours at the table with us, no phone. Then you're free." Two real hours is more than some adults deliver.
+
+## The Driveway: Mail
+
+The week before Christmas, there's an envelope in Pete's mailbox. No letter, just a drawing in marker: a truck, a Subaru, and a very tall man with two pairs of glasses on his cap. Between the cars run a red line and a black line. The black one doesn't go to the battery. It goes to a gray spot, and next to the gray spot, with an arrow, it says *METUL*.
+
+Somebody was listening.
+
+In the corner, in a grown-up's handwriting: *He wants you to check it. M.*
+
+Pete checks it. He gets out a pen. He looks at *METUL* for a while, and then he puts the pen back in the drawer.
+
+There's exactly one magnet on his refrigerator, and it's already holding up an index card. He puts the drawing under it, too. It takes some doing. The magnet's from a bank that closed in 2009.
+
+Then he picks up the phone. Then he puts it down again.
+
+He does that until January.

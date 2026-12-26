@@ -84,7 +84,7 @@ Eine Ausnahme gibt es: Kommt es von jemandem, der dich seit Jahren kleinmacht, d
 
 ## Der Stuhl: Im Januar
 
-*(Falls du hier angefangen hast: Peter hat seiner Nichte Lena zwei Jahre hintereinander vor der ganzen Familie den Beruf schlechtgeredet. Einmal ist dabei ein Stuhl umgefallen.)*
+*(Gerade erst dazugekommen? Peter hat seiner Nichte Lena zwei Jahre hintereinander vor allen den Beruf schlechtgeredet. Beim ersten Mal ist ein Stuhl umgefallen. Wer die Geschichte von vorn lesen will, blättert jetzt zurück. Der Stuhl wartet.)*
 
 Im Januar klingelt bei Lena das Telefon. Kein Fernseher im Hintergrund.
 

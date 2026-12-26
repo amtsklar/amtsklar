@@ -46,3 +46,23 @@ Und wenn du dich danach mit Peter verträgst, lass das Kind das ruhig sehen. Str
 ## Teenager
 
 Behandle einen Teenager wie eine Fachkraft, die jederzeit woanders unterkommt: Verlang keine Begeisterung, verhandle die Arbeitszeit. „Zwei Stunden mit uns am Tisch, ohne Handy. Danach bist du frei.“ Zwei echte Stunden sind mehr, als mancher Erwachsene liefert.
+
+## Der Stuhl: Zwischen den Jahren
+
+Am 29. Dezember liegt ein Umschlag in Peters Briefkasten. Kein Brief, nur ein Bild, mit Filzstift gemalt. Ein Stuhl, riesengroß. Darunter liegen zwei Männer, ein kleiner und ein sehr langer. Der lange hält eine Tube, und darüber steht in Großbuchstaben:
+
+*DÜN!*
+
+In der Ecke, in Erwachsenenschrift: *Er will wissen, ob es hält. L.*
+
+Peter sucht einen Stift. Da fehlt ein N.
+
+Er findet einen, schraubt die Kappe ab und schaut das Bild noch einmal an. Dann schraubt er die Kappe wieder zu.
+
+An seinem Kühlschrank ist genau ein Magnet. Unter dem hängt schon der Umschlag vom Finanzamt, den Gerda ihm wieder in den Mantel gesteckt hat. *HEISS, Peter.*
+
+*DÜN* passt noch daneben.
+
+Er setzt sich an den Küchentisch und nimmt das Telefon. Dann legt er es wieder hin.
+
+Das macht er bis Januar.

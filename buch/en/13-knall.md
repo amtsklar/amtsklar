@@ -87,7 +87,7 @@ In a performance review, nobody ever writes that a person was unbearable. You wr
 
 > **Annual Review: Uncle Pete**
 >
-> **Period covered:** Thanksgiving, 1:50 p.m. to 4:52 p.m.
+> **Period covered:** Thanksgiving before last, 1:50 p.m. to 4:52 p.m.
 >
 > **Expertise:** All subjects. Shares it proactively.
 >

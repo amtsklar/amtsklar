@@ -14,31 +14,35 @@ Normalerweise hat die Professorin das Sagen. Unter Stress ändert sich das. Scho
 
 Und was der Wachmann für Gefahr hält, muss keine Zähne haben. Der Körper reagiert in Versuchen dann besonders stark, wenn zwei Dinge zusammenkommen: Man wird **von anderen beurteilt** und man hat es **nicht unter Kontrolle.**[^bewertung] In meinem Beruf heißt das Vorstellungsgespräch. Bei dir heißt es Heiligabend. Der Unterschied: Im Vorstellungsgespräch darf keiner fragen, wann ihr Kinder bekommt.
 
+## Dieselben vierzig Sekunden, zweimal erzählt
+
+So ging es letztes Jahr zu, kurz bevor der Stuhl fiel. Lena bringt den Kartoffelsalat. Peter sagt: „Mit Brühe wär's einer. Aber zwischen deinen Gedichten kommt man halt nicht zum Kochen.“ Lena stellt die Schüssel ab, etwas zu fest, und sagt: „Du hast doch überhaupt keine Ahnung.“ Peter steht auf. Der Stuhl fällt um. „Dann macht euren Mist doch allein!“
+
+**In Lena:** *Schon wieder. Vor allen. Ich bin vierunddreißig und muss mich rechtfertigen wie mit vierzehn. Gerda schaut weg. Natürlich schaut sie weg. Meine Hände zittern, hoffentlich sieht das keiner. Sag was. Sag irgendwas. „Du hast doch überhaupt keine Ahnung.“ Jetzt steht er auf. Jetzt bin ich wieder schuld.*
+
+**In Peter:** *Das war doch lustig. Warum lacht keiner? Früher haben sie gelacht. „Überhaupt keine Ahnung.“ Vor den Kindern sagt sie das. Vierzig Jahre hab ich gearbeitet, und dann keine Ahnung. Alle schauen mich an. Ich muss hier raus. Warum ist der verdammte Stuhl so laut?*
+
+Zwei Leute, die sich beide klein fühlen. Und beide sind sicher, dass der andere gerade der Große ist.
+
+Damit ist nicht alles gleich verteilt. Peter hat angefangen, und sein Spruch war gemein. Aber wenn du weißt, dass in dem lauten Menschen vielleicht ein beschämter sitzt, hast du eine halbe Sekunde Vorsprung, und die reicht oft.
+
 ## Was unter dem Kartoffelsalat liegt
 
 ![Über dem Wasser schwimmt ein kleiner Kartoffelsalat, darunter hängt ein riesiger Eisberg.](bilder/{L}/eisberg.png)
 
-Der Spruch ist nur das, was oben herausschaut. Darunter liegt schon einiges: zu wenig Schlaf, zu wenig im Magen, zu viel im Glas.[^schlaf]^,^[^hunger]^,^[^tunnel] Wenn vor den Würstchen noch vier Strophen gesungen werden, ist das ein Sicherheitsrisiko.
+Der Spruch ist nur das, was oben herausschaut. Darunter liegt zu wenig Schlaf, zu wenig im Magen und zu viel im Glas.[^schlaf]^,^[^hunger]^,^[^tunnel] Wenn vor den Würstchen noch vier Strophen gesungen werden, ist das ein Sicherheitsrisiko.
 
-Dazu kommt etwas, worüber keiner redet: **Scham.** Wer sich bloßgestellt fühlt, will verschwinden. Und wenn das nicht geht, sollen die anderen verschwinden. Wut kann sich da besser anfühlen, denn sie macht einen wenigstens groß.[^scham]
-
-Und ganz unten liegt etwas von früher. Du hörst einen Satz über Mayonnaise. Er hört etwas ganz anderes, und er sagt dir nicht, was.
+Ganz unten liegt **Scham.** Wer sich bloßgestellt fühlt, will verschwinden. Und wenn das nicht geht, sollen die anderen verschwinden.[^scham] Du hörst einen Satz über Mayonnaise. Er hört etwas ganz anderes, und er sagt dir nicht, was.
 
 **Wenn die Reaktion größer ist als der Anlass, geht es selten um den Anlass.**
 
-## Warum es gerade die Familie abbekommt
-
 Den Chef schreit er nicht an. Die Kassiererin auch nicht, nur euch.
 
-Der Chef kann kündigen. Eine Familie, so hofft er, kann das nicht. Und von einem Fremden ist ein dummer Satz ein dummer Satz. Vom eigenen Bruder ist er ein Urteil.
-
-Fühl dich trotzdem nicht geehrt. Wer sich beim Chef beherrschen kann, **kann** sich beherrschen. Merk dir das für den Moment, in dem jemand sagt: „Ich bin halt so.“
+Der Chef kann kündigen. Eine Familie, so hofft er, kann das nicht. Fühl dich trotzdem nicht geehrt. Wer sich beim Chef beherrschen kann, **kann** sich beherrschen. Merk dir das für den Moment, in dem jemand sagt: „Ich bin halt so.“
 
 ## In dir: Dein Alarm geht mit los
 
 Jetzt zu dir. Du hast nichts geworfen und niemanden angeschrien. Trotzdem klopft dein Herz bis in die Ohren.
-
-![Ein Mensch am Tisch, daneben Hinweise, was gerade im Körper passiert.](bilder/{L}/koerper.png)
 
 Alarm steckt an. In einem Versuch sahen Menschen nur dabei zu, wie jemand anders unter Druck gesetzt wurde. Bei gut einem Viertel der Zuschauer stieg das Stresshormon messbar mit. War es der eigene Partner, bei 40 Prozent.[^mitstress] Wenn dir beim Streit der anderen schlecht wird, bist du nicht überempfindlich. Du bist verwandt.
 
@@ -54,18 +58,6 @@ Meistens springt eines von vier Programmen an:
 Feige ist keines davon. Du suchst es dir nicht aus. Gerade das **Erstarren** nehmen sich viele übel: „Warum hab ich nichts gesagt?“ Weil dein Körper auf der Bremse stand.[^starre]
 
 Der gute Satz fällt dir deshalb erst unter der Dusche ein. Da hat die Professorin den Schlüssel gefunden.
-
-## Dieselben vierzig Sekunden, zweimal erzählt
-
-So ging es letztes Jahr zu, kurz bevor der Stuhl fiel. Lena bringt den Kartoffelsalat. Peter sagt: „Mit Brühe wär's einer. Aber zwischen deinen Gedichten kommt man halt nicht zum Kochen.“ Lena stellt die Schüssel ab, etwas zu fest, und sagt: „Du hast doch überhaupt keine Ahnung.“ Peter steht auf. Der Stuhl fällt um. „Dann macht euren Mist doch allein!“
-
-**In Lena:** *Schon wieder. Vor allen. Ich bin vierunddreißig und muss mich rechtfertigen wie mit vierzehn. Gerda schaut weg. Natürlich schaut sie weg. Meine Hände zittern, hoffentlich sieht das keiner. Sag was. Sag irgendwas. „Du hast doch überhaupt keine Ahnung.“ Jetzt steht er auf. Jetzt bin ich wieder schuld.*
-
-**In Peter:** *Das war doch lustig. Warum lacht keiner? Früher haben sie gelacht. „Überhaupt keine Ahnung.“ Vor den Kindern sagt sie das. Vierzig Jahre hab ich gearbeitet, und dann keine Ahnung. Alle schauen mich an. Ich muss hier raus. Warum ist der verdammte Stuhl so laut?*
-
-Zwei Leute, die sich beide klein fühlen. Und beide sind sicher, dass der andere gerade der Große ist.
-
-Damit ist nicht alles gleich verteilt. Peter hat angefangen, und sein Spruch war gemein. Aber wenn du weißt, dass in dem lauten Menschen vielleicht ein beschämter sitzt, hast du eine halbe Sekunde Vorsprung, und die reicht oft.
 
 ## Was du tust, solange der Alarm läuft
 
@@ -84,7 +76,7 @@ Damit ist nicht alles gleich verteilt. Peter hat angefangen, und sein Spruch war
 1. **Füße.** Spür beide auf dem Boden.
 2. **Ausatmen,** länger als einatmen. Dreimal.
 3. **Benennen:** *Das ist mein Alarm. Brennt es wirklich, oder ist er nur laut?*
-4. **Raus, wenn du merkst, dass der böse Satz schon auf der Zunge liegt.** Das Klo ist der einzige Raum, in den dir keiner nachkommt. Außer Kindern, und die fragen wenigstens nicht nach deinem Gehalt.
+4. **Raus, wenn du merkst, dass der böse Satz schon auf der Zunge liegt.** Das Klo ist der einzige Raum, in den dir keiner nachkommt. Außer Kindern.
 
 Und wenn es doch brennt, wenn also jemand droht, wirft, schlägt, dir den Weg versperrt oder du Angst vor ihm hast: Dann gilt dein Alarm. Bring dich und die Kinder in Sicherheit und hol Hilfe. Kapitel 14 und die Nummern am Ende sind dafür da.
 
@@ -109,17 +101,15 @@ Bis 4 isst du weiter. Ab 5 wechselst du das Thema. Ab 7 keine Witze mehr, nur ku
 
 Das geht auch zu zweit. Einer murmelt „sieben“, der andere holt die Mäntel.
 
-(Drohen, Schlagen und Werfen stehen nicht auf der Skala. Das ist kein Wetter. Das macht jemand.)
+(Peters Stuhl ist umgekippt. Wer einen wirft, wer droht oder schlägt, steht nicht auf der Skala. Das ist kein Wetter. Das macht jemand.)
 
-## Wie lange dauert das?
-
-Länger, als alle glauben. Darum geht die Versöhnung nach fünf Minuten so oft schief: Beide reden schon wieder nett, und beide sind noch geladen. Gebt euch eine gute halbe Stunde, besser den Abend. (Zehn Minuten frische Luft reichen zum Abkühlen. Zum Aussprechen reichen sie nicht.) Niemand muss um 20.05 Uhr eine Aussprache führen. Um 20.05 Uhr muss man höchstens den Stuhl aufheben.
+Und wann ist der Sturm vorbei? Später, als alle glauben. Nach fünf Minuten reden beide schon wieder nett, und beide sind noch geladen. Zehn Minuten frische Luft reichen, um wieder am Tisch zu sitzen. Zum Aussprechen braucht es eine halbe Stunde, besser den ganzen Abend. Niemand muss um 20.05 Uhr eine Aussprache führen. Um 20.05 Uhr muss man höchstens den Stuhl aufheben.
 
 ## Nachts um drei: Das Kopfkino
 
 Du liegst im Bett und spielst die Szene noch einmal durch. Diesmal sagst du den perfekten Satz. Peter ist sprachlos. Alle klatschen. Zugabe.
 
-Fühlt sich an wie Verarbeiten, ist aber Holz nachlegen: Wer grübelt, wird danach schneller bei Kleinigkeiten wütend.[^gruebeln] Die Kleinigkeit ist am nächsten Morgen dein Partner, der die falschen Brötchen geholt hat.
+Fühlt sich an wie Verarbeiten. Aber wer grübelt, wird danach schneller bei Kleinigkeiten wütend.[^gruebeln] Die Kleinigkeit ist am nächsten Morgen dein Partner, der die falschen Brötchen geholt hat.
 
 Besser: Schreib es einmal auf und leg den Zettel weg. Erzähl es einer Person, nicht sieben. (Außer es ging um Drohungen oder Gewalt. Dann erzähl es, bis dir jemand hilft.) Danach eine Serie, möglichst eine dumme.
 
@@ -131,4 +121,4 @@ Such dir dein **Frühzeichen.** Fast jeder hat eines. Der Kiefer. Die heißen Oh
 
 Sag dann laut: „Ich merk, ich werd gerade laut. Ich geh kurz raus und komm wieder.“ Der zweite Teil ist wichtig. Wer nur geht, lässt die anderen mit dem umgefallenen Stuhl allein.
 
-Und wenn es öfter passiert, wenn andere Angst vor dir haben oder du dich selbst erschreckst: Hol dir Hilfe. Mit Wut umgehen kann man lernen wie Klavierspielen, und Beratungsstellen geben Unterricht.
+Und wenn es öfter passiert, wenn andere Angst vor dir haben oder du dich selbst erschreckst: Hol dir Hilfe. Mit Wut umgehen kann man lernen, und Beratungsstellen helfen dabei.

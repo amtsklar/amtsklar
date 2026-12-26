@@ -25,7 +25,7 @@ Die letzte Frage kann Tränen bringen, meistens die guten.
 ## Neue Traditionen, die wenig kosten
 
 - **Der Kochtausch:** Die, die nie kochen, kochen. Es wird mittelmäßig und unvergesslich.
-- **Der Spaziergang um drei:** Wer will, geht mit. Zu zweit nebeneinander redet es sich leichter.
+- **Der Spaziergang um drei:** Wer will, geht mit.
 - **Die Familienaufnahme:** Einer fragt, das Handy nimmt auf, Oma erzählt. Vorher um Erlaubnis bitten. In zwanzig Jahren streitet ihr darum, wer sie hat.
 - **Das Resteessen am 27.:** Jogginghose, keine Deko, keine Erwartungen. In vielen Familien heimlich der schönste Tag.
 - **Das Fest im Juli:** Gleiche Leute, Grillwürstchen, null Bedeutung. Wer sich nicht nur an den aufgeladensten Tagen des Jahres sieht, muss an denen auch nicht alles unterbringen.
@@ -38,9 +38,9 @@ Er wird nicht ewig da sein. Das ist kein Grund, sich alles gefallen zu lassen, u
 
 Vielleicht bleibt er bis zum Schluss ein Mann, der zu laut redet. Vielleicht ist er auch der Einzige, der noch weiß, wie dein Großvater gelacht hat. Frag ihn aber vor dem Nachtisch. Danach erzählt er dir, wie man richtig lacht.
 
-Und falls dein Peter sich nie ändert: Meine zwei auch nicht. Die von der Quiche haben mich bis heute kein einziges Mal positiv überrascht. Eine Quiche würde mir schon reichen. Aber manche Leute änderst du nicht.
+Und falls dein Peter sich nie ändert: Meine zwei auch nicht. Die von der Quiche haben mich bis heute kein einziges Mal positiv überrascht. Eine Quiche würde mir schon reichen.
 
-Auf der Heimfahrt denkst du dir dann: Mensch. Die haben noch viel zu lernen im Leben. Das ist ein herrliches Gefühl, so ganz über den Dingen. Schau dabei kurz auf den Tacho. Wer wirklich drübersteht, fährt nicht hundertsechzig.
+Auf der Heimfahrt denke ich mir dann: Mensch. Die haben noch viel zu lernen im Leben. Das ist ein herrliches Gefühl, so ganz über den Dingen. Man erkennt es übrigens am Tacho: Wer wirklich drübersteht, fährt nicht hundertsechzig.
 
 ## Deine Zielvereinbarung
 
@@ -70,7 +70,7 @@ Die letzte Zeile ist die schwerste. Falls dir nichts einfällt, frag die Person,
 
 ## Und nächstes Jahr wieder
 
-Das Gute an Weihnachten ist: Es kommt wieder. Du musst also nicht alles auf einmal schaffen. In der Personalabteilung nennt man das Fünfjahresplan.
+Das Gute an Weihnachten ist: Es kommt wieder. Du musst also nicht alles auf einmal schaffen. Rechne mit fünf Jahren. Wie es gelaufen ist, trägst du hinten ins Logbuch ein.
 
 **Erstes Jahr.** Du sagst einen einzigen Satz anders als sonst. Keiner merkt es. Du schon.
 
@@ -83,8 +83,6 @@ Das Gute an Weihnachten ist: Es kommt wieder. Du musst also nicht alles auf einm
 **Fünftes Jahr.** Am Tisch sitzt der neue Freund der Cousine. Er ist blass. In der Küche fragt er dich leise, wie du das aushältst.
 
 Gib ihm das Buch.
-
-Und falls im zweiten Jahr alles schiefgeht, fängst du im dritten wieder beim ersten an. Es ist ja jedes Jahr dieselbe Prüfung, mit denselben Prüfern und denselben Fragen. Hinten im Buch ist ein Logbuch, da trägst du ein, wie es gelaufen ist.
 
 ## Der Stuhl: Im Juli
 
