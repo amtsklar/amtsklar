@@ -10,7 +10,7 @@ Dann kommt die eine von den zweien, nimmt sie und stellt sie woandershin.
 
 „Ich glaub, die ist für mich“, sage ich. „Darum steht sie ja da.“
 
-„Du bist hier nicht allein! Andere essen das auch!“
+„Du bist hier nicht allein! Es gibt noch wen, der keinen Speck isst!“
 
 Der Satz ist nicht einmal falsch. Aber der Ton kommt von ganz oben und heißt: Halt den Mund, du hast hier nichts zu melden.
 
@@ -52,6 +52,6 @@ In der Freizeit segle ich. Auch da ist es eng, keiner kann weg, und irgendwer we
 
 Aus beidem kommt meine Überzeugung, dass die meisten Menschen nicht böse sind. Sie sind müde, gekränkt, neidisch, unsicher oder hungrig. Angenehmer macht sie das nicht, aber berechenbarer.
 
-Was ich von mir erzähle, ist passiert: die Quiche, der Mann in der Badehose, der Neue, der nur einen Tag da war, was meine Frau zu mir gesagt hat und leider auch, was ich über das Essen gesagt habe. Peter, Lena, Tante Gerda und alle anderen mit Vornamen sind erfunden. Falls du trotzdem jemanden erkennst: Mir geht es genauso.
+Was ich von mir erzähle, ist passiert: die Quiche (die in Wahrheit keine war), der Mann in der Badehose, der Neue, der nur einen Tag da war, was meine Frau zu mir gesagt hat und leider auch, was ich über das Essen gesagt habe. Peter, Lena, Tante Gerda und alle anderen mit Vornamen sind erfunden. Falls du trotzdem jemanden erkennst: Mir geht es genauso.
 
 *Noel Truce*

@@ -10,7 +10,7 @@ Then one of the two comes along, picks it up, and puts it somewhere else.
 
 "I think that one's for me," I say. "That's why it was here."
 
-"You're not the only one here! Other people eat that, too!"
+"You're not the only one here! You're not the only one who doesn't eat bacon!"
 
 She's not even wrong. But she says it like she's looking down from a balcony, and what it means is: Pipe down, nobody asked you.
 
@@ -52,6 +52,6 @@ On weekends, I'd rather be sailing. Same problem: it's cramped, nobody can leave
 
 Between the job and the water, I've come to believe that most people aren't mean. They're tired, hurt, envious, insecure, or hungry. That doesn't make them any more pleasant. But it does make them more predictable.
 
-Whatever I tell you about myself in here happened: the quiche, the man in the swim trunks, the new hire who lasted a day, what my wife said to me, and, unfortunately, what I said about the food. Pete, Megan, Aunt Linda, and everybody else who goes by a first name are made up. If you recognize somebody anyway: so do I.
+Whatever I tell you about myself in here happened: the quiche (which wasn't really a quiche), the man in the swim trunks, the new hire who lasted a day, what my wife said to me, and, unfortunately, what I said about the food. Pete, Megan, Aunt Linda, and everybody else who goes by a first name are made up. If you recognize somebody anyway: so do I.
 
 *Noel Truce*
