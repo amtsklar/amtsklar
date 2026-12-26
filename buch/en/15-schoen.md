@@ -42,6 +42,32 @@ And if none of that ever happens at your house: it hasn't at mine, either. The t
 
 And then, on the drive home, you think: Man. Those two still have a lot to learn in life. It's a wonderful feeling, being above it all. While you're up there, take a quick look at the speedometer. People who are truly above it all don't do ninety-five.
 
+## Your Goals for Next Year
+
+In my line of work, a good meeting ends with somebody writing down what happens next. Otherwise it was just a nice chat. So what are you taking home, besides leftovers?
+
+If you only remember five things from this whole book, make it these:
+
+1. **Call ahead.** One sentence on the phone saves you ten at the table.
+2. **Take a sip of water** before you answer. The funniest line can wait. Write it down. You might get a book out of it.
+3. **One line, no footnotes.** Then go back to your potatoes.
+4. **Ask somebody a question nobody asks them.** Then listen to the answer, even if it's a long one.
+5. **Leave while it's still nice.**
+
+Now fill this out. Use a pen. It looks more serious.
+
+> At the next holiday, I will not say "______________" to ______________.
+>
+> Instead, I'll say: "______________"
+>
+> Before that, I'm calling ______________.
+>
+> I'm leaving at ______. I mean it.
+>
+> And I, personally, will stop ______________.
+
+The last line is the hard one. If nothing comes to mind, ask the person next to you. They've already got the pen out.
+
 ## The Driveway: The Fourth of July
 
 Ninety-one degrees, and Megan's late. Linda's street is parked solid on both sides, all the way down to the stop sign. The driveway is a used-car lot. The Kia is back, at the same angle. It has learned nothing.

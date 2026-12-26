@@ -42,6 +42,32 @@ Und falls bei dir nichts davon passiert: Bei mir auch nicht. Die zwei von der Qu
 
 Und auf der Heimfahrt denkst du dir dann: Mensch. Die haben noch viel zu lernen im Leben. Das ist ein herrliches Gefühl, so ganz über den Dingen. Schau dabei kurz auf den Tacho. Wer wirklich drübersteht, fährt nicht hundertsechzig.
 
+## Deine Zielvereinbarung
+
+In meinem Beruf endet jedes gute Gespräch damit, dass man aufschreibt, was man bis zum nächsten Mal macht. Sonst war es nur nett. Also, was nimmst du mit?
+
+Wenn du dir aus dem ganzen Buch nur fünf Dinge merkst, dann diese:
+
+1. **Ruf vorher an.** Ein Satz am Telefon erspart dir zehn am Tisch.
+2. **Trink einen Schluck Wasser,** bevor du antwortest. Der lustigste Satz kann warten. Schreib ihn auf, vielleicht wird ein Buch daraus.
+3. **Ein Satz, eine Grenze.** Dann iss weiter.
+4. **Frag einen, den sonst keiner fragt.** Und hör dir die Antwort an, auch wenn sie lang ist.
+5. **Fahr, solange es noch schön ist.**
+
+Und jetzt bitte ausfüllen. Mit Kugelschreiber, das wirkt ernster:
+
+> Beim nächsten Fest sage ich zu ______________ nicht mehr: „______________“
+>
+> Stattdessen sage ich: „______________“
+>
+> Ich rufe vorher ______________ an.
+>
+> Ich fahre um ______ Uhr. Wirklich.
+>
+> Und ich höre selbst auf, ______________
+
+Die letzte Zeile ist die schwerste. Falls dir nichts einfällt, frag die Person, die neben dir sitzt. Sie hat den Stift schon in der Hand.
+
 ## Der Stuhl: Im Juli
 
 Gerdas Garten, achtundzwanzig Grad. Gleiche Leute, Grillwürstchen. Die Getränke hat Jürgen gebracht, und zwar vor elf. Gerda sitzt. Alle tun so, als wäre das normal.

@@ -27,6 +27,26 @@ Für alle anderen: Zähl, wie oft du „Ja, eigentlich schon“ denkst. Das ist 
 
 Ich habe bei Nummer 10 übrigens auch nicht an mich gedacht. Ich habe an zwei gedacht. Das zählt vermutlich doppelt.
 
+## Art Nummer 11: Du
+
+Im Feldführer fehlt noch jemand. Stell dir vor, Onkel Peter hätte ihn geschrieben.
+
+**Ruf:** „Darüber rede ich nicht. Gibst du mir das Salz?“
+
+**Lebensraum:** Küche, Klo, geparktes Auto. Steht auffällig oft auf und holt Brot.
+
+**Merkmale:** Atmet hörbar aus. Hat einen Zettel in der Hosentasche und schaut darauf, wenn es glaubt, dass keiner hinsieht. Fragt neuerdings ständig: „Wie meinst du das?“ Hat als Einziges nicht getrunken und weiß deshalb am nächsten Tag noch alles.
+
+**Was dahinterstecken kann:** Es wollte einmal einen schönen Abend.
+
+**Was es in mir macht:** Ich sag etwas, und es schaut mich an, als wäre ich Kapitel 4.
+
+**Futter:** „Hast du das aus einem Buch?“
+
+**Zähmsatz:** „Schön, dass du da bist.“
+
+Den letzten Satz würde Peter natürlich nie sagen. Aber du könntest damit anfangen.
+
 ## Warum wir uns selbst nicht sehen
 
 Bei anderen sehen wir das Verhalten. Bei uns sehen wir die Absicht. Wenn Jürgen zu spät kommt, ist er rücksichtslos. Wenn du zu spät kommst, war Stau. Das ist sogar untersucht: Wir rechnen uns gute Absichten eher an als anderen und schneiden deshalb im eigenen Urteil besser ab als sie.[^absicht]

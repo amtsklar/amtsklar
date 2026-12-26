@@ -27,6 +27,26 @@ For everybody else: Count how often you think, "Well, yeah, actually." This isn'
 
 I didn't think of myself on number 10, either, by the way. I thought of two people. That probably counts double.
 
+## Species Number 11: You
+
+Somebody's missing from the field guide. Imagine Uncle Pete had written it.
+
+**Call:** "I'm not discussing that today. Could you pass the salt?"
+
+**Habitat:** the kitchen, the bathroom, a parked car. Gets up for more rolls than any person could eat.
+
+**Markings:** Breathes out loud. Keeps a note in one pocket and checks it when it thinks nobody's looking. Lately it answers everything with "What do you mean by that?" It's the only one who didn't drink, so it'll remember all of this tomorrow.
+
+**What may be behind it:** It wanted one nice dinner.
+
+**What it does to me:** I say one thing, and it looks at me like I'm Chapter 4.
+
+**Food:** "Did you get that out of a book?"
+
+**Taming line:** "I'm glad you're here."
+
+Pete would never say that last one, of course. But you could go first.
+
 ## Why We Don't See Ourselves
 
 With other people, we see the behavior. With ourselves, we see the intention. When Greg is late, he's inconsiderate. When you're late, there was traffic. That's been studied, too: we give ourselves credit for good intentions more readily than we give it to others, and so we come out looking better than they do, at least in our own eyes.[^intent]
