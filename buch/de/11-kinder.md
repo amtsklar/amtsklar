@@ -12,7 +12,7 @@ Ein Kind darf entscheiden, wen es umarmt. Das ist nicht unhöflich, sondern etwa
 
 **Alternativen für Emil:** winken, abklatschen, Geheimhandschlag. Die meisten Omas gewinnt man mit dem Geheimhandschlag sofort.
 
-Macht dein Kind um eine bestimmte Person plötzlich einen Bogen, frag später in Ruhe nach. Wenn es etwas erzählt, glaub ihm, frag es nicht aus, lass es mit dieser Person nicht mehr allein und hol dir Rat beim Hilfe-Telefon Sexueller Missbrauch oder einer Beratungsstelle. Die Nummer steht hinten.
+Macht dein Kind um eine bestimmte Person plötzlich einen Bogen, frag später in Ruhe nach. Wenn es etwas erzählt, glaub ihm, frag es nicht aus, lass es mit dieser Person nicht mehr allein und hol dir Rat beim Hilfe-Telefon Sexueller Missbrauch oder einer Beratungsstelle. Die Nummer steht hinten. Du kannst dort auch anrufen, wenn dein Kind nichts sagt und du trotzdem ein ungutes Gefühl hast.
 
 ## Das Gedicht vor der Bescherung
 

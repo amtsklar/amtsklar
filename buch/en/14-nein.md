@@ -10,7 +10,7 @@ After the Christmas with the quiche, I told my wife, "I don't need them. I don't
 
 At the very front of this book, it says I'd like to keep getting invited to Christmas. That's still true. Just not next to everybody.
 
-The test you're about to take, I took myself. Have I said clearly what bothers me? You could say that. Did anything change? He grinned.
+I've already taken the test you're about to take. Have I said clearly what bothers me? You could say that. Did anything change? He grinned.
 
 Here's what I learned: this is about two people. The rest of the table didn't do anything. My wife stuck up for me, and somebody made a point of putting the quiche without bacon in front of me. You don't cancel on people like that. You just see them on a different day.
 

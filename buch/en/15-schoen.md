@@ -25,7 +25,7 @@ The last one may make people cry. Usually the good kind of crying.
 ## New Traditions That Cost Next to Nothing
 
 - **The kitchen swap:** The people who never cook, cook. It will be mediocre and unforgettable.
-- **The three o'clock walk:** Whoever wants to, comes along. It's easier to talk side by side.
+- **The three o'clock walk:** Anyone who wants to can come. It's easier to talk side by side.
 - **The family recording:** One person asks, the phone records, Grandma tells the story. Get permission first. In twenty years you'll be fighting over who gets it.
 - **Leftovers day:** Sweatpants, no decorations, no expectations. In a lot of families, secretly the best day of all.
 - **The Fourth of July:** Same people, hot dogs, zero pressure. Once you've seen each other in July, December doesn't have to carry everything.
@@ -38,7 +38,7 @@ He won't be around forever. That's no reason to put up with everything, and none
 
 Maybe he'll be a man who talks too loud right to the end. But maybe he's also the only one left who knows how your grandfather laughed. Ask him before dessert. He gets loud after.
 
-And if none of that ever happens at your house: it hasn't at mine, either. I made Pete up. My real relatives, the ones with the quiche, have yet to pleasantly surprise me even once. Some people you don't change. Then again, you don't have to live with them. You just have to know where you parked.
+And if none of that ever happens at your house: it hasn't at mine, either. The two from the quiche story have yet to pleasantly surprise me even once. Some people you don't change. Then again, you don't have to live with them. You just have to know where you parked.
 
 ## The Driveway: The Fourth of July
 

@@ -40,9 +40,9 @@ Viele machen deshalb vorher einen Bogen: In einer Umfrage von 2023 wollten 30 Pr
 >
 > **Jürgen:** „Also, Peter, da muss ich jetzt schon sagen …“
 
-Und schon steht Jürgen im Ring, jemand weint, und jemand anders sagt „Verfassung“. Du hast nichts falsch gemacht. Kein Satz der Welt hält zwei Leute auf, die beide streiten wollen. Also versuch es nicht. Nimm die Kinder, den Hund und den Nachtisch und verleg das Fest ins Nebenzimmer. Du wirst staunen, wie schnell eine Debatte stirbt, wenn der Kuchen den Raum verlässt.
+Und schon steht Jürgen im Ring, jemand weint, und jemand anders sagt „Verfassung“. Du hast nichts falsch gemacht. Nimm die Kinder, den Hund und den Nachtisch und verleg das Fest ins Nebenzimmer. Du wirst staunen, wie schnell eine Debatte stirbt, wenn der Kuchen den Raum verlässt.
 
-**Wenn du wirklich reden willst:** Stell eine Frage, deren Antwort du nicht kennst. „Wann ist dir das so wichtig geworden?“ bringt dich weiter als jeder Faktencheck. Und zwar zu zweit, nicht vor Publikum. Vor Publikum gibt niemand nach.
+**Wenn du wirklich reden willst:** Stell eine Frage, deren Antwort du nicht kennst. „Wann ist dir das so wichtig geworden?“ bringt dich weiter als jeder Faktencheck. Und zwar zu zweit, nicht vor Publikum.
 
 **Die Ausnahme:** Wenn jemand am Tisch wegen Herkunft, Religion, Geschlecht oder Liebe heruntergemacht wird, ist das keine Meinungsverschiedenheit mehr. Dann sag etwas. „So reden wir hier nicht über Menschen“ genügt. Wer gemeint war, hört das Schweigen lauter als den Spruch.
 
@@ -54,7 +54,7 @@ Und schon steht Jürgen im Ring, jemand weint, und jemand anders sagt „Verfass
 
 **Bei vegan oder vegetarisch:** „Da ist doch nur ein bisschen Speck drin.“ Satz: „Ich hab mir was mitgebracht. Es reicht auch für dich.“ An alle anderen: Niemand nimmt euch die Gans weg. Und an alle, die gern bekehren: Wenn sie schon auf dem Tisch steht, ist es für die Gans zu spät.
 
-**Bei Nötigung zum Essen:** „Es war sehr gut, und ich bin satt.“ Wiederholen, bis die Schüssel weiterzieht. Das „sehr gut“ ist wichtig. Oft geht es gar nicht um deinen Hunger, sondern um die Frage, ob die Arbeit gesehen wurde.
+**Bei Nötigung zum Essen:** „Es war sehr gut, und ich bin satt.“ Wiederholen, bis die Schüssel weiterzieht. Das „sehr gut“ ist wichtig. Oft geht es nur darum, ob jemand die Arbeit gesehen hat.
 
 **Bei Alkohol:** „Nein danke, für mich nicht.“ Mehr musst du nicht erklären. Schwangerschaft, Medikamente, Entzug, keine Lust: geht niemanden etwas an. Und wenn du siehst, dass jemand anders bedrängt wird, schieb das Wasser rüber und wechsle das Thema.
 
@@ -66,13 +66,13 @@ Und schon steht Jürgen im Ring, jemand weint, und jemand anders sagt „Verfass
 
 **Deutlich:** „Das ist eine Frage, die wehtun kann. Bitte frag mich das nicht mehr.“
 
-**Für alle, die gern fragen:** Frag, was jemand gerade gern macht. Das funktioniert bei jedem Menschen ab drei Jahren.
+**Für alle, die gern fragen:** Frag, was jemand gerade gern macht.
 
 ## 4. Dein Beruf und dein Gehalt
 
 Der Schwiegervater schenkt sich nach. „Und, verdienst du inzwischen was?“
 
-Hinter dem Spruch steckt manchmal eine Sorge: Ist meine Tochter versorgt? Und manchmal steckt gar nichts dahinter, außer dass es letztes Jahr so gut funktioniert hat. Du musst das nicht herausfinden. Du brauchst nur einen Satz, der zu dir passt.
+Hinter dem Spruch steckt manchmal eine Sorge: Ist meine Tochter versorgt? Und manchmal steckt gar nichts dahinter, außer dass es letztes Jahr so gut funktioniert hat. Du brauchst nur einen Satz, der zu dir passt.
 
 **Trocken:**
 
@@ -112,7 +112,7 @@ Geld ist in Familien selten nur Geld. Es ist auch: Wer wurde mehr geliebt?
 
 **Geschenke:** Vorher regeln (Wichteln, Obergrenze, nur Kinder). Bei einem Missgriff reicht „Danke, dass du an mich gedacht hast“. Das ist auch dann wahr, wenn es das dritte Raclettegerät ist.
 
-**Protzen:** „Freut mich für dich.“ Es gibt keinen Satz, der eine Angeberei schneller landen lässt.
+**Protzen:** „Freut mich für dich.“
 
 **Erbe:** „Das besprechen wir mit allen, die es betrifft, an einem eigenen Termin.“ Und dann wirklich mit eigenem Termin, eigener Tagesordnung und bei Bedarf mit Notar oder Mediator. Niemals mit Dessertlöffel in der Hand.
 
@@ -120,11 +120,11 @@ Geld ist in Familien selten nur Geld. Es ist auch: Wer wurde mehr geliebt?
 
 In jeder Familie bleibt man das, was man mit zwölf war: der Faule, die Brave, das Sensibelchen. Du leitest eine Abteilung, aber am Tisch bist du der, der in den Gartenteich gefallen ist.
 
-**Satz:** „Die Geschichte ist alt. Willst du eine neue hören?“ Und dann hab eine parat. Das ist der Teil, den alle vergessen.
+**Satz:** „Die Geschichte ist alt. Willst du eine neue hören?“ Und dann hab eine parat.
 
 ## 8. Der Klassiker ohne Thema
 
-Manchmal geht es um gar nichts. Zum Beispiel darum, wie man die Spülmaschine richtig einräumt. In einer Umfrage unter gut tausend Menschen in Nordrhein-Westfalen war das der häufigste Haushaltsstreit unter Paaren.[^spuel] Nicht das Putzen. Das Einräumen. Meistens ist da jemand müde, eingeklemmt oder hört noch immer ein altes „Du hörst mir nie zu“.
+Manchmal geht es um gar nichts. Zum Beispiel darum, wie man die Spülmaschine richtig einräumt. In einer Umfrage unter gut tausend Menschen in Nordrhein-Westfalen war das der häufigste Haushaltsstreit unter Paaren.[^spuel] Meistens ist da jemand müde, eingeklemmt oder hört noch immer ein altes „Du hörst mir nie zu“.
 
 **Satz:** „Ich glaub, wir sind beide fertig. Machen wir zehn Minuten Pause?“
 
@@ -134,7 +134,7 @@ Das ist kein Beschluss. Das ist eine Falle, und sie schnappt jedes Jahr zu. Zwei
 
 Übersetzt heißt der Satz: *Ich will nicht, dass du dir Stress machst, aber ich wäre traurig, wenn du es wirklich nicht tust.* Frag deshalb einmal nach: „Wirklich nichts? Auch keine Kleinigkeit?“ Lautet die Antwort „Na ja, vielleicht eine Kleinigkeit“, dann wichtelt.
 
-Und falls du mit leeren Händen dastehst: „Wir hatten nichts gesagt, und ich hab's geglaubt. Danke, ich freu mich.“ Kein Gutschein aus dem Stegreif. Den löst nie jemand ein.
+Und falls du mit leeren Händen dastehst: „Wir hatten nichts gesagt, und ich hab's geglaubt. Danke, ich freu mich.“
 
 ## Wenn andere streiten
 
@@ -152,13 +152,13 @@ Und eines geht nie: Partei ergreifen, wenn du die Vorgeschichte nur von einer Se
 
 Du brauchst für den Abgang keine Ausrede. Du brauchst ein Wort und zwei Oberschenkel. Hände auf die Schenkel, aufstehen, und dann: „So.“
 
-Jeder in diesem Land weiß, was das heißt. Es lässt sich nicht diskutieren, denn es wurde ja nichts behauptet.
+Jeder in diesem Land weiß, was das heißt.
 
 Das erste „So“ ist allerdings nur die Vorwarnung. Zwischen ihm und dem Auto liegen noch drei Prüfungen:
 
 - **Die Tupperdose.** Nimm sie. Widerstand kostet zehn Minuten, und den Salat bekommst du trotzdem.
 - **Der Flur.** Hier fallen die schlimmsten Sätze, weil alle schon die Jacke anhaben und glauben, es zählt nicht mehr. Zieh die Schuhe an und rede vom Wetter.
-- **Die Autobahn.** „Fahrt vorsichtig“ und „Meldet euch, wenn ihr da seid“ heißen in vielen Familien: Ich hab dich lieb. Also melde dich, wenn du da bist.
+- **Die Autobahn.** „Fahrt vorsichtig“ und „Meldet euch, wenn ihr da seid“ heißen in vielen Familien: Ich hab dich lieb.
 
 ## Der Stuhl: Dieses Jahr, 19.52 Uhr
 

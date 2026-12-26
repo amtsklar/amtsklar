@@ -8,7 +8,7 @@ If you know this scene, this chapter is for you. If you're the one in the living
 
 A holiday is more than cooking. Somebody remembered that Emma can't have nuts, that the tree stand is at the neighbor's, that Grandma needs a ride from the airport, and that there are batteries in the house. That remembering is work, and one person usually does it.
 
-Write the list down once, completely. Everything, including "remember that." Then hang it where everyone can see it. Call it an inventory.
+Write the list down once, completely. Everything, including "remember that." Then hang it where everyone can see it.
 
 ## Handing Out Jobs Without Begging
 
@@ -20,7 +20,7 @@ Better: **one name, one job, one time.**
 - "Megan and Josh, you're on dishes after dinner."
 - "Mom, you're in charge of the stuffing. Nobody makes it like you."
 
-And now the hard part: **let them do it their way.** If you follow Greg around because he bought the wrong napkins, you've got the job back and you'll never get Greg back. Handing over a job means handing over the napkins.
+And now the hard part: **let them do it their way.** If you follow Greg around because he bought the wrong napkins, you've got the job back and you'll never get Greg back.
 
 ## Less Holiday
 
@@ -44,11 +44,9 @@ The cycle only breaks in one place: **just once, something has to actually not g
 
 Pick something people will survive. Greg's bringing the drinks? Remind him once, and don't buy a backup. If he shows up empty-handed, there's tap water, and you say pleasantly, "Greg's got the drinks." Then you drink your tap water.
 
-It's hard. You'll barely be able to stand it. But one screwup everybody notices explains more than thirty years of asking.
-
 **With the person you live with,** have a different talk. Not on the day itself but weeks ahead, sitting down: "I want us to do this holiday together. You take the shopping and the dishes, all of it, including the remembering. If that's too much, we'll have a smaller holiday. I'm not doing it alone anymore."
 
-And if all you get is "Yeah, yeah," and nothing happens? Then that last sentence counts. A week ahead, you text everyone: "It's soup and bread this year." It's not a punishment. You just meant what you said.
+And if all you get is "Yeah, yeah," and nothing happens? Then that last sentence counts. A week ahead, you text everyone: "It's soup and bread this year."
 
 And one question only you can answer: What if nobody needed you anymore and they all came anyway? Some people never hand anything over because they're afraid of exactly that answer. I don't know how it would turn out at your house. You'll only find out if you stay in your chair for once.
 
@@ -58,7 +56,7 @@ You're allowed to stop after ten, twenty, or thirty years. Say so in the summer,
 
 > "I'm not hosting Thanksgiving this year. I'd love to come as a guest. You all figure out who's taking over, or we'll go to a restaurant."
 
-Then the family chat will go quiet. Let it be quiet. Eventually somebody will write. And if nobody does: a calm evening with the people you really want to see is a holiday, too.
+Then the family chat will go quiet. Eventually somebody will write. And if nobody does: a calm evening with the people you really want to see is a holiday, too.
 
 ## House Rules for Grown-Ups
 
@@ -71,8 +69,6 @@ If someone ignores that, go step by step:
 1. **Remind them in private.** "Hey, we agreed on this."
 2. **Say clearly what happens next.** "If this keeps going, we're calling it a night."
 3. **Do it.** "I called you an Uber." Calmly, no speech.
-
-You'll rarely need step 3. But everyone can tell whether you have it in you.
 
 ## The Host's Contract with Yourself
 

@@ -220,11 +220,9 @@ Sein Witz hat immer eine Zielscheibe, und die ist nie er selbst.
 
 Und falls er fragt, ob du zum Lachen in den Keller gehst: Ja. Da stehen auch die Getränke.
 
-**Und wenn alle weiterlachen?** Dann lach nicht mit.
-
 ## Und wenn er früher ganz anders war?
 
-Manchmal passt keine Art. Jemand war immer friedlich und ist seit einem Jahr misstrauisch, grob oder erzählt dieselbe Geschichte dreimal am Abend. Dann such keinen Zähmsatz, sondern einen Arzttermin. Hinter so einer Veränderung kann eine Krankheit stecken, und wer das früh weiß, erspart allen eine Menge Streit über Bosheit, die keine war.
+Manchmal passt keine Art. Jemand war immer friedlich und ist seit einem Jahr misstrauisch, grob oder erzählt dieselbe Geschichte dreimal am Abend. Dann such keinen Zähmsatz, sondern einen Arzttermin. Kommt die Veränderung plötzlich, innerhalb von Stunden, ruf die 112. Hinter so einer Veränderung kann eine Krankheit stecken, und wer das früh weiß, erspart allen eine Menge Streit über Bosheit, die keine war.
 
 ## Feldnotiz
 

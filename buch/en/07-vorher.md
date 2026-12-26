@@ -1,6 +1,6 @@
 # Before: The Holiday Is Won Before the Doorbell Rings
 
-Most holiday disasters aren't surprises. They're reruns. That's the good news: if it repeats, you can plan for it.
+Most holiday disasters aren't surprises. They're reruns. And you can plan for a rerun.
 
 ## Four Weeks Out: Three Honest Questions
 
@@ -16,7 +16,7 @@ Fuzzy expectations are the best fuel for a fight. So send a short message while 
 
 > Looking forward to Thanksgiving! We'll get there at noon and head out at five. We're bringing dessert and drinks. For Christmas, let's do gifts for the kids only, one per kid.
 
-Notice what's missing: an apology, an explanation, and the question of whether that works for everyone. It's still friendly.
+Notice what's missing: an apology, an explanation, and the question of whether that works for everyone.
 
 **Sleep somewhere else if you can.** A hotel room costs money. Lying on an air mattress next to the furnace at midnight, winning the dinner argument in your head, costs more. The line for this: "We got a hotel, so everyone has more room."
 
@@ -74,7 +74,7 @@ Almost everybody forgets this: the whole family talks **about** Uncle Pete, and 
 
 > "Pete, I'm looking forward to seeing you. One favor: I can't do politics this year. Would you teach the kids poker instead?"
 
-One nice thing, one request, one job. That's how Megan did it, too, back in Chapter 4. He doesn't lose face in front of anyone. And he knows somebody's waiting for him. (This is for people who get on your nerves. Someone who scares you doesn't get a call.)
+One nice thing, one request, one job. That's how Megan did it, too, back in Chapter 4. He doesn't lose face in front of anyone. (This is for people who get on your nerves. Someone who scares you doesn't get a call.)
 
 ## One Week Out: If-Then Plans
 
@@ -84,7 +84,7 @@ Good intentions ("This year I'll stay calm") last until roughly the appetizers. 
 - **If** my mother comments on what I'm eating, **then** I'll say, "I don't discuss that."
 - **If** I notice my voice getting louder, **then** I'll step outside for ten minutes.
 
-This format is well studied and clearly beats good intentions alone.[^ifthen] You're making the decision before your head is overloaded.
+This format is well studied and clearly beats good intentions alone.[^ifthen]
 
 Three at most. Write them down and put the note in your pocket.
 
@@ -103,7 +103,6 @@ Three-day visits are where good intentions go to die. A few rules from people wh
 - **Easter:** Brunch. Short, sunny, kids outside. If your family can only handle one holiday a year, make it this one.
 - **The Fourth of July:** Outdoors, paper plates, nobody at the head of anything. It practically runs itself, as long as Uncle Pete isn't in charge of the fireworks.
 - **Weddings:** Assigned seats and an open bar. Find out your table number early, and get up for every slow song.
-- **Funerals:** Nobody's at their best. Whatever gets said there, let half of it go.
 
 ## The Conversation That Has to Happen First
 
@@ -115,13 +114,13 @@ If you know something like that is in the room, take it out of the holiday:
 
 ## Set the Stage: Five Things You Can Change
 
-If you're hosting, or you have some pull with whoever is, don't rearrange the people. Rearrange the room.
+If you're hosting, or you have some pull with whoever is, don't try to change the people. Change the setup.
 
-1. **The time.** Lunch instead of dinner. Daylight makes people more reasonable, and there's a natural end.
-2. **The seating.** Don't put the fighters across from each other. Same side, a few seats apart. It's hard work to snap at someone when you have to lean over three people to do it. Place cards made by the kids are final.
-3. **The alcohol.** Don't ban it, slow it down: food from the start, good nonalcoholic drinks right on the table, hard liquor nowhere in sight. That alcohol can fuel aggression has been shown in experiments, not just in your living room.[^alc]
+1. **The time.** Lunch instead of dinner.
+2. **The seating.** Don't put the fighters across from each other. Same side, a few seats apart. Place cards made by the kids are final.
+3. **The alcohol.** Don't ban it, slow it down: food from the start, good nonalcoholic drinks right on the table, hard liquor nowhere in sight. That alcohol can fuel aggression has been shown in experiments.[^alc]
 4. **The activity.** Just sitting around is dangerous. Decorate cookies, play cards, sort old photos, walk around the block. People with full hands have less time to solve immigration.
-5. **The end.** It goes on the invitation. "Noon to five" isn't rude. For many guests it's a relief.
+5. **The end.** It goes on the invitation. For many guests, "noon to five" is a relief.
 
 ## The Day Of
 

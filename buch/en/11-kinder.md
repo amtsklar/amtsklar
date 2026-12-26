@@ -10,7 +10,7 @@ A child gets to decide who they hug. Even if someone brought presents. They're g
 
 **Alternatives for Eli:** a wave, a high five, a secret handshake. Most grandmas can be won over instantly with a secret handshake.
 
-If your child suddenly steers clear of one particular person, ask about it later, when it's quiet. If they tell you something, believe them, don't quiz them, and keep them away from that person. Then call the Childhelp hotline. The number is in the back.
+If your child suddenly steers clear of one particular person, ask about it later, when it's quiet. If they tell you something, believe them, don't quiz them, and keep them away from that person. Then call the Childhelp hotline. The number is in the back. You can also call if your child says nothing and you still have a bad feeling.
 
 ## Needs Before Schedule
 

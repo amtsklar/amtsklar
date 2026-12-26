@@ -132,7 +132,7 @@ Look at the last line. That's the one. He can't say it out loud, so he bills you
 
 **Food:** your own list. *You* paid for the drinks in 2011, and you have the receipt. It won't help.
 
-**Taming line:** "I can tell that still bugs you. I'll call you Sunday and we'll talk about it right." Then actually call on Sunday. Otherwise you're the next line.
+**Taming line:** "I can tell that still bugs you. I'll call you Sunday and we'll really talk about it." Then actually call on Sunday. Otherwise you're the next line.
 
 ## 7. The Drinker at Cruising Altitude
 
@@ -214,11 +214,9 @@ His jokes always have a target, and it's never him.
 
 Four words. By the time he interrupts, you're done.
 
-**And if everyone keeps laughing?** Don't laugh along. The person he was aiming at will notice who didn't.
-
 ## What If He Never Used to Be Like This?
 
-Sometimes none of the species fits. Somebody was easygoing all their life, and for the past year they've been suspicious, or rude, or they tell the same story three times in one evening. Skip the taming line and help them get to a doctor. A change like that can be an illness, and finding out early saves everybody a lot of fighting about meanness that never was.
+Sometimes none of the species fits. Somebody was easygoing all their life, and for the past year they've been suspicious, or rude, or they tell the same story three times in one evening. Skip the taming line and help them get to a doctor. If the change is sudden, within hours, call 911. A change like that can be an illness, and finding out early saves everybody a lot of fighting about meanness that never was.
 
 ## Field Notes
 

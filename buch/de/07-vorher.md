@@ -16,7 +16,7 @@ Unklare Erwartungen sind das beste Futter für Streit. Schreib deshalb eine kurz
 
 > Wir freuen uns auf den 25.! Wir kommen um 12 und fahren um 17 Uhr. Wir bringen Nachtisch und Getränke mit. Geschenke bitte nur für die Kinder, eins pro Kind.
 
-Beachte, was fehlt: eine Entschuldigung, eine Begründung und die Frage, ob das für alle passt. Freundlich ist sie trotzdem.
+Beachte, was fehlt: eine Entschuldigung, eine Begründung und die Frage, ob das für alle passt.
 
 **Schlaf nach Möglichkeit woanders.** Ein Hotelzimmer kostet Geld. Um Mitternacht auf der Luftmatratze neben dem Heizungskeller zu liegen und innerlich die Diskussion vom Abendessen zu gewinnen, kostet mehr. Der Satz dazu: „Wir schlafen im Hotel, dann haben alle mehr Platz.“
 
@@ -70,7 +70,7 @@ Das vergessen fast alle: Die ganze Familie redet **über** Onkel Peter, und kein
 
 > „Peter, ich freu mich auf dich. Eine Bitte: Politik halt ich dieses Jahr nicht aus. Bringst du dafür den Kindern Pokern bei?“
 
-Eine Freude, eine Bitte, eine Aufgabe. So hat es auch Lena in Kapitel 4 gemacht. Er verliert vor niemandem das Gesicht. Und er weiß, dass jemand auf ihn wartet. (Das gilt für Nervensägen. Wer dir Angst macht, bekommt keinen Anruf.)
+Eine Freude, eine Bitte, eine Aufgabe. So hat es auch Lena in Kapitel 4 gemacht. Er verliert vor niemandem das Gesicht. (Das gilt für Nervensägen. Wer dir Angst macht, bekommt keinen Anruf.)
 
 ## Eine Woche vorher: Wenn-dann-Sätze
 
@@ -80,7 +80,7 @@ Gute Vorsätze („Dieses Jahr bleib ich ruhig“) halten ungefähr bis zur Vors
 - **Wenn** meine Mutter meinen Teller kommentiert, **dann** sag ich: „Darüber rede ich nicht.“
 - **Wenn** ich merke, dass meine Stimme lauter wird, **dann** geh ich zehn Minuten raus.
 
-Diese Bauart ist gut untersucht und schlägt den bloßen Vorsatz deutlich.[^wenndann] Du nimmst dem Kopf die Entscheidung ab, bevor er überfordert ist.
+Diese Bauart ist gut untersucht und schlägt den bloßen Vorsatz deutlich.[^wenndann]
 
 Nimm höchstens drei. Schreib sie auf und steck den Zettel ein.
 
@@ -99,7 +99,6 @@ In Amerika ist Weihnachten nach einem Tag vorbei. Wir haben zweieinhalb, und jed
 - **Omas Achtzigster:** Restaurant, lange Tafel, eine Rede. Setz dich in die Nähe der Tür und weit weg vom Beamer.
 - **Konfirmation und Kommunion:** Es geht einen Tag lang um ein Kind. Merk dir das, falls du über das Erbe reden willst.
 - **Hochzeiten:** Hier spricht nach Mitternacht nur noch der Alkohol. Geh um halb zwölf.
-- **Beerdigungen:** Beim Kaffee danach ist niemand in Bestform. Leg nicht jedes Wort auf die Goldwaage.
 
 ## Das Gespräch, das vorher stattfinden muss
 
@@ -111,13 +110,13 @@ Wenn du weißt, dass so etwas im Raum steht, zieh es aus dem Fest heraus:
 
 ## Regie: Fünf Schrauben, an denen man drehen kann
 
-Wenn du Gastgeber bist oder auf die Gastgeber Einfluss hast, stell nicht die Menschen um, sondern den Raum.
+Wenn du Gastgeber bist oder auf die Gastgeber Einfluss hast, versuch nicht, die Menschen zu ändern. Ändere den Rahmen.
 
-1. **Die Uhrzeit.** Mittagessen statt Abendessen. Tageslicht macht vernünftiger, und es gibt ein natürliches Ende.
+1. **Die Uhrzeit.** Mittagessen statt Abendessen.
 2. **Die Sitzordnung.** Streithähne nicht gegenüber, sondern auf dieselbe Seite mit Abstand. Sich anzufauchen ist mühsam, wenn man sich dafür über drei Leute beugen muss. Von Kindern gemalte Namenskärtchen sind unangreifbar.
-3. **Der Alkohol.** Nicht verbieten, sondern verlangsamen: Essen von Anfang an, gutes Alkoholfreies sichtbar auf dem Tisch, Schnaps nicht. Dass Alkohol Aggression fördern kann, ist in Experimenten belegt, nicht nur in deinem Wohnzimmer.[^alk]
-4. **Die Beschäftigung.** Reines Sitzen ist gefährlich. Plätzchen verzieren, Karten spielen, alte Fotos sortieren, eine Runde um den Block. Wer die Hände voll hat, hat weniger Zeit für Grundsätzliches.
-5. **Das Ende.** Steht auf der Einladung. „Von 12 bis 17 Uhr“ ist nicht unhöflich, sondern für viele eine Erlösung.
+3. **Der Alkohol.** Verlangsamen statt verbieten: Essen von Anfang an, gutes Alkoholfreies sichtbar auf dem Tisch, Schnaps nicht. Dass Alkohol Aggression fördern kann, ist in Experimenten belegt.[^alk]
+4. **Die Beschäftigung.** Reines Sitzen ist gefährlich. Plätzchen verzieren, Karten spielen, alte Fotos sortieren, eine Runde um den Block.
+5. **Das Ende.** Steht auf der Einladung. „Von 12 bis 17 Uhr“ ist für viele eine Erlösung.
 
 ## Am Tag selbst
 

@@ -115,7 +115,7 @@ Und dann ich, künftiger Verfasser der ZAHM-Formel:
 
 „Hör auf mit dem Scheiß.“
 
-Jetzt mischt sich ihr Mann ein und verteidigt sie. Ich säße ja nur da und ließe mich bewirten.
+Jetzt mischt sich der Zweite von den zweien ein, der Mann der Quiche-Verschieberin, und verteidigt sie. Ich säße ja nur da und ließe mich bewirten.
 
 Fürs Protokoll: Zu Ostern, bei meinen Schwiegereltern, habe ich freiwillig die kompletten Getränke gemacht. Wein, Bier, Gläser hin, Gläser weg, und abgeräumt habe ich auch. Heute bin ich eingeladen. Eingeladene sitzen. Das ist das Konzept. Er ist übrigens auch eingeladen. Er sitzt mir genau gegenüber.
 
@@ -129,16 +129,16 @@ Hier meine Auswertung:
 
 - **Z:** ausgelassen.
 - **A:** auch ausgelassen. Dabei stimmte es ja, es gab noch jemanden ohne Speck.
-- **H:** vorhanden. Im Ton noch Luft nach oben.
+- **H:** vorhanden. Im Ton noch Luft nach oben. Und dass „Arschloch“ in diesem Buch ein Verhalten ist und keine Person, hätte ich dazusagen können.
 - **M:** Fehlanzeige. Ich bin in die Verlängerung gegangen.
 
 Und merk dir den Trick mit dem Bewirten. Eben ging es noch um ihren Ton. Einen Satz später geht es darum, ob ich faul bin. Der Spieß ist umgedreht, und wer jetzt seine Weingläser aufzählt, hat schon verloren. (Ich weiß. Ich hab sie gerade aufgezählt.) Besser: „Darüber können wir gern reden. Gerade ging es um den Ton.“
 
-Mit Formel hätte schon der Anfang anders geklungen: „Stimmt, wir sind zu zweit. Stell sie doch in die Mitte. Und red bitte normal mit mir.“ Drei Sätze, und wir hätten beide Quiche gehabt.
+Mit Formel hätte schon der Anfang anders geklungen: „Stimmt, wir sind zu zweit. Stell sie doch in die Mitte. Und red bitte normal mit mir.“ Drei Sätze, und jeder von uns hätte sein Stück gehabt.
 
 Bereue ich meine Sätze? Nein. Empfehle ich sie? Auch nicht.
 
-Es trifft übrigens nicht nur mich. Bei jedem Fest ist irgendwer dran. Freunde kann man sich aussuchen, die Verwandtschaft leider Gottes nicht. Aber ob man beim nächsten Mal wieder hingeht, das kann man sich aussuchen. Dazu kommen wir in Kapitel 14.
+Es trifft übrigens nicht nur mich. Die zwei finden bei jedem Fest irgendwen. Freunde kann man sich aussuchen, die Verwandtschaft leider Gottes nicht. Aber ob man beim nächsten Mal wieder hingeht, das kann man sich aussuchen. Dazu kommen wir in Kapitel 14.
 
 ## Und wenn es nicht klappt?
 

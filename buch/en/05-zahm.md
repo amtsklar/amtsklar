@@ -115,7 +115,7 @@ And then me, future author of the TAME formula:
 
 "Cut the crap."
 
-Now her husband jumps in to defend her. All I do, he says, is sit there and get waited on.
+Now the other one of the two, the quiche mover's husband, jumps in to defend her. All I do, he says, is sit there and get waited on.
 
 For the record: at Easter, at my in-laws', I volunteered to handle all the drinks. Wine, beer, glasses in, glasses out, and I cleared the table, too. Today I'm a guest. Guests sit. That's the concept. He's a guest, too, by the way. He's sitting right across from me.
 
@@ -128,8 +128,8 @@ Then I went and wrote a whole book about them.
 Here's my scorecard:
 
 - **T:** skipped.
-- **A:** also skipped. And it was true, too: there was somebody else at the table who didn't eat bacon.
-- **M:** present. Tone needs work.
+- **A:** also skipped. And she had a point: there was somebody else at the table who didn't eat bacon.
+- **M:** present. Tone needs work. And I could have mentioned that in this book, "asshole" is a behavior, not a person.
 - **E:** missed it. I went into overtime.
 
 And remember that move with the getting waited on. A second ago, we were talking about her tone. One sentence later, we're talking about whether I'm lazy. The tables have been turned, and if you start listing your wineglasses now, you've already lost. (I know. I just listed mine.) Better: "Happy to talk about that. Right now we were talking about the tone."
@@ -138,7 +138,7 @@ With the formula, even the beginning would have sounded different: "Right, that 
 
 Do I regret what I said? No. Do I recommend it? Also no.
 
-It's not just me, by the way. Every holiday, it's somebody's turn. You can pick your friends, but God help you, you can't pick your relatives. What you can pick is whether you show up next time. We'll get to that in Chapter 14.
+It's not just me, by the way. Every holiday, those two find somebody. You can pick your friends. Your relatives come as a set. What you can pick is whether you show up next time. We'll get to that in Chapter 14.
 
 ## What If It Doesn't Work?
 

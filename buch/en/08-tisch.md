@@ -41,9 +41,9 @@ If you'd rather have peace, remember the 72 percent from Chapter 1: most people 
 >
 > **Greg:** "Well, actually, Pete…"
 
-And now Greg's in the ring, somebody's crying, and somebody else says "Constitution." You did nothing wrong. Nothing you say can stop two people who both want to fight. So stop trying. Take the kids, the dog, and the pie, and move the party one room over. You'd be amazed how fast a debate dies when dessert leaves the room.
+And now Greg's in the ring, somebody's crying, and somebody else says "Constitution." You did nothing wrong. Take the kids, the dog, and the pie, and move the party one room over. You'd be amazed how fast a debate dies when dessert leaves the room.
 
-**If you really want to talk:** Ask a question you don't know the answer to. "When did this get so important to you?" gets you further than any fact-check. One-on-one, not in front of an audience. Nobody backs down in front of an audience.
+**If you really want to talk:** Ask a question you don't know the answer to. "When did this get so important to you?" gets you further than any fact-check. One-on-one, not in front of an audience.
 
 **The exception:** When someone gets put down for where they come from, their religion, their gender, or who they love, it's no longer a difference of opinion. Say something. "We don't talk about people that way here" is enough. To the person it's aimed at, your silence is louder than the remark.
 
@@ -55,7 +55,7 @@ And now Greg's in the ring, somebody's crying, and somebody else says "Constitut
 
 **Line:** "My body's not on the menu. Could you pass the salt?"
 
-**When they push food:** "It was delicious, and I'm full." Repeat until the bowl moves along. The "delicious" matters. Often it's not about your appetite at all, but about whether anyone noticed the work.
+**When they push food:** "It was delicious, and I'm full." Repeat until the bowl moves along. The "delicious" matters. Often it's just about whether anyone noticed the work.
 
 **When they push drinks:** "No thanks, none for me." You don't owe anyone more than that. Pregnancy, medication, recovery, not in the mood: nobody's business. And if you see someone else being pressured, slide the water over and change the subject.
 
@@ -67,13 +67,13 @@ And now Greg's in the ring, somebody's crying, and somebody else says "Constitut
 
 **Clear:** "That question can really hurt. Please don't ask me again."
 
-**For everyone who likes to ask:** Ask what someone's enjoying these days. It works on every human being over the age of three.
+**For everyone who likes to ask:** Ask what someone's enjoying these days.
 
 ## 4. Your Job and Your Paycheck
 
 Your father-in-law tops off his glass. "So, are you making any money yet?"
 
-Sometimes there's a worry behind the crack: Is my daughter going to be okay? And sometimes there's nothing behind it, except that it worked so well last year. You don't have to figure out which. You just need a line that sounds like you.
+Sometimes there's a worry behind the crack: Is my daughter going to be okay? And sometimes there's nothing behind it, except that it worked so well last year. You just need a line that sounds like you.
 
 **Dry:**
 
@@ -97,7 +97,7 @@ And if he keeps going?
 >
 > **You:** "About this, yes. I'm getting more rolls."
 
-You don't win when he runs out of cracks. You win when the evening moves on without you defending yourself. The rest is a phone call before next year: see Chapter 10.
+He won't run out of cracks. Eventually you'll run out of rolls. Next year, a phone call beforehand helps: see Chapter 10.
 
 ## 5. Parenting
 
@@ -113,7 +113,7 @@ In families, money is rarely just money. It's also: who was loved more?
 
 **Gifts:** Settle it beforehand (Secret Santa, a spending limit, kids only). For a misfire, "Thank you for thinking of me" is enough. It's true even when it's your third air fryer.
 
-**Bragging:** "Good for you, I'm happy for you." Nothing ends a brag faster.
+**Bragging:** "Good for you, I'm happy for you."
 
 **Inheritance:** "Let's sit down with everyone it affects and set a separate date." And then really do it, with its own date, its own agenda, and if needed a lawyer or a mediator. Never over pie.
 
@@ -123,7 +123,7 @@ In families, money is rarely just money. It's also: who was loved more?
 
 In every family you stay who you were at twelve: the lazy one, the good one, the sensitive one. You run a department now, but at this table you're the kid who fell in the pond.
 
-**Line:** "That's an old one. Want to hear a new one?" And then have one ready. That's the part everybody forgets.
+**Line:** "That's an old one. Want to hear a new one?" And then have one ready.
 
 ## 8. The Classic Fight About Nothing
 

@@ -8,7 +8,7 @@ Falls du das kennst: Dieses Kapitel ist für dich. Falls du derjenige im Wohnzim
 
 Ein Fest besteht nicht nur aus Kochen. Jemand hat daran gedacht, dass Emil Rosinen für tote Fliegen hält, dass der Baumständer beim Nachbarn steht, dass Oma im Zug einen Sitzplatz braucht und dass Batterien im Haus sind. Dieses Drandenken ist Arbeit, und meistens macht sie eine Person.
 
-Schreib die Liste einmal vollständig auf. Alles, auch „daran denken, dass“. Dann häng sie dorthin, wo alle sie sehen. Nenn es Inventur.
+Schreib die Liste einmal vollständig auf. Alles, auch „daran denken, dass“. Dann häng sie dorthin, wo alle sie sehen.
 
 ## Aufgaben verteilen, ohne zu betteln
 
@@ -20,7 +20,7 @@ Besser: **ein Name, eine Aufgabe, eine Uhrzeit.**
 - „Lena und Tom, ihr macht den Abwasch nach dem Hauptgang.“
 - „Mama, du machst den Rotkohl. Und nur den Rotkohl.“
 
-Und jetzt der schwere Teil: **Lass sie es auf ihre Art machen.** Wenn du hinter Jürgen herräumst, weil er die falschen Servietten gekauft hat, hast du die Aufgabe zurück und ihn nie wieder. Eine Aufgabe abgeben heißt, auch die Servietten abgeben.
+Und jetzt der schwere Teil: **Lass sie es auf ihre Art machen.** Wenn du hinter Jürgen herräumst, weil er die falschen Servietten gekauft hat, hast du die Aufgabe zurück und ihn nie wieder.
 
 ## „Ihr müsst nichts mitbringen“
 
@@ -50,11 +50,9 @@ Der Kreis reißt nur an einer Stelle: **Es muss einmal etwas wirklich nicht pass
 
 Such dir dafür etwas, das man überlebt. Jürgen bringt die Getränke? Dann erinnerst du ihn einmal, und du kaufst keine Reserve. Kommt er ohne, dann gibt es Leitungswasser, und du sagst freundlich: „Die Getränke hat Jürgen.“ Kein Seufzen, kein Vortrag. Das Leitungswasser redet.
 
-Das ist schwer. Du wirst es kaum aushalten. Aber eine Panne, die alle spüren, erklärt mehr als dreißig Jahre Bitten.
-
 **Mit dem Menschen, der mit dir wohnt,** redest du anders. Nicht am 24., sondern Anfang Dezember, im Sitzen: „Ich will, dass wir das Fest gemeinsam machen. Du übernimmst Einkauf und Abwasch, komplett, auch das Drandenken. Wenn dir das zu viel ist, machen wir ein kleineres Fest. Allein mach ich es nicht mehr.“
 
-Und wenn als Antwort nur „Ja, ja“ kommt und nichts passiert? Dann gilt der letzte Satz. Eine Woche vorher schreibst du allen: „Dieses Jahr gibt es Suppe und Brot.“ Das ist keine Strafe. Du hast es nur ernst gemeint.
+Und wenn als Antwort nur „Ja, ja“ kommt und nichts passiert? Dann gilt der letzte Satz. Eine Woche vorher schreibst du allen: „Dieses Jahr gibt es Suppe und Brot.“
 
 Und eine Frage, die nur du beantworten kannst: Was wäre, wenn dich keiner mehr bräuchte und trotzdem alle kämen? Manche geben nichts ab, weil sie Angst vor genau dieser Antwort haben. Ich weiß nicht, wie sie bei dir ausfällt. Du erfährst es nur, wenn du einmal sitzen bleibst.
 
@@ -64,7 +62,7 @@ Du darfst nach zehn, zwanzig oder dreißig Jahren aufhören. Sag es im Sommer un
 
 > „Dieses Jahr richte ich Weihnachten nicht aus. Ich komme gern als Gast. Klärt untereinander, wer übernimmt, oder wir gehen essen.“
 
-Dann wird es still im Familienchat. Halt die Stille aus. Irgendwann schreibt jemand. Und falls nicht: Ein ruhiger Abend mit den Menschen, die du wirklich sehen willst, ist auch ein Fest.
+Dann wird es still im Familienchat. Irgendwann schreibt jemand. Und falls nicht: Ein ruhiger Abend mit den Menschen, die du wirklich sehen willst, ist auch ein Fest.
 
 ## Hausordnung für Erwachsene
 
@@ -77,8 +75,6 @@ Wenn sich jemand nicht daran hält, gehst du in Stufen vor:
 1. **Unter vier Augen erinnern.** „Du, das war ausgemacht.“
 2. **Klar ansagen, was passiert.** „Wenn das weitergeht, ist der Abend für heute vorbei.“
 3. **Tun.** „Ich ruf dir ein Taxi.“ Ruhig, ohne Rede.
-
-Stufe 3 brauchst du selten. Aber alle merken, ob du sie im Schrank hast.
 
 ## Der Gastgeber-Vertrag mit dir selbst
 
