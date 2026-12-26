@@ -87,7 +87,7 @@ In meinem Beruf darf man über niemanden schreiben, dass er unerträglich war. M
 
 > **Zeugnis**
 >
-> Herr Onkel Peter war vom 24. Dezember, 15 Uhr, bis zum 24. Dezember, 19.52 Uhr, in unserer Familie tätig.
+> Herr Onkel Peter war vom 24. Dezember, 14.30 Uhr (vereinbart war 15 Uhr), bis zum 24. Dezember, 19.52 Uhr, in unserer Familie tätig.
 >
 > Er verfügt über Fachwissen auf allen Gebieten und stellte es auch ungefragt zur Verfügung.
 >
@@ -101,6 +101,6 @@ In meinem Beruf darf man über niemanden schreiben, dass er unerträglich war. M
 >
 > Wir wünschen ihm für die Zukunft alles Gute und vor allem Gesundheit.
 
-Für die zwei von der Quiche habe ich auch eines geschrieben. Es ist kürzer: „Sie waren sehr von sich überzeugt. Entwicklungspotenzial ist reichlich vorhanden.“
+Für die zwei von der Quiche habe ich auch eines geschrieben. Es ist kürzer: „Sie waren stets von sich überzeugt. Bei den Kollegen ist ihnen das nicht gelungen.“
 
 Und falls du mutig bist, stell dir selbst eines aus. Meines beginnt mit: „Im Umgang mit Schafskäse zeigte er sich durchsetzungsstark.“

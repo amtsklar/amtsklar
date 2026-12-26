@@ -10,9 +10,7 @@ Nach dem Weihnachten mit der Quiche habe ich zu meiner Frau gesagt: „Ich brauc
 
 Ganz vorne in diesem Buch steht, ich möchte zu Weihnachten weiterhin eingeladen werden. Das stimmt auch. Nur nicht neben jeden.
 
-Den Test, der jetzt gleich kommt, habe ich selbst gemacht. Habe ich klar gesagt, was mich stört? Das kann man so sagen. Hat sich etwas geändert? Er hat gegrinst.
-
-Nur: Es geht um zwei Leute. Die anderen am Tisch können nichts dafür. Meine Frau hat zu mir gehalten, und irgendwer hat mir extra die Quiche ohne Speck hingestellt. Solchen Leuten sagt man nicht gleich mit ab. Mit denen trifft man sich eben an einem anderen Tag.
+Es geht ja auch nur um zwei Leute. Die anderen am Tisch können nichts dafür. Meine Frau hat zu mir gehalten, und irgendwer hat mir extra die Quiche ohne Speck hingestellt. Solchen Leuten sagt man nicht gleich mit ab. Mit denen trifft man sich eben an einem anderen Tag.
 
 ## Der Test vor dem Absagen
 
@@ -23,7 +21,9 @@ Frag dich:
 - Gäbe es eine kleinere Dosis, die ich gut aushalte? Kaffee statt Wochenende, Spaziergang statt Festessen, Videoanruf statt Anreise?
 - Was würde ich einer Freundin raten, die mir genau das erzählt?
 
-Oft ist die Antwort nicht „nie mehr“, sondern „kürzer“ oder „anders“.
+Ich habe den Test selbst gemacht. Habe ich klar gesagt, was mich stört? Das kann man so sagen. Hat sich etwas geändert? Er hat gegrinst.
+
+Oft ist die Antwort trotzdem nicht „nie mehr“, sondern „kürzer“ oder „anders“.
 
 ## Wie man absagt
 

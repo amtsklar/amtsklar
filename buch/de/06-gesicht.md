@@ -50,7 +50,7 @@ Dreht sich um und geht. Die Freundin auch.
 
 Ich führe solche Gespräche seit vielen Jahren, und es war das schrägste von allen. Aber eins muss ich ihm lassen: Er hatte kein Hemd, keine Schuhe und keine Unterlagen, und trotzdem hat er sein Gesicht nicht verloren. Es war das Einzige, was er dabeihatte.
 
-Genau so machen es alle, auch die mit Hemd. Wer vor Publikum gefragt wird, was das für eine Art ist, zieht sich nicht um. Er sagt etwas, das mit „Arsch“ aufhört, und geht. Darum das Nächste.
+Genau so machen es alle, auch die mit Hemd. Wer vor Publikum gefragt wird, was das für eine Art ist, zieht sich nicht um. Er sagt etwas, das mit „Arsch“ aufhört, und geht.
 
 ## Sein Gesicht: Bau ihm eine Brücke
 

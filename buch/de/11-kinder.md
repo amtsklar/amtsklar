@@ -27,7 +27,7 @@ Vorspielen ist ein Angebot, und Geschenke sind keine Gage. Frag vorher, unter vi
 
 ## Geschenke ohne Kernschmelze
 
-Eins nach dem anderen, mit Pausen. Besprich vorher, was man sagt, wenn einem etwas nicht gefällt. Es ist derselbe Satz wie beim dritten Raclettegerät. Und falls doch das ehrliche „Das hab ich schon“ kommt, lach. Es ist der wahrste Satz des ganzen Abends.
+Eins nach dem anderen, mit Pausen. Besprich vorher, was man sagt, wenn einem etwas nicht gefällt. „Danke, dass du an mich gedacht hast“ geht mit sechs Jahren genauso gut wie beim dritten Raclettegerät. Und falls doch das ehrliche „Das hab ich schon“ kommt, lach. Es ist der wahrste Satz des ganzen Abends.
 
 ## Wenn die Großen streiten
 

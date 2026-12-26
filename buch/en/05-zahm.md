@@ -109,7 +109,7 @@ Then one of the two comes along, picks it up, and puts it somewhere else.
 
 "You're not the only one here! Other people eat that, too!"
 
-She's not even wrong. But the tone comes from way up high, and what it says is: Shut your mouth, you don't get a say here.
+She's not even wrong. But she says it like she's looking down from a balcony, and what it means is: Shut your mouth, you don't get a say here.
 
 My wife says there's a nicer way to put that. We're not in grade school.
 
@@ -134,13 +134,13 @@ Here's my scorecard:
 - **M:** present. Tone needs work. Also, this book defines "asshole" as a behavior, not a person. The behavior was sitting across from me, grinning.
 - **E:** missed it. I went into overtime.
 
-And remember that move with the getting waited on. A second ago, we were talking about her tone. One sentence later, we're talking about whether I'm lazy. She was on trial, now you are, and if you start listing your wineglasses, you've already lost. (I know. I just listed mine.) Better: "Happy to talk about that. Right now we were talking about the tone."
+And watch out for the move her husband made. One second we're talking about her tone. The next, we're talking about whether I'm lazy. She was on trial, and now I am. The minute you start listing your wineglasses, you've lost. (I know. I just listed mine.) Better: "Happy to talk about that. Right now we were talking about the tone."
 
 With the formula, even the beginning would have sounded different: "Right, that makes two of us. Let's put it in the middle. And please talk to me like a normal person." Three sentences, and we both would've had quiche.
 
 Do I regret what I said? No. Do I recommend it? Also no.
 
-You can pick your friends. Your relatives come as a set. What you can pick is whether you show up next time. That's Chapter 14.
+You don't get to pick who else is invited. You do get to pick whether you show up next time. That's Chapter 14.
 
 ## What If It Doesn't Work?
 

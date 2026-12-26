@@ -12,7 +12,7 @@ Someone who constantly brags, lectures, and has to be right looks like a person 
 
 Back in the nineties, researchers went through the studies on aggression and came to a surprising conclusion: the touchy case isn't so much low self-esteem as **inflated self-esteem that somebody just poked**.[^ego] They were looking at real violence, not dinner conversation. But the pattern sounds familiar: the loudest person in the room is often the one a small correction hurts the most.
 
-**How to spot it:** He can laugh about anything except himself. Comes in every age group, including the one that just got back from a semester in Barcelona.
+**How to spot it:** He can laugh at anything except himself. Comes in every age group, including the one that just got back from a semester in Barcelona.
 
 **What helps:** Don't poke it in front of an audience. You don't have to flatter him. You just have to stop proving him wrong in front of everyone.
 

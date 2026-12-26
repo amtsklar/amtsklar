@@ -32,7 +32,7 @@ He watched a video, and now he has a lecture. He knows how to fix the climate, t
 
 **Habitat:** doorways, the kitchen, always just out of earshot of witnesses.
 
-Her specialty is the poisoned compliment. In the South it comes with "bless your heart," at no extra charge. Push back, and you're too sensitive. Don't push back, and here comes the next one.
+Her specialty is the poisoned compliment. Push back, and you're too sensitive. Don't push back, and here comes the next one.
 
 **What may be behind it:** She probably never learned to say straight out what bothers her, or it never got her anywhere. So it comes out sideways. There's often a comparison behind it, one where she feels she came up short.
 
@@ -285,4 +285,4 @@ She's about to hang up when he says, "That driveway. Same setup as last year?"
 
 "Hm," says Pete, and suddenly he has something on the stove.
 
-Two minutes and thirty-eight seconds. Afterward, Megan eats half a sleeve of Oreos standing up. Nobody apologized. Nobody said yes, either. Linda sets a place for him anyway.
+Two minutes and thirty-eight seconds. Afterward, Megan eats half a sleeve of Oreos standing up. Nobody apologized. Nobody said yes, either. Linda counts him in anyway.

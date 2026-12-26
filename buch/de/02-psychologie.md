@@ -2,7 +2,7 @@
 
 Freunde sucht man sich aus. Verwandte stehen um halb drei vor der Tür, obwohl drei abgemacht war.
 
-Freunde hast du gewählt, weil ihr zusammenpasst. Und wenn es nicht mehr passt, meldet ihr euch einfach nicht mehr. Familie, das sind lauter unbefristete Verträge, und jeder kennt deine Personalakte. Sie kennen deine wunden Punkte, denn sie waren dabei, als sie entstanden sind.
+Freunde hast du gewählt, weil ihr zusammenpasst. Und wenn es nicht mehr passt, meldet ihr euch einfach nicht mehr. Familie, das sind lauter unbefristete Verträge, und alle kennen deine Personalakte. Auch die wunden Punkte stehen drin. Die meisten waren dabei, als sie entstanden sind.
 
 Warum also tun sie, was sie tun? Meistens nicht aus Bosheit. Meistens beschützen sie etwas.
 

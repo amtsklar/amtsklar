@@ -142,7 +142,7 @@ The other four fixes are quicker. **The time:** lunch instead of dinner. **The a
 ## The Day Of
 
 - Eat something before you leave. On an empty stomach, everybody is a difficult relative.
-- Park where nobody can block you in. This is the most important practical advice in this book, and Uncle Pete paid full price for it. Flew in? Stuck at your parents' for four days? Then your exit is a rental car, a ride app, or a cousin with a couch. Set it up before you land.
+- Park where nobody can block you in. This is the most important practical advice in this book, and Uncle Pete paid full price for it.
 - Sit in the car for two minutes. Read your note. Then go in and hug the people you like first.
 
 **If the party's at your place:** Ten minutes before the doorbell rings, apron off, sit down, door closed. Whatever isn't done by then goes to the first person who asks if they can help.

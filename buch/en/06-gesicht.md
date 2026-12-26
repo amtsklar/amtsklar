@@ -50,7 +50,7 @@ He turns around and leaves. So does the bikini.
 
 I've done this job for a lot of years, and that's still the strangest interview I've ever had. But I'll give him this: he had no shirt, no shoes, and no résumé, and he still didn't lose face. It was the only thing he'd brought.
 
-People with shirts do the same thing. Ask a man in front of an audience what kind of way that is to show up, and he won't go home and change. He'll say something that ends in "ass," and he'll go. Which brings us to the next part.
+People with shirts do the same thing. Corner a man in front of an audience, and he won't go home and change. He'll just go.
 
 ## Their Face: Build Them a Bridge
 

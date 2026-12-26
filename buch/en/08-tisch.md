@@ -159,7 +159,7 @@ Fifteen people laughed. I looked for a comeback. I'm still looking.
 
 You should know that my wife is the quiet one. She can go a whole evening without saying much. She's not being shy. She's reloading.
 
-Now for the professional analysis. She didn't get loud, she didn't get hurt, and she didn't explain. One line, and back to her plate. It can't be done any better, and she didn't even have this book.
+Now for the professional analysis. She didn't get loud, she didn't get hurt, and she didn't explain. She did the math out loud and went back to her plate. It can't be done any better, and she didn't even have this book.
 
 The thing is, I loved it. We've been together sixteen years. And that's the difference between me and Uncle Pete, at least on a good day: If you dish it out, you have to laugh when it comes back. If you can't, keep the joke to yourself.
 

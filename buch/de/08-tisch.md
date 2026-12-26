@@ -160,7 +160,7 @@ Fünfzehn Leute haben gelacht. Ich habe nach einer Antwort gesucht. Ich suche no
 
 Man muss dazu wissen: Meine Frau ist die Ruhigere von uns beiden. Sie sagt lange nichts. Sie lädt.
 
-Und jetzt das Fachliche. Sie wurde nicht laut, sie war nicht beleidigt, sie hat nichts erklärt. Ein Satz, dann hat sie weitergegessen. Besser kann man es nicht machen, und sie hatte nicht einmal dieses Buch.
+Und jetzt das Fachliche. Sie wurde nicht laut, sie war nicht beleidigt, sie hat nichts erklärt. Sie hat kurz nachgerechnet, und dann hat sie weitergegessen. Besser kann man es nicht machen, und sie hatte nicht einmal dieses Buch.
 
 Gefallen hat es mir trotzdem, sogar sehr. Wir sind seit sechzehn Jahren zusammen. Das ist auch der Unterschied zu Onkel Peter: Wer austeilt, muss mitlachen können, wenn es zurückkommt. Kannst du das nicht, dann lass den Spruch stecken.
 
@@ -228,4 +228,4 @@ Als er geht, hält Gerda ihm den alten Mantel hin. Er zieht ihn über den neuen.
 
 „Gut war er.“
 
-Erst im Auto merkt Lena, dass er nur den Salat gemeint hat.
+Erst im Auto fällt Lena auf, dass er zu dem anderen Satz nichts gesagt hat.

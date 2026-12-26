@@ -92,6 +92,6 @@ When someone new joins, whether a new partner, a stepchild, or your daughter's g
 
 Just don't overdo it right away. We once had a new hire who signed the contract and picked up the full kit: work clothes, brand-new shoes, a hard hat, a cap, an umbrella, sunglasses. The next day he was gone. Phone dead. The bed in the company housing hadn't been slept in. Our best guess is that he was on a train home that same night, ready for any weather. We never saw him again. Or the umbrella.
 
-I'm not even mad. As shopping trips go, it was very well organized. Ever since, I've believed your daughter's new boyfriend shouldn't get a stocking with his name on it until year two.
+Ever since, I've believed your daughter's new boyfriend shouldn't get a stocking with his name on it until year two.
 
 And please, no interrogation at the door. That'll come soon enough. See species number 3.
