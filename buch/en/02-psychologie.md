@@ -106,7 +106,7 @@ In a study of 708 adult children from 274 American families, siblings were less 
 >
 > **Her:** "Yep."
 >
-> **Him:** "You got the short end of the stick a lot."
+> **Him:** "You got blamed for a lot."
 
 She'd been waiting almost forty years for that. (Only say it if you mean it. And if you were the kid who got shortchanged, it's not your job to comfort anyone here.)
 

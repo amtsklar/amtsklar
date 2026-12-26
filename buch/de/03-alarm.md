@@ -26,7 +26,7 @@ An ruhigen Tagen leitet die Professorin den Betrieb. Unter Stress wird genau der
 
 Meinen kennst du schon. Er hat im Vorwort den Satz mit den Arschlöchern gesagt. Die Professorin suchte noch nach einer höflichen Formulierung.
 
-Besonders schnell ist er, wenn man **vor anderen beurteilt wird** und nichts dagegen tun kann.[^bewertung] In meinem Beruf heißt das Vorstellungsgespräch. Bei Peter heißt es Kartoffelsalat. Er hört nicht „keine Ahnung von Kartoffelsalat“. Er hört „keine Ahnung“, und der ganze Tisch hört mit. Er schämt sich, und Scham kommt bei vielen als Groll heraus.[^scham]
+Besonders schnell ist er, wenn man **vor anderen beurteilt wird** und nichts dagegen tun kann.[^bewertung] In meinem Beruf heißt das Vorstellungsgespräch. Bei Peter heißt es Kartoffelsalat. Der ganze Tisch hört mit. Er schämt sich, und Scham kommt bei vielen als Groll heraus.[^scham]
 
 **Wenn die Reaktion größer ist als der Anlass, geht es selten um den Anlass.**
 
@@ -66,8 +66,6 @@ Vielleicht geht er trotzdem. Aber er geht langsamer, und er nimmt den Mantel mit
 
 Und du? Frag dich, ob es wirklich brennt oder nur laut ist. Liegt der böse Satz schon auf der Zunge, geh aufs Klo.
 
-Und wenn es doch brennt, weil jemand droht, schlägt oder dir Angst macht, gilt dein Alarm. Bring dich und die Kinder in Sicherheit und hol Hilfe. Die Nummern stehen am Ende.
-
 ## Windstärke am Tisch
 
 Auf See misst man den Wind in Beaufort, von 0 bis 12. Denn „ganz schön windig“ ist keine Auskunft. Und an Bord gilt: Segel kleiner machen, sobald du zum ersten Mal daran denkst. Wer wartet, bis alle dafür sind, macht es im Sturm.
@@ -87,7 +85,7 @@ Bis 4 isst du weiter. Ab 5 wechselst du das Thema. Ab 7 keine Witze mehr, nur ku
 
 Das geht auch zu zweit. Einer murmelt „neun“, der andere holt die Mäntel.
 
-(Peters Stuhl ist umgekippt. Wer einen wirft, droht oder schlägt, steht nicht auf der Skala. Das ist kein Wetter. Das macht jemand.)
+(Peters Stuhl ist umgekippt. Wer einen wirft, droht oder schlägt, steht nicht auf der Skala. Das ist kein Wetter. Das macht jemand. Dann bring dich und die Kinder in Sicherheit und hol Hilfe. Die Nummern stehen am Ende.)
 
 ![Eine Wutkurve steigt steil an und fällt langsam ab.](bilder/{L}/kurve.png)
 

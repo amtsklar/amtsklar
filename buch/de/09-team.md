@@ -102,4 +102,6 @@ Miriam hätte da noch ein paar Fragen. Zum Beispiel, ob er wieder den ganzen Tag
 
 Wenn jemand neu dazukommt, ob als neuer Partner, Stiefkind oder Freundin der Tochter: Gib ihm vorab drei Informationen (wer ist wer, was ist das heikle Thema, wo ist das Klo) und eine Aufgabe. Wer einen Stapel Teller in der Hand hat, gehört sofort dazu.
 
+Ein Stiefkind braucht noch etwas mehr: Es muss niemanden Oma nennen, bekommt nicht das kleinere Geschenk und darf vom anderen Elternteil erzählen, ohne dass es am Tisch still wird.
+
 Eine Garantie ist das nicht. Bei uns in der Arbeit hatten wir einmal einen, der hat den Arbeitsvertrag unterschrieben und die komplette Ausstattung bekommen: Arbeitskleidung, nagelneue Schuhe, Helm, Kappe, Regenschirm, Sonnenbrille. Am nächsten Tag war er weg. Handy tot, das Bett in der Unterkunft unberührt. Vermutlich saß er noch am selben Abend im Zug nach Hause. Wir haben ihn nie wieder gesehen. Den Regenschirm auch nicht.

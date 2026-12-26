@@ -63,7 +63,25 @@ Um sechs klingelt ihre Nachbarin, die auch allein ist, mit einem Kuchen, der in 
 
 ## Wenn der Kontakt ganz abbricht
 
-Das ist häufiger, als an Festtagen zugegeben wird. In einer deutschen Langzeitstudie war jedes fünfte erwachsene Kind irgendwann dem Vater entfremdet, etwa jedes elfte der Mutter. Das heißt nicht immer Funkstille, manchmal ist man sich nur sehr fern. Zur Mutter fanden später 62 Prozent wieder zurück, zum Vater 44.[^entfremdung] Es muss also nicht für immer sein. Es darf aber. Und wer zurückwill, fängt klein an: ein Kaffee, eine Stunde, nicht gleich Heiligabend mit dreizehn Leuten.
+Das ist häufiger, als an Festtagen zugegeben wird. In einer deutschen Langzeitstudie war jedes fünfte erwachsene Kind irgendwann dem Vater entfremdet, etwa jedes elfte der Mutter. Das heißt nicht immer Funkstille, manchmal ist man sich nur sehr fern. Zur Mutter fanden später 62 Prozent wieder zurück, zum Vater 44.[^entfremdung] Es muss also nicht für immer sein. Es darf aber. Wer zurückwill, fängt klein an.
+
+Ein Bahnhofscafé, ein Mittwoch im Februar. Nach vier Jahren sitzt ein Vater am Tisch und hat schon bestellt. Für seinen Sohn mit Milch und zwei Zucker.
+
+„Ich trink ihn schwarz“, sagt der Sohn.
+
+„Seit wann?“
+
+„Seit drei Jahren.“
+
+Der Vater holt einen Kugelschreiber heraus und schreibt *schwarz* auf den Kassenzettel.
+
+Nach einer Stunde steht der Sohn auf.
+
+„War's das?“, fragt der Vater.
+
+„Für heute.“
+
+Mehr muss beim ersten Mal nicht passieren. Und es muss nicht Heiligabend sein, mit dreizehn Leuten.
 
 Ein Kontaktabbruch ist manchmal der gesündeste Weg und manchmal eine Tür, die man lieber angelehnt hätte. Wenn du darüber nachdenkst, sprich vorher mit jemandem, der nicht zur Familie gehört: einer Freundin, einer Beratungsstelle, einer Therapeutin.
 

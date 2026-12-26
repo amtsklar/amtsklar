@@ -72,7 +72,7 @@ Such dir dafür etwas, das man überlebt. Zum Beispiel Jürgens Getränke. Du er
 >
 > **Jürgen:** „…“
 >
-> *(Es gibt Leitungswasser. Zehn Leute stoßen damit an. Oma fragt, welcher Jahrgang das ist.)*
+> *(Es gibt Leitungswasser. Zehn Leute stoßen damit an. Alle schauen dabei Jürgen in die Augen, wie es sich gehört.)*
 
 Kein Seufzen, kein Vortrag. Im Jahr darauf kommt Jürgen mit neun Kisten. Acht davon sind Wasser.
 
@@ -104,7 +104,7 @@ Und falls sich gar keiner findet: Feier mit den Menschen, die du wirklich sehen 
 
 Wer einlädt, darf den Rahmen setzen. Sag ihn vorher, freundlich und für alle gleich:
 
-> „Wir freuen uns auf euch. Zwei Bitten: Politik bleibt draußen, und geraucht wird auf der Terrasse. Um fünf machen wir Schluss, dann fallen die Kinder um.“
+> „Wir freuen uns auf euch. Zwei Bitten: Politik bleibt draußen, und geraucht wird auf der Terrasse. Um fünf machen wir Schluss.“
 
 Hält sich jemand nicht daran, sagst du es ihm zuerst unter vier Augen: „Du, das war ausgemacht.“ Dann einmal deutlich: „Wenn das weitergeht, ist der Abend für heute vorbei.“ Und dann rufst du ein Taxi, ruhig und ohne Rede. Den Kartoffelsalat in der Tupperdose gibst du ihm trotzdem mit.
 

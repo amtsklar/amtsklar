@@ -60,7 +60,27 @@ Eigentlich gehört an diese Stelle meine schlimme Kindheit. Ich kann nicht liefe
 
 ## Teenager
 
-Verlang von einem Teenager keine Begeisterung. Verhandle die Zeit. „Zwei Stunden mit uns am Tisch, ohne Handy. Danach bist du frei.“ Und dann halt dich daran. „Frei“ heißt nicht: noch schnell der Oma den Drucker einrichten.
+Verlang von einem Teenager keine Begeisterung. Verhandle die Zeit.
+
+„Zwei Stunden am Tisch“, sagt Linas Mutter. „Ohne Handy. Danach bist du frei.“
+
+„Eine“, sagt Lina. Sie ist sechzehn.
+
+„Eineinhalb.“
+
+„Und für jedes ‚Was macht die Schule?‘ gehen fünf Minuten weg.“
+
+Ihre Mutter überlegt. „Zwei.“
+
+Sie geben sich die Hand darauf.
+
+Um kurz nach sechs beugt sich ein Onkel über den Tisch. „Na, Lina? Was macht die Schule?“
+
+„Gut“, sagt Lina und schaut ihre Mutter an. Die hält unter dem Tisch zwei Finger hoch.
+
+Um sieben ist sie frei. Ihre Mutter tippt auf die Uhr. Lina winkt ab. Oma erzählt gerade, wie sie mit siebzehn aus dem Fenster gestiegen ist, und sie ist erst auf dem Garagendach.
+
+Das klappt nur, wenn „frei“ auch frei heißt. Und nicht: noch schnell der Oma den Drucker einrichten.
 
 ## Der Stuhl: Zwischen den Jahren
 

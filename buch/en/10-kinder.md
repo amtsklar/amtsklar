@@ -72,7 +72,27 @@ It wobbles, it's in another room, and it's the best seat in the house. Nobody th
 
 ## Teenagers
 
-Don't demand enthusiasm from a teenager. Negotiate the hours. "Two hours at the table with us, no phone. Then you're free." And keep your end of the deal. "Free" doesn't mean "right after you say goodbye to everybody."
+Don't demand enthusiasm from a teenager. Negotiate the hours.
+
+"Two hours at the table," says Zoe's mother. "No phone. Then you're free."
+
+"One," says Zoe. She's sixteen.
+
+"Ninety minutes."
+
+"And every time somebody asks where I'm applying, I get five minutes off."
+
+Her mother thinks about it. "Two."
+
+They shake on it.
+
+At ten past four, an uncle leans across the table. "So, Zoe! Where are we applying?"
+
+"I'm keeping my options open," says Zoe, and looks at her mother. Under the table, her mother holds up two fingers.
+
+At five, she's free. Her mother taps her watch. Zoe waves her off. Grandma's telling the one about climbing out her bedroom window at seventeen, and so far she's only made it to the garage roof.
+
+It only works if "free" means free. Not "right after you say goodbye to everybody."
 
 ## The Driveway: Mail
 

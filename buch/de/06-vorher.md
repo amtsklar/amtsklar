@@ -10,7 +10,7 @@ Auf dem Boot bespricht man das Anlegen, bevor man im Hafen ist. Wer welche Leine
 2. **Was wäre für mich ein gutes Fest?** Ein Satz. „Mit Papa spazieren gehen und keinen Streit mit Jürgen“ ist ein gutes Ziel. „Harmonie“ ist keines, da müssten zehn andere mitmachen.
 3. **Wie viele Stunden schaffe ich, ohne unausstehlich zu werden?** Diese Zahl ist deine Aufenthaltsdauer.
 
-Zu Frage 1: Das Recht, etwas zu tun, ohne die Pflicht dazu, heißt an der Börse Option. In der Familie heißt es Einladung. Beide darf man verfallen lassen. Aber nur bei einer ruft danach deine Mutter an.
+Zu Frage 1: Eine Einladung ist ein Recht und keine Pflicht. An der Börse heißt so etwas Option. Beide darf man verfallen lassen, aber nur bei einer ruft danach deine Mutter an.
 
 Und zu Frage 3: Kürzer ist oft besser. Niemand hat je gesagt: „Schön war's, aber wir hätten uns ruhig noch einen Tag länger anschweigen können.“
 

@@ -26,7 +26,7 @@ On a quiet day, the professor runs the place. Under stress, the part of the brai
 
 You've met mine. He had the line about the assholes back at the quiche. The professor had prepared some remarks about wineglasses.
 
-He's quickest when you're being **judged in front of other people** and can't do a thing about it.[^judged] He doesn't hear "no idea about turkey." He hears "no idea," and so does the whole table. That's shame, and in a lot of people, shame comes out as a grudge.[^shame]
+He's quickest when you're being **judged in front of other people** and can't do a thing about it.[^judged] The whole table's listening. That's shame, and in a lot of people, shame comes out as a grudge.[^shame]
 
 **When the reaction is bigger than the reason, it's rarely about the reason.**
 
@@ -42,7 +42,7 @@ Let's run it again. Pete's on his feet, and this time everybody wants to help.
 
 > **Greg:** "Whoa, whoa. Calm down!"
 >
-> *(Cut. In the history of calming down, that has never been how it started. Again.)*
+> *(Cut. Now he's mad at Greg, too. Again.)*
 >
 > **Josh,** Megan's husband: "Technically, the USDA says…"
 >
@@ -66,8 +66,6 @@ Maybe he still leaves. But he leaves slower, he takes his glasses, and he gets o
 
 And you? Ask yourself whether something's really on fire or just loud. If the mean line's already on the tip of your tongue, go to the garage fridge. No trip to the garage fridge has ever been questioned.
 
-And if somebody threatens, hits, or scares you, your alarm is right. Get yourself and the kids out and get help. The numbers are in the back.
-
 ## The Family Storm Scale
 
 Hurricanes get a number, so people know when to board up the windows. They even get a name. At Linda's, it's "the Turkey Thing."
@@ -87,11 +85,11 @@ Dining rooms get "Well, isn't this nice."
 
 Up to a storm warning, keep eating. Category 1, change the subject. Category 2, short sentences, no jokes. Category 3, get some air. Category 4, let them go, and find out who's blocking the driveway.
 
-And don't wait till everybody agrees it's a storm. By then you're the guy on the Weather Channel, in a rain jacket, holding on to a stop sign.
+And don't wait till everybody agrees it's a storm.
 
 It works for couples, too. One of you mumbles "three," and the other one gets the coats.
 
-(Threatening, hitting, and throwing things aren't on the scale. That's not weather. That's somebody doing it.)
+(Threatening, hitting, and throwing things aren't on the scale. That's not weather. That's somebody doing it. Get yourself and the kids out and get help. The numbers are in the back.)
 
 ![An anger curve shoots up steeply and comes down slowly.](bilder/{L}/kurve.png)
 

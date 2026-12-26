@@ -68,7 +68,7 @@ It was. All Brian had to do after that was chew. A good line almost always gets 
 
 Easy for me to say. Somebody at the table once asked me why I wasn't eating everything. "I'm good, thanks" would have covered it. Here's what I said:
 
-"I watch what I eat. I look after my body. I'm not going to shovel in any old garbage with poison in it."
+"I watch what I eat. I take care of my body. I'm not going to shovel in any old garbage with poison in it."
 
 That wasn't a boundary. It was a health inspection.
 
@@ -86,7 +86,7 @@ Jim puts the roll back. Everybody discovers the cranberry sauce.
 
 Later, at the sink, Aunt Peggy hands her a wet platter. Peggy's seventy-one. She has three kids.
 
-"It was five," says Peggy.
+"I was pregnant five times," says Peggy.
 
 Erin turns off the water.
 
@@ -94,11 +94,33 @@ Erin turns off the water.
 
 When they get back to the table, there's a slice of pie at Erin's place. It's the size of a phone book. Jim is looking very hard at the football game.
 
-**Parenting** sounds like this: "We never let our kids eat with their fingers." You say, "We do." Don't say, "But the pediatrician says," or it's the pediatrician until dessert. If somebody scolds your child directly, get down on their level and talk to your child first. Then, to the adult: "If there's a problem, tell me. I'll handle it."
+**Parenting** is mostly about fingers.
 
-**The house question** usually starts with somebody else's house: "We just closed on a little place at the lake." You say, "Good for you." Then stop. Every follow-up question adds a room to the house.
+"We never let our kids eat with their hands," says Grandpa.
 
-Then it comes. "Speaking of houses, who's getting this one?" Grandma is sitting right there. Grandma hears just fine.
+"We do," says the kid's father.
+
+And that's it. He had the pediatrician on his side, too. Bring her up, and it's the pediatrician until dessert.
+
+The kid looks at Grandpa. Grandpa looks at the drumstick in his fist.
+
+"That's different," he says.
+
+If somebody scolds your child directly, get down on their level and talk to your child first. Then, to the adult: "If there's a problem, tell me. I'll handle it."
+
+**With money,** the trick is not to ask.
+
+"We just closed on a little place at the lake," says your cousin.
+
+"Good for you."
+
+He waits. "It's got a view."
+
+"Nice."
+
+"From the bathroom," he says. And after a while: "If you stand on the tub."
+
+**And then there's Grandma's house.** "Speaking of houses, who's getting this one?" Grandma is sitting right there. Grandma hears just fine.
 
 "Let's pick another day for that," you say, "and get everybody together who needs to be there."
 
@@ -194,4 +216,4 @@ When the Subaru's running, Linda comes down the steps with his old reading glass
 
 "It was good."
 
-It isn't until they're on the interstate that Megan realizes he never did apologize for the crack about her writing.
+They're on the interstate before Megan realizes he never apologized for the crack about her writing.

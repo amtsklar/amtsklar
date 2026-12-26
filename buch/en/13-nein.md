@@ -59,11 +59,29 @@ Nicole sits down. It stings, right where it always stings. She writes: *I know t
 
 After that, she cries for ten minutes.
 
-At six, the bell rings. It's her neighbor, who's alone tonight, too, and who's holding a cake that has collapsed in the middle. They eat it anyway. Nicole's sweater goes unreviewed. Around nine, Nicole notices that her shoulders are down. She'd never realized they were usually up.
+At six, the bell rings. It's her neighbor, also alone tonight, holding a cake that has collapsed in the middle. They eat it anyway. Nicole's sweater goes unreviewed. Around nine, she notices that her shoulders are down. She'd never realized they were usually up.
 
 ## When Contact Ends Completely
 
-This is more common than anyone admits at the holidays. In a US survey of more than 1,300 adults, 27 percent said they had cut off contact with a relative.[^pillemer] It often isn't forever, either. In another large American study, which also counted rifts short of total silence, 81 percent of adult children who had been estranged from their mothers later reconnected. With fathers, it was 69 percent.[^reczek] You can go back. You don't have to. If you do, start small: coffee, somewhere neutral, for an hour. Not Christmas dinner with thirteen people.
+This is more common than anyone admits at the holidays. In a national survey of more than 1,300 adults, 27 percent said they had cut off contact with a relative.[^pillemer] It often isn't forever, either. In another large study, which also counted rifts short of total silence, 81 percent of adult children who had been estranged from their mothers later reconnected. With fathers, it was 69 percent.[^reczek] You can go back. You don't have to. If you do, start small.
+
+A diner off the interstate, a Wednesday in February. After four years, a father is sitting in a booth, and he's already ordered. For his son, coffee with cream and two sugars.
+
+"I drink it black," says the son.
+
+"Since when?"
+
+"Three years ago."
+
+The father takes out a pen and writes *black* on the back of his place mat.
+
+After an hour, the son stands up.
+
+"Is that it?" says the father.
+
+"For today."
+
+That's plenty for a first time. It doesn't have to be Christmas dinner with thirteen people.
 
 Sometimes going no-contact is the healthiest way out, and sometimes it's a door you wish you'd left open a crack. Often you don't find out which until later. If you're thinking about it, talk first with someone outside the family: a friend, a counselor, a therapist.
 

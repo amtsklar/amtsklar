@@ -121,13 +121,13 @@ That's it for almost three hours. At 4:40 the food finally hits the table, late 
 
 It's true. It's a very good story. Uncle Pete tells it better than Grandma, and he knows it. He holds out for about two sentences, then he takes over.
 
-## What If Pete Won't Quit?
+## What If Yours Won't Quit?
 
 Not everybody gives up after two sentences. So you say your line a third time, and then: "If we stay on this, I'll be in the kitchen." He stays on it. So you **move**. "Who wants coffee?"
 
-If it starts all over after coffee, get your coat, say thank you, and go home. If your partner wants to stay, one of you goes now and the other one follows. Work that out beforehand, including who's staying sober to drive. And let Pete have the last word. You have the car keys.
+If it starts all over after coffee, get your coat, say thank you, and go home. If your partner wants to stay, one of you goes now and the other one follows. Work that out beforehand, including who's staying sober to drive. And let him have the last word. You have the car keys.
 
-And if Pete's the host? Then it's his house, his turkey, and your departure time. Bring something, announce when you're leaving while you're still taking your coat off, and sleep somewhere else.
+And if he's the host? Then it's his house, his turkey, and your departure time. Bring something, announce when you're leaving while you're still taking your coat off, and sleep somewhere else.
 
 ## Two Brothers and a Car
 
@@ -139,7 +139,7 @@ Easter Sunday. Josh, Megan's husband, has a new car. His older brother, Greg, wa
 
 **Greg** *(later, at the table, loudly)*: "Joshy's gotta have something to show off. The guy couldn't even fix a bike."
 
-Josh's first thought: *You're just jealous.* His second: *At least mine starts.* Both are good. Both will cost him the evening.
+Josh's first thought: *You're just jealous.* His second: *At least mine starts.* Both are good. Either one will cost him the evening.
 
 **Josh** *(pause, sip of water)*: "That's true. You're the one who fixed my bike."
 

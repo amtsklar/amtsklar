@@ -92,9 +92,31 @@ Als die beiden zurückkommen, steht auf Julias Platz ein zweites Eis. Es ist das
 
 **Falls du der mit der Gabel bist:** Frag lieber, welche Serie sie gerade schaut.
 
-**Bei der Erziehung** heißt es: „Bei uns hätte es das nicht gegeben, dass ein Kind mit den Fingern isst.“ Du sagst: „Bei uns schon.“ Sag nicht: „Aber die Kinderärztin sagt“, sonst geht es bis zum Nachtisch um die Kinderärztin. Schimpft jemand direkt mit deinem Kind, geh in die Knie und sprich zuerst mit dem Kind. Danach zum Erwachsenen: „Wenn was ist, sag es mir. Ich regle das.“
+**Bei der Erziehung** geht es oft um die Finger.
 
-**Beim Geld** heißt es: „Wir haben uns jetzt was Kleines am Gardasee geholt.“ Du sagst: „Freut mich für euch.“ Und Schluss. Jede Nachfrage baut ein Zimmer an.
+„Bei uns hätte es das nicht gegeben“, sagt der Opa, „dass ein Kind mit den Händen isst.“
+
+„Bei uns schon“, sagt der Vater.
+
+Mehr nicht. Er hätte noch die Kinderärztin auf seiner Seite gehabt. Dann wäre es bis zum Nachtisch um die Kinderärztin gegangen.
+
+Das Kind schaut den Opa an. Der Opa schaut auf die Gänsekeule in seiner Hand.
+
+„Das ist was anderes“, sagt er.
+
+Schimpft jemand direkt mit deinem Kind, geh in die Knie und sprich zuerst mit dem Kind. Danach zum Erwachsenen: „Wenn was ist, sag es mir. Ich regle das.“
+
+**Beim Geld** hilft es, einfach nicht nachzufragen.
+
+„Wir haben uns jetzt was Kleines am Gardasee geholt“, sagt dein Cousin.
+
+„Freut mich für euch.“
+
+Er wartet. „Mit Seeblick.“
+
+„Schön.“
+
+„Vom Bad aus“, sagt er. Und nach einer Weile: „Wenn man auf den Wannenrand steigt.“
 
 **Und dann das Haus.** „Apropos, wer kriegt das hier eigentlich mal?“ Oma sitzt daneben. Oma hört ausgezeichnet.
 
@@ -158,7 +180,7 @@ Das erste „So“ ist nur die Vorwarnung. Bis du daheim bist, kommen noch drei 
 
 Emil kreischt vor Lachen. Oma sagt, es war Wein. Sie war dabei. Peter war noch nicht geboren.
 
-Zwölf Minuten ist das mit dem Schreiben her. Lena hat ihren Satz gesagt, zweimal, und dann nach dem Baum gefragt. Ihr Herz klopft immer noch.
+Zwölf Minuten ist das mit dem Schreiben her. Lenas Herz klopft immer noch.
 
 Auf dem Tisch stehen zwei Schüsseln Kartoffelsalat. Eine mit Mayonnaise, eine mit Brühe. Gerda hat sie hingestellt, ohne ein Wort darüber zu verlieren, und seit einer Stunde beobachten alle, wer sich woraus nimmt.
 

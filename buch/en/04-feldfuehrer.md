@@ -110,7 +110,7 @@ Meanwhile you're sitting there with your coffee, feeling like a thief. Guilt tur
 
 **Taming line:** Not "Can I help?" because a question can be turned down. Say "I'm doing the dishes, you're having some coffee," and have the water running before you finish the sentence.
 
-**New job:** management. She says what goes where, and she doesn't touch a thing. The first half hour will be agony for her. (According to one person at the quiche table, I'm the reason she exists. I refer you to my list of wineglasses.)
+**New job:** management. She says what goes where, and she doesn't touch a thing. The first half hour will be agony for her.
 
 ## 5. The Accountant
 
@@ -170,7 +170,7 @@ I don't have another job for him. If the drinking runs the show every single yea
 >
 > **Cousin Tammy:** OMG perfect
 
-Last year it was leggings. The year before that, essential oils. Her brother does the same thing with crypto, minus the hearts. Somewhere between the pie and the coffee, there will be an opportunity, and you're it. (I trade options myself, so I know what a pitch feels like from the inside. It feels like doing everybody a favor. That's the warning sign.)
+Last year it was leggings. The year before that, essential oils. Her brother does the same thing with crypto, minus the hearts. Somewhere between the pie and the coffee, there will be an opportunity, and you're it. (I trade options myself, so I know what a pitch feels like from the inside. It feels like doing everybody a favor.)
 
 Don't buy one to be nice. You won't close the sale. You'll open an account. Try "I don't mix family and money. But how are *you* doing?" Then wait, because the second half is the real question. She's selling to family because family is who's left.
 

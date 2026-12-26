@@ -18,7 +18,7 @@ Er hat ein Video gesehen, und jetzt hat er einen Vortrag. Er kennt die Lösung f
 
 **Futter:** Gegenbeweise. Jede Zahl, die du nennst, verlängert den Abend um zwanzig Minuten.
 
-**Zähmsatz:** „Politik halt ich heute nicht aus. Wie hättest du eigentlich das mit unserem Dach gemacht?“
+**Zähmsatz:** „Darüber streite ich heute nicht. Wie hättest du eigentlich das mit unserem Dach gemacht?“
 
 **Neue Stelle:** Gutachter für das Dach. Die Besichtigung ist draußen und beginnt sofort.
 
@@ -184,9 +184,9 @@ Er hat vier Witze. In dreien kommst du vor, in keinem er.
 >
 > **Oma:** „Ich hab den letztes Jahr schon nicht verstanden.“
 
-Er lebt von Applaus, und dazu zählt auch höfliches Mitlachen. Mehr als „Ich find's nicht lustig“ brauchst du nicht, ohne Zittern, ohne Vortrag. Trifft es jemand anderen, noch besser: „Lass sie in Ruhe, Peter.“
+Er lebt von Applaus, und dazu zählt auch höfliches Mitlachen. Mehr als „Ich find's nicht lustig“ brauchst du nicht, ohne Zittern, ohne Vortrag. Trifft es jemand anderen, noch besser: „Lass sie in Ruhe.“
 
-Mag er Kinder, dann gib ihm den Kindertisch, in Hörweite und mit einer Bedingung: keine Witze über Kinder. Es ist das ehrlichste Publikum, das es gibt. Wenn etwas nicht lustig war, sagen sie: „Das war nicht lustig.“
+Mag er Kinder, dann gib ihm den Kindertisch, in Hörweite und mit einer Bedingung: keine Witze über Kinder. Es ist das ehrlichste Publikum, das es gibt. Nach dem zweiten Witz fragt es, ob er auch zaubern kann.
 
 Ich war übrigens auch schon einer. Einen Witz lang. Meine Frau hat das geregelt, nachzulesen in Kapitel 11.
 

@@ -20,7 +20,7 @@ Christmas at the in-laws'. Kim works twenty-five hours a week. The rest is two k
 
 "So, Kim. Enjoying your time off?"
 
-Two people laugh. Mark, her husband, studies his mashed potatoes like there's going to be a test.
+Two people laugh. Mark, her husband, studies his mashed potatoes.
 
 "What time off?" says Kim.
 
@@ -74,7 +74,7 @@ Tell her: "Mom, I didn't start it. If you want peace, talk to him." And if she l
 
 ## The Backpack
 
-The day after Thanksgiving. On one side of the backpack, there's Laura. On the other, there's Scott, her ex. The backpack belongs to Ivy, who's seven.
+The day after Thanksgiving. Laura's in Scott's doorway, holding one strap of a backpack. Scott, her ex, is reaching for the other. The backpack belongs to Ivy, who's seven.
 
 Laura has worked up three sentences on the way over. The first one has the orthodontist bill in it. The second one has his mother.
 
@@ -101,6 +101,8 @@ Laura has follow-up questions. Whether he was on his phone all weekend, for one.
 ## New to the Pack
 
 When someone new joins, whether a new partner, a stepchild, or your daughter's girlfriend, give them three pieces of information up front (who's who, what's the touchy subject, where's the bathroom) and one job. Hand somebody a stack of plates, and they belong.
+
+A stepkid needs a little more than that: nobody they have to call Grandma, a present that isn't the small one, and a table that doesn't go quiet when they mention their other parent.
 
 It's no guarantee. We once had a new hire who signed the paperwork and picked up a full set of gear: work clothes, brand-new shoes, a hard hat, a cap, an umbrella, sunglasses. The next day he was gone. Phone dead. We'd given him a place to stay, too, and the bed hadn't been slept in. Our best guess is that he was on a train home that same night. We never saw him again. Or the umbrella.
 

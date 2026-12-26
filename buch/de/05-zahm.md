@@ -123,13 +123,13 @@ Es stimmt. Es ist eine sehr gute Geschichte. Onkel Peter erzählt sie besser als
 
 Versetzung um 19.41 Uhr. Er hat nichts gemerkt.
 
-## Und wenn Peter nicht aufhört?
+## Und wenn deiner nicht aufhört?
 
 Nicht jeder gibt nach zwei Sätzen Ruhe. Dann sagst du deinen Satz ein drittes Mal, und danach: „Wenn das weitergeht, bin ich in der Küche.“ Es geht weiter. Also **bewegst** du dich. „Wer mag Kaffee?“
 
-Geht es nach dem Kaffee von vorn los: Jacke, danke, tschüss. Will dein Partner noch bleiben, fährt einer, und der andere kommt nach. Das macht ihr vorher aus, auch wer nichts trinkt. Und Peter lässt du das letzte Wort. Du hast den Autoschlüssel.
+Geht es nach dem Kaffee von vorn los: Jacke, danke, tschüss. Will dein Partner noch bleiben, fährt einer, und der andere kommt nach. Das macht ihr vorher aus, auch wer nichts trinkt. Und das letzte Wort lässt du ihm. Du hast den Autoschlüssel.
 
-Und wenn Peter der Gastgeber ist? Dann gilt sein Haus, sein Braten und deine Uhrzeit. Komm mit etwas in der Hand, sag schon beim Mantelausziehen, wann ihr fahrt, und schlaf woanders.
+Und wenn er der Gastgeber ist? Dann gilt sein Haus, sein Braten und deine Uhrzeit. Komm mit etwas in der Hand, sag schon beim Mantelausziehen, wann ihr fahrt, und schlaf woanders.
 
 ## Zwei Brüder und ein Auto
 

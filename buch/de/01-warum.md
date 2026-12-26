@@ -8,7 +8,7 @@ Das liegt selten am Kartoffelsalat.
 
 In einer YouGov-Umfrage von 2019 sagte rund ein Viertel der Deutschen, dass es zu Weihnachten immer oder gelegentlich Streit gibt.[^yougov] Am häufigsten kracht es mit dem Partner, knapp dahinter mit den Eltern. Und worüber? An erster Stelle steht **die Organisation der Feiertage.** Wer holt wen, wer kocht was, wer fährt wann wohin.
 
-Man kann das auch umgekehrt lesen: Die Mehrheit meldet keinen Streit. Vielleicht wollte sie nur keinen anfangen.
+Man kann das auch umgekehrt lesen: Die Mehrheit meldet keinen Streit. Es geht also.
 
 ## Die Eckbank
 

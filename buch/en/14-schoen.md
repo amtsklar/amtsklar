@@ -68,7 +68,7 @@ Then he never changes. But he won't be around forever, either. That's no reason 
 
 Maybe he'll talk too loud right to the end. But maybe he's also the only one left who knows how your grandfather laughed. Ask him about it.
 
-And maybe nothing happens at all. The two from the quiche story have never once pleasantly surprised me. Some people don't change.
+And maybe nothing happens at all. The two from the quiche story have never once pleasantly surprised me.
 
 On the drive home, I thought: Man, those two have a lot to learn. It's a wonderful feeling, being above it all. People who are truly above it all don't write a book about it, of course.
 
