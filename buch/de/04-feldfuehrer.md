@@ -2,7 +2,7 @@
 
 Kein Mensch ist nur eine Art. Die meisten sind Mischformen, und viele sind den Rest des Jahres ganz in Ordnung. Der Feldführer hilft dir beim Wichtigsten: das Muster zu erkennen, **bevor** du drinsteckst.
 
-Drei Dinge stehen bei jeder Art: das **Futter** (was das Verhalten größer macht), der **Zähmsatz** (was es kleiner macht) und die **neue Stelle** (wo dieselbe Eigenschaft nützlich wäre). Den Zähmsatz sagst du ruhig, ohne Begründung, und dann nimmst du dir Kartoffelsalat. Was hinter dem Verhalten steckt, ist geraten.
+Drei Dinge stehen bei den ersten fünf: das **Futter** (was das Verhalten größer macht), der **Zähmsatz** (was es kleiner macht) und die **neue Stelle** (wo dieselbe Eigenschaft nützlich wäre). Den Zähmsatz sagst du ruhig, ohne Begründung, und dann nimmst du dir Kartoffelsalat. Was hinter dem Verhalten steckt, ist geraten.
 
 ## 1. Der Welterklärer
 
@@ -30,7 +30,7 @@ Ein Geständnis: Ich handle in meiner Freizeit mit Optionen. Falls du dazu eine 
 
 **Ruf:** „Mutig, dass du das anziehst.“
 
-Sie lobt, wie andere Leute Mücken erschlagen: kurz und aus dem Handgelenk, und du schaust erst danach, ob etwas kleben geblieben ist. Sie macht es im Türrahmen, knapp außer Hörweite der Zeugen. Auf der Heimfahrt suchst du dann die Nadel. *War das jetzt gemein, oder bin ich komisch?*
+Sie macht Komplimente mit Widerhaken. Hinein gehen sie ganz leicht. Sie macht es im Türrahmen, knapp außer Hörweite der Zeugen. Auf der Heimfahrt suchst du dann die Nadel. *War das jetzt gemein, oder bin ich komisch?*
 
 Vermutlich hat sie nie gelernt, offen zu sagen, was sie stört, oder es hat nie etwas gebracht. Deshalb kommt es seitlich heraus.
 
@@ -80,7 +80,7 @@ Lass ihn überlegen.
 
 **Zähmsatz:** Steht schon im Protokoll. Wichtig sind die drei Wörter „Und bei dir?“. Ab da führst du die Vernehmung.
 
-**Neue Stelle:** Setz ihn neben Oma und leg ein Handy daneben, das aufnimmt. Endlich fragt jemand sie alles, und sie hat Antworten mit Datum.
+**Neue Stelle:** Setz ihn neben Oma, und wenn beide einverstanden sind, läuft ein Handy mit. Endlich fragt jemand sie alles, und sie hat Antworten mit Datum.
 
 ## 4. Die Märtyrerin
 
@@ -130,7 +130,9 @@ Fünf Bewerber hatten wir, fünf sitzen noch auf dem Flur.
 
 Zwischenstand: Hast du bisher bei jeder Art an dieselbe Person gedacht, dann buch ein Hotel. Hast du bei einer Art kurz an dich gedacht, dann sag es keinem. Das klären wir in Kapitel 12, unter uns.
 
-Weiter. Der Nächste hat seine Unterlagen dabei. Alle, seit 2003.
+Die Formulare lasse ich ab jetzt weg. Du weißt inzwischen, worauf man schaut: Was füttert ihn, was bremst ihn, und wo wäre er besser aufgehoben?
+
+Der Nächste hat ohnehin eigene Unterlagen dabei. Alle, seit 2003.
 
 ## 6. Der Buchhalter
 
@@ -150,11 +152,11 @@ Er führt Buch, auf den Cent genau und nur auf einer Seite:
 
 Schau auf die letzte Zeile. Um die geht es. Weil er sie nicht ausspricht, rechnet er dir Kuchen vor.
 
-**Futter:** Die Gegenrechnung. Die Getränke 2011 hast nämlich *du* bezahlt, und das weißt du noch genau, aber es hilft dir nichts.
+Deine erste Idee ist die Gegenrechnung. Die Getränke 2011 hast nämlich *du* bezahlt, und das weißt du noch genau. Lass es. Mit jedem Posten, den du widerlegst, bekommt er einen neuen.
 
-**Zähmsatz:** „Das ärgert dich noch immer. Ich ruf dich am Donnerstag an, dann reden wir in Ruhe.“ Und dann ruf am Donnerstag auch an. Sonst stehst du in der nächsten Zeile.
+Zahl lieber die letzte Zeile, falls sie stimmt: „Ich hätte dich damals im Krankenhaus besuchen sollen.“ Das hat er nie verlangt. Er wird nicht wissen, wo er es eintragen soll.
 
-**Neue Stelle:** Kassenwart für das gemeinsame Geschenk. Keiner in der Familie hat je so pünktlich überwiesen.
+Und dann mach ihn zum Kassenwart für das gemeinsame Geschenk. Keiner in der Familie hat je so pünktlich überwiesen.
 
 ## 7. Der Trinker auf Betriebstemperatur
 
@@ -172,13 +174,11 @@ Er fährt nach Plan, und jeder in der Familie kennt die Haltestellen:
 
 Und du? Zählst Gläser und hörst auf die Tonlage, während du so tust, als würdest du Salat essen. Wer mit so jemandem aufgewachsen ist, macht das oft, ohne es zu merken. Heute hat jemand anders Dienst, oder keiner.
 
-**Futter:** Diskutieren nach 20 Uhr.
+Nach 20 Uhr wird nicht mehr diskutiert. Dein Satz kommt vorher, solange er noch nüchtern ist: „Wir essen um eins und fahren um fünf.“ Um 21.15 Uhr sitzt du dann schon auf deinem eigenen Sofa.
 
-**Zähmsatz:** Den sagst du, bevor er trinkt: „Wir essen um eins und fahren um fünf.“ Um 21.15 Uhr sitzt du dann schon auf deinem eigenen Sofa.
+Will er noch selbst fahren: Taxi oder Sofa. Setzt er sich trotzdem ans Steuer, ruf die Polizei. Er darf morgen sauer auf dich sein.
 
-Will er noch selbst fahren, wird nicht diskutiert: Taxi oder Sofa. Setzt er sich trotzdem ans Steuer, ruf die Polizei. Er darf morgen sauer auf dich sein.
-
-**Neue Stelle:** Hier keine. Wenn das Trinken jedes Jahr den Abend bestimmt, hilft kein Satz und keine Aufgabe. Suchtberatungsstellen beraten auch Angehörige. Und wenn er betrunken bedrohlich wird, lies Kapitel 14.
+Eine neue Stelle habe ich für ihn nicht. Wenn das Trinken jedes Jahr den Abend bestimmt, hilft kein Satz und keine Aufgabe. Suchtberatungsstellen beraten auch Angehörige. Und wenn er betrunken bedrohlich wird, lies Kapitel 14.
 
 ## 8. Die Regisseurin
 
@@ -196,15 +196,11 @@ Will er noch selbst fahren, wird nicht diskutiert: Taxi oder Sofa. Setzt er sich
 >
 > **17.45** Besinnlichkeit. Pünktlich!
 
-Sie hat ein perfektes Fest im Kopf, und ihr seid alle falsch besetzt.
+Sie hat ein perfektes Fest im Kopf, und ihr seid alle falsch besetzt. Du willst jetzt aus reinem Trotz die Serviette falsch falten.
 
-Du willst aus reinem Trotz die Serviette falsch falten. Warte noch. Oft will sie ein Fest von früher nachdrehen, und jemand aus der Originalbesetzung sitzt nicht mehr am Tisch.
+Warte noch. Oft will sie ein Fest von früher nachdrehen, und jemand aus der Originalbesetzung sitzt nicht mehr am Tisch. Frag sie: „Welche Szene ist dir die wichtigste?“ Die bekommt sie, ganz, mit Probe und Licht. Und Jürgen lächelt, und wenn es ihn umbringt.
 
-**Futter:** Sabotage. Und der Satz „Jetzt entspann dich doch mal“.
-
-**Zähmsatz:** „Was ist dir heute das Allerwichtigste? Das machen wir. Beim Rest lassen wir's laufen.“
-
-**Neue Stelle:** Eine einzige Szene, die dafür ganz, mit Probe und Licht. Den übrigen Abend hat sie frei.
+Den übrigen Abend hat sie frei.
 
 ## 9. Das Handtuch
 
@@ -214,11 +210,9 @@ Seit vier liegt auf dem Sofa ein Neffe, neunzehn Jahre, eins fünfundachtzig, da
 
 Vielleicht sind wir ihm alle egal. Vielleicht ist es ihm nur zu laut. Mit neunzehn weiß man das oft selbst nicht, also frag ihn, bevor du es glaubst.
 
-**Futter:** Öffentliche Kommentare. „Schau, der Herr Sohn ist auch noch da!“
+Sag nur nicht: „Schau, der Herr Sohn ist auch noch da!“ Sonst war er das auch.
 
-**Zähmsatz:** Unter vier Augen und mit klarem Auftrag: „Ich brauch dich zehn Minuten. Holst du mit mir die Getränke aus dem Keller?“ Nebeneinander tragen ist leichter als gegenüber sitzen.
-
-**Neue Stelle:** Omas Handy. Er braucht dafür elf Minuten, und danach sind die beiden eine Bande.
+Bring ihm Omas Handy. „Bei ihr geht WhatsApp nicht mehr, kannst du mal?“ Er braucht elf Minuten. Um sieben sitzt er immer noch neben ihr, sie zeigt ihm Fotos von Leuten, die alle tot sind, und er fragt, wer das mit dem Moped ist.
 
 ## 10. Der Witzbold auf fremde Kosten
 
@@ -244,11 +238,9 @@ Er hat vier Witze. In dreien kommst du vor, in keinem er.
 
 Vermutlich war Lachen einmal seine Eintrittskarte. Wer witzig ist, darf dableiben, und wer das Ziel aussucht, wird selbst keines. Falls du bisher immer mitgelacht hast, obwohl es wehtat: Das machen fast alle so, man will ja heil durch den Abend.
 
-**Futter:** Applaus. Dazu zählt auch höfliches Mitlachen.
+Er lebt von Applaus, und dazu zählt auch höfliches Mitlachen. Mehr als „Ich find's nicht lustig“ brauchst du nicht, ohne Zittern, ohne Vortrag. Trifft es jemand anderen, noch besser: „Lass sie in Ruhe, Peter.“
 
-**Zähmsatz:** Steht oben, ohne Zittern, ohne Vortrag. Trifft es jemand anderen, noch besser: „Lass sie in Ruhe, Peter.“
-
-**Neue Stelle:** Der Kindertisch. Kinder lachen gern. Und wenn es nicht lustig war, sagen sie es ihm.
+Mag er Kinder, dann gib ihm den Kindertisch, in Hörweite und mit einer Bedingung: keine Witze über Kinder. Es ist das ehrlichste Publikum, das es gibt. Wenn etwas nicht lustig war, sagen sie: „Das war nicht lustig.“
 
 ## Und wenn er früher ganz anders war?
 

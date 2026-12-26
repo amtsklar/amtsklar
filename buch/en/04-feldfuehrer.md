@@ -2,7 +2,7 @@
 
 Purebreds are rare. Most people are mutts, and many of them are perfectly fine the rest of the year. The field guide helps with the part that matters most: spotting the pattern **before** you're in it.
 
-Every species comes with three things: its **food** (what makes the behavior bigger), a **taming line** (what makes it smaller), and a **new job** (where the same trait would come in handy). You say the taming line calmly, you don't explain it, and then you help yourself to some mashed potatoes. What's behind the behavior is, as always, my best guess.
+The first five come with three things: its **food** (what makes the behavior bigger), a **taming line** (what makes it smaller), and a **new job** (where the same trait would come in handy). You say the taming line calmly, you don't explain it, and then you help yourself to some mashed potatoes. What's behind the behavior is, as always, my best guess.
 
 ## 1. The Explainer
 
@@ -80,7 +80,7 @@ Let him think. Nobody's asked him in years.
 
 **Taming line:** "If there's news, you'll hear it. What about you?" From there on, you're running the interview.
 
-**New job:** Sit him next to Grandma and set a phone between them, recording. Finally somebody's asking her everything, and she's got dates.
+**New job:** Sit him next to Grandma, and if they're both fine with it, let a phone record. Finally somebody's asking her everything, and she's got dates.
 
 ## 4. The Martyr
 
@@ -130,7 +130,9 @@ Five down, five to go. This is usually where they start to blur.
 
 So, a quick check: If every species so far has made you think of the same person, book a hotel. If one of them made you think of yourself for a second, don't tell anybody. We'll deal with it in Chapter 12, just the two of us.
 
-All right. The next one brought his paperwork. All of it, back to 2003.
+I'm dropping the forms from here on. By now you know what to look for: What feeds it, what slows it down, and where would it do less damage?
+
+The next one brought his own paperwork, anyway. All of it, back to 2003.
 
 ## 6. The Accountant
 
@@ -150,11 +152,11 @@ He keeps a running tab, accurate to the penny and only on one side of the ledger
 
 Look at the last line. That's the one. He can't say it out loud, so he bills you for the pie.
 
-**Food:** your own list. *You* paid for the drinks in 2011, and you have the receipt, and it won't help.
+Your first instinct is to audit him. *You* paid for the drinks in 2011, and you can prove it. Don't. For every item you knock off, he's got another one in the glove compartment.
 
-**Taming line:** "I can tell that still bugs you. I'll call you Sunday and we'll really talk about it." Then actually call on Sunday. Otherwise you're the next line.
+Pay the last line instead, if it's true: "I should have come to see you in the hospital." He never asked for that. He won't know which column to put it in.
 
-**New job:** treasurer for the group gift. Nobody in this family has ever been paid back so fast.
+Then make him treasurer for the group gift. Nobody in this family has ever been paid back so fast.
 
 ## 7. The Drinker at Cruising Altitude
 
@@ -172,11 +174,9 @@ He's been flying this route for years, and he's never once been delayed:
 
 And you? You're counting glasses and listening for the change in tone while you pretend to eat salad. People who grew up with someone like that often do it without noticing. Tonight, let somebody else take the shift.
 
-**Food:** arguing after six.
+Don't argue after six. Say your line early, while he's still sober: "We're eating at one and heading out at five." By 7:15 you're on your own couch. And line up his ride before dinner, not in the driveway. If he's been drinking and reaches for his keys anyway, offer the ride, offer the couch, lose the keys in a casserole dish. If he drives off, call 911. He can be mad at you tomorrow.
 
-**Taming line:** You say it before he's had any: "We're eating at one and heading out at five." By 7:15 you're on your own couch. And line up his ride before dinner, not in the driveway. If he's been drinking and reaches for his keys anyway, forget the taming line. Offer the ride, offer the couch, lose the keys in a casserole dish. If he drives off, call 911. He can be mad at you tomorrow.
-
-**New job:** none, not here. If the drinking runs the show every single year, no line will fix it, and no job will, either. There's support for families, too, not only for the person drinking. And if he gets threatening when he drinks, go to Chapter 14.
+I don't have another job for him. If the drinking runs the show every single year, no line will fix it, and no job will, either. There's support for families, too. It's called Al-Anon, and it's listed in the back. And if he gets threatening when he drinks, go to Chapter 14.
 
 ## 8. The Director
 
@@ -200,11 +200,9 @@ She has a perfect holiday in her head, and none of you got the script. There's a
 
 Out of pure spite, you want to fold the napkin wrong. Hold off a second. Often it's a holiday from long ago that she's trying to reshoot, and somebody from the original cast isn't at the table anymore.
 
-**Food:** sabotage. Also the sentence "Would you just relax?"
+Ask her, "Which scene matters most to you?" That one she gets, all of it, with a rehearsal and lighting. Greg will smile if it kills him.
 
-**Taming line:** "What matters most to you today? Let's make that happen. The rest we'll play by ear."
-
-**New job:** one scene. All hers, with a rehearsal and lighting. Then she's off for the night.
+Then she's off for the night.
 
 ## 9. The Side Hustler
 
@@ -224,13 +222,9 @@ Out of pure spite, you want to fold the napkin wrong. Hold off a second. Often i
 
 Last year it was leggings. The year before that, essential oils. Her brother does the same thing with crypto, minus the hearts. Somewhere between the pie and the coffee, there will be an opportunity, and you're it. (I trade options myself, so I know what a pitch feels like from the inside. It feels like doing everybody a favor. That's the warning sign.)
 
-The more exclamation points, the worse the month. She's selling to family because family is who's left.
+Don't buy one to be nice. You won't close the sale. You'll open an account. Try "I don't mix family and money. But how are *you* doing?" Then wait, because the second half is the real question. She's selling to family because family is who's left.
 
-**Food:** buying one to be nice. You didn't close the sale. You opened an account.
-
-**Taming line:** "I don't mix family and money. But how are *you* doing?" Then wait, because the second half is the real question.
-
-**New job:** getting eleven people to commit to a date for next year. If anybody can close that, it's Tammy.
+And next year, put her in charge of getting eleven relatives to commit to a date. If anybody can close that, it's Tammy.
 
 ## 10. The Comedian at Your Expense
 
@@ -256,11 +250,9 @@ He's got four jokes. You're in three of them. He's in none.
 
 Getting laughs was probably his ticket in once, and the guy who picks the target never has to be it. If you've always laughed along even though it hurt, so does practically everybody. You were getting through dinner.
 
-**Food:** applause. Polite laughter counts.
+He runs on applause, and polite laughter counts. "I don't think that's funny" is all you need, with no trembling and no lecture. If the target is someone else, even better: "Leave her alone, Pete."
 
-**Taming line:** See above. No trembling, no lecture. If the target is someone else, even better: "Leave her alone, Pete."
-
-**New job:** the kids' table. Kids love to laugh. And when it isn't funny, they'll tell him.
+If he's good with kids, give him the kids' table, within earshot, on one condition: no jokes about kids. It's the most honest audience in America. When something isn't funny, they say, "That wasn't funny."
 
 ## What If He Never Used to Be Like This?
 

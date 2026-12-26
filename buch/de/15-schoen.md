@@ -32,7 +32,7 @@ Wenn du dir aus dem ganzen Buch nur fünf Dinge merkst, dann diese:
 
 1. **Ruf vorher an, und vergib eine Stelle.** Wer etwas zu tun hat, hat weniger zu sagen.
 2. **Trink einen Schluck Wasser,** bevor du antwortest. Der lustigste Satz kann warten.
-3. **Ein Satz, eine Grenze.** Dann iss weiter.
+3. **Ein Satz, eine Grenze.** Dann iss weiter. Gefüttert wird heute nur, wer Hunger hat.
 4. **Frag einen, den sonst keiner fragt.** Und hör dir die Antwort an, auch wenn sie lang ist.
 5. **Fahr, solange es noch schön ist.**
 

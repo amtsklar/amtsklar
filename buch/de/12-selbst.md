@@ -27,6 +27,22 @@ Für alle anderen: Zähl, wie oft du „Ja, eigentlich schon“ denkst. Das ist 
 
 Ich habe bei Nummer 10 übrigens auch nicht an mich gedacht. Ich habe an zwei gedacht.
 
+## Aus meiner Ehe: Das Tauschgeschäft
+
+Und weil wir gerade ehrlich sind, zu Nummer 1: Der dumme Spruch am Tisch kommt nicht immer von Onkel Peter. Einmal kam er von mir.
+
+Wir haben gefeiert, ein Geburtstag oder so, fünfzehn Leute am Tisch. Meine Frau ging damals auf die dreißig zu, und ich war in Form.
+
+> **Ich**, so laut, dass alle es hören: „Wenn sie älter wird, tausche ich sie gegen eine Jüngere aus.“
+>
+> **Meine Frau**, ganz ruhig: „Du wirst aber vor mir vierzig. Und dann tausche ich dich aus. Gegen zwei Zwanzigjährige.“
+
+Fünfzehn Leute haben gelacht. Ich habe nach einer Antwort gesucht. Ich suche noch.
+
+Man muss dazu wissen: Meine Frau ist die Ruhigere von uns beiden. Sie sagt lange nichts. Sie lädt.
+
+Gefallen hat es mir trotzdem, sogar sehr. Wir sind seit sechzehn Jahren zusammen. Nachmachen bitte nur bei Leuten, die dich gernhaben.
+
 ## Art Nummer 11: Du
 
 Im Feldführer fehlt noch jemand. Stell dir vor, Onkel Peter hätte diesen Eintrag geschrieben.
@@ -107,7 +123,7 @@ Lena sagt nichts. Sie hat Angst, dass er sonst aufhört.
 
 Im Hintergrund hört man seine Küchenuhr.
 
-Jetzt wäre er da, der Satz. Seit fast drei Jahren hat sie ihn auf der Zunge, und immer hätte sie ihn gesagt, um zu gewinnen. Sie wartet, bis er sich nicht mehr so anfühlt.
+Jetzt wäre er da, der Satz. Seit fast drei Jahren hat sie ihn auf der Zunge, und immer wäre es ein Gegenschlag gewesen. Sie wartet, bis es keiner mehr ist.
 
 „Die für Renate war von mir. Die Gerda vorgelesen hat. Gerda hatte mich gebeten. Nach der Beerdigung wollten wir's dir sagen. Und dann hat's nie gepasst.“
 

@@ -1,6 +1,6 @@
 # In-Laws, Exes, and Blended Families: Same Team First
 
-Your own family is weird, but you know the weirdness. Your partner's family didn't come with a manual. You don't know that at the Millers', you never take the last roll. Until you take it.
+Your own family is weird, but you know the weirdness. Your partner's family didn't come with a manual. Nobody tells you that at the Millers' you never take the last roll. You find out by taking it.
 
 ## Rule One: Everyone Tames Their Own Relatives
 

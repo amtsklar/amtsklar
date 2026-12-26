@@ -12,7 +12,7 @@ Sag es deshalb vorher: „Bei uns ist der Tisch heute politikfreie Zone. Wer dis
 
 Und wenn doch einer fragt, wen du gewählt hast: „Das ist geheim. Darum die Kabine.“
 
-Peter versteht irgendwann einen Wink. Es gibt aber auch Onkel, die keinen verstehen. Nennen wir ihn Dieter:
+Peter versteht irgendwann einen Wink. Dieter nicht:
 
 > **Dieter:** „Leute wie du machen dieses Land kaputt.“
 >
@@ -37,8 +37,6 @@ Und schon steht Jürgen im Ring, und der neue Freund der Cousine sagt zum ersten
 Du hast nichts falsch gemacht. Nimm die Kinder, den Hund und den Nachtisch und verleg das Fest ins Nebenzimmer. Eine Viertelstunde später stehen Dieter und Jürgen in der Tür, noch rot im Gesicht, und wollen gemeinsam etwas wissen: ob vom Kuchen noch was da ist.
 
 **Den Satz über Dana lass aber nie aus.** Wird jemand wegen Herkunft, Religion, Geschlecht oder Liebe heruntergemacht, ist das keine Meinungsverschiedenheit mehr. Wer gemeint war, hört das Schweigen lauter als den Spruch.
-
-Und wenn dich wirklich interessiert, was Dieter umtreibt, dann frag ihn ein andermal, zu zweit: „Wann ist dir das so wichtig geworden?“ Das bringt dich weiter als jeder Faktencheck.
 
 ## 2 und 3. Dein Teller und dein Gehalt
 
@@ -70,22 +68,6 @@ Fünf Antworten, null Auskünfte. Und nächstes Jahr ruft ihn vorher jemand an, 
 
 **Für alle anderen am Tisch:** Wird jemand bedrängt, schieb das Wasser rüber und wechsle das Thema. Und wenn du weißt, was jemand isst, dann stell es ihm hin und lass es dort stehen. Ich schreibe das aus gegebenem Anlass.
 
-## Aus meiner Ehe: Das Tauschgeschäft
-
-Der dumme Spruch am Tisch kommt nicht immer von Onkel Peter. Einmal kam er von mir.
-
-Wir haben gefeiert, ein Geburtstag oder so, fünfzehn Leute am Tisch. Meine Frau ging damals auf die dreißig zu, und ich war in Form.
-
-> **Ich**, so laut, dass alle es hören: „Wenn sie älter wird, tausche ich sie gegen eine Jüngere aus.“
->
-> **Meine Frau**, ganz ruhig: „Du wirst aber vor mir vierzig. Und dann tausche ich dich aus. Gegen zwei Zwanzigjährige.“
-
-Fünfzehn Leute haben gelacht. Ich habe nach einer Antwort gesucht. Ich suche noch.
-
-Man muss dazu wissen: Meine Frau ist die Ruhigere von uns beiden. Sie sagt lange nichts. Sie lädt.
-
-Gefallen hat es mir trotzdem, sogar sehr. Wir sind seit sechzehn Jahren zusammen. Nachmachen bitte nur bei Leuten, die dich gernhaben.
-
 ## 4 bis 6. Kinderwunsch, Erziehung, Geld: Protokoll eines Hauptgangs
 
 Diese drei kommen im Rudel. Ein Hauptgang dauert zweiundzwanzig Minuten, das reicht ihnen locker.
@@ -116,11 +98,9 @@ Diese drei kommen im Rudel. Ein Hauptgang dauert zweiundzwanzig Minuten, das rei
 >
 > **12.53 Uhr.** Nachtisch. Keine Verletzten.
 
-**Zu 12.31 Uhr:** Die Frage ist als Smalltalk gemeint und kann trotzdem mitten in eine Fehlgeburt oder eine Trennung treffen. Wer gern fragt, nimmt lieber: „Was schaust du gerade für eine Serie?“ Das reicht für zwanzig Minuten.
+**Zu 12.31 Uhr:** Die Frage ist als Smalltalk gemeint und kann trotzdem mitten in eine Fehlgeburt oder eine Trennung treffen. Wer gern fragt, nimmt lieber: „Was schaust du gerade für eine Serie?“
 
 **Zu 12.39 Uhr:** Schimpft jemand mit deinem Kind, geh in die Knie und sprich zuerst mit dem Kind. Danach zum Erwachsenen: „Wenn was ist, sag es mir. Ich regle das.“
-
-**Zu 12.48 Uhr:** Geld ist in Familien selten nur Geld. Meistens rechnet da jemand nach, wer mehr geliebt wurde. Darum bekommt das Erbe einen eigenen Termin, bei Bedarf mit Notar oder Mediator.
 
 ## 7 und 8. „Weißt du noch?“ und der Streit um nichts
 
@@ -150,19 +130,13 @@ In der Familie bleibt man, was man als Kind war: der Faule, die Brave, der aus d
 
 Der Teller steht jetzt hinten.
 
-## Bonus: „Wir schenken uns dieses Jahr nichts“
-
-Das klingt wie ein Beschluss und ist eine Falle. Zwei halten sich daran, drei haben „nur eine Kleinigkeit“, und Tante Gerda hat für alle gestrickt.
-
-Frag deshalb einmal nach: „Wirklich nichts? Auch keine Kleinigkeit?“ Lautet die Antwort „Na ja, vielleicht eine Kleinigkeit“, dann wichtelt. Und falls du mit leeren Händen dastehst: „Wir hatten nichts gesagt, und ich hab's geglaubt. Danke, ich freu mich.“
-
 ## Wenn andere streiten
 
 Du darfst helfen, du musst nicht. Drei Dinge, die gehen:
 
 - **Trennen:** „Papa, hilfst du mir kurz mit dem Auto?“
 - **Benennen:** „Das wird grad ziemlich laut. Die Kinder sind nebenan.“
-- **Beenden:** Aufstehen, abräumen, Fenster auf. Nach zehn Sekunden fragt jemand, ob wir jetzt für draußen heizen, und dann streiten alle darüber. Das ist ein Fortschritt.
+- **Beenden:** Aufstehen, abräumen, Fenster auf. Nach zehn Sekunden fragt jemand, ob wir jetzt für draußen heizen, und dann streiten alle darüber.
 
 Wird jemand handgreiflich, geh nicht dazwischen. Bring die Kinder hinaus und ruf die Polizei.
 
@@ -170,13 +144,13 @@ Und eines geht selten gut: in einem alten Streit Partei ergreifen. Die Vorgeschi
 
 ## Rauskommen: Das deutsche „So“
 
-Du brauchst für den Abgang keine Ausrede. Du brauchst ein Wort und zwei Oberschenkel. Hände auf die Schenkel, aufstehen, und dann: „So.“
+Du brauchst für den Abgang keine Ausrede. Hände auf die Schenkel, aufstehen, und dann: „So.“
 
 Das erste „So“ ist nur die Vorwarnung. Zwischen ihm und dem Auto liegen noch drei Prüfungen:
 
 - **Die Tupperdose.** Nimm sie. Widerstand kostet zehn Minuten, und den Salat bekommst du trotzdem.
 - **Der Flur.** Hier fallen die schlimmsten Sätze, weil alle schon die Jacke anhaben und glauben, es zählt nicht mehr. Zieh die Schuhe an und rede vom Wetter.
-- **Die Autobahn.** „Fahrt vorsichtig“ und „Meldet euch, wenn ihr da seid“ heißen in vielen Familien: Ich hab dich lieb.
+- **Die Autobahn.** „Meldet euch, wenn ihr da seid“ heißt in vielen Familien: Ich hab dich lieb. Also melde dich. „Sind da“ heißt dasselbe.
 
 ## Der Stuhl: Dieses Jahr, 19.52 Uhr
 

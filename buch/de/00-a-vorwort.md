@@ -44,7 +44,7 @@ Das klingt einfach, bis er grinst. Darum hat dieses Buch noch fünfzehn Kapitel.
 
 Ich. Es ist ein Künstlername, denn ich möchte zu Weihnachten weiterhin eingeladen werden. Mein richtiger steht im Impressum. Aber wer in der Familie liest schon das Impressum?
 
-*Noël* ist Französisch für Weihnachten, *truce* ist Englisch für Waffenstillstand. Den hat es wirklich gegeben. Im Dezember 1914 legten Soldaten an Teilen der Westfront über Weihnachten die Waffen nieder, sangen Lieder und tauschten Tabak. Wenn das im Schützengraben ging, muss es auch zwischen Bescherung und Nachtisch gehen.
+*Noël* ist Französisch für Weihnachten, *truce* ist Englisch für Waffenstillstand. Den hat es wirklich gegeben. Im Dezember 1914 legten Soldaten an Teilen der Westfront über Weihnachten die Waffen nieder, sangen Lieder und tauschten Tabak. Lange gehalten hat es an den meisten Stellen nicht. Mir würde es bis zum Nachtisch reichen.
 
 Beruflich suche ich Leute aus. Man schaut sich einen Menschen an, redet mit ihm, denkt nach, und wenn es nicht passt, sagt man freundlich ab. In der Familie gibt es kein Vorstellungsgespräch. Niemand hat Onkel Peter gefragt, wo er sich in fünf Jahren sieht. Er sieht sich an deinem Tisch, am Kopfende.
 

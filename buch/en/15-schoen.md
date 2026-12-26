@@ -32,7 +32,7 @@ If you only remember five things from this whole book, make it these:
 
 1. **Call ahead, and hand out a job.** People with something to do have less to say.
 2. **Take a sip of water** before you answer. The funniest line can wait.
-3. **One line, no footnotes.** Then go back to your potatoes.
+3. **One line, no footnotes.** Then go back to your potatoes. You've stopped catering, remember?
 4. **Ask somebody a question they never get asked.** Then listen to the answer, even if it's a long one.
 5. **Leave while it's still nice.**
 

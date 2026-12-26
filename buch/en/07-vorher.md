@@ -10,9 +10,9 @@ On a boat, you talk through the docking before you're in the harbor. Who takes w
 2. **What would make this a good holiday for me?** One sentence. "Take a walk with Dad and not fight with Greg" is a good goal. "Everybody finally loves each other" is not. You've met everybody.
 3. **How many hours can I do before I become unbearable?** That number is the length of your visit.
 
-About question 1, a word from the stock market. An option is the right to do something, not the obligation. So is an invitation. And both lose value by the hour. By eleven at night, all that's left is cold coffee and somebody saying, "While I've got you all here."
+About question 1, a word from the stock market. An option is the right to do something, not the obligation. So is an invitation. And you're allowed to let either one expire. The difference is that the stock market doesn't call your mother.
 
-Which brings us to question 3: shorter is often better. Nobody has ever said, "That was lovely, but I wish we'd had one more day of not speaking to each other."
+As for question 3: shorter is often better. Nobody has ever said, "That was lovely, but I wish we'd had one more day of not speaking to each other."
 
 And if there's something old in the room, the inheritance, caring for Mom and Dad, the loan, take it out of the holiday: "I want to talk with you about the house, just not on Christmas. Does January 10 work?"
 
@@ -104,7 +104,7 @@ One nice thing, one request, one job. The job matters most, because that's the t
 
 "This year I'll stay calm" lasts until somebody takes your coat. A plan with a trigger works better: **If** Uncle Pete starts in on politics, **then** I'll ask him about his truck. **If** my voice gets louder, **then** I'll step outside for ten minutes. This format is well studied and clearly beats good intentions alone.[^ifthen] Two or three will fit on a note, and the note will fit in your pocket.
 
-And if you're flying in, **rent the car.** Yes, your dad offered to pick you up. A person without a car is a hostage with a carry-on. Day one is for hugging, day two is for the holiday, and day three is for leaving. By day four, somebody will bring up your haircut.
+And if you're flying in, **rent the car.** Yes, your dad offered to pick you up. A person without a car leaves when Dad's done with his coffee. Day one is for hugging, day two is for the holiday, and day three is for leaving. By day four, somebody will bring up your haircut.
 
 ## The Seating Chart: A Kitchen Drama
 

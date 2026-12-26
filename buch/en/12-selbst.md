@@ -27,6 +27,22 @@ For everybody else: Count every one that makes you think, "Okay, guilty." This i
 
 I didn't think of myself on number 10, either, by the way. I thought of two people.
 
+## From My Marriage: The Trade-In
+
+And since we're being honest, about number 1: the dumb joke at the table doesn't always come from Uncle Pete. Once, it came from me.
+
+It was somebody's birthday, or something like that. Fifteen people at the table. My wife was closing in on thirty, and I was on a roll.
+
+> **Me**, loud enough for everyone: "When she gets old, I'm trading her in for a younger one."
+>
+> **My wife**, perfectly calm: "You'll hit forty before I do. And when you do, I'm trading you in for two twenties."
+
+Fifteen people laughed. I looked for a comeback. I'm still looking.
+
+You should know that my wife is the quiet one. She can go a whole evening without saying much. She's not being shy. She's reloading.
+
+The thing is, I loved it. We've been together sixteen years. So only try this with people who love you, and only if you can laugh when it comes back.
+
 ## Species Number 11: You
 
 Somebody's missing from the field guide. Imagine Uncle Pete had written it.
@@ -51,15 +67,15 @@ Pete would never say that last one, of course, so you'd have to go first.
 
 ## Why We Don't See Ourselves
 
-With other people, we see the behavior. With ourselves, we see the intention. When Greg is late, he's inconsiderate. When you're late, there was traffic. That's been studied, too: we give ourselves credit for good intentions more readily than we give it to others, and so we come out looking better than they do, at least in our own eyes.[^intent]
+With other people, we see the behavior. With ourselves, we see the intention. When Greg is late, he's inconsiderate. When you're late, there was traffic. That's been studied, too: we give ourselves more credit for what we meant to do than we give other people, and so we come out ahead, at least in our own eyes.[^intent]
 
 Flip it around for once. Assume Greg hit traffic, too. And with yourself, skip how you meant it and ask how it landed.
 
-## First Aid for Self-Awareness
+## How to Find Out
 
 - **Ask one person you trust:** "What do I do at family get-togethers that drives you nuts?" Then say only, "Thank you." Not "But." Write it down and keep quiet until the next day.
 - **Talk half as much.** When you've just told a story, ask two questions.
-- **Hold the advice.** Ask first: "Do you want a suggestion, or should I just listen?" Most people want you to listen. The rest want help with the printer.
+- **Hold the advice.** Ask first: "Do you want a suggestion, or should I just listen?" Most people want you to listen.
 - **Do the dishes.** Unprompted, unannounced, with no photographic evidence.
 
 ## "That's Just Who I Am"

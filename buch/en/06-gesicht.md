@@ -2,9 +2,9 @@
 
 You know the moment. The remark lands, everybody studies their plate, and your ears get hot. Now it's not about the topic anymore, it's about how you look.
 
-The sociologist Erving Goffman described this "face" back in 1955: the image of ourselves we try to keep up in front of others. Sitting around a table together means everyone is constantly protecting their own face, and usually other people's, too.[^face]
+The sociologist Erving Goffman described this "face" back in 1955: the image of ourselves we try to keep up in front of others. So eleven people at a table means eleven faces at risk. Everybody's guarding their own, and usually everybody else's, too.[^face]
 
-If you keep one thing from this chapter, keep this: **People who are about to lose face rarely back down. Mostly, they double down.**
+**People who are about to lose face rarely back down. Mostly, they double down.**
 
 ## From My Day Job: The Man in the Swim Trunks
 
@@ -39,16 +39,6 @@ And if it shows, because you turned red or you're tearing up, say so: "Wow, that
 Then find your **early sign.** Almost everyone has one: the jaw, the hot ears, the voice that slides up a notch. At that point you still have a choice, and ten seconds later you barely do. So say it: "I can tell I'm getting loud. I'm going to step out for a minute, and I'll be back." The second part matters. If you just leave, everybody else is still sitting there in your headlights.
 
 If it happens a lot, if people are afraid of you, or if you scare yourself: get help now, not after the next holiday. A counselor can teach you to handle anger.
-
-## What If You Already Blew Up?
-
-Then you lost your temper for a minute. It happens. What counts is what you do next.
-
-> "That was too loud. I'm sorry about my tone. I stand by what I said."
-
-(That's enough if only the volume was wrong. If the words were wrong, too, drop the last sentence and see Chapter 13.)
-
-Apologizing for your tone isn't backing down on the substance. Come back and say that, and you'll look better than the person who never raised their voice and has been sulking since May.
 
 ## Their Face: Build Them a Bridge
 

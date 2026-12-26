@@ -2,7 +2,7 @@
 
 So you know who's talking. This one really happened. All I've disguised is the food and the people.
 
-I married in. In our family, the holidays rotate, and every time it's somebody else's turn to host. The Christmas in question, we're at an aunt's house. Also invited: two people who think they're better than everybody else. That's not just me talking. The whole family says so. Minus two.
+I married in. In our family, we take turns hosting the holidays. The Christmas in question, it's an aunt's turn, and we're at her house. Also invited: two people who think they're better than everybody else. That's not just me talking. The whole family says so. Minus two.
 
 There are two quiches on the table, one with bacon, one with feta and olives. I don't eat bacon. People know that, so somebody puts the feta one right in front of me. That should have been the end of it.
 

@@ -78,4 +78,4 @@ An seinem Kühlschrank ist genau ein Magnet. Unter dem hängt schon der Umschlag
 
 Er setzt sich an den Küchentisch und nimmt das Telefon. Dann legt er es wieder hin.
 
-Das macht er bis Januar.
+Das macht er jeden Abend, bis weit in den Januar.

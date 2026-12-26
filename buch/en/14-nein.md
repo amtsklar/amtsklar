@@ -8,7 +8,7 @@ You're allowed. No law says grown adults have to spend holidays with people who 
 
 After the quiche Christmas, I told my wife, "I don't need them. I don't depend on them. I'm done with this crap."
 
-At the very front of this book, it says I'd like to keep getting invited to Christmas. That's still true, just not next to everybody.
+At the very front of this book, it says I'd like to keep getting invited to Christmas. That's still true. I'd just like a say in the seating chart.
 
 I've already taken the test you're about to take. Have I said clearly what bothers me? You could say that. Did anything change? He grinned.
 
@@ -33,7 +33,7 @@ Turning people down is part of my job, and the rule's the same here: early, shor
 
 Don't fake the flu. Somebody will show up with soup, and now you're having Thanksgiving in a bathrobe with the very person you were avoiding.
 
-**When the pressure comes:**
+**When they push back:**
 
 - "But Grandma will be so sad!" → "I understand. I'll call her."
 - "You're tearing this family apart." → "I'm not coming this year. That's all."
@@ -53,7 +53,7 @@ Nicole sits down. It stings, right where it always stings. She writes: *I know t
 
 After that, she cries for ten minutes.
 
-At six, her neighbor rings the bell. She's alone tonight, too, and she's holding a cake that has collapsed in the middle. They eat it anyway. Nicole's sweater goes unreviewed. Around nine, Nicole notices that her shoulders are down. She'd never realized they were usually up.
+At six, the bell rings. It's her neighbor, who's alone tonight, too, and who's holding a cake that has collapsed in the middle. They eat it anyway. Nicole's sweater goes unreviewed. Around nine, Nicole notices that her shoulders are down. She'd never realized they were usually up.
 
 ## When Contact Ends Completely
 
@@ -67,7 +67,7 @@ And if you're the one somebody cut off: one short message without blame beats te
 
 Almost nobody tells you beforehand that you'll grieve, even when the decision was right. Often you're grieving the mother or father you wish you'd had. Crying on Christmas doesn't mean you have to go back.
 
-Or that there will be messengers. Your brother, your aunt, your dad: "She doesn't mean it. Just call her." The line for this: "I know you mean well. This is between her and me. I don't want to put you in the middle."
+And here's something else almost nobody tells you: they'll send messengers. Your brother, your aunt, your dad: "She doesn't mean it. Just call her." The line for this: "I know you mean well. This is between her and me. I don't want to put you in the middle."
 
 ## When It's Not About Manners Anymore
 
@@ -75,7 +75,7 @@ With violence, threats, assault, or fear, the tips in this book do **not** apply
 
 **Words count, too.** If someone puts you down for years, shames you, or convinces you that you imagined it all, that's emotional abuse. It doesn't leave bruises, which is why so many people spend years wondering if they're overreacting. You didn't cause it by reacting the wrong way, and you don't have to prove it was bad enough. "I'll be in touch when I'm ready. Until then, please don't call" will do.
 
-The numbers are in the back. They're there for both.
+The numbers in the back are for this, too.
 
 ## Spending the Holiday Alone
 

@@ -12,7 +12,7 @@ So say it ahead of time: "The table's a politics-free zone today. If you want to
 
 If cable news is blaring, put the Lions on and let everybody yell at the same thing for once. If somebody shows up in the hat, say nothing. It was put on for your reaction.
 
-Pete, for all his faults, will eventually take a hint. Some uncles won't. Let's call this one Ray:
+Pete, for all his faults, will eventually take a hint. Uncle Ray won't:
 
 > **Uncle Ray:** "Say what you want, your side is ruining this country."
 >
@@ -37,8 +37,6 @@ And now your cousin's in the ring, and somebody's new boyfriend says his first w
 You did nothing wrong. Take the kids, the dog, and the pie, and move the party one room over. Fifteen minutes later, Ray and your cousin will turn up in the doorway, still red in the face, and finally agreed on something: they'd like to know if there's any pie left.
 
 **But never skip the line about Dana.** When someone gets put down for where they come from, their religion, their gender, or who they love, it's no longer a difference of opinion. To the person it's aimed at, your silence is louder than the remark.
-
-And if you honestly want to know what's eating Ray, ask him some other time, one-on-one: "When did this get so important to you?" It'll get you further than any fact-check.
 
 **And religion?** Same rules. If you don't pray, sit quietly while others do; it takes thirty seconds and costs you nothing. If you do pray, keep grace a blessing and not a sermon aimed at the third chair on the left. And if someone won't come because your son is bringing his boyfriend: "He's invited. So are you. We eat at one."
 
@@ -72,22 +70,6 @@ Five answers, zero information. And next year, somebody calls him beforehand, id
 
 **For everybody else at the table:** If you see someone being pushed, slide the water over and change the subject. And if you know what somebody eats, put it in front of them, and leave it there. I have my reasons for bringing this up.
 
-## From My Marriage: The Trade-In
-
-The dumb joke at the table doesn't always come from Uncle Pete. Once, it came from me.
-
-It was somebody's birthday, or something like that. Fifteen people at the table. My wife was closing in on thirty, and I was on a roll.
-
-> **Me**, loud enough for everyone: "When she gets old, I'm trading her in for a younger one."
->
-> **My wife**, perfectly calm: "You'll hit forty before I do. And when you do, I'm trading you in for two twenties."
-
-Fifteen people laughed. I looked for a comeback. I'm still looking.
-
-You should know that my wife is the quiet one. She can go a whole evening without saying much. She's not being shy. She's reloading.
-
-The thing is, I loved it. We've been together sixteen years. So only try this with people who love you, and only if you can laugh when it comes back.
-
 ## 4 to 6. Babies, Parenting, Money: Minutes of a Main Course
 
 These three travel in a pack. Thanksgiving dinner takes two days to cook and twenty-two minutes to eat, which is plenty.
@@ -118,11 +100,9 @@ These three travel in a pack. Thanksgiving dinner takes two days to cook and twe
 >
 > **5:53.** Pie. No casualties.
 
-**Re: 5:31.** It's meant as small talk, and it can still land right in the middle of a miscarriage or a breakup. If you like to ask things, try "What are you watching these days?" That's good for twenty minutes.
+**Re: 5:31.** It's meant as small talk, and it can still land right in the middle of a miscarriage or a breakup. If you like to ask things, try "What are you watching these days?"
 
 **Re: 5:39.** If somebody scolds your child, get down on their level and talk to your child first. Then, to the adult: "If there's a problem, tell me. I'll handle it."
-
-**Re: 5:48.** In families, money is rarely just money. Usually somebody's working out who was loved more. So the inheritance gets its own date, its own agenda, and, if needed, a lawyer or a mediator.
 
 ## 7 and 8. "Remember When You…?" and the Fight About Nothing
 
@@ -152,19 +132,13 @@ In your family, you stay who you were as a kid: the lazy one, the good one, the 
 
 The plate's in the back now.
 
-## Bonus: "Let's Go Around and Say What We're Thankful For"
-
-For half the table, this is the nicest part of the day. For the other half, it's a pop quiz with witnesses. Have one ready. One sentence, true, and aimed at nobody: "I'm thankful I got to see Grandma eat two pieces of pie."
-
-"I'm thankful *some* of us made it on time" doesn't count.
-
 ## When Other People Fight
 
 You can help, but you don't have to. Three things that work:
 
 - **Separate:** "Dad, can you give me a hand with the car for a second?"
 - **Name it:** "This is getting pretty loud. The kids are in the next room."
-- **End it:** Stand up, clear the table, open a window. Within ten seconds somebody's dad will ask if you're trying to heat the whole neighborhood, and now everyone's fighting about that. It's an improvement.
+- **End it:** Stand up, clear the table, open a window. Within ten seconds somebody's dad will ask if you're trying to heat the whole neighborhood, and now everyone's fighting about that.
 
 If it gets physical, don't step in between. Get the kids out and call 911.
 
@@ -220,4 +194,4 @@ When the Subaru's running, Linda comes down the steps with his old reading glass
 
 "It was good."
 
-It isn't until they're on the interstate that Megan realizes he was only talking about the turkey.
+It isn't until they're on the interstate that Megan realizes he never did apologize for the crack about her writing.

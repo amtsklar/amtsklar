@@ -10,9 +10,9 @@ Auf dem Boot bespricht man das Anlegen, bevor man im Hafen ist. Wer welche Leine
 2. **Was wäre für mich ein gutes Fest?** Ein Satz. „Mit Papa spazieren gehen und keinen Streit mit Jürgen“ ist ein gutes Ziel. „Harmonie“ ist keines, da müssten zehn andere mitmachen.
 3. **Wie viele Stunden schaffe ich, ohne unausstehlich zu werden?** Diese Zahl ist deine Aufenthaltsdauer.
 
-Zu Frage 1: Das Recht, etwas zu tun, ohne die Pflicht dazu, heißt an der Börse Option. In der Familie heißt es Einladung. Beide verlieren mit jeder Stunde an Wert. Um elf Uhr nachts bekommst du dafür nur noch Onkel Peter mit dem Eierlikör.
+Zu Frage 1: Das Recht, etwas zu tun, ohne die Pflicht dazu, heißt an der Börse Option. In der Familie heißt es Einladung. Beide darf man verfallen lassen. An der Börse ruft danach nur keiner an und fragt, ob man sauer ist.
 
-Womit wir bei Frage 3 wären: Kürzer ist oft besser. Niemand hat je gesagt: „Schön war's, aber wir hätten uns ruhig noch einen Tag länger anschweigen können.“
+Und zu Frage 3: Kürzer ist oft besser. Niemand hat je gesagt: „Schön war's, aber wir hätten uns ruhig noch einen Tag länger anschweigen können.“
 
 Und falls eine alte Sache im Raum steht, das Erbe, die Pflege der Eltern, der Kredit: Zieh sie aus dem Fest heraus. „Ich möchte mit dir über das Haus reden, aber nicht zu Weihnachten. Passt dir der 10. Januar?“
 

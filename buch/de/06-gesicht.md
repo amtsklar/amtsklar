@@ -2,7 +2,7 @@
 
 Du kennst den Moment. Der Spruch sitzt, alle kauen plötzlich sehr gründlich, und deine Ohren werden heiß. Jetzt geht es nicht mehr um die Sache. Jetzt geht es darum, wie du dastehst.
 
-Der Soziologe Erving Goffman hat dieses „Gesicht“ schon 1955 beschrieben: das Bild von uns, das wir vor anderen aufrechterhalten wollen. Zusammen am Tisch zu sitzen heißt, dass jeder ständig sein eigenes Gesicht schützt und meistens auch das der anderen.[^gesicht]
+Der Soziologe Erving Goffman hat dieses „Gesicht“ schon 1955 beschrieben: das Bild von uns, das wir vor anderen aufrechterhalten wollen. Sitzen elf Leute am Tisch, sind also elf Gesichter in Gefahr. Jeder passt auf seines auf und meistens auch auf das der anderen.[^gesicht]
 
 Die wichtigste Regel dazu: **Wer sein Gesicht zu verlieren droht, gibt selten nach. Meistens legt er nach.**
 
@@ -28,27 +28,17 @@ Wer vor Publikum gefragt wird, was das für eine Art ist, zieht sich nicht um. E
 
 ## Dein Gesicht: Sag weniger
 
-Bei der Quiche hätte ich nach „Ich glaub, die ist für mich“ den Mund halten können. Dann wäre das Fest ruhiger gewesen und dieses Buch dünner. Wer eine Pause aushält, wirkt sicher. Ab dem dritten Satz verteidigst du dich.
+Bei der Quiche waren meine ersten zwei Sätze in Ordnung. Danach kamen noch drei, und dann ein Buch. Wer eine Pause aushält, wirkt sicher. Ab dem dritten Satz verteidigst du dich.
 
 Und wenn man es dir ansieht, weil du rot wirst oder dir die Tränen kommen, dann sag es dazu: „Das hat mich jetzt erwischt. Ich hol mir ein Wasser.“ Dann muss keiner raten, und du hast einen Grund, aufzustehen. Geh, bevor du musst. Wer erst nach dem Brüllen geht, vergisst den Mantel.
 
-**Der Nächstes-Jahr-Test:** Stell dir vor, dein Satz wird beim nächsten Fest nacherzählt. Willst du dann der sein, der ihn gesagt hat? Falls ja: raus damit. Falls nein: Kartoffelsalat.
+**Der Nächstes-Jahr-Test:** Stell dir vor, dein Satz wird beim nächsten Fest nacherzählt. Willst du dann der sein, der ihn gesagt hat? Falls ja: raus damit. Falls nein: weiterkauen.
 
 ## Falls du der bist, der laut wird
 
 Dann such dir dein **Frühzeichen.** Fast jeder hat eines: der Kiefer, die heißen Ohren, die Stimme, die eine Stufe höher rutscht. Da hast du noch die Wahl, zehn Sekunden später kaum mehr. Sag also: „Ich merk, ich werd laut. Ich geh kurz raus und komm wieder.“ Der zweite Teil ist wichtig. Wer nur geht, lässt die anderen mit dem umgefallenen Stuhl allein.
 
 Wenn das öfter passiert, wenn andere Angst vor dir haben oder du über dich selbst erschrickst: Hol dir Hilfe. Mit Wut umgehen kann man lernen, und Beratungsstellen helfen dabei.
-
-## Und wenn du schon explodiert bist?
-
-Dann hast du nicht dein Gesicht verloren, sondern kurz deine Nerven. Es kommt darauf an, was du danach tust.
-
-> „Das war zu laut. Der Ton tut mir leid. In der Sache bleib ich dabei.“
-
-(Das reicht, wenn nur die Lautstärke falsch war. Waren auch die Worte falsch, lass den letzten Satz weg und lies Kapitel 13.)
-
-Eine Entschuldigung für den Ton ist kein Rückzug in der Sache. Wer zurückkommt und das sagen kann, steht am Ende besser da als der, der nie laut wurde und seit Mai schmollt.
 
 ## Sein Gesicht: Bau ihm eine Brücke
 

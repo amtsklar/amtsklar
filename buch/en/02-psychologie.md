@@ -144,7 +144,7 @@ So post a different one. A man who's carving the turkey is in no position to com
 
 This isn't a reward for bad behavior. A mean remark gets a boundary, and that's Chapter 5. Somebody who scares you doesn't get a new job, either. He gets Chapter 14. But an amazing number of annoying people are just in the wrong job.
 
-So in the field guide, every species comes with a suggested transfer.
+So in the field guide, almost every species comes with a suggested transfer.
 
 ## What About Your Own Envy?
 
