@@ -42,7 +42,7 @@ Schau dir noch einmal an, was Katrin in Socken gesagt hat. Was sie getan hat, vo
 
 Bei „Tut mir leid, **wenn** du dich verletzt fühlst“ entschuldigst du dich für die Gefühle des anderen. Bei „Tut mir leid, **aber** du hast angefangen“ gar nicht.
 
-Und dann musst du aushalten, dass vielleicht keiner Hausschuhe holt. Dann stehst du eben noch eine Weile in Socken da.
+Und dann musst du aushalten, dass vielleicht keiner Hausschuhe holt.
 
 ## Wenn du auf eine Entschuldigung wartest
 
@@ -68,7 +68,7 @@ Die zweite Frage wäre gewesen, was das Schlimmste war. Katrin streicht sie durc
 
 „Wir bauen eine normale Tür ein.“
 
-Am Ende einigen sie sich auf ein Wort. Wer merkt, dass er laut wird, sagt „Hausschuhe“ und geht raus. Sonst vereinbaren sie nichts.
+Am Ende einigen sie sich auf ein Wort. Wer merkt, dass er laut wird, sagt „Hausschuhe“ und geht raus.
 
 Such dir auch so einen ruhigen Tag, und ruf an, statt zu schreiben. Danach trag das Fest hinten ins Logbuch ein, solange du noch weißt, an welcher Stelle es gekippt ist.
 

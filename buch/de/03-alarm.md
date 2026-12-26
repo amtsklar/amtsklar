@@ -62,7 +62,7 @@ Spielen wir die Szene noch einmal. Peter steht, der Stuhl liegt, und diesmal wol
 
 Die erste Reaktion sucht sich keiner aus. Die zweite schon, Peter genauso wie du.
 
-Vielleicht geht er trotzdem. Aber er geht langsamer, und er nimmt den Mantel mit.
+Vielleicht geht er trotzdem. Aber vielleicht nimmt er diesmal den Mantel mit.
 
 Und du? Frag dich, ob es wirklich brennt oder nur laut ist. Liegt der böse Satz schon auf der Zunge, geh aufs Klo.
 

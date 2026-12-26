@@ -20,7 +20,7 @@
 
 **Wenn jemand stichelt:** „Wie meinst du das?“ Oder: „Sag das bitte noch einmal, so, wie du es meinst.“
 
-**Wenn jemand bohrt:** „Das behalt ich für mich. Wie war dein Urlaub?“ Oder: „Warum interessiert dich das?“
+**Wenn jemand bohrt:** „Das behalt ich für mich. Wie war dein Urlaub?“ Oder: „Wenn es was Neues gibt, erfährst du es.“
 
 **Wenn jemand alles besser weiß:** „Bei uns machen wir das so.“ Oder: „Erzähl mir das nachher in Ruhe. Jetzt will ich essen.“
 

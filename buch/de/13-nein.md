@@ -81,7 +81,7 @@ Die Nummern stehen am Ende. Sie sind für beides da.
 
 ## Allein feiern
 
-Einsam sein kann man auch zwischen zwölf Verwandten.
+Allein feiern ist nicht dasselbe wie einsam sein. Einsam geht auch zu zwölft.
 
 Wenn du allein feierst, plan es wie einen Besuch bei jemandem, den du magst: ein gutes Essen, etwas Schönes zum Anschauen, einmal hinaus an die Luft, ein fest verabredeter Anruf. Viele Kirchengemeinden und Vereine machen offene Feste oder suchen Helfer. Und wenn der Abend schwer wird: Die Telefonseelsorge ist auch dann da, wenn „nichts Schlimmes“ ist.
 

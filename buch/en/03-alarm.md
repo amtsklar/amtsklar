@@ -8,7 +8,7 @@ Nobody leaves like that over twenty-five degrees. Two alarm systems went off: on
 
 Imagine two people working inside your head. There's a **professor**: smart, patient, a little slow. She knows about consequences, context, and the phrase "let it go." And there's a **security guard**: fast, loud, and always on duty. He only has one question: *Danger, or no danger?*
 
-Normally the professor runs the place. Under stress, that changes. Even mild stress that you can't control can quickly slow down the very part of the brain that handles thinking things through and self-control.[^prefrontal] The guard locks the professor in the supply closet and grabs the microphone.
+Normally the professor runs the place. Under stress, that changes. Even mild stress, if you can't control it, can quickly weaken the part of the brain you need for thinking straight and holding your tongue.[^prefrontal] The guard locks the professor in the supply closet and grabs the microphone.
 
 ![Inside the head, the security guard has taken the controls while reason sits tied up next to him.](bilder/{L}/zentrale.png)
 

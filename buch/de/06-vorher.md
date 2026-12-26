@@ -24,6 +24,40 @@ Viele Feiertagsstreite fangen damit an, dass zwei Leute etwas für selbstverstä
 
 Beachte, was fehlt: eine Entschuldigung und eine Begründung. Die Geschenke sind eine Frage, denn die gehen alle an. Wann du fährst, nicht.
 
+## „Wir schenken uns nichts“
+
+Das ist der gefährlichste Satz im ganzen Advent. Bei Gerda haben ihn vor ein paar Jahren alle unterschrieben, sogar Oma.
+
+Heiligabend, halb sechs. Gerda hat für jeden „nur eine Kleinigkeit“. Es sind neun Kleinigkeiten, mit Schleife.
+
+„Wir haben doch gesagt, nichts!“, sagt Tom und geht seine Tüte holen. Er hat sie hinter den Gummistiefeln versteckt.
+
+Birgit hat Kerzen. Peters Frau Renate hat Socken. „Socken sind kein Geschenk“, sagt Renate. „Socken sind Socken.“ Oma verteilt Umschläge. Das ist auch kein Geschenk, das ist Geld.
+
+Nur Jürgen hat nichts. Er ist der Einzige im Raum, der sich an die Abmachung gehalten hat, und er steht da wie ein Einbrecher.
+
+„Meine sind noch im Auto“, sagt er.
+
+Man hört den Kofferraum. Man hört ihn ziemlich lange. Dann kommt Jürgen wieder herein, die Arme voll, alles eingewickelt in den Sportteil vom Samstag.
+
+Gerda bekommt einen Eiskratzer. Tom bekommt einen halben Kanister Frostschutz. Birgit packt eine Warnweste aus und hält sie sich an. „Die ist ja in XL“, sagt sie. „Kann man umtauschen“, sagt Jürgen.
+
+Peter bekommt den Verbandskasten. Er sucht das Datum. „Abgelaufen.“
+
+Und Oma bekommt das Warndreieck. Sie klappt es auf und stellt es vor ihren Nachtisch. Den Rest des Abends greift ihr keiner mehr in den Teller.
+
+Um elf fährt Jürgen heim. Hinter dem Ortsschild winkt ihn die Polizei heraus.
+
+„Haben Sie etwas getrunken?“
+
+„Apfelschorle“, sagt Jürgen. Es stimmt. Er ist sehr stolz darauf.
+
+„Schön. Dann zeigen Sie mir bitte noch Warndreieck, Warnweste und Verbandskasten.“
+
+„Die hab ich verschenkt“, sagt Jürgen.
+
+Darum steht in deiner Nachricht eine Zahl. Eins pro Kind. Darunter kann sich sogar Gerda nichts anderes vorstellen.
+
 ## „Wir schlafen im Hotel“
 
 Ein Hotelzimmer kostet Geld. Um Mitternacht auf der Luftmatratze neben dem Heizungskeller zu liegen und innerlich die Diskussion vom Abendessen zu gewinnen, kostet mehr. Schwierig am Hotel ist nur, es vorher deiner Mutter zu sagen.

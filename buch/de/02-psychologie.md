@@ -34,7 +34,7 @@ Samstag, 15 Uhr. Deine Schwester hat eine neue Küche. Du bist eingeladen, sie z
 >
 > **Du:** „Viel zu putzen halt.“
 
-Da war er. Auf den Milliardär im Fernsehen ist kaum jemand richtig neidisch. Der soll seine Schubladen ruhig haben. Der Psychologe Abraham Tesser hat das gut erklärt: Der Erfolg eines anderen tut dann besonders weh, wenn der andere uns **nahesteht** und wenn er ausgerechnet in dem gut ist, **was uns selbst wichtig ist.**[^naehe] Ist dir Kochen egal, freust du dich für deine Schwester. War Kochen immer *deine* Sache, hasst du eine Schublade.
+Da war er, der Neid. Auf den Milliardär im Fernsehen ist kaum jemand richtig neidisch. Der soll seine Schubladen ruhig haben. Der Psychologe Abraham Tesser hat das gut erklärt: Der Erfolg eines anderen tut dann besonders weh, wenn der andere uns **nahesteht** und wenn er ausgerechnet in dem gut ist, **was uns selbst wichtig ist.**[^naehe] Ist dir Kochen egal, freust du dich für deine Schwester. War Kochen immer *deine* Sache, hasst du eine Schublade.
 
 Neid gibt es außerdem in zwei Sorten.[^neid] Die eine sagt: *Das will ich auch schaffen.* Die andere sagt: *Das soll er nicht haben.* Die erste kauft sich ein Kochbuch. Die zweite sagt bei Tisch: „Na ja, wenn man das Geld dafür hat.“
 
@@ -144,6 +144,6 @@ Also schreib etwas anderes aus. Wer den Braten schneidet, kann schlecht über de
 - **Er muss sie besser können als du.** Sonst ist es Nachsitzen.
 - **Du redest ihm nicht hinein.** Auch nicht, wenn die Scheiben zu dick werden.
 
-Das ist keine Belohnung für schlechtes Benehmen. Eine Gemeinheit bekommt eine Grenze, und die kommt in Kapitel 5. Aber bei erstaunlich vielen, die nerven, ist einfach die Stelle falsch.
+Für Gemeinheiten gibt es die Grenze in Kapitel 5. Aber bei erstaunlich vielen, die nerven, ist einfach die Stelle falsch.
 
 Die freien Stellen stehen im Feldführer.

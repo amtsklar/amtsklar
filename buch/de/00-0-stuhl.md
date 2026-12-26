@@ -17,7 +17,3 @@ Die Schüssel mit dem Salat stand vor Lena. Sie hatte ihn gemacht. Mit Mayonnais
 Lenas Sohn Emil war fünf und stellte die einzige vernünftige Frage des Abends.
 
 „Kommt der wieder?“
-
-Warum fällt wegen eines Kartoffelsalats ein Stuhl um? Und wie setzt man sich ein Jahr später wieder an denselben Tisch, ohne dass alle den Stuhl anstarren?
-
-Davon handelt dieses Buch.

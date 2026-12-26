@@ -26,6 +26,34 @@ Notice what's missing: an apology and an explanation. The gifts are a question, 
 
 **Sleep somewhere else if you can.** A hotel room costs money. Lying on an air mattress next to the furnace at midnight, winning the dinner argument in your head, costs more. The line for this: "We got a hotel, so everyone has more room."
 
+## "No Gifts This Year"
+
+It was unanimous. It was in writing. Even Grandma sent a thumbs-up.
+
+Christmas Eve at Linda's, a few years back. Linda has a little something for everybody. It's nine little somethings, with bows.
+
+"We said no gifts!" says Josh, and goes to get the bag he hid behind the vacuum.
+
+Cousin Barb has candles. Pete's wife, Carol, has socks. "Socks aren't a gift," says Carol. "They're socks." Grandma hands out envelopes. Those aren't gifts, either. That's money.
+
+Which leaves Greg. Greg is the only person in the house who did exactly what everyone agreed to, and he's standing next to the tree like he broke in.
+
+"Mine are in the car," says Greg.
+
+They hear the Subaru back out of the driveway. There's one place open on Christmas Eve, and it sells gas.
+
+He's gone for twenty minutes. Linda gets a gallon of washer fluid. "It's the winter kind," says Greg. Josh gets beef jerky. Barb gets a charger that doesn't fit her phone. "You could get a different phone," says Greg. Pete gets an air freshener in the shape of a pine tree. He hangs it on the Christmas tree. It's the right shape.
+
+And Grandma gets a scratch-off. She does it with a butter knife, at her own speed. By the time she's done, everybody's back to smelling Barb's candles.
+
+"What does three cherries mean?" says Grandma.
+
+It means five hundred dollars.
+
+"I thought we said no gifts," says Greg.
+
+That's why there's a number in your message. One per kid. Even Linda can't hear anything else in that.
+
 ## Meanwhile, in the Group Text
 
 **Linda:** OK who's bringing what!!

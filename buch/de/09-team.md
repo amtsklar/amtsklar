@@ -28,7 +28,7 @@ Zwei lachen. Markus, ihr Mann, schaut in seine Suppe, als stünde da etwas.
 
 „Halbtags!“, sagt der Schwiegervater zur Runde. „Das hätte meine Frau sich nicht getraut.“
 
-„Ich hab einen Job und zwei Kinder, Werner. Der Witz passt mir nicht.“ Dann reicht sie den Brotkorb weiter. Ihre Hand zittert ein bisschen.
+„Der Witz passt mir nicht, Werner.“ Dann reicht sie den Brotkorb weiter. Ihre Hand zittert ein bisschen.
 
 Auf der Autobahn sagt lange keiner was. Dann sagt Markus: „Du kennst ihn doch.“
 

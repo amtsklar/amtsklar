@@ -87,4 +87,4 @@ It does. Half an hour later, two grown men are sitting in a parked car in the dr
 
 You don't have to smile while somebody cuts you down. Saying "No, not like this" and leaving is plenty.
 
-And you don't owe a bridge to someone who humiliates you systematically. That's one bridge you're allowed to burn.
+And you don't owe a bridge to someone who humiliates you systematically. You can just go home.

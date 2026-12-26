@@ -63,7 +63,7 @@ Jetzt kommt dein Satz. Einer. Er handelt von dir, enthält keine Diagnose des Ge
 - „Wenn du so mit den Kindern redest, geh ich mit ihnen nach nebenan.“
 - „Da bin ich anderer Meinung, und das bleibt heute so.“
 
-Begründe ihn nicht. Jede Begründung ist ein Haken, an dem der andere seine Gegenrede aufhängt. „Weil ich gerade eine Diät mache“ führt zu vierzig Minuten Diätberatung. „Darüber rede ich nicht“ führt zu Stille.
+Begründe ihn nicht. Jede Begründung ist ein Haken, an dem der andere seine Gegenrede aufhängt. „Weil ich gerade eine Diät mache“ führt zu vierzig Minuten Diätberatung. „Darüber rede ich nicht“ führt zu Stille. Manchmal erst beim zweiten Mal.
 
 Wird trotzdem nachgebohrt, sag **denselben Satz noch einmal.** Gleiche Worte, gleiche Lautstärke. Nach dem dritten Mal wird es für alle langweilig.
 
@@ -153,7 +153,7 @@ Stille. Jürgen hat mit einem Gegenschlag gerechnet und steht jetzt mit erhobene
 
 Hat er. Eine halbe Stunde später sitzen zwei erwachsene Männer in der Einfahrt im Auto, fahren nirgendwohin und vergleichen Stufe zwei mit Stufe drei.
 
-Erst der wahre Teil, dann die Bitte, dann ein Ausgang. Das „Na also!“ hat Tom sich verkniffen.
+Erst der wahre Teil, dann die Bitte, dann ein Ausgang.
 
 Hast du gerade kein Auto da, geht auch: „Vielleicht hast du es anders gemeint.“ Schau, wie schnell er zugreift: „Nein, nein, ich mein ja nur die *Farbe*.“ Du musst es nicht glauben. Kommt derselbe Spruch wieder, ist die Tür zu. Und wer dich Jahr für Jahr erniedrigt, bekommt gar keine Tür. Da reicht „Nein, so nicht“, und dann gehst du.
 

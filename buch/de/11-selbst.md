@@ -90,7 +90,7 @@ Vielleicht bist du der Peter in deiner Familie. Der, bei dem alle die Augen verd
 
 Vielleicht hat es sich so eingeschlichen. Früher hat man dich gefragt. Jetzt fragt keiner mehr, also sagst du es ungefragt. Vielleicht hörst du am großen Tisch nicht mehr alles und redest deshalb lieber selbst. Vielleicht ist es zu Hause die meiste Zeit sehr still, und an drei Tagen im Jahr muss alles heraus.
 
-Das erklärt es. Es entschuldigt nicht, wenn du jemandem wehtust. Aber man kann etwas daraus machen:
+Eine Ausrede ist das nicht. Aber ein Anfang:
 
 1. **Frag die Person, die dir das Buch geschenkt hat:** „Welche Seite hast du gemeint?“ Dann hör zu, ohne dich zu verteidigen. Danach darfst auch du eine Seite aussuchen.
 2. **Erzähl statt zu erklären.** Deine Meinung zur Weltlage kennen alle. Wie dein erster Arbeitstag war, weiß vermutlich keiner.

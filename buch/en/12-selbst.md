@@ -23,7 +23,7 @@ For everybody else: Count how often you think, "Well, yeah, actually." This isn'
 
 **3 to 6:** Welcome to normal people. Pick one item and drop it this year.
 
-**7 to 10:** That was unpleasant, and you still counted honestly. Very few people can do that, so start with one single item.
+**7 to 10:** You counted every one of those, and you didn't have to. Hardly anybody does. Now pick one item. Just one. The others aren't going anywhere.
 
 I didn't think of myself on number 10, either, by the way. I thought of two people.
 
@@ -49,7 +49,7 @@ Pete would never say that last one, of course, so you'd have to go first.
 
 ## Why We Don't See Ourselves
 
-With other people, we see the behavior. With ourselves, we see the intention. When Greg is late, he's inconsiderate. When you're late, there was traffic. That's been studied, too: we give ourselves credit for good intentions more readily than we give it to others, and so we come out looking better than they do, at least in our own eyes.[^intent]
+With other people, we see the behavior. With ourselves, we see the intention. When Greg is late, he's inconsiderate. When you're late, there was traffic. That's been studied, too: we give ourselves credit for what we meant to do, and we're a lot stingier about it with everybody else. No wonder we keep coming out ahead.[^intent]
 
 Flip it around for once. Assume Greg hit traffic, too. And with yourself, skip how you meant it and ask how it landed.
 

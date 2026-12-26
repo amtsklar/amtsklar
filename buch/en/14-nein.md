@@ -35,7 +35,7 @@ Early, short, friendly, no novel:
 
 Don't fake the flu. Somebody will show up with soup, and now you're having Thanksgiving in a bathrobe with the very person you were avoiding.
 
-**When the pressure comes:**
+**When they lean on you:**
 
 - "But Grandma will be so sad!" → "I understand. I'll call her."
 - "You're tearing this family apart." → "I'm not coming this year. That's all."
@@ -47,7 +47,7 @@ Feeling guilty is normal. It shows up even when you're doing everything right.
 
 ## When Contact Ends Completely
 
-This is more common than anyone admits at the holidays. In a US survey of more than 1,300 adults, 27 percent said they had cut off contact with a relative.[^pillemer] And in another large American study, which also counted rifts short of total silence, most adult children who had been estranged from a parent later reconnected: 81 percent with their mothers, 69 percent with their fathers.[^reczek] So you're not alone in this, and it doesn't have to be forever, though it can be.
+This is more common than anyone admits at the holidays. In a US survey of more than 1,300 adults, 27 percent said they had cut off contact with a relative.[^pillemer] And in another large American study, which also counted rifts short of total silence, most adult children who had been estranged from a parent later reconnected: 81 percent with their mothers, 69 percent with their fathers.[^reczek] So you're not alone in this. It doesn't have to be forever. It's allowed to be.
 
 Sometimes going no-contact is the healthiest way out, and sometimes it's a door you wish you'd left open a crack. Often you don't find out which until later. If you're thinking about it, talk first with someone outside the family: a friend, a counselor, a therapist.
 
@@ -91,9 +91,9 @@ If you're celebrating alone, plan it like a visit with someone you like: a good 
 
 On March 9, a Tuesday, Pete's phone rings. He picks up on the first ring.
 
-"I'm in the kitchen," says Megan. "How long does it go if I do it at 325?"
+"I'm in the kitchen," says Megan. "How long do I give it at 325?"
 
-"How long does what go?"
+"How long do you give what?"
 
 "I'm making a turkey."
 

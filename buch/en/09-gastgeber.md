@@ -42,7 +42,7 @@ If you're a guest and you get to pick: take the drinks. I do it at Easter. Every
 
 Ask everyone: "If we only did three things this year, which ones matter to you?" Maybe the seven side dishes don't have a single fan. Maybe everyone is attached to a different one.
 
-You officially have permission for:
+The following are officially allowed:
 
 - soup and bread
 - store-bought pie on a nice plate
@@ -81,6 +81,36 @@ You're allowed to stop after ten, twenty, or thirty years. Do it in writing, do 
 > I'm happy to train my replacement on the gravy.
 
 Then the family chat will go quiet. Eleven people have seen it. After two hours the first reply comes in, and it says, "So who's making the stuffing?" Don't answer.
+
+## Every Host Gets One
+
+One unreasonable wish, that is. Everybody else goes along with it for ten minutes.
+
+Your mother's is the picture. Twelve people on the stairs, in matching pajamas. Red plaid. She ordered them in August, and they were final sale.
+
+"Mom, I'm forty-four," says your brother.
+
+"You're a large," says your mother.
+
+**First try.** The baby's screaming.
+
+**Fourth.** The baby's perfect. Your brother is blinking.
+
+**Ninth.** Everybody's perfect. The phone was on video. There are now nineteen seconds of twelve people not moving.
+
+**Thirteenth.** The dog's gone. It's somewhere on Maple Street, in plaid.
+
+Then the doorbell rings. It's the pizza, because the ham went cold around the sixth try.
+
+"Would you take one of all of us?" your mother asks the delivery guy.
+
+He takes one. He looks at it. "You want me to be honest?" he says.
+
+Somebody starts laughing. It's your mother. She hands him the set your cousin never picked up, props the phone on the banister, and hits the timer.
+
+She has the picture on her mantel. There are thirteen people in it. It's the only one where everybody's laughing. The guy in the middle is named Marcus. He's a medium.
+
+So put on the pajamas. If you're the host, pick your one wish and say it out loud, early. A second wish goes to a vote.
 
 ## House Rules for Grown-Ups
 

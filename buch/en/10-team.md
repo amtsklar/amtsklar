@@ -76,7 +76,7 @@ Maybe she never talks to him. That still doesn't make it your job.
 
 ## Whose House This Year?
 
-You can't be perfectly fair, but you can be clear. Thanksgiving there, Christmas here, and swap next year: now you never have to negotiate again. Doing both in one day only works if it's a short drive. Otherwise your kids will remember a rest stop off I-71.
+You can't be perfectly fair, but you can be clear. Thanksgiving there, Christmas here, and swap next year: now you never have to negotiate again. Doing both in one day only works if it's a short drive. Otherwise what your kids will remember is a rest stop on I-71.
 
 Decide as a couple first, then announce it. "We've decided" is a complete sentence. "Josh doesn't want to" is throwing Josh under the bus.
 
@@ -94,6 +94,6 @@ Beforehand, tell them it's okay to look forward to seeing the other parent. They
 
 When someone new joins, whether a new partner, a stepchild, or your daughter's girlfriend, give them three pieces of information up front (who's who, what's the touchy subject, where's the bathroom) and one job. In hiring, that's called onboarding. Most families skip it and just wait to see who cracks.
 
-Just don't overdo it right away. We once had a new hire who signed the contract and picked up a full set of gear: work clothes, brand-new shoes, a hard hat, a cap, an umbrella, sunglasses. The next day he was gone. Phone dead. The bed in the company housing hadn't been slept in. Our best guess is that he was on a train home that same night, ready for any weather. We never saw him again. Or the umbrella.
+Just don't hand over everything on day one. We once had a new hire who signed the contract and picked up a full set of gear: work clothes, brand-new shoes, a hard hat, a cap, an umbrella, sunglasses. The next day he was gone. Phone dead. The bed in the company housing hadn't been slept in. Our best guess is that he was on a train home that same night, ready for any weather. We never saw him again. Or the umbrella.
 
 
