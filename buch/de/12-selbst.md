@@ -104,7 +104,7 @@ Lena sagt nichts. Sie hat Angst, dass er sonst aufhört.
 
 Im Hintergrund hört man seine Küchenuhr.
 
-Jetzt wäre er da, der Satz. Seit zwei Jahren hat sie ihn auf der Zunge, und immer hätte sie ihn gesagt, um zu gewinnen. Sie wartet, bis er sich nicht mehr so anfühlt.
+Jetzt wäre er da, der Satz. Seit fast drei Jahren hat sie ihn auf der Zunge, und immer hätte sie ihn gesagt, um zu gewinnen. Sie wartet, bis er sich nicht mehr so anfühlt.
 
 „Die für Renate war von mir. Gerda hatte mich gebeten. Ich hätt's dir längst sagen sollen.“
 

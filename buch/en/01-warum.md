@@ -8,9 +8,9 @@ It's rarely about the casserole.
 
 In late November 2024, 72 percent of American adults in a national poll said they hoped to avoid discussing politics with family over the holidays. Thirty-eight percent said they were avoiding relatives they disagree with.[^politics]
 
-Then again, when pollsters asked in November 2026, only 10 percent of the people planning to celebrate expected an actual political argument at their Thanksgiving.[^yougov] So a lot of us are ducking a punch that hardly any of us expect.
+Then again, when pollsters asked in November 2026, only 10 percent of the people planning to celebrate expected an actual political argument at their Thanksgiving.[^yougov] Different polls, different years, but it looks like a lot of us are ducking a punch that hardly any of us expect.
 
-Which leaves the fights nobody polls about. Who's hosting. Who hosted last time. What "I'll bring something" means. Whether two o'clock means two o'clock.
+Which leaves the fights the pollsters don't ask about. Who's hosting. Who hosted last time. What "I'll bring something" means. Whether two o'clock means two o'clock.
 
 ## The Six Ingredients of a Holiday Explosion
 
@@ -62,9 +62,9 @@ Anger isn't a pressure cooker. It's a stray cat. Feed it once, and it's on the p
 
 In early November, Linda texts the family group: *Thanksgiving at my place, same as always?* With a little turkey after it.
 
-For four hours, nobody answers. This is a group that once produced sixty-one messages about a lost Tupperware lid.
+For four hours, silence. This is a group that once produced sixty-one messages about a lost Tupperware lid.
 
-Pete's reading glasses are still on Linda's windowsill, next to the African violets, where he left them that day. He went to Walgreens and bought another pair rather than ask. Megan is his niece, and Eli, the one who asked about the driveway, is her son. Megan's dad, the third sibling, moved to Arizona and sends a fruit basket. Smart man. Niece and uncle haven't spoken since. She texted him on his birthday. He sent back a thumbs-up.
+Pete's reading glasses are still on Linda's windowsill, next to the African violets, where he left them that day. He went to Walgreens and bought another pair rather than ask. Megan is his niece, and Eli, the one who asked about the driveway, is her son. Megan's dad, the third sibling, moved to Arizona and sends a fruit basket. Smart man. Megan and Pete haven't spoken since the driveway. She texted him on his birthday. He sent back a thumbs-up.
 
 At 5:40, Greg answers. He's Megan's brother-in-law, and he's come along every year since his divorce. *I'm in. I'll park on the lawn.*
 

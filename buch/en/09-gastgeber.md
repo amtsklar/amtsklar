@@ -1,6 +1,6 @@
 # For Hosts: You Are Not a Hotel
 
-It's 11 p.m. The kitchen looks like it's been raided, and you're standing in the middle of it with a dish towel. From the living room somebody says, "Well, that was nice."
+It's 11 p.m. The kitchen looks like it was hosted by raccoons, and you're standing in the middle of it with a dish towel. From the living room somebody says, "Well, that was nice."
 
 If you know this scene, this chapter is for you. If you're the one in the living room, it's especially for you.
 
@@ -40,7 +40,7 @@ If you're a guest and you get to pick: take the drinks. I do it at Easter. Every
 
 ## Less Holiday
 
-Ask everyone: "If we only did three things this year, which ones matter to you?" Maybe nobody is attached to the seven side dishes. Maybe everyone is attached to a different one.
+Ask everyone: "If we only did three things this year, which ones matter to you?" Maybe the seven side dishes don't have a single fan. Maybe everyone is attached to a different one.
 
 You officially have permission for:
 
@@ -104,11 +104,11 @@ They're on the counter, coiled up, with a twist tie around them. He looks at the
 
 "I said it was good."
 
-"Carol always did it at 325."
+"Carol always did it at 325," says Linda.
 
 He dries the glass some more. It's been dry for a while.
 
-It'll be three years in March. There's still an index card on his refrigerator, in her handwriting. *325. Do NOT keep opening the oven, Pete.*
+It'll be three years in March since she died. There's still an index card on his refrigerator, in her handwriting. *325. Do NOT keep opening the oven, Pete.*
 
 "Does Megan know that?" asks Linda.
 

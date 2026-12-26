@@ -95,7 +95,7 @@ It would be nice if everyone gave up after two sentences. It could also have gon
 
 **Megan:** *(stands up, takes two plates)* "I'll be in the kitchen. Who wants coffee?"
 
-Three times is enough. After that you don't talk anymore, you **move**. If he keeps going, he keeps going without you. And if it starts all over after coffee: coat, thank you, home. Your partner wants to stay? Then one of you goes now and the other one follows. Work that out beforehand. Whoever's driving hasn't been drinking. And let Pete have the last word. You have the car keys.
+Three times is enough. After that you don't talk anymore, you **move**. If he keeps going, he keeps going without you. And if it starts all over after coffee: coat, thank you, home. Your partner wants to stay? Then one of you goes now and the other one follows. Work that out beforehand. And whoever's driving stays sober. And let Pete have the last word. You have the car keys.
 
 ## The Quiche Again, This Time with the Formula
 

@@ -48,7 +48,7 @@ And around six, you say, "The kids are exhausted." It's the best exit line there
 
 ## When the Grown-Ups Fight
 
-Kids notice a fight long before it gets loud. Not every disagreement is bad for them. What's hard is when nobody explains what's going on, and when it never ends.
+Kids notice a fight long before it gets loud. Not every disagreement is bad for them. What's hard is when they don't get told what's going on, and when it never ends.
 
 Three things to say afterward:
 

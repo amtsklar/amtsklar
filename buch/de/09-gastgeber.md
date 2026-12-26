@@ -96,7 +96,7 @@ Wer einlädt, darf den Rahmen setzen. Sag ihn vorher, freundlich und für alle g
 
 > „Wir freuen uns auf euch. Zwei Bitten: Politik bleibt draußen, und geraucht wird auf der Terrasse. Um fünf machen wir Schluss, dann fallen die Kinder um.“
 
-Hält sich jemand nicht daran, geht es zu wie im Betrieb. Zuerst kommt das Gespräch unter vier Augen („Du, das war ausgemacht“), dann die Abmahnung („Wenn das weitergeht, ist der Abend für heute vorbei“) und dann das Taxi. Das rufst du ruhig und ohne Rede. Eine Abfindung gibt es nicht, höchstens Kartoffelsalat in der Tupperdose.
+Hält sich jemand nicht daran, sagst du es ihm zuerst unter vier Augen: „Du, das war ausgemacht.“ Dann einmal deutlich: „Wenn das weitergeht, ist der Abend für heute vorbei.“ Und dann rufst du ein Taxi, ruhig und ohne Rede. Den Kartoffelsalat in der Tupperdose gibst du ihm trotzdem mit.
 
 ## Der Stuhl: Am Morgen danach
 
@@ -116,11 +116,11 @@ Er schaut. Der Stuhl steht da wie ein Stuhl. Dann nimmt Peter ein Geschirrtuch v
 
 „Ich weiß“, sagt Peter. Nach einer Weile sagt er: „Hab ich geschmeckt.“
 
-Drei Jahre sind es im März. Gerda nimmt den Zettel vom Kühlschrank und legt ihn neben die Gläser. Ein Briefumschlag vom Finanzamt, hinten beschrieben. *Brühe heiß drüber, nicht warm. HEISS, Peter.*
+Drei Jahre ist sie im März tot. Gerda nimmt den Zettel vom Kühlschrank und legt ihn neben die Gläser. Ein Briefumschlag vom Finanzamt, hinten beschrieben. *Brühe heiß drüber, nicht warm. HEISS, Peter.*
 
 Gerda spült. Peter trocknet ab.
 
-„Weiß Lena das?“, fragt Gerda. „Warum du bei dem Salat so wirst?“
+„Weiß Lena das?“, fragt Gerda.
 
 „Ist doch nur Salat“, sagt Peter.
 

@@ -70,7 +70,7 @@ Protokoll einer Vernehmung, erster Feiertag, 13.20 Uhr. Der Beamte sitzt neben d
 >
 > **Er:** „Na, mit Kindern. Ihr seid doch jetzt auch schon … wie alt bist du? Und das mit dem Haus?“
 
-Meistens ist es keine Bosheit. Wer dich zweimal im Jahr sieht, kennt nur noch die großen Fragen. Heirat, Haus, Kind: Daran hat er selbst abgehakt, ob ein Leben gelingt, und dass bei dir noch Kästchen frei sind, macht ihn nervös.
+Wer dich zweimal im Jahr sieht, kennt nur noch die großen Fragen. Heirat, Haus, Kind: Daran hat er selbst abgehakt, ob ein Leben gelingt, und dass bei dir noch Kästchen frei sind, macht ihn nervös.
 
 Dich trifft es vielleicht mitten in etwas, das er nicht weiß. Das darfst du zeigen, ohne es zu erklären.
 
@@ -208,7 +208,7 @@ Du willst aus reinem Trotz die Serviette falsch falten. Schau vorher noch einmal
 >
 > **Besondere Kennzeichen:** bläuliches Licht im Gesicht.
 >
-> Er reagiert auf seinen Namen nicht, auf „WLAN ist weg“ sofort. Sachdienliche Hinweise bitte an die Küche, dort wird jemand zum Abtrocknen gesucht.
+> Auf seinen Namen antwortet er mit „Gleich“. Das war um 17 Uhr. Sachdienliche Hinweise bitte an die Küche, dort wird jemand zum Abtrocknen gesucht.
 
 Von außen sieht es aus, als wären wir ihm alle egal. Frag ihn, bevor du es glaubst. Manche machen zu, wenn es zu laut wird, zu eng und zu viele Fragen auf einmal kommen. Manche sind auch einfach bequem, und mit neunzehn weiß man oft selbst nicht, was von beidem es gerade ist.
 
@@ -267,7 +267,7 @@ Den Spruch macht das nicht besser.
 
 *Was macht es größer? Dass ich ihm erkläre, dass das ein richtiger Beruf ist.*
 
-Einen Satz gäbe es, der ihn sofort zum Schweigen bringen würde. Sie hat ihn seit zwei Jahren auf der Zunge. Sie schreibt ihn nicht auf.
+Einen Satz gäbe es, der ihn sofort zum Schweigen bringen würde. Sie hat ihn seit mehr als zwei Jahren auf der Zunge. Sie schreibt ihn nicht auf.
 
 *Zähmsatz: Meine Arbeit ist heute kein Thema.*
 

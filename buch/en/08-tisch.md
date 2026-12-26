@@ -20,7 +20,7 @@ When researchers looked at phone location data from Thanksgiving 2016, right aft
 - *The meme in the family chat:* Mute. Not a comment, not a thumbs-down. Mute.
 - *"So who did you vote for?":* "Secret ballot. Greatest thing about this country."
 
-**When the formula fails.** For this we need a different uncle. Let's call him Ray. Ray makes Pete look like Switzerland:
+**When the formula fails.** Pete, for all his faults, will eventually take a hint. For this we need an uncle who won't. Let's call him Ray:
 
 > **Uncle Ray:** "Say what you want, your side is ruining this country."
 >
@@ -116,7 +116,7 @@ These three travel in a pack. A main course takes twenty-two minutes, which is p
 
 **Re: 5:39.** If somebody scolds your child, get down on their level and talk to your child first. Then, to the adult: "If there's a problem, tell me. I'll handle it."
 
-**Re: 5:48.** In families, money is rarely just money. It's love, with receipts. So the inheritance gets its own date, its own agenda, and if needed a lawyer or a mediator. Never pie. As for gifts, "Thank you for thinking of me" is enough. It's true even when it's your third air fryer.
+**Re: 5:48.** In families, money is rarely just money. It's love, with receipts. So the inheritance gets its own date, its own agenda, and, if needed, a lawyer or a mediator. What it doesn't get is pie. As for gifts, "Thank you for thinking of me" is enough. It's true even when it's your third air fryer.
 
 ## 7. "Remember When You…?"
 
@@ -196,7 +196,7 @@ For a while it's very quiet.
 
 Grandma laughs first.
 
-At eight o'clock, Greg's Subaru won't start. Linda had vetoed the lawn, so he'd backed in at the very end of the driveway, pointed at the street for a quick getaway. Now nobody else is going anywhere, either. Eight people stand on the porch with foil-covered plates and look at it.
+At eight o'clock, Greg's Subaru won't start. Linda had vetoed the lawn, so he'd backed in at the very end of the driveway, pointed at the street for a quick getaway. Now everybody else is stuck, too. Eight people stand on the porch with foil-covered plates and look at it.
 
 One person can leave. Pete, who's been on ginger ale all day and has made sure everybody knows it, zips up his jacket and walks down to the street, and everybody hears the truck start on the first try. The headlights swing around. Then they turn in at the driveway, slowly, and stop nose to nose with the Subaru.
 

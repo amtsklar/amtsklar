@@ -1,6 +1,6 @@
 # In-Laws, Exes, and Blended Families: Same Team First
 
-Your own family is weird, but you know the weirdness. Your partner's family didn't come with a manual. You don't know that at the Millers' nobody ever takes the last roll. Until you take it.
+Your own family is weird, but you know the weirdness. Your partner's family didn't come with a manual. You don't know that at the Millers', you never take the last roll. Until you take it.
 
 ## Rule One: Everyone Tames Their Own Relatives
 
@@ -87,6 +87,6 @@ Beforehand, tell them it's okay to look forward to seeing the other parent. They
 
 When someone new joins, whether a new partner, a stepchild, or your daughter's girlfriend, give them three pieces of information up front (who's who, what's the touchy subject, where's the bathroom) and one job. In hiring, that's called onboarding. Most families skip it and just wait to see who cracks. But it's hard to feel like a stranger while you're in charge of the ice.
 
-Just don't overdo it right away. We once had a new hire who signed the contract and picked up the full kit: work clothes, brand-new shoes, a hard hat, a cap, an umbrella, sunglasses. The next day he was gone. Phone dead. The bed in the company housing hadn't been slept in. Our best guess is that he was on a train home that same night, ready for any weather. We never saw him again. Or the umbrella.
+Just don't overdo it right away. We once had a new hire who signed the contract and picked up a full set of gear: work clothes, brand-new shoes, a hard hat, a cap, an umbrella, sunglasses. The next day he was gone. Phone dead. The bed in the company housing hadn't been slept in. Our best guess is that he was on a train home that same night, ready for any weather. We never saw him again. Or the umbrella.
 
 

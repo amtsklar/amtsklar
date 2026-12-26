@@ -8,7 +8,7 @@ Nobody leaves like that over twenty-five degrees. Two alarm systems went off: on
 
 Imagine two people working inside your head. There's a **professor**: smart, patient, a little slow. She knows about consequences, context, and the phrase "let it go." And there's a **security guard**: fast, loud, and always on duty. He only has one question: *Danger, or no danger?*
 
-Normally the professor runs the place. Under stress, that changes. Even mild stress that you can't control can quickly slow down the very part of the brain that handles thinking things through and self-control.[^prefrontal] The guard shoves the professor off her chair and grabs the microphone.
+Normally the professor runs the place. Under stress, that changes. Even mild stress that you can't control can quickly slow down the very part of the brain that handles thinking things through and self-control.[^prefrontal] The guard locks the professor in the supply closet and grabs the microphone.
 
 ![Inside the head, the security guard has taken the controls while reason sits tied up next to him.](bilder/{L}/zentrale.png)
 
@@ -55,19 +55,37 @@ You don't get to pick. **Freezing** is the one people hold against themselves: "
 
 That's why the good line comes to you in the shower. The professor's back on duty.
 
-## What to Do While the Alarm Is On
+## The Same Forty Seconds, Take Three
 
 ![An anger curve shoots up steeply and comes down slowly.](bilder/{L}/kurve.png)
 
-**With him:**
+Let's run it again. Pete's on his feet, and this time everybody wants to help.
 
-1. **Don't explain.** The professor can't come to the phone. Every argument goes to the guard, and to him it's an attack.
-2. **Get quieter, get slower.** Short sentences. "I hear you." "Let's take a break."
-3. **Break up the audience.** "Kids, who wants to help me in the kitchen?" Without an audience, there's less to defend.
-4. **Give him room.** Don't block his way, don't grab his arm, don't follow him. (If he's been drinking and he's got his keys, somebody he likes offers him a ride. If he drives anyway, call 911.)
-5. **Never say:** "Calm down!" Anybody calm enough to take that advice doesn't need it.
+> **Greg:** "Whoa, whoa. Calm down!"
+>
+> *(Cut. In the history of calming down, that has never been how it started. Again.)*
+>
+> **Josh:** "Technically, the USDA says…"
+>
+> *(Cut. The professor can't come to the phone. Every argument goes to the guard, and to him it's an attack.)*
+>
+> **Linda,** quietly: "Pete. Let's take a break."
+>
+> *(Good. Quieter, slower, short sentences.)*
+>
+> **Megan:** "Kids, who wants to help me in the kitchen?"
+>
+> *(Very good. Without an audience, there's less to defend.)*
+>
+> **Pete** heads for the door.
+>
+> *(Let him. Don't grab his arm, don't follow him. Greg, go move your car.)*
 
-**With yourself,** three things are enough: both feet on the floor, three breaths that are longer going out than coming in, and the question of whether something's really on fire or just loud. If the mean line's already on the tip of your tongue, go to the garage fridge. In the history of the American family, no trip to the garage fridge has ever been questioned.
+Maybe Pete still leaves. But he leaves slower, he takes his glasses, and he gets out of the driveway.
+
+(If somebody's been drinking and he's got his keys, someone he likes offers him a ride. If he drives anyway, call 911.)
+
+And you? For yourself, three things are enough: both feet on the floor, three breaths that are longer going out than coming in, and the question of whether something's really on fire or just loud. If the mean line's already on the tip of your tongue, go to the garage fridge. No trip to the garage fridge has ever been questioned.
 
 And if something is on fire, meaning somebody threatens, throws things, hits, blocks your way, or scares you: then your alarm is right. Get yourself and the kids to safety and get help. That's what Chapter 14 and the numbers in the back are for.
 
@@ -84,7 +102,7 @@ But dining rooms never had a scale. Until now.
 | **Storm warning** | "I'm just saying." |
 | **Category 1** | Somebody mentions a year. |
 | **Category 2** | "You're just like your mother." Your mother is right there. |
-| **Category 3** | Three people talking, nobody listening, and Greg has gone to check on the grill. It's November. There is no grill. |
+| **Category 3** | Three people are talking, none are listening, and Greg has gone to check on the grill. It's November. There is no grill. |
 | **Category 4** | "Fine! We'll just go, then!" |
 | **Category 5** | The driveway. |
 
@@ -100,9 +118,7 @@ And when is the storm over? Later than anybody thinks. Ten minutes of fresh air 
 
 ## Three in the Morning: The Replay
 
-You're in bed, running the scene again. This time you deliver the perfect line. Pete is speechless. Everybody claps. Encore.
-
-It feels like processing. But people who brood get mad faster at the next little thing.[^brooding] The next little thing is your spouse, at breakfast, who bought the wrong coffee creamer.
+You're in bed, running the scene again. This time you deliver the perfect line. Pete is speechless. Everybody claps. Encore. It feels like processing. But people who brood get mad faster at the next little thing.[^brooding] The next little thing is your spouse, at breakfast, who bought the wrong coffee creamer.
 
 So write it down once, put the paper away, and tell one person instead of seven. (Unless there were threats or violence. Then keep telling people until somebody helps.)
 

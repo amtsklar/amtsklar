@@ -30,6 +30,8 @@ Then you didn't lose face. You lost your temper for a minute. What counts is wha
 
 > "That was too loud. I'm sorry about my tone. I stand by what I said."
 
+(That's enough if only the volume was wrong. If the words were wrong, too, drop the last sentence and see Chapter 13.)
+
 Apologizing for your tone isn't backing down on the substance. Someone who can come back and say that ends up looking better than the person who never raised their voice and has been sulking since May.
 
 ## From My Day Job: The Man in the Swim Trunks
@@ -85,4 +87,4 @@ It does. Half an hour later, two grown men are sitting in a parked car in the dr
 
 You don't have to smile while somebody cuts you down. Saying "No, not like this" and leaving is plenty.
 
-And you don't owe a bridge to someone who humiliates you systematically. That bridge, you're allowed to burn.
+And you don't owe a bridge to someone who humiliates you systematically. That's one bridge you're allowed to burn.

@@ -34,7 +34,7 @@ And there it is. You don't care about insurance. You have never once asked anybo
 
 Hardly anyone is truly envious of the billionaire on TV, and he has a boat that carries a smaller boat. The psychologist Abraham Tesser explained this well: somebody else's success stings most when that person is **close to us** and happens to be good at exactly the thing **that matters to us.**[^closeness] If you never wanted a boat, you're happy for your brother. If you've had a picture of one on your fridge since college, you're asking about insurance.
 
-Envy also comes in two varieties.[^envy] One says, *I want to get there, too.* The other says, *They shouldn't have that.* The first one opens a savings account. The second one says at dinner, "Well, must be nice to have that kind of money."
+Envy also comes in two varieties.[^envy] One says, *I want to get there, too.* The other says, *They shouldn't have that.* The first one starts saving. The second one says at dinner, "Well, must be nice to have that kind of money."
 
 What if it's your boat? Then don't shrink. You don't have to apologize for things going well. But three sentences about it will do, and after that, ask him about something he's good at, because you want to know.
 

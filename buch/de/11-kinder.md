@@ -24,7 +24,7 @@ Macht dein Kind um eine bestimmte Person plötzlich einen Bogen, frag später in
 >
 > **16.30 Uhr.** Es gibt keine Plätzchen mehr, weil ich sonst keinen Hunger habe. Ich habe aber Hunger. Darum wollte ich ja die Plätzchen.
 >
-> **17 Uhr.** Ich soll Blockflöte spielen. Elf Leute schauen mich an. Papa sagt, gestern konnte sie's noch.
+> **17 Uhr.** Ich soll Blockflöte spielen. Alle schauen mich an. Auch die Frau. Papa sagt, gestern konnte sie's noch.
 >
 > **17.30 Uhr.** Geschenke! Ich hab den Bagger schon. Ich sage, dass ich den Bagger schon hab. Alle schauen Mama an. Mama kann nichts dafür, der Bagger ist von Onkel Rolf.
 >

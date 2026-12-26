@@ -30,6 +30,8 @@ Dann hast du nicht dein Gesicht verloren, sondern kurz deine Nerven. Es kommt da
 
 > „Das war zu laut. Der Ton tut mir leid. In der Sache bleib ich dabei.“
 
+(Das reicht, wenn nur die Lautstärke falsch war. Waren auch die Worte falsch, lass den letzten Satz weg und lies Kapitel 13.)
+
 Eine Entschuldigung für den Ton ist kein Rückzug in der Sache. Wer zurückkommt und das sagen kann, steht am Ende besser da als der, der nie laut wurde und seit Mai schmollt.
 
 ## Aus meinem Beruf: Der Mann in der Badehose

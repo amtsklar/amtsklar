@@ -72,11 +72,11 @@ Agree on three things:
 
 ## And the Difficult One? Call Him.
 
-Almost everybody forgets this: the whole family talks **about** Uncle Pete, and nobody talks **to** him. Yet a phone call beforehand is so much easier than a line in front of an audience:
+Almost everybody forgets this: the whole family talks **about** Uncle Pete, and hardly anyone talks **to** him. Yet a phone call beforehand is so much easier than a line in front of an audience:
 
 > "Pete, I'm looking forward to seeing you. One favor: I can't do politics this year. Would you teach the kids poker instead?"
 
-One nice thing, one request, one job. That's how Megan did it, too, back in Chapter 4. He doesn't lose face in front of anyone. (This is for people who get on your nerves. Someone who scares you doesn't get a call.)
+One nice thing, one request, one job. That's how Megan did it, too, back in Chapter 4. As you've read, it didn't stop the crack. It got him to the door with a pie, and it meant she had her line ready. He doesn't lose face in front of anyone. (This is for people who get on your nerves. Someone who scares you doesn't get a call.)
 
 ## One Week Out: If-Then Plans
 
@@ -92,12 +92,12 @@ Three at most. Write them down and put the note in your pocket.
 
 ## If You're Flying In
 
-Three-day visits are where good intentions go to die. A few rules from people who've done it:
+Fish and visitors stink after three days, said Benjamin Franklin, and he never shared an air mattress. A few rules from people who've done it:
 
 - **Rent the car.** Yes, your dad offered to pick you up. A person without a car is a hostage with a carry-on.
 - **Day one is for hugging, day two is for the holiday, day three is for leaving.** By day four, somebody will bring up your haircut.
 - **Schedule an errand a day.** Costco, a run, "I promised I'd see a friend." You'll come back nicer. So will they.
-- **Book the flight home before you book the flight there.** "Our flight's at eleven" is the only goodbye nobody argues with.
+- **Book the flight home before you book the flight there.** "Our flight's at eleven" ends every goodbye discussion.
 
 ## The Driveway: The Night Before
 

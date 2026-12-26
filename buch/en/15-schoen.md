@@ -46,10 +46,10 @@ If you only remember five things from this whole book, make it these:
 1. **Call ahead.** One sentence on the phone saves you ten at the table.
 2. **Take a sip of water** before you answer. The funniest line can wait.
 3. **One line, no footnotes.** Then go back to your potatoes.
-4. **Ask somebody a question nobody asks them.** Then listen to the answer, even if it's a long one.
+4. **Ask somebody a question they never get asked.** Then listen to the answer, even if it's a long one.
 5. **Leave while it's still nice.**
 
-Now fill this out. Use a pen. It looks more serious.
+Now fill this out. Use a pen. By October you'll want to erase it.
 
 > At the next holiday, I will not say "______________" to ______________.
 >

@@ -55,21 +55,39 @@ Du suchst es dir nicht aus. Gerade das **Erstarren** nehmen sich viele übel: �
 
 Der gute Satz fällt dir deshalb erst unter der Dusche ein. Da hat die Professorin den Schlüssel gefunden.
 
-## Was du tust, solange der Alarm läuft
+## Dieselben vierzig Sekunden, dritter Versuch
 
 ![Eine Wutkurve steigt steil an und fällt langsam ab.](bilder/{L}/kurve.png)
 
-**Bei ihm:**
+Spielen wir die Szene noch einmal. Peter steht, der Stuhl liegt, und diesmal wollen alle helfen.
 
-1. **Nicht erklären.** Die Professorin ist nicht am Apparat. Jedes Argument landet beim Wachmann, und für den ist es ein Angriff.
-2. **Leiser werden, langsamer werden.** Kurze Sätze. „Ich hör dich.“ „Wir machen eine Pause.“
-3. **Das Publikum auflösen.** „Kinder, wer hilft mir in der Küche?“ Ohne Zuschauer gibt es weniger zu verteidigen.
-4. **Platz lassen.** Nicht in den Weg stellen, nicht am Arm nehmen, nicht nachlaufen. (Hat er getrunken und den Autoschlüssel in der Hand, bietet ihm jemand, den er mag, ein Taxi oder das Sofa an. Fährt er trotzdem, ruft ihr die Polizei.)
-5. **Nie sagen:** „Beruhig dich!“ Darauf hat noch nie jemand geantwortet: „Stimmt, danke.“
+> **Jürgen:** „Jetzt beruhig dich doch mal!“
+>
+> *(Stopp. Das hat noch nie jemanden beruhigt. Noch mal.)*
+>
+> **Tom:** „Rein sachlich hat Lena ja gar nicht behauptet, dass …“
+>
+> *(Stopp. Die Professorin ist in der Besenkammer. Jedes Argument landet beim Wachmann, und für den ist es ein Angriff.)*
+>
+> **Gerda**, leise: „Peter. Wir machen eine Pause.“
+>
+> *(Gut. Leiser werden, langsamer werden, kurze Sätze.)*
+>
+> **Lena:** „Kinder, wer hilft mir in der Küche?“
+>
+> *(Sehr gut. Ohne Zuschauer gibt es weniger zu verteidigen.)*
+>
+> **Peter** will zur Tür.
+>
+> *(Lassen. Nicht festhalten, nicht nachlaufen. Jürgen, du stehst im Weg.)*
 
-**Bei dir** reichen drei Dinge: beide Füße auf den Boden, drei Atemzüge, bei denen du länger aus- als einatmest, und die Frage, ob es wirklich brennt oder nur laut ist. Liegt der böse Satz schon auf der Zunge, geh aufs Klo. Das ist der einzige Raum, in den dir keiner nachkommt, es sei denn, du hast Kinder.
+Vielleicht geht Peter trotzdem. Aber er geht langsamer, und er nimmt den Mantel mit.
 
-Und wenn es doch brennt, wenn also jemand droht, wirft, schlägt, dir den Weg versperrt oder du Angst vor ihm hast: Dann gilt dein Alarm. Bring dich und die Kinder in Sicherheit und hol Hilfe. Kapitel 14 und die Nummern am Ende sind dafür da.
+(Hat jemand getrunken und den Autoschlüssel in der Hand, bietet ihm einer, den er mag, ein Taxi oder das Sofa an. Fährt er trotzdem, ruft ihr die Polizei.)
+
+Und du? Für dich selbst reichen drei Dinge: beide Füße auf den Boden, drei Atemzüge, bei denen du länger aus- als einatmest, und die Frage, ob es wirklich brennt oder nur laut ist. Liegt der böse Satz schon auf der Zunge, geh aufs Klo. Das ist der einzige Raum, in den dir keiner nachkommt, es sei denn, du hast Kinder.
+
+Und wenn es doch brennt, wenn also jemand droht, wirft, schlägt, dir den Weg versperrt oder du Angst vor ihm hast: Dann gilt dein Alarm. Bring dich und die Kinder in Sicherheit und hol Hilfe. Dafür gibt es Kapitel 14 und die Nummern am Ende.
 
 ## Windstärke am Tisch
 
@@ -98,9 +116,7 @@ Und wann ist der Sturm vorbei? Später, als alle glauben. Zehn Minuten frische L
 
 ## Nachts um drei: Das Kopfkino
 
-Du liegst im Bett und spielst die Szene noch einmal durch. Diesmal sagst du den perfekten Satz. Peter ist sprachlos. Alle klatschen. Zugabe.
-
-Fühlt sich an wie Verarbeiten. Aber wer grübelt, wird danach schneller bei Kleinigkeiten wütend.[^gruebeln] Die Kleinigkeit ist am nächsten Morgen dein Partner, der die falschen Brötchen geholt hat.
+Du liegst im Bett und spielst die Szene noch einmal durch. Diesmal sagst du den perfekten Satz. Peter ist sprachlos. Alle klatschen. Zugabe. Fühlt sich an wie Verarbeiten. Aber wer grübelt, wird danach schneller bei Kleinigkeiten wütend.[^gruebeln] Die Kleinigkeit ist am nächsten Morgen dein Partner, der die falschen Brötchen geholt hat.
 
 Besser: Schreib es einmal auf, leg den Zettel weg und erzähl es einer Person statt sieben. (Außer es ging um Drohungen oder Gewalt. Dann erzähl es, bis dir jemand hilft.)
 

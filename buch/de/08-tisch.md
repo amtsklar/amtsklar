@@ -19,7 +19,7 @@ Viele machen deshalb vorher einen Bogen: In einer Umfrage von 2023 wollten 30 Pr
 - *Das Video im Familienchat:* Stumm schalten. Kein Kommentar, kein Daumen nach unten.
 - *„Und, wen hast du gewählt?“:* „Das ist geheim. Steht im Grundgesetz. Noch Rotkohl?“
 
-**Wenn die Formel nicht reicht.** Dafür brauchen wir einen anderen Onkel, sagen wir Dieter. Neben Dieter ist Peter Windstärke zwei:
+**Wenn die Formel nicht reicht.** Peter versteht irgendwann einen Wink. Dafür brauchen wir einen Onkel, der keinen versteht, sagen wir Dieter:
 
 > **Dieter:** „Leute wie du machen dieses Land kaputt.“
 >
@@ -51,7 +51,7 @@ Und schon steht Jürgen im Ring, jemand weint, und jemand anders sagt „Verfass
 
 **Satz:** „Über meinen Körper reden wir nicht. Gibst du mir das Salz?“
 
-**Bei vegan oder vegetarisch:** „Da ist doch nur ein bisschen Speck drin.“ Satz: „Ich hab mir was mitgebracht. Es reicht auch für dich.“ An alle anderen: Niemand nimmt euch die Gans weg. Und an alle, die gern bekehren: Wenn sie schon auf dem Tisch steht, ist es für die Gans zu spät.
+**Bei vegan oder vegetarisch:** „Da ist doch nur ein bisschen Speck drin.“ Satz: „Ich hab mir was mitgebracht. Es reicht auch für dich.“ An alle anderen: Niemand nimmt euch die Gans weg. Und an alle, die gern bekehren: Die Gans hört euch nicht mehr, und Onkel Peter hat noch nie zugehört.
 
 Und wenn du weißt, was jemand isst, dann stell es ihm hin und lass es dort stehen. Ich schreibe das aus gegebenem Anlass.
 
@@ -125,7 +125,7 @@ In jeder Familie bleibt man das, was man mit zwölf war: der Faule, die Brave, d
 
 ## 8. Der Klassiker ohne Thema
 
-Manchmal geht es um gar nichts. Zum Beispiel darum, wie man die Spülmaschine richtig einräumt. In Nordrhein-Westfalen ist das laut einer Umfrage der häufigste Haushaltsstreit unter Paaren.[^spuel] Meistens ist da jemand müde, hungrig oder hört noch immer ein altes „Du hörst mir nie zu“.
+Manchmal geht es um gar nichts. Zum Beispiel darum, wie man die Spülmaschine richtig einräumt. In Nordrhein-Westfalen ist das laut einer Umfrage der häufigste Haushaltsstreit unter Paaren.[^spuel] Es gibt genau eine richtige Art, und in jedem Haushalt wohnen zwei Leute, die sie kennen. Um Teller geht es dabei selten. Meistens ist jemand müde, hungrig oder hört noch immer ein altes „Du hörst mir nie zu“.
 
 **Satz:** „Ich glaub, wir sind beide fertig. Machen wir zehn Minuten Pause?“
 
@@ -215,4 +215,4 @@ Als er geht, hält Gerda ihm den alten Mantel hin. Er zieht ihn über den neuen.
 
 „Gut war er.“
 
-Erst im Auto fällt Lena auf, dass er zu dem Satz über das Schreiben nichts mehr gesagt hat.
+Erst im Auto fällt Lena auf, dass er sich für das mit dem Schreiben nicht entschuldigt hat.

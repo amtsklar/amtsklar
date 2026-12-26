@@ -14,7 +14,7 @@ Then one of the two comes along, picks it up, and puts it somewhere else.
 
 She's not even wrong. But she says it like she's looking down from a balcony, and what it means is: Shut your mouth, you don't get a say here.
 
-My wife says there's a nicer way to put that. We're not in grade school.
+My wife tells her there's a nicer way to put that. We're not in grade school.
 
 And then me, future author of a book about staying calm:
 

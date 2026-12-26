@@ -72,7 +72,7 @@ Das vergessen fast alle: Die ganze Familie redet **über** Onkel Peter, und kein
 
 > „Peter, ich freu mich auf dich. Eine Bitte: Politik halt ich dieses Jahr nicht aus. Bringst du dafür den Kindern Pokern bei?“
 
-Eine Freude, eine Bitte, eine Aufgabe. So hat es auch Lena in Kapitel 4 gemacht. Er verliert vor niemandem das Gesicht. (Das gilt für Nervensägen. Wer dir Angst macht, bekommt keinen Anruf.)
+Eine Freude, eine Bitte, eine Aufgabe. So hat es auch Lena in Kapitel 4 gemacht. Gestichelt hat er trotzdem, wie du weißt. Aber er stand mit einem Stollen vor der Tür, und sie hatte ihren Satz schon fertig. Er verliert vor niemandem das Gesicht. (Das gilt für Nervensägen. Wer dir Angst macht, bekommt keinen Anruf.)
 
 ## Eine Woche vorher: Wenn-dann-Sätze
 
@@ -142,7 +142,7 @@ Die anderen vier Schrauben gehen schneller. **Uhrzeit:** mittags statt abends. *
 
 ## Am Tag selbst
 
-- Iss etwas, bevor du losfährst. Hungrig ist jeder Mensch ein schwieriger Verwandter.
+- Iss etwas, bevor du losfährst.
 - Park so, dass du nicht zugeparkt wirst. Das ist der wichtigste praktische Rat in diesem Buch. Mit der Bahn da oder für vier Tage bei den Eltern einquartiert? Dann such dir vorher deinen Ausgang: die Zugverbindung, das Taxi, die Cousine mit dem Sofa.
 - Bleib zwei Minuten im Auto sitzen. Lies deinen Zettel. Dann geh rein und umarm die, die du magst, zuerst.
 

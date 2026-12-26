@@ -22,7 +22,7 @@ Auf dem Boot heißt das Beidrehen. Man stellt das Vorsegel absichtlich falsch he
 
 Klingt albern, hört aber keiner: Sprich dich dabei im Kopf mit deinem Namen an. Nicht „Warum trifft mich das immer?“, sondern „Ruhig, Markus.“ Oder: „Okay, Sabine, was ist jetzt klug?“ Du redest dann mit dir wie mit einem Freund, und zu Freunden ist man meistens klüger.
 
-Beides ist im Labor untersucht: Gefühle zu benennen und sich selbst beim Namen zu nennen kann den inneren Alarm leiser stellen.[^label]^,^[^name] Im Labor saß zwar kein Onkel Peter. Aber der Versuch kostet dich zwei Sekunden.
+Beides ist im Labor untersucht: Gefühle zu benennen und sich selbst beim Namen zu nennen kann den inneren Alarm leiser stellen.[^label]^,^[^name] Der Versuch kostet dich zwei Sekunden.
 
 ## A: Anerkennen
 
@@ -109,7 +109,7 @@ Du erinnerst dich: zwei Quiches, ein Grinsen, ein Wort, das jetzt auf einem Umsc
 
 - **Z:** ausgelassen.
 - **A:** auch ausgelassen. Dabei stimmte es ja, es gab noch jemanden ohne Speck.
-- **H:** vorhanden. Im Ton noch Luft nach oben. Und dass „Arschloch“ in diesem Buch ein Verhalten ist und keine Person, hätte ich dazusagen können.
+- **H:** vorhanden, aber streng genommen eine Forderung und keine Grenze. Im Ton noch Luft nach oben. Und dass „Arschloch“ in diesem Buch ein Verhalten ist und keine Person, hätte ich dazusagen können.
 - **M:** Fehlanzeige. Ich bin in die Verlängerung gegangen.
 
 Und merk dir den Trick mit dem Bewirten. Eben ging es noch um ihren Ton. Einen Satz später geht es darum, ob ich faul bin. Der Spieß ist umgedreht, und wer jetzt seine Weingläser aufzählt, hat schon verloren. (Ich weiß. Du hast die Liste ja gelesen.) Besser: „Darüber können wir gern reden. Gerade ging es um den Ton.“

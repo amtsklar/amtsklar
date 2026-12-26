@@ -25,7 +25,7 @@ For everybody else: Count how often you think, "Well, yeah, actually." This isn'
 
 **7 to 10:** That was unpleasant, and you still counted honestly. Very few people can do that, so start with one single item.
 
-I didn't think of myself on number 10, either, by the way. I thought of two people. That probably counts double.
+I didn't think of myself on number 10, either, by the way. I thought of two people.
 
 ## Species Number 11: You
 
@@ -70,7 +70,7 @@ It was probably meant as a joke. And it probably stung a little, which is fine.
 
 Maybe you're the Pete in your family. The one who makes everyone roll their eyes, coordinate beforehand, and exhale afterward. That's not a nice feeling, and most advice books have nothing to say about it, because they're only written for the others.
 
-Maybe it crept up on you. People used to ask you things. Now nobody asks, so you tell them anyway. Maybe you can't hear everything at the big table anymore, so you'd rather do the talking. Maybe it's very quiet at home most of the time, and three days a year it all has to come out.
+Maybe it crept up on you. People used to ask you things. Now they don't ask, so you tell them anyway. Maybe you can't hear everything at the big table anymore, so you'd rather do the talking. Maybe it's very quiet at home most of the time, and three days a year it all has to come out.
 
 That explains it. It doesn't excuse hurting someone. But you can do something with it:
 
@@ -104,7 +104,7 @@ Megan doesn't say anything. She's afraid he'll stop.
 
 She can hear his kitchen clock.
 
-So here it is, the sentence. It's been on the tip of her tongue for two years, and every time, she would have said it to win. She waits until it doesn't feel like that anymore.
+So here it is, the sentence. It's been on the tip of her tongue for almost three years, and every time, she would have said it to win. She waits until it doesn't feel like that anymore.
 
 "I wrote Carol's. Linda asked me to. We should have told you."
 

@@ -152,11 +152,11 @@ He's been flying this route for years, and he's never once been delayed:
 - **4:30** very charming
 - **6:00** loud
 - **7:15** "You want to know the truth?"
-- **8:00** weepy or mean, depending on the gate
+- **8:00** weepy or mean, and they never announce which
 
 What you hear at 7:15 isn't the truth, by the way. It's just the loudest passenger on board.
 
-And you? You're counting glasses and listening for the change in tone while you pretend to eat salad. People who grew up with someone like that often do it without noticing. Tonight somebody else can take the shift, or nobody can.
+And you? You're counting glasses and listening for the change in tone while you pretend to eat salad. People who grew up with someone like that often do it without noticing. Tonight, let somebody else take the shift.
 
 **Food:** arguing after six.
 
@@ -182,7 +182,7 @@ If the drinking runs the show every single year, no line will fix it. There's su
 >
 > **5:45** Peace on earth. Do not be late for this.
 
-She has a perfect holiday in her head, and none of you got the script. There's an Uncle Director, too. He's out front in a reflective vest nobody has ever asked him about, waving in cars that were already parking.
+She has a perfect holiday in her head, and none of you got the script. There's an Uncle Director, too. He's out front in a reflective vest he bought for this, waving in cars that were already parking.
 
 Out of pure spite, you want to fold the napkin wrong. Take another look at the call sheet first. Often it's a holiday from long ago that she's trying to reshoot, and somebody from the original cast isn't at the table anymore.
 
@@ -266,7 +266,7 @@ It doesn't make the crack any better.
 
 *What makes it bigger? Me explaining that it's a real job.*
 
-There's one sentence that would shut him up for good. It's been on the tip of her tongue for two years. She doesn't write it down.
+There's one sentence that would shut him up for good. It's been on the tip of her tongue for more than two years. She doesn't write it down.
 
 *Taming line: I'm not discussing my job today.*
 

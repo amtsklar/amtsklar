@@ -81,7 +81,7 @@ Nicole sits down. It stings, right where it always stings. She writes: *I know t
 
 After that, she cries for ten minutes.
 
-At six, her neighbor rings the bell. She's alone tonight, too, and she's holding a cake that has collapsed in the middle. They eat it anyway. Nobody says a word about Nicole's sweater. Around nine, Nicole notices that her shoulders are down. She'd never realized they were usually up.
+At six, her neighbor rings the bell. She's alone tonight, too, and she's holding a cake that has collapsed in the middle. They eat it anyway. Nicole's sweater goes unreviewed. Around nine, Nicole notices that her shoulders are down. She'd never realized they were usually up.
 
 ## Celebrating Alone
 
