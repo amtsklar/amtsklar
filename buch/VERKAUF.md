@@ -37,12 +37,22 @@ Später möglich: **Apple Books** direkt (70 %, KI-Kennzeichnung nötig).
 - [ ] Testmail an business@star-horizon.uk schicken und prüfen, ob sie ankommt
 - [ ] ISBN: für KDP nicht nötig, bei tolino gratis. Für einen britischen Verlag ist die britische ISBN-Agentur (Nielsen) zuständig, die folgenden Preise gelten für österreichische Verlage. Eigene österreichische ISBN: 83 € für eine, 170 € für zehn (zzgl. USt), Agentur bis 7.1.2027 geschlossen. EPUB und PDF brauchen getrennte Nummern
 - [ ] Titel auf Amazon.de und Amazon.com suchen, dazu Marken bei DPMA, Österreichischem Patentamt und USPTO. Geprüft wurden nur Websuche, Deutsche Nationalbibliothek und Open Library, das ist keine Rechtsfreigabe
-- [ ] US-Steuerformular im KDP-Konto: für eine Firma gilt W-8BEN-E statt W-8BEN. Welcher Steuersatz gilt, mit der Steuerberatung klären
-- [ ] Mit Steuerberatung klären: Die Ltd. meldet bisher Abschlüsse als ruhende Firma (dormant). Mit Bucheinnahmen ist sie wohl nicht mehr ruhend. Dazu: Steuerpflicht in Großbritannien und Österreich, Umsatzsteuer
+- [ ] Steuerfragen im KDP-Konto beantworten: als Firma (ergibt W-8BEN-E), Land Großbritannien, britische Firmen-Steuernummer (UTR). Ziel: 0 % statt 30 % US-Quellensteuer. Ob die Firma die Bedingungen des Steuerabkommens erfüllt, bestätigt die Steuerberatung
+- [ ] Mit Steuerberatung klären: Buchung der Bucheinnahmen in der Ltd., US-Formular, Umsatzsteuer
 - [ ] Ablieferung an die Österreichische Nationalbibliothek klären
 - [ ] Notrufnummern am Tag der Veröffentlichung noch einmal prüfen
 
 **Nicht geklärt:** Auszahlungsdetails auf ein österreichisches Konto bei KDP und Payhip, ob tolino englische Bücher nimmt, ob Payhip den ermäßigten eBook-Steuersatz anwendet.
+
+## Amazon KDP Schritt für Schritt
+
+1. Auf kdp.amazon.com ein Konto anlegen, Kontotyp Firma: STAR:HORIZON LTD mit der Anschrift aus dem Firmenregister
+2. Identität bestätigen: Amazon kann einen Ausweis einer vertretungsberechtigten Person verlangen
+3. Bankkonto der Firma eintragen
+4. Steuerfragen beantworten (siehe Checkliste)
+5. „Kindle eBook“ anlegen, für jedes Buch einmal: Sprache, Titel, Autor „Noel Truce“, Verlag STAR:HORIZON LTD, Verkaufstext von unten
+6. KI-Frage mit Ja beantworten, EPUB und Cover hochladen, ISBN leer lassen, Vorschau durchblättern
+7. KDP Select nicht ankreuzen, 70 % wählen, 3,99 € bzw. 3,99 $, veröffentlichen
 
 ## Wann starten?
 
