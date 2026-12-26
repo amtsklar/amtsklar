@@ -11,4 +11,5 @@ h2[id^="der-stuhl"],h2[id^="the-driveway"],section[id^="der-stuhl"]>h2,section[i
 ul,ol,table,blockquote,li,figure{page-break-inside:avoid;break-inside:avoid}
 h2[id^="der-stuhl"],h2[id^="the-driveway"],section[id^="der-stuhl"],section[id^="the-driveway"]{page-break-before:always;break-before:page}
 nav ol,nav li,ol.toc{page-break-inside:auto;break-inside:auto}
+nav ol,ol.toc{list-style:none;list-style-type:none;margin-left:0;padding-left:0}
 nav h1{margin-top:.5em}
