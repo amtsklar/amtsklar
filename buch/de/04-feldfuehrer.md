@@ -175,7 +175,7 @@ Ich war übrigens auch schon einer. Einen Witz lang. Meine Frau hat das geregelt
 | Art | Futter | Was es kleiner macht | Neue Stelle |
 |---|---|---|---|
 | **Trinker** | Diskussionen nach acht | Früh essen, früh fahren | Keine. Er hat frei. |
-| **Buchhalter** | Gegenrechnungen | Der Posten, den er nicht ausspricht | Kasse fürs Gemeinschaftsgeschenk |
+| **Buchhalter** | Gegenrechnungen | Der Posten, den er nicht ausspricht | Kasse fürs Geschenk |
 | **Handtuch** | Zurufe vor Publikum | Eine echte Bitte, leise | Technischer Dienst bei Oma |
 | **Witzbold** | Höfliches Mitlachen | „Ich find's nicht lustig.“ | Kindertisch |
 
