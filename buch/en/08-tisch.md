@@ -10,7 +10,7 @@ When researchers looked at phone location data from Thanksgiving 2016, right aft
 
 So say it ahead of time: "The table's a politics-free zone today. If you want to debate, the porch is ten degrees and all yours."
 
-If cable news is blaring, put the Lions on and let everybody yell at the same thing for once. If somebody shows up in the hat, say nothing. It was put on for your reaction. And if somebody asks who you voted for: "Secret ballot. Greatest thing about this country."
+If cable news is blaring, put the Lions on and let everybody yell at the same thing for once. If somebody shows up in the hat, say nothing. It was put on for your reaction.
 
 Pete, for all his faults, will eventually take a hint. Some uncles won't. Let's call this one Ray:
 
@@ -38,7 +38,7 @@ You did nothing wrong. Take the kids, the dog, and the pie, and move the party o
 
 **But never skip the line about Dana.** When someone gets put down for where they come from, their religion, their gender, or who they love, it's no longer a difference of opinion. To the person it's aimed at, your silence is louder than the remark.
 
-And if you honestly want to know what's eating Ray, ask him some other time, one-on-one: "When did this get so important to you?" It'll get you further than any fact-check. The porch is still available.
+And if you honestly want to know what's eating Ray, ask him some other time, one-on-one: "When did this get so important to you?" It'll get you further than any fact-check.
 
 **And religion?** Same rules. If you don't pray, sit quietly while others do; it takes thirty seconds and costs you nothing. If you do pray, keep grace a blessing and not a sermon aimed at the third chair on the left. And if someone won't come because your son is bringing his boyfriend: "He's invited. So are you. We eat at one."
 
@@ -118,11 +118,11 @@ These three travel in a pack. Thanksgiving dinner takes two days to cook and twe
 >
 > **5:53.** Pie. No casualties.
 
-**Re: 5:31.** It's meant as small talk, and it can still land right in the middle of a miscarriage or a breakup. If you like to ask things, try "What are you watching these days?" Everybody's watching something, and everybody thinks you should be, too. That's twenty minutes.
+**Re: 5:31.** It's meant as small talk, and it can still land right in the middle of a miscarriage or a breakup. If you like to ask things, try "What are you watching these days?" That's good for twenty minutes.
 
 **Re: 5:39.** If somebody scolds your child, get down on their level and talk to your child first. Then, to the adult: "If there's a problem, tell me. I'll handle it."
 
-**Re: 5:48.** In families, money is rarely just money. Usually somebody's working out who was loved more. So the inheritance gets its own date, its own agenda, and, if needed, a lawyer or a mediator. As for gifts, "Thank you for thinking of me" is enough.
+**Re: 5:48.** In families, money is rarely just money. Usually somebody's working out who was loved more. So the inheritance gets its own date, its own agenda, and, if needed, a lawyer or a mediator.
 
 ## 7 and 8. "Remember When You…?" and the Fight About Nothing
 
@@ -168,8 +168,6 @@ You can help, but you don't have to. Three things that work:
 
 If it gets physical, don't step in between. Get the kids out and call 911.
 
-And one thing rarely works: taking sides in an old fight when you've only heard half the backstory, which is practically always. (A mean crack doesn't need a backstory. You can speak up right away.)
-
 ## Getting Out the Door
 
 There are two American ways to leave a family dinner, and you should know both.
@@ -208,7 +206,7 @@ One person can leave. Pete, who's been on ginger ale all day and has made sure e
 
 Of course he has jumper cables.
 
-"Red on the dead one," he tells Eli, who gets to hold the flashlight from three steps back. "Red on the good one. Black on the good one. And the last one on Greg's engine block. Not on the battery! Bare metal!" He explains it four times. Eli asks a fifth.
+"Red on the dead one," he tells Eli, who gets to hold the flashlight from three steps back. "Red on the good one. Black on the good one. And the last one on Greg's engine block. Not on the battery! Bare metal!" He explains it four times. The fifth time, Eli explains it to him.
 
 When the Subaru's running, Linda comes down the steps with his old reading glasses. He sticks them on his cap, next to the new ones. Then he turns around to Megan.
 

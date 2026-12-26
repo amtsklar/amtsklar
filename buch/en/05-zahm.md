@@ -67,7 +67,7 @@ Don't give reasons. Every reason is something to argue with. "Because I'm on a d
 
 If they keep digging, say **the same line again.** Same words, same volume. After the third time it gets boring for everyone, and bored people go look for pie.
 
-**A boundary is not a demand.** "Stop it!" is a demand, and whether it's met is up to the other person. "If this topic keeps going, I'm taking a walk" is a boundary, because it describes what **you** will do. Only announce what you'll really do.
+**A boundary is not a demand.** "Stop it!" is a demand, and whether it's met is up to the other person. "If this topic keeps going, I'm taking a walk" is a boundary, because it describes what **you** will do. Only announce what you'll really do. Most of the time, your line is enough by itself. Save the boundary for whoever still isn't listening the third time.
 
 ## E: Exit the Topic (or the Room)
 
@@ -105,7 +105,7 @@ It's true. It's a very good story. Uncle Pete tells it better than Grandma, and 
 
 ## What If Pete Won't Quit?
 
-It would be nice if everyone gave up after two sentences. It could also have gone like this:
+Not everybody gives up after two sentences. It could just as easily have gone like this:
 
 **Pete:** "Oh great, now she's offended."
 
@@ -115,7 +115,7 @@ It would be nice if everyone gave up after two sentences. It could also have gon
 
 **Megan:** *(stands up, takes two plates)* "I'll be in the kitchen. Who wants coffee?"
 
-Three times is enough. After that you don't talk anymore, you **move**. If he keeps going, he keeps going without you. If it starts all over after coffee: coat, thank you, home. Your partner wants to stay? Then one of you goes now and the other one follows. Work that out beforehand, including who's staying sober to drive. And let Pete have the last word. You have the car keys.
+Three times is enough. After that you don't talk anymore, you **move**. If he keeps going, he keeps going without you. If it starts all over after coffee, get your coat, say thank you, and go home. Your partner wants to stay? Then one of you goes now and the other one follows. Work that out beforehand, including who's staying sober to drive. And let Pete have the last word. You have the car keys.
 
 ## The Quiche Again, This Time with the Formula
 

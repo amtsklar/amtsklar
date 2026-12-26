@@ -8,7 +8,7 @@ Or it's the brother who's been mad since 1998 and won't say about what. Everybod
 
 The rest of the year, it's fine. You don't see each other. Then a holiday comes along, and suddenly there are eleven of you around a table built for eight, the turkey is dry, the room is boiling, and somebody says, "What? I'm just asking."
 
-This book is for that exact moment, and for the four weeks before it. It can't fix other people. Generations of daughters-in-law have already tried. But you decide what you feed, how long you stay, and where the door is. You're not taming your uncle. You're taming the evening. It's surprising how often that's enough.
+This book is for that exact moment, and for the four weeks before it. It can't fix other people. But you decide what you feed, how long you stay, and where the door is. You're not taming your uncle. You're taming the evening. It's surprising how often that's enough.
 
 ## Quick Quiz: Do You Even Need This Book?
 

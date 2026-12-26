@@ -42,7 +42,7 @@ If it happens a lot, if people are afraid of you, or if you scare yourself: get 
 
 ## What If You Already Blew Up?
 
-Then you lost your temper for a minute. Your face is still there. What counts is what you do next.
+Then you lost your temper for a minute. It happens. What counts is what you do next.
 
 > "That was too loud. I'm sorry about my tone. I stand by what I said."
 

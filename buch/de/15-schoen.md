@@ -18,7 +18,7 @@ Und trefft euch im Juli. Gleiche Leute, Grillwürstchen, null Bedeutung. Wer sic
 
 ## Und wenn er sich nie ändert?
 
-Er wird nicht ewig da sein. Das ist kein Grund, sich alles gefallen zu lassen, und wer dir wirklich geschadet hat, ist hier nicht gemeint.
+Dann ändert er sich eben nicht. Aber er wird auch nicht ewig da sein. Das ist kein Grund, sich alles gefallen zu lassen, und wer dir wirklich geschadet hat, ist hier nicht gemeint.
 
 Vielleicht bleibt er bis zum Schluss ein Mann, der zu laut redet. Vielleicht ist er auch der Einzige, der noch weiß, wie dein Großvater gelacht hat. Frag ihn danach.
 
@@ -60,7 +60,7 @@ Du musst nicht alles auf einmal schaffen. Rechne mit fünf Jahren, hinten ist ei
 
 **Drittes Jahr.** Die zwei Neidischen fahren auch um neun.
 
-**Viertes Jahr.** Peter macht seinen Spruch und schaut zu dir. Du kaust. Er wirkt fast ein bisschen enttäuscht.
+**Viertes Jahr.** Dein Peter macht seinen Spruch und schaut zu dir. Du kaust. Er wirkt fast ein bisschen enttäuscht.
 
 **Fünftes Jahr.** Am Tisch sitzt der neue Freund der Cousine. Er ist blass. In der Küche fragt er dich leise, wie du das aushältst.
 

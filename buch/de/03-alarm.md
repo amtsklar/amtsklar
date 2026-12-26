@@ -34,19 +34,19 @@ Und dann ist da noch die **Scham.** Wer sich bloßgestellt fühlt, will verschwi
 
 **Wenn die Reaktion größer ist als der Anlass, geht es selten um den Anlass.**
 
-Seinen Chef hat er übrigens nie angeschrien. Wer sich beim Chef beherrschen kann, **kann** sich beherrschen. Merk dir das für den Moment, in dem jemand sagt: „Ich bin halt so.“
+Seinen Chef hat Peter übrigens nie angeschrien. Wer sich beim Chef beherrschen kann, **kann** sich beherrschen. Merk dir das für den Moment, in dem jemand sagt: „Ich bin halt so.“
 
 ## In dir: Dein Alarm geht mit los
 
 Jetzt zu dir. Du hast nichts geworfen und niemanden angeschrien. Trotzdem klopft dein Herz bis in die Ohren.
 
-Alarm steckt an. In einem Versuch sahen Menschen nur dabei zu, wie jemand anders unter Druck gesetzt wurde. Bei gut einem Viertel der Zuschauer stieg das Stresshormon messbar mit. War es der eigene Partner, bei 40 Prozent.[^mitstress] Wenn dir beim Streit der anderen schlecht wird, bist du nicht überempfindlich. Du bist verwandt.
+Alarm steckt an. In einem Versuch sahen Menschen nur zu, wie jemand anders unter Druck gesetzt wurde. Bei gut einem Viertel stieg das Stresshormon mit, beim eigenen Partner sogar bei 40 Prozent.[^mitstress] Wenn dir beim Streit der anderen schlecht wird, bist du nicht überempfindlich. Du bist verwandt.
 
-Meistens springt eines von vier Programmen an. An Gerdas Tisch liefen letztes Jahr alle vier gleichzeitig. Lena hat **angegriffen.** Peter ist **geflüchtet,** ohne Mantel. Gerda hat **beschwichtigt,** mit Würstchen. Und der Rest ist **erstarrt** und hat eine Garderobe angeschaut.
+Was der Körper dann im Angebot hat, war an Gerdas Tisch vollständig zu besichtigen. Lena hat **angegriffen.** Peter ist **geflüchtet,** ohne Mantel. Gerda hat **beschwichtigt,** mit Würstchen. Und der Rest ist **erstarrt** und hat eine Garderobe angeschaut.
 
 Du suchst es dir nicht aus. Gerade das Erstarren nehmen sich viele übel: „Warum hab ich nichts gesagt?“ Weil dein Körper auf der Bremse stand.[^starre]
 
-Der gute Satz fällt dir deshalb erst unter der Dusche ein. Da hat die Professorin den Schlüssel gefunden. Leider hört sie dann nicht mehr auf. Nachts um drei hältst du die perfekte Rede, Peter ist sprachlos, und sogar Oma nickt. Das fühlt sich an wie Verarbeiten, aber wer grübelt, wird danach schneller bei Kleinigkeiten wütend.[^gruebeln] Die Kleinigkeit ist am nächsten Morgen dein Partner, der die falschen Brötchen geholt hat. Erzähl die Sache lieber einmal einer Person statt siebenmal der Zimmerdecke. (Außer es ging um Drohungen oder Gewalt. Dann erzähl es, bis dir jemand hilft.)
+Der gute Satz fällt dir deshalb erst unter der Dusche ein. Da hat die Professorin den Schlüssel gefunden. Leider hört sie dann nicht mehr auf. Nachts um drei hältst du die perfekte Rede, Peter ist sprachlos, und sogar Oma nickt. Das fühlt sich an wie Verarbeiten, aber wer grübelt, wird danach schneller bei Kleinigkeiten wütend.[^gruebeln] Die Kleinigkeit ist am nächsten Morgen dein Partner, der die falschen Brötchen geholt hat. Erzähl die Sache lieber einmal einer Person statt siebenmal der Zimmerdecke.
 
 ## Dieselben vierzig Sekunden, dritter Versuch
 
@@ -76,7 +76,7 @@ Spielen wir die Szene noch einmal. Peter steht, der Stuhl liegt, und diesmal wol
 
 Vielleicht geht Peter trotzdem. Aber er geht langsamer, und er nimmt den Mantel mit.
 
-Und du? Für dich selbst reichen drei Dinge: beide Füße auf den Boden, drei Atemzüge, bei denen du länger aus- als einatmest, und die Frage, ob es wirklich brennt oder nur laut ist. Liegt der böse Satz schon auf der Zunge, geh aufs Klo. Auf dem Klo hat noch nie jemand etwas gesagt, das er an Ostern zurücknehmen musste.
+Und du? Frag dich, ob es wirklich brennt oder nur laut ist. Liegt der böse Satz schon auf der Zunge, geh aufs Klo. Auf dem Klo hat noch nie jemand etwas gesagt, das er an Ostern zurücknehmen musste.
 
 Und wenn es doch brennt, weil jemand droht, schlägt oder dir Angst macht, gilt dein Alarm. Bring dich und die Kinder in Sicherheit und hol Hilfe. Die Nummern stehen am Ende.
 

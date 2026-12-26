@@ -84,4 +84,4 @@ Hast du gerade kein Auto da, geht auch: „Vielleicht hast du es anders gemeint.
 
 Du musst nicht lächeln, während dich jemand kleinmacht. „Nein, so nicht“ sagen und gehen reicht völlig.
 
-Und bei jemandem, der dich systematisch erniedrigt, brauchst du keine Brücke zu bauen. Da reicht eine Tür, und zwar von außen.
+Und bei jemandem, der dich systematisch erniedrigt, brauchst du keine Brücke zu bauen. Da darfst du einfach gehen.

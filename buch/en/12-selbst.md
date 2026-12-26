@@ -6,7 +6,7 @@ So far, you've had somebody specific in mind on every page. Now for a short, unp
 
 **First things first:** If you're the one who gets blamed for everything in your family anyway, skip this test. Setting boundaries, keeping your distance, and being hurt don't make anyone an asshole.
 
-For everybody else: Count how often you think, "Well, yeah, actually." This isn't a scientific test. It's a gas station bathroom mirror: bad light, no mercy.
+For everybody else: Count every one that makes you think, "Okay, guilty." This isn't a scientific test. It's a gas station bathroom mirror: bad light, no mercy.
 
 1. I've said "It was just a joke" while the other person wasn't laughing.
 2. I know exactly what at least two relatives are doing wrong, and I tell them.
@@ -55,7 +55,7 @@ Flip it around for once. Assume Greg hit traffic, too. And with yourself, skip h
 
 ## First Aid for Self-Awareness
 
-- **Ask one person you trust:** "What do I do at family holidays that drives you nuts?" Then say only, "Thank you." Not "But." Write it down and keep quiet until the next day.
+- **Ask one person you trust:** "What do I do at family get-togethers that drives you nuts?" Then say only, "Thank you." Not "But." Write it down and keep quiet until the next day.
 - **Talk half as much.** When you've just told a story, ask two questions.
 - **Hold the advice.** Ask first: "Do you want a suggestion, or should I just listen?" Most people want you to listen. The rest want help with the printer.
 - **Do the dishes.** Unprompted, unannounced, with no photographic evidence.

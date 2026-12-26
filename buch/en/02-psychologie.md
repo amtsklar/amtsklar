@@ -10,7 +10,7 @@ So why do they do what they do? Usually it isn't malice so much as something the
 
 Someone who constantly brags, lectures, and has to be right looks like a person with too much confidence. Often it's the wobbly kind.
 
-Back in the nineties, researchers went through the studies on aggression and came to a surprising conclusion: the touchy case isn't so much low self-esteem as **inflated self-esteem that somebody just poked**.[^ego] They were looking at real violence, not dinner conversation. But the pattern sounds familiar. He can laugh at anything except himself.
+Back in the nineties, researchers went through the studies on aggression and came to a surprising conclusion: the touchy case isn't so much low self-esteem as **inflated self-esteem that somebody just poked**.[^ego] They were looking at real violence, not dinner conversation. But the pattern sounds familiar.
 
 You don't have to flatter him. You just have to stop proving him wrong in front of everyone.
 
@@ -142,4 +142,4 @@ And sometimes there's nothing behind it, and somebody just behaved badly. Then y
 
 ## What About Your Own Envy?
 
-Caught you. Maybe what bugs you about your sister isn't *how* she talks about her vacation. Maybe it's that you haven't had one in three years.
+Caught you. Maybe what bugs you about your sister isn't *how* she talks about her vacation. Maybe it's that you haven't had one in three years. That part you can fix without her.

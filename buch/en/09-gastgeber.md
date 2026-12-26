@@ -38,7 +38,7 @@ And now the hard part: **let them do it their way.** If you follow Greg around b
 
 If you're a guest and you get to pick: take the drinks. I do it at Easter. Everybody's happy to see you coming, nobody keeps you long, and whenever things get touchy, there's an empty glass somewhere.
 
-## Less Holiday
+## Do Less
 
 Ask everyone: "If we only did three things this year, which ones matter to you?" Maybe the seven side dishes don't have a single fan. Maybe everyone is attached to a different one.
 

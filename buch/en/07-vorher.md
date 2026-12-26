@@ -36,7 +36,7 @@ A hotel room costs money. Lying on an air mattress next to the furnace at midnig
 >
 > **Mom:** "Well, I already made up the beds."
 >
-> **You:** "Mom, it's the fourth of November."
+> **You:** "Mom, it's November fourth."
 >
 > **Mom:** "Your father patched the air mattress."
 >
@@ -136,9 +136,9 @@ Serve at one instead of five, put out snacks and good nonalcoholic drinks from t
 
 **If the party's at your place:** Ten minutes before the doorbell rings, apron off, sit down, door closed. Whatever isn't done by then goes to the first person who asks if they can help.
 
-## The Driveway: Same Day, 11:30 a.m.
+## The Driveway: Thanksgiving Morning, 11:30 a.m.
 
-Linda said two. It's eleven thirty, and Pete is four minutes from her house, in the Kroger parking lot, with the engine off.
+Back up a few hours, to before the pie got anywhere near the porch. Linda said two. It's eleven thirty, and Pete is four minutes from her house, in the Kroger parking lot, with the engine off.
 
 The pie is in the passenger seat. It's wearing the seat belt. It's his third. The first two are out behind his garage, for the raccoons. The raccoons have passed.
 

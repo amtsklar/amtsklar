@@ -27,7 +27,7 @@ Often the answer isn't "never again" but "shorter" or "different."
 
 ## How to Say No
 
-Early, short, friendly, no novel:
+Turning people down is part of my job, and the rule's the same here: early, short, friendly, no novel.
 
 > "We're staying home this year. We hope you have a wonderful holiday, and we'll call you Thanksgiving morning."
 
@@ -65,11 +65,9 @@ If you ever want to get back in touch, start small. A card. One coffee on neutra
 
 And if you're the one somebody cut off: one short message without blame beats ten with it. "I'm thinking of you. You don't have to answer. If you want to talk, I'll listen." Then stick to it. If the person has asked you not to write at all, even that message is one too many.
 
-**Two things almost nobody tells you beforehand:**
+Almost nobody tells you beforehand that you'll grieve, even when the decision was right. Often you're grieving the mother or father you wish you'd had. Crying on Christmas doesn't mean you have to go back.
 
-You grieve, even when the decision was right. Often you're grieving the mother or father you wish you'd had. Crying on Christmas doesn't mean you have to go back.
-
-And there will be messengers. Your brother, your aunt, your dad: "She doesn't mean it. Just call her." The line for this: "I know you mean well. This is between her and me. I don't want to put you in the middle."
+Or that there will be messengers. Your brother, your aunt, your dad: "She doesn't mean it. Just call her." The line for this: "I know you mean well. This is between her and me. I don't want to put you in the middle."
 
 ## When It's Not About Manners Anymore
 
@@ -79,7 +77,7 @@ With violence, threats, assault, or fear, the tips in this book do **not** apply
 
 The numbers are in the back. They're there for both.
 
-## Celebrating Alone
+## Spending the Holiday Alone
 
 You can be plenty lonely sitting between twelve relatives.
 

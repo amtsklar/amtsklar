@@ -44,4 +44,4 @@ Sonst gibt es drei Abkürzungen:
 
 Hier geht es um Sticheleien, Besserwisserei, alte Rechnungen und schlechtes Benehmen. Es geht nicht um Gewalt. Wenn du vor jemandem in deiner Familie Angst hast, wenn jemand schlägt, droht, dich kontrolliert oder dich sexuell bedrängt, dann brauchst du Schutz und Menschen, die sich auskennen. Die Nummern stehen am Ende des Buches. Du musst dort nichts beweisen, um anrufen zu dürfen.
 
-**Auch Worte können Gewalt sein.** Wenn dich jemand seit Jahren kleinmacht, beschämt oder dir einredet, du würdest dir alles nur einbilden, dann ist das kein schlechtes Benehmen mehr. Dann musst du nichts zähmen, sondern liest Kapitel 14 zuerst.
+**Auch Worte können Gewalt sein.** Wenn dich jemand seit Jahren kleinmacht, beschämt oder dir einredet, du würdest dir alles nur einbilden, dann ist das kein schlechtes Benehmen mehr. Dann musst du nichts zähmen. Lies Kapitel 14 zuerst.

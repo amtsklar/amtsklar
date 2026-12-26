@@ -67,9 +67,9 @@ Jetzt kommt dein Satz. Einer. Er handelt von dir, enthält keine Diagnose des Ge
 
 Begründe ihn nicht. Jede Begründung ist ein Haken, an dem der andere seine Gegenrede aufhängt. „Weil ich gerade eine Diät mache“ führt zu vierzig Minuten Diätberatung. „Darüber rede ich nicht“ führt zu Stille.
 
-Wird trotzdem nachgebohrt, sag **denselben Satz noch einmal.** Gleiche Worte, gleiche Lautstärke. Nach dem dritten Mal wird es für alle langweilig. Das ist der Plan.
+Wird trotzdem nachgebohrt, sag **denselben Satz noch einmal.** Gleiche Worte, gleiche Lautstärke. Nach dem dritten Mal wird es für alle langweilig.
 
-**Eine Grenze ist keine Forderung.** „Hör auf damit!“ ist eine Forderung, und ob sie erfüllt wird, entscheidet der andere. „Wenn das Thema weitergeht, geh ich eine Runde raus“ ist eine Grenze, denn sie beschreibt, was **du** tust. Sag nur an, was du dann auch wirklich machst.
+**Eine Grenze ist keine Forderung.** „Hör auf damit!“ ist eine Forderung, und ob sie erfüllt wird, entscheidet der andere. „Wenn das Thema weitergeht, geh ich eine Runde raus“ ist eine Grenze, denn sie beschreibt, was **du** tust. Sag nur an, was du dann auch wirklich machst. Meistens reicht dein Satz allein. Den Zusatz hebst du dir für den auf, der beim dritten Mal immer noch nicht zuhört.
 
 ## M: Mach weiter
 

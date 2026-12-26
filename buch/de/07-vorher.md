@@ -10,7 +10,7 @@ Auf dem Boot bespricht man das Anlegen, bevor man im Hafen ist. Wer welche Leine
 2. **Was wäre für mich ein gutes Fest?** Ein Satz. „Mit Papa spazieren gehen und keinen Streit mit Jürgen“ ist ein gutes Ziel. „Harmonie“ ist keines, da müssten zehn andere mitmachen.
 3. **Wie viele Stunden schaffe ich, ohne unausstehlich zu werden?** Diese Zahl ist deine Aufenthaltsdauer.
 
-Zu Frage 1 ein Wort von der Börse. Eine Option ist das Recht, etwas zu tun, aber nicht die Pflicht. Eine Einladung ist genau das. Und beide verlieren mit jeder Stunde an Wert. Um elf Uhr nachts hältst du nur noch, weil du auf eine Erholung hoffst. Es kommt keine. Es kommt Onkel Peter mit dem Eierlikör.
+Zu Frage 1: Das Recht, etwas zu tun, ohne die Pflicht dazu, heißt an der Börse Option. In der Familie heißt es Einladung. Beide verlieren mit jeder Stunde an Wert. Um elf Uhr nachts hältst du nur noch, weil du auf eine Erholung hoffst. Es kommt keine. Es kommt Onkel Peter mit dem Eierlikör.
 
 Womit wir bei Frage 3 wären: Kürzer ist oft besser. Niemand hat je gesagt: „Schön war's, aber wir hätten uns ruhig noch einen Tag länger anschweigen können.“
 
@@ -112,7 +112,7 @@ Wenn du Gastgeber bist, versuch nicht, die Menschen zu ändern. Ändere den Rahm
 >
 > **Dein Schatz:** „Dann haben wir um zwei die Rente, aber lauter.“
 >
-> **Du:** „Gleiche Seite, drei Leute dazwischen. Da muss er sich zum Streiten über die Gans beugen.“
+> **Du:** „Gleiche Seite, drei Leute dazwischen. Da muss er sich zum Streiten über drei Teller beugen.“
 >
 > **Dein Schatz:** „Und wer sitzt dazwischen?“
 >
@@ -130,9 +130,9 @@ Feiert mittags statt abends, stellt früh Essen hin und den Schnaps in den Schra
 
 **Und wenn das Fest bei dir ist:** Zehn Minuten, bevor es klingelt, Schürze runter, hinsetzen, Tür zu. Was bis dahin nicht fertig ist, macht der Erste, der fragt, ob er helfen kann.
 
-## Der Stuhl: Derselbe Tag, halb drei
+## Der Stuhl: Dieses Jahr, halb drei
 
-Abgemacht war drei. Peter steht um halb drei in Gerdas Straße, wie immer. Nur auf der anderen Seite.
+Noch einmal zurück zum Heiligabend, bevor es geklingelt hat. Abgemacht war drei. Peter steht um halb drei in Gerdas Straße, wie immer. Nur auf der anderen Seite.
 
 Unter dem Arm hat er den Stollen. Es ist sein dritter. Die ersten zwei liegen daheim auf dem Balkon, für die Vögel. Die Vögel waren noch nicht da.
 

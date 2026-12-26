@@ -74,7 +74,7 @@ Dich trifft es vielleicht mitten in etwas, das er nicht weiß. Das darfst du zei
 >
 > **Er:** „Meins? … Da müsst ich überlegen.“
 
-Lass ihn überlegen. Das hat ihn seit Jahren keiner gefragt.
+Lass ihn überlegen.
 
 **Futter:** Jede Antwort, in der ein Datum vorkommt.
 
@@ -160,7 +160,7 @@ Er fährt nach Plan, und jeder in der Familie kennt die Haltestellen:
 - **18.30** sehr charmant
 - **20.00** laut
 - **21.15** erzählt dir „jetzt mal die Wahrheit“
-- **22.00** weint oder wird gemein, je nach Gleis
+- **22.00** Endstation: weint oder wird gemein
 
 Und du? Zählst Gläser und hörst auf die Tonlage, während du so tust, als würdest du Salat essen. Wer mit so jemandem aufgewachsen ist, macht das oft, ohne es zu merken. Heute hat jemand anders Dienst, oder keiner.
 
@@ -180,13 +180,11 @@ Wenn das Trinken jedes Jahr den Abend bestimmt, hilft kein Satz mehr. Suchtberat
 >
 > **16.00** Alle in heller Kleidung am Baum. Jürgen bitte hinten.
 >
-> **16.10** Echte Blockflöte. Einsatz mit Gefühl.
+> **16.10** Familienfoto. Bitte natürlich schauen.
 >
-> **16.12** Blockflöte, zweiter Versuch. Bitte nicht lachen.
+> **16.12** Familienfoto, zweiter Versuch. *Natürlich*, Jürgen.
 >
 > **16.30** Spontane Freude der Kinder (geprobt am 23.).
->
-> **17.00** Geschenke. Erst freuen, dann auspacken, dann noch mal freuen, fürs Foto.
 >
 > **17.45** Besinnlichkeit. Pünktlich!
 
@@ -202,15 +200,7 @@ Du willst aus reinem Trotz die Serviette falsch falten. Warte noch. Oft will sie
 
 ![Ein junger Mann hängt wie ein Handtuch über der Sofalehne und starrt aufs Telefon.](bilder/{L}/handtuch.png)
 
-> **VERMISST**
->
-> wird seit 16 Uhr ein Neffe, 19 Jahre, eins fünfundachtzig, zuletzt gesehen auf dem Sofa. Er ist noch auf dem Sofa.
->
-> **Bekleidung:** Kapuze.
->
-> **Besondere Kennzeichen:** bläuliches Licht im Gesicht.
->
-> Auf seinen Namen antwortet er mit „Gleich“. Das war um 17 Uhr. Sachdienliche Hinweise bitte an die Küche, dort wird jemand zum Abtrocknen gesucht.
+Seit vier liegt auf dem Sofa ein Neffe, neunzehn Jahre, eins fünfundachtzig, das Gesicht bläulich beleuchtet. Um fünf hat ihn jemand gerufen. „Gleich“, hat er gesagt. Um sechs hat Gerda um ihn herum den Tisch gedeckt, und er hat ein Bein gehoben.
 
 Vielleicht sind wir ihm alle egal. Vielleicht ist es ihm nur zu laut. Mit neunzehn weiß man das oft selbst nicht, also frag ihn, bevor du es glaubst.
 
@@ -222,19 +212,29 @@ Vielleicht sind wir ihm alle egal. Vielleicht ist es ihm nur zu laut. Mit neunze
 
 ![Ein Mann mit Narrenkappe lacht laut und zeigt mit dem Finger auf jemanden.](bilder/{L}/witzbold.png)
 
-**Theaterkritik: „War doch nur Spaß!“**
+Er hat vier Witze. In dreien kommst du vor, in keinem er.
 
-*Gastspiel im Wohnzimmer, seit 2006 unverändert im Programm*
+> **Er:** „Vorsicht, Leute, heute hat sie selbst gekocht!“
+>
+> *(Zwei lachen. Er wartet auf die anderen.)*
+>
+> **Er:** „Selbst! Gekocht!“
+>
+> **Du:** *(kaust)*
+>
+> **Er:** „War doch nur Spaß.“
+>
+> **Du:** „Ich find's nicht lustig.“
+>
+> *(Man hört den Kühlschrank.)*
+>
+> **Oma:** „Ich hab den letztes Jahr schon nicht verstanden.“
 
-Der Künstler tritt in der Mitte des Raumes auf und beherrscht vier Witze. In dreien kommst du vor. Die Zielscheibe wechselt gelegentlich, aber sie ist nie er selbst. Das Publikum lacht höflich, was er für einen Erfolg hält.
-
-*Hinter den Kulissen:* Lachen war vermutlich einmal seine Eintrittskarte. Wer witzig ist, darf dableiben, und wer das Ziel aussucht, wird selbst keines.
-
-*Aus der ersten Reihe:* Du hast mitgelacht, obwohl es wehtat, und schämst dich jetzt für beides. Du wolltest nur heil durch den Abend. Bei der nächsten Vorstellung reicht es, wenn du einfach nicht lachst.
+Vermutlich war Lachen einmal seine Eintrittskarte. Wer witzig ist, darf dableiben, und wer das Ziel aussucht, wird selbst keines. Falls du bisher immer mitgelacht hast, obwohl es wehtat: Das machen fast alle so, man will ja heil durch den Abend.
 
 **Futter:** Applaus. Dazu zählt auch höfliches Mitlachen.
 
-**Zähmsatz:** „Ich find's nicht lustig.“ Ohne Zittern, ohne Vortrag. Trifft es jemand anderen, noch besser: „Lass sie in Ruhe, Peter.“
+**Zähmsatz:** Steht oben, ohne Zittern, ohne Vortrag. Trifft es jemand anderen, noch besser: „Lass sie in Ruhe, Peter.“
 
 ## Und wenn er früher ganz anders war?
 

@@ -27,7 +27,7 @@ Oft ist die Antwort trotzdem nicht „nie mehr“, sondern „kürzer“ oder �
 
 ## Wie man absagt
 
-Früh, kurz, freundlich, ohne Roman:
+Absagen gehört zu meinem Beruf, und die Regel ist hier dieselbe: früh, kurz, freundlich, ohne Roman.
 
 > „Wir feiern dieses Jahr zu Hause. Wir wünschen euch ein schönes Fest und melden uns am ersten Feiertag.“
 
@@ -59,17 +59,15 @@ Um sechs klingelt ihre Nachbarin, die auch allein ist, mit einem Kuchen, der in 
 
 Das ist häufiger, als an Festtagen zugegeben wird. In einer deutschen Langzeitstudie war jedes fünfte erwachsene Kind irgendwann dem Vater entfremdet, etwa jedes elfte der Mutter. Das heißt nicht immer Funkstille, manchmal ist man sich nur sehr fern. Zur Mutter fanden später 62 Prozent wieder zurück, zum Vater 44.[^entfremdung] Es muss also nicht für immer sein. Es darf aber.
 
-Ein Kontaktabbruch ist manchmal der gesündeste Weg und manchmal eine Tür, die man lieber angelehnt hätte. Beides weiß man oft erst später. Wenn du darüber nachdenkst, sprich vorher mit jemandem, der nicht zur Familie gehört: einer Freundin, einer Beratungsstelle, einer Therapeutin.
+Ein Kontaktabbruch ist manchmal der gesündeste Weg und manchmal eine Tür, die man lieber angelehnt hätte. Wenn du darüber nachdenkst, sprich vorher mit jemandem, der nicht zur Familie gehört: einer Freundin, einer Beratungsstelle, einer Therapeutin.
 
 Falls du den Kontakt irgendwann wieder aufnehmen willst, fang klein an. Eine Karte. Ein Kaffee an einem neutralen Ort, eine Stunde lang. Nicht gleich Heiligabend mit dreizehn Leuten.
 
 Und falls du die Person bist, zu der jemand den Kontakt abgebrochen hat: Eine kurze Nachricht ohne Vorwurf ist besser als zehn mit. „Ich denke an dich. Du musst nicht antworten. Wenn du reden magst, höre ich zu.“ Und dann hältst du dich daran. Hat die Person dich gebeten, gar nicht zu schreiben, dann ist auch diese Nachricht eine zu viel.
 
-**Zwei Dinge, die kaum jemand vorher sagt:**
+Kaum jemand sagt einem vorher, dass man trauert, auch wenn die Entscheidung richtig war. Oft trauert man um die Mutter oder den Vater, den man gern gehabt hätte. Dass du an Weihnachten weinst, heißt nicht, dass du zurückmusst.
 
-Man trauert, auch wenn die Entscheidung richtig war. Oft trauert man um die Mutter oder den Vater, den man gern gehabt hätte. Dass du an Weihnachten weinst, heißt nicht, dass du zurückmusst.
-
-Und es kommen Boten. Der Bruder, die Tante, der Vater: „Sie meint es doch nicht so. Ruf sie halt an.“ Der Satz dafür: „Ich weiß, dass du es gut meinst. Das ist eine Sache zwischen ihr und mir, und ich will dich da nicht hineinziehen.“
+Und dass Boten kommen. Der Bruder, die Tante, der Vater: „Sie meint es doch nicht so. Ruf sie halt an.“ Der Satz dafür: „Ich weiß, dass du es gut meinst. Das ist eine Sache zwischen ihr und mir, und ich will dich da nicht hineinziehen.“
 
 ## Wenn es nicht mehr um Benehmen geht
 

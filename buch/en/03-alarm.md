@@ -8,7 +8,7 @@ Nobody leaves like that over twenty-five degrees. Two alarm systems went off: on
 
 Imagine two people working inside your head. There's a **professor**: smart, patient, a little slow. She knows about consequences, context, and the phrase "let it go." And there's a **security guard**: fast, loud, and always on duty. He only has one question: *Danger, or no danger?*
 
-Normally the professor runs the place. Under stress, that changes. Even mild stress that you can't control can quickly slow down the very part of the brain that handles thinking things through and self-control.[^prefrontal] The guard locks the professor in the supply closet and grabs the microphone.
+Normally the professor runs the place. Under stress, that changes. Even mild stress that you can't control can quickly slow down the very part of the brain that handles thinking things through and self-control.[^prefrontal] The guard ties the professor to her chair and takes over the controls.
 
 ![Inside the head, the security guard has taken the controls while reason sits tied up next to him.](bilder/{L}/zentrale.png)
 
@@ -34,19 +34,19 @@ And then there's **shame.** People who feel exposed want to disappear. If they c
 
 **When the reaction is bigger than the reason, it's rarely about the reason.**
 
-He doesn't yell at his boss, by the way. Anyone who can control himself around his boss **can** control himself. Hang on to that for the moment somebody says, "That's just how I am."
+Pete never yelled at his boss, by the way. Anyone who can control himself around his boss **can** control himself. Hang on to that for the moment somebody says, "That's just how I am."
 
 ## In You: Your Alarm Goes Off, Too
 
 Now for you. You didn't throw anything, and you didn't yell at anyone. Your heart is pounding in your ears anyway.
 
-Alarm is contagious. In one experiment, people simply watched somebody else being put under pressure. In about a quarter of them, the stress hormone went up measurably, too. When it was their own partner, it was 40 percent.[^contagion] If other people's fights make you sick to your stomach, you're not oversensitive. You're related.
+Alarm is contagious. In one experiment, people simply watched somebody else being put under pressure. In about a quarter of them, the stress hormone went up, too. With their own partner, it was 40 percent.[^contagion] If other people's fights make you sick to your stomach, you're not oversensitive. You're related.
 
-Usually one of four programs starts running. At Linda's last year, you could see all four at once. Megan went with **fight.** Pete went with **flight,** as far as Greg's Subaru. Linda tried to **appease** everybody with stuffing. And the rest of the table **froze,** forks in the air, in the headlights.
+At Linda's last year, you could see everything a body has on offer at a moment like that. Megan went with **fight.** Pete went with **flight,** as far as Greg's Subaru. Linda tried to **appease** everybody with stuffing. And the rest of the table **froze,** forks in the air, in the headlights.
 
 You don't get to pick. Freezing is the one people hold against themselves: "Why didn't I say anything?" Because your body was standing on the brake.[^freeze]
 
-That's why the good line comes to you in the shower. The professor's back on duty. Unfortunately, she doesn't clock out. At three in the morning you're giving the perfect speech, Pete is speechless, and even Grandma nods. It feels like processing, but people who brood get mad faster at the next little thing.[^brooding] The next little thing is your spouse, at breakfast, who bought the wrong coffee creamer. Better to tell one person once than the ceiling seven times. (Unless there were threats or violence. Then keep telling people until somebody helps.)
+That's why the good line comes to you in the shower. The professor's back on duty. Unfortunately, she doesn't clock out. At three in the morning you're giving the perfect speech, Pete is speechless, and even Grandma nods. It feels like processing, but people who brood get mad faster at the next little thing.[^brooding] The next little thing is your spouse, at breakfast, who bought the wrong coffee creamer. Better to tell one person once than the ceiling seven times.
 
 ## The Same Forty Seconds, Take Three
 
@@ -76,7 +76,7 @@ Let's run it again. Pete's on his feet, and this time everybody wants to help.
 
 Maybe Pete still leaves. But he leaves slower, he takes his glasses, and he gets out of the driveway.
 
-And you? For yourself, three things are enough: both feet on the floor, three breaths that are longer going out than coming in, and the question of whether something's really on fire or just loud. If the mean line's already on the tip of your tongue, go to the garage fridge. No trip to the garage fridge has ever been questioned.
+And you? Ask yourself whether something's really on fire or just loud. If the mean line's already on the tip of your tongue, go to the garage fridge. No trip to the garage fridge has ever been questioned.
 
 And if somebody threatens, hits, or scares you, your alarm is right. Get yourself and the kids out and get help. The numbers are in the back.
 

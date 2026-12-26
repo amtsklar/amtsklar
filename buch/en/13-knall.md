@@ -32,7 +32,7 @@ Take the slippers.
 
 Once you've calmed down, try this: picture the fight the way a neutral person would have seen it, someone who wants the best for everyone involved. What would they have seen? What would they have understood about you, and about the other person?
 
-I do this, too. In my head, I step outside, look at the whole thing through the window, and ask: Is this worth my energy? Mostly it isn't. So I let it go. I only get so many Thursdays.
+I do this, too. (The night of the quiche, I was busy.) In my head, I step outside, look at the whole thing through the window, and ask: Is this worth my energy? Mostly it isn't. So I let it go. I only get so many Thursdays.
 
 One study followed 120 married couples for two years. In the second year, half of them wrote about a fight from exactly that point of view: three times, seven minutes each. Their satisfaction stopped sinking. The other couples' kept going down.[^camera] Those were spouses, not cousins. But twenty-one minutes is worth a shot.
 

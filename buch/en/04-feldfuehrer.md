@@ -120,9 +120,9 @@ That's all I'm going to say about her. She'd enjoy it too much.
 
 ## Coffee Break
 
-After five candidates you take a break, or they start to blur.
+Five down, five to go. This is usually where they start to blur.
 
-Where we stand: If every species so far has made you think of the same person, book a hotel. If one of them made you think of yourself for a second, don't tell anybody. We'll deal with it in Chapter 12, just the two of us.
+So, a quick check: If every species so far has made you think of the same person, book a hotel. If one of them made you think of yourself for a second, don't tell anybody. We'll deal with it in Chapter 12, just the two of us.
 
 All right. The next one brought his paperwork. All of it, back to 2003.
 
@@ -224,20 +224,29 @@ The more exclamation points, the worse the month. She's selling to family becaus
 
 ![A man in a jester's hat laughs loudly and points his finger at someone.](bilder/{L}/witzbold.png)
 
-**Set list, unchanged since 2006**
+He's got four jokes. You're in three of them. He's in none.
 
-1. The one about your cooking
-2. The one about your cooking, louder, because Grandma missed it
-3. The one where he calls your husband by your ex's name
-4. Closer: "What? It was just a joke!"
+> **Him:** "Careful, everybody. She made it herself this year!"
+>
+> *(Two people laugh. He waits for the rest.)*
+>
+> **Him:** "Herself! With the oven!"
+>
+> **You:** *(chewing)*
+>
+> **Him:** "What? It was just a joke."
+>
+> **You:** "I don't think that's funny."
+>
+> *(You can hear the refrigerator.)*
+>
+> **Grandma:** "I didn't get it last year, either."
 
-He's never on the list himself. That's probably how it started: getting laughs was his ticket in once, and the guy who picks the target never has to be it.
-
-You laughed along even though it hurt, and now you're ashamed of both. You didn't betray yourself. You were getting through dinner. Next time, it's enough to just not laugh.
+Getting laughs was probably his ticket in once, and the guy who picks the target never has to be it. If you've always laughed along even though it hurt, so does practically everybody. You were getting through dinner.
 
 **Food:** applause. Polite laughter counts.
 
-**Taming line:** "I don't think that's funny." No trembling, no lecture. If the target is someone else, even better: "Leave her alone, Pete." Four words. He'll still be inhaling.
+**Taming line:** See above. No trembling, no lecture. If the target is someone else, even better: "Leave her alone, Pete." Four words. He'll still be inhaling.
 
 ## What If He Never Used to Be Like This?
 

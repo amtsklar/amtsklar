@@ -38,7 +38,7 @@ Du hast nichts falsch gemacht. Nimm die Kinder, den Hund und den Nachtisch und v
 
 **Den Satz über Dana lass aber nie aus.** Wird jemand wegen Herkunft, Religion, Geschlecht oder Liebe heruntergemacht, ist das keine Meinungsverschiedenheit mehr. Wer gemeint war, hört das Schweigen lauter als den Spruch.
 
-Und wenn dich wirklich interessiert, was Dieter umtreibt, dann frag ihn ein andermal, zu zweit: „Wann ist dir das so wichtig geworden?“ Das bringt dich weiter als jeder Faktencheck. Auf dem Balkon wäre noch Platz.
+Und wenn dich wirklich interessiert, was Dieter umtreibt, dann frag ihn ein andermal, zu zweit: „Wann ist dir das so wichtig geworden?“ Das bringt dich weiter als jeder Faktencheck.
 
 ## 2 und 3. Dein Teller und dein Gehalt
 
@@ -120,7 +120,7 @@ Diese drei kommen im Rudel. Ein Hauptgang dauert zweiundzwanzig Minuten, das rei
 
 **Zu 12.39 Uhr:** Schimpft jemand mit deinem Kind, geh in die Knie und sprich zuerst mit dem Kind. Danach zum Erwachsenen: „Wenn was ist, sag es mir. Ich regle das.“
 
-**Zu 12.48 Uhr:** Geld ist in Familien selten nur Geld. Meistens rechnet da jemand nach, wer lieber gemocht wurde. Darum bekommt das Erbe einen eigenen Termin, bei Bedarf mit Notar oder Mediator.
+**Zu 12.48 Uhr:** Geld ist in Familien selten nur Geld. Meistens rechnet da jemand nach, wer mehr geliebt wurde. Darum bekommt das Erbe einen eigenen Termin, bei Bedarf mit Notar oder Mediator.
 
 ## 7 und 8. „Weißt du noch?“ und der Streit um nichts
 
@@ -162,7 +162,7 @@ Du darfst helfen, du musst nicht. Drei Dinge, die gehen:
 
 - **Trennen:** „Papa, hilfst du mir kurz mit dem Auto?“
 - **Benennen:** „Das wird grad ziemlich laut. Die Kinder sind nebenan.“
-- **Beenden:** Aufstehen, abräumen, Fenster auf.
+- **Beenden:** Aufstehen, abräumen, Fenster auf. Nach zehn Sekunden fragt jemand, ob wir jetzt für draußen heizen, und dann streiten alle darüber. Das ist ein Fortschritt.
 
 Wird jemand handgreiflich, geh nicht dazwischen. Bring die Kinder hinaus und ruf die Polizei.
 
@@ -198,7 +198,7 @@ Peters Ohren sind rot. Er schaut auf den Stuhl mit den Zeitungen, und man sieht 
 
 Dann sagt er eine Weile nichts. Und dann: „Gerda, hast du Leim?“
 
-Um halb neun liegen Peter und Emil unter dem Stuhl, und Peter erklärt, dass man Leim dünn aufträgt. Dünn! Nicht wie Nutella! Er erklärt es viermal. Emil fragt ein fünftes Mal.
+Um halb neun liegen Peter und Emil unter dem Stuhl, und Peter erklärt, dass man Leim dünn aufträgt. Dünn! Nicht wie Nutella! Er erklärt es viermal. Beim fünften Mal erklärt es Emil.
 
 „Da setzt sich vierundzwanzig Stunden keiner drauf“, sagt er zum ganzen Tisch.
 

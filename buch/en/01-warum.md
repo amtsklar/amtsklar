@@ -8,7 +8,7 @@ It's rarely about the casserole.
 
 In late November 2024, 72 percent of American adults in a national poll said they hoped to avoid discussing politics with family over the holidays. Thirty-eight percent said they were avoiding relatives they disagree with.[^politics]
 
-Then again, when pollsters asked in November 2026, only 10 percent of the people planning to celebrate expected an actual political argument at their Thanksgiving.[^yougov] Different polls, different years. But it looks like a lot of us are ducking, and hardly anybody's expecting the punch.
+Two years later, another poll asked people whether they expected an actual political argument at their Thanksgiving. Ten percent did.[^yougov] Different polls, different years, but it looks like a lot of us are ducking a punch that hardly anybody's expecting.
 
 Which leaves the fights the pollsters don't ask about. Who's hosting. Who hosted last time. What "I'll bring something" means. Whether two o'clock means two o'clock.
 
@@ -28,7 +28,7 @@ There are ten people in the house and one bathroom. There's also a thermostat, i
 
 **3:00.** Dan has been up since four, with a toddler and a connection in Charlotte.
 
-**3:30.** His brother-in-law is eating pie on the back steps in a T-shirt. It's twenty-six degrees out. Dan joins him. They have a beer. They don't discuss it.
+**3:30.** His brother-in-law is eating pie on the back steps in a T-shirt. It's twenty-six degrees out. Dan joins him. They have two beers each. They don't discuss it.
 
 **4:05.** Back to the photos. Seventy. Somebody clears her throat behind him.
 
@@ -74,7 +74,7 @@ The left column is what we talk about for the entire drive there. The right colu
 
 "I just need to let it out!" sounds healthy. The research says otherwise: things that **calm** the body, like breathing and relaxation, bring anger down. Things that rev it up, on average, don't.[^steam]
 
-Anger isn't a pressure cooker. It's a stray cat. Feed it once, and it's on the porch again tomorrow.
+Anger is a stray cat. Feed it once, and it's on the porch again tomorrow.
 
 ## The Driveway: Eleven Months Later
 

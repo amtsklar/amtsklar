@@ -76,19 +76,21 @@ Und eine Frage, die nur du beantworten kannst: Was wäre, wenn dich keiner mehr 
 
 ## Die Kündigung
 
-Du darfst nach zehn, zwanzig oder dreißig Jahren aufhören. Mach es schriftlich, mach es im Sommer, und biete keine Lösung an, denn sonst bist du schon wieder zuständig:
+Du darfst nach zehn, zwanzig oder dreißig Jahren aufhören. Sag es im Sommer, wenn alle satt sind und Weihnachten weit weg ist. Und biete keine Lösung an, denn sonst bist du schon wieder zuständig.
 
-> **Betreff: Kündigung meiner Stelle als Gastgeberin**
+> **Du:** „Weihnachten mach ich dieses Jahr nicht. Ich komm gern als Gast.“
 >
-> Liebe Familie,
+> **Papa:** „Und wo?“
 >
-> hiermit kündige ich fristgerecht zum 24. Dezember. Ich komme gern als Gast. Klärt bitte untereinander, wer übernimmt, oder wir gehen essen.
+> **Du:** „Das weiß ich nicht. Ich bin ja Gast.“
 >
-> Meinen Resturlaub nehme ich am ersten Feiertag, auf dem Sofa.
+> *(Man hört den Grill.)*
 >
-> Die Dienstkleidung liegt gewaschen in der Küche. Die Soßenflecken sind von euch.
-
-Dann wird es still im Familienchat. Elf Leute haben das gelesen. Der Erste schreibt nach zwei Stunden, und zwar: „Und wer macht jetzt den Rotkohl?“ Antworte nicht.
+> **Jürgen:** „Also, ich hab nur zwei Stühle.“
+>
+> **Deine Schwester:** „Und wer macht dann den Rotkohl?“
+>
+> *(Du nimmst dir noch eine Wurst.)*
 
 Und falls sich gar keiner findet: Ein ruhiger Abend mit den Menschen, die du wirklich sehen willst, ist auch ein Fest.
 
@@ -118,7 +120,7 @@ Er schaut. Der Stuhl steht da wie ein Stuhl. Dann nimmt Peter ein Geschirrtuch v
 
 „Ich weiß“, sagt Peter. „Fragen wollt ich nicht.“ Nach einer Weile sagt er: „Hab ich geschmeckt.“
 
-Am 9. März ist Renate drei Jahre tot. Den Ring trägt er noch. Gerda nimmt den Zettel vom Kühlschrank und legt ihn neben die Gläser. Ein Briefumschlag vom Finanzamt, hinten beschrieben. *Brühe heiß drüber, nicht warm. HEISS, Peter.*
+Im März ist es drei Jahre her, dass Renate gestorben ist, am neunten. Den Ring trägt er noch. Gerda nimmt den Zettel vom Kühlschrank und legt ihn neben die Gläser. Ein Briefumschlag vom Finanzamt, hinten beschrieben. *Brühe heiß drüber, nicht warm. HEISS, Peter.*
 
 Gerda spült. Peter trocknet ab.
 
