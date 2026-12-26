@@ -16,7 +16,7 @@ Besser: **ein Name, eine Aufgabe, eine Uhrzeit.**
 
 Und jetzt der schwere Teil: **Lass sie es auf ihre Art machen.** Wenn du hinter Jürgen herräumst, weil er die falschen Servietten gekauft hat, hast du die Aufgabe zurück und ihn nie wieder.
 
-Falls du Gast bist und dir etwas aussuchen darfst: Nimm die Getränke. Ich mache das zu Ostern. Alle freuen sich, wenn du kommst, keiner hält dich lange auf, und bei jedem heiklen Thema ist irgendwo ein Glas leer.
+Falls du Gast bist und dir etwas aussuchen darfst: Nimm die Getränke. Ich habe das zu Ostern auch schon gemacht. Alle freuen sich, wenn du kommst, keiner hält dich lange auf, und bei jedem heiklen Thema ist irgendwo ein Glas leer.
 
 ## Wenn die Versetzung schiefgeht
 
@@ -58,7 +58,7 @@ Du sagst nichts dazu. Im Jahr darauf kommt Jürgen mit neun Kisten.
 
 **Mit dem Menschen, der mit dir wohnt,** redest du Anfang Dezember, im Sitzen: „Du übernimmst Einkauf und Abwasch, komplett, auch das Drandenken. Wenn dir das zu viel ist, machen wir ein kleineres Fest. Allein mach ich es nicht mehr.“ Kommt darauf nur „Ja, ja“, dann gibt es Suppe und Brot.
 
-Und eine Frage, die nur du beantworten kannst: Was wäre, wenn dich keiner mehr bräuchte und trotzdem alle kämen? Manche geben nichts ab, weil sie Angst vor der Antwort haben. Bleib einmal sitzen, dann weißt du es.
+Und eine Frage, die nur du beantworten kannst: Was wäre, wenn dich keiner mehr bräuchte und trotzdem alle kämen? Bleib einmal sitzen, dann weißt du es.
 
 ## Die Kündigung
 
@@ -76,9 +76,33 @@ Du darfst nach zehn, zwanzig oder dreißig Jahren aufhören. Sag es im Sommer, w
 >
 > **Deine Schwester:** „Und wer macht dann den Rotkohl?“
 >
-> *(Du nimmst dir noch eine Wurst.)*
+> **Oma:** „Bei mir. Um zwölf. Und jeder bringt seinen Stuhl mit.“
 
 Und falls sich gar keiner findet: Feier mit den Menschen, die du wirklich sehen willst. Vielleicht reichen dafür sogar Jürgens zwei Stühle.
+
+## Oder ihr geht ins Gasthaus
+
+Dann kocht keiner, und gestritten wird nur noch darum, wer bezahlt.
+
+Nach der Suppe muss dein Vater kurz aufs Klo. Das Klo ist links. Dein Vater geht rechts, zur Theke. Dort steht schon dein Schwiegervater, die Karte in der Hand.
+
+„Ich wollt nur fragen, ob sie Kaffee haben“, sagt dein Schwiegervater.
+
+„Steck das weg.“
+
+„Steck du das weg. Du hast letztes Mal.“
+
+„Das war eine Taufe!“
+
+Dein Vater legt zwei Hunderter auf die Theke. Dein Schwiegervater schiebt sie ihm zurück in die Sakkotasche. Dein Vater zieht sie heraus und steckt sie dem Schwiegervater ins Hemd. Vom Tisch aus sieht es so aus, als würden die beiden tanzen.
+
+„Meine Herren“, sagt die Wirtin. „Der Tisch ist bezahlt.“
+
+„Von wem?“
+
+„Von der Oma. Am Donnerstag schon, mit Trinkgeld.“ Sie dreht sich zur Küche um. „Sie hat gesagt, die Herren kommen nach der Suppe.“
+
+Macht es wie Oma, und klärt das Geld, bevor einer die Karte zieht: Entweder lädt einer alle ein, oder jeder zahlt seins. Es muss nur in der Einladung stehen.
 
 ## Hausordnung für Erwachsene
 
@@ -104,7 +128,7 @@ Der Stuhl steht da wie ein Stuhl. Dann nimmt Peter ein Geschirrtuch vom Haken, w
 
 „Ich hab ihn nach Renates Zettel gemacht. Der steckte in deinem Mantel.“
 
-„Hab ich geschmeckt“, sagt Peter. Und nach einer Weile: „Ich wusste ja, wo er steckt. Nach dem Mantel fragen wollt ich nicht.“
+„Hab ich geschmeckt“, sagt Peter. „Ich wusste ja, wo er steckt. Nach dem Mantel fragen wollt ich nicht.“
 
 Am neunten März werden es drei Jahre, dass seine Frau gestorben ist. Gerda nimmt den Zettel vom Kühlschrank und legt ihn neben die Gläser. Ein Briefumschlag vom Finanzamt, hinten beschrieben. *Brühe heiß drüber, nicht warm. HEISS, Peter.*
 

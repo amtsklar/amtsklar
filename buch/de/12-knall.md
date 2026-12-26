@@ -6,7 +6,7 @@ Dieses Kapitel gilt für Streit auf Augenhöhe. Wenn jemand geschlagen oder bedr
 
 ## Die erste halbe Stunde
 
-Rede jetzt nicht. Du bist randvoll mit Adrenalin, und in dem Zustand hat noch keiner etwas Kluges gesagt. Geh raus, geh um den Block, spül Gläser.
+Rede jetzt nicht. Dir fallen gerade sehr gute Sätze ein. Genau das ist das Problem. Geh raus, geh um den Block, spül Gläser.
 
 Sag aber dazu, **dass du wiederkommst:** „Ich brauch eine Pause. In einer halben Stunde bin ich wieder da.“ Die Uhrzeit macht den Unterschied zwischen einer Pause und dem Davonlaufen.
 
@@ -84,7 +84,7 @@ Am Donnerstag darauf ruft Katrin an. Vor ihr liegt ein Zettel mit drei Fragen.
 
 „Nein, im Ernst.“
 
-Ihre Schwester sagt eine Weile nichts. „Die Kinder haben gefragt, ob ihr nächstes Jahr noch kommt.“
+„Im Ernst? Die Kinder haben gefragt, ob ihr nächstes Jahr noch kommt.“
 
 Die zweite Frage wäre gewesen, was das Schlimmste war. Katrin streicht sie durch.
 

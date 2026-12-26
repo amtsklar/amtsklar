@@ -6,7 +6,7 @@ So far, you've had somebody specific in mind on every page. Now for an unpleasan
 
 **First things first:** If you're the one who gets blamed for everything in your family anyway, skip this test. Setting boundaries, keeping your distance, and being hurt don't make anyone an asshole.
 
-For everybody else: Count every one that makes you think, "Okay, guilty." This isn't a scientific test. It's a gas station bathroom mirror. Go ahead and blame the lighting.
+For everybody else: Count every one that makes you think, "Okay, guilty." "Okay, but" counts, too.
 
 1. I've said "It was just a joke" while the other person wasn't laughing.
 2. I know exactly what at least two relatives are doing wrong, and I tell them.
@@ -37,7 +37,7 @@ It was somebody's birthday, I think. Fifteen people at the table. My wife was cl
 >
 > **My wife**, perfectly calm: "You'll hit forty before I do. And when you do, I'm trading you in for two twenties."
 
-The whole table laughed. I looked for a comeback. I'm still looking.
+The whole table laughed. My joke was older than both of us. Hers was better. I looked for a comeback. I'm still looking.
 
 You should know that my wife is the quiet one. She can go a whole evening without saying much. She's not being shy. She's reloading.
 

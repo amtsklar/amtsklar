@@ -6,7 +6,7 @@ Du hast bis hierher bei jeder Seite an jemand Bestimmten gedacht. Jetzt eine kur
 
 **Vorweg:** Wenn in deiner Familie ohnehin immer du an allem schuld bist, überspring diesen Test. Grenzen setzen, Abstand halten und verletzt sein macht niemanden zum Arschloch.
 
-Für alle anderen: Zähl, wie oft du „Ja, eigentlich schon“ denkst. Wissenschaftlich ist das nicht.
+Für alle anderen: Zähl, wie oft du „Ja, eigentlich schon“ denkst. „Ja, aber“ zählt auch.
 
 1. Ich habe schon „War doch nur Spaß“ gesagt, während der andere nicht gelacht hat.
 2. Ich weiß bei mindestens zwei Verwandten genau, was sie falsch machen, und sage es ihnen auch.
@@ -25,7 +25,7 @@ Für alle anderen: Zähl, wie oft du „Ja, eigentlich schon“ denkst. Wissensc
 
 **7 bis 10:** Das war ehrlich. Deine Familie wird das Ergebnis nicht überraschen. Fang mit einem einzigen Punkt an, am besten mit dem, bei dem du gerade gedacht hast: „Moment, das ist bei mir was anderes.“
 
-Ich habe bei Nummer 10 übrigens auch nicht an mich gedacht. Ich habe an zwei gedacht.
+Ich habe bei Nummer 10 auch nicht an mich gedacht. Ich habe an zwei gedacht.
 
 ## Aus meiner Ehe: Das Tauschgeschäft
 
@@ -138,7 +138,7 @@ Lena sagt nichts. Sie hat Angst, dass er sonst aufhört.
 
 Im Hintergrund hört man seine Küchenuhr.
 
-Jetzt wäre er da, der Satz. Seit fast drei Jahren hat sie ihn auf der Zunge, und immer wäre es ein Gegenschlag gewesen. Sie wartet, bis es keiner mehr ist.
+Jetzt wäre er da, der Satz. Seit fast drei Jahren hat sie ihn auf der Zunge. Als Gegenschlag hätte er jederzeit gepasst. Sie wartet noch einen Moment.
 
 „Die für Renate war von mir. Die Gerda vorgelesen hat. Gerda hatte mich gebeten. Nach der Beerdigung wollten wir's dir sagen. Und dann hat's nie gepasst.“
 

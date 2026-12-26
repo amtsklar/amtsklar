@@ -12,7 +12,7 @@ Lena bringt den Kartoffelsalat. Peter sagt: „Mit Brühe wär's einer. Aber zwi
 
 Beide fühlen sich klein. Beide halten den anderen für den Großen.
 
-Quitt sind sie deshalb nicht. Peter hat angefangen, und sein Spruch war gemein. Aber wer ahnt, dass in dem Lauten ein Beschämter sitzt, hat eine halbe Sekunde Vorsprung.
+Quitt sind sie deshalb nicht. Peter hat angefangen, und sein Spruch war gemein. Aber wer ahnt, dass sich da einer schämt, hat eine halbe Sekunde Vorsprung.
 
 ## Es geht nicht um die Brühe
 

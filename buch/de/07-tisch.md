@@ -2,13 +2,25 @@
 
 Das Essen ist jedes Jahr ein bisschen anders. Die Themen sind vom letzten Mal, aufgewärmt. Hier sind die acht Klassiker, mit Sätzen zum Mitnehmen.
 
+## Vorher eine Frage: Was will er gerade?
+
+Du hast inzwischen ein paar Sätze zur Auswahl, und am Tisch hast du drei Sekunden. Eine Frage reicht zum Sortieren. Schau ihm zu, während er redet.
+
+| Er will | Das siehst du | Das hilft |
+|---|---|---|
+| **gehört werden** | Er schaut dich an. | Zeig, dass du es gehört hast. Er wird leiser. |
+| **einen Lacher** | Er schaut in die Runde. | Lach nicht mit. Frag: „Wie meinst du das?“ |
+| **gewinnen** | Er schaut dich an und hört nichts. | Ein Satz, und dann ein anderes Zimmer. |
+
+Und wenn du danebenliegst? Dann merkst du es nach einem Satz und nimmst die nächste Zeile.
+
 ## 1. Politik
 
 Du wirst heute niemanden überzeugen. Ihr habt schon beim letzten Mal niemanden überzeugt. Trotzdem steigen jedes Jahr zwei Leute in denselben Ring, und alle anderen halten sich an der Soße fest.
 
-In einer Umfrage von 2023 sagten 27 Prozent: „In meiner Familie können wir über alles reden.“[^chrismon]
+In einer Umfrage von 2023 sagten 27 Prozent: „In meiner Familie können wir über alles reden.“[^chrismon] Ich wüsste gern, was der Rest der Familie dazu sagt.
 
-Sag es deshalb vorher: „Bei uns ist der Tisch heute politikfreie Zone. Wer diskutieren will: Der Balkon hat drei Grad und Nieselregen und ist frei.“ Bist du selbst nur Gast, reicht: „Heute ohne mich.“
+Für alle anderen gibt es die Ansage vorher: „Bei uns ist der Tisch heute politikfreie Zone. Wer diskutieren will: Der Balkon hat drei Grad und Nieselregen und ist frei.“ Bist du selbst nur Gast, reicht: „Heute ohne mich.“
 
 Bei den meisten ist damit Ruhe. Bei Dieter nicht. Dieter hält jeden Wink für ein Gegenargument:
 
@@ -32,7 +44,7 @@ Bei den meisten ist damit Ruhe. Bei Dieter nicht. Dieter hält jeden Wink für e
 
 Und schon steht Jürgen im Ring, und der neue Freund der Cousine sagt zum ersten Mal an diesem Tag etwas. Es ist das Wort „Verfassung“.
 
-Du hast nichts falsch gemacht. Dieter wollte nicht verstanden werden, er wollte gewinnen. Da hilft kein Anerkennen, da hilft ein anderes Zimmer. Nimm die Kinder, den Hund und den Nachtisch und feier nebenan weiter. Eine Viertelstunde später steht Jürgen in der Tür, noch rot im Gesicht, und will wissen, ob vom Kuchen noch was da ist. Dieter diskutiert weiter.
+Du hast nichts falsch gemacht. Dieter ist die dritte Zeile. Nimm die Kinder, den Hund und den Nachtisch und feier nebenan weiter. Eine Viertelstunde später steht Jürgen in der Tür, noch rot im Gesicht, und will wissen, ob vom Kuchen noch was da ist. Dieter diskutiert weiter.
 
 **Den Satz über Dana lass aber nie aus.** Wird jemand wegen Herkunft, Religion, Geschlecht oder Liebe heruntergemacht, ist das keine Meinungsverschiedenheit mehr. Wer gemeint war, hört das Schweigen lauter als den Spruch. Und wenn es dein Fest ist und er sagt es noch einmal, dann holst du ihm nicht den Kuchen, sondern die Jacke.
 
@@ -80,31 +92,23 @@ Julia hat in diesem Jahr zwei Antworten darauf ausprobiert, eine lustige und ein
 
 Heinz lässt die Gabel sinken. Jemand lobt die Klöße. Dann loben sie noch zwei.
 
-Später, in der Küche, steht Tante Marianne neben ihr und trocknet einen Topfdeckel ab. Marianne ist einundsiebzig und hat drei Kinder.
+Später, in der Küche, trocknet Tante Marianne neben ihr ab. Marianne ist einundsiebzig und hat drei Kinder.
 
 „Es waren fünf“, sagt sie.
 
 Julia dreht das Wasser ab.
 
-„Mich haben sie auch immer gefragt. Ich hab dann einen Witz gemacht.“ Der Topfdeckel ist längst trocken. Marianne reibt weiter. „Dein Satz ist besser.“
+„Mich haben sie auch immer gefragt. Ich hab dann einen Witz gemacht. Dein Satz ist besser.“
 
-Als die beiden zurückkommen, steht auf Julias Platz ein zweites Eis. Es ist das von Heinz.
+Heinz steckt den Kopf zur Tür herein. „Das war eine blöde Frage vorhin“, sagt er zu Julia.
+
+„Die war 1978 schon blöd“, sagt Marianne.
+
+Heinz bekommt ein Geschirrtuch.
 
 **Falls du der mit der Gabel bist:** Frag lieber, welche Serie sie gerade schaut.
 
-**Bei der Erziehung** geht es oft um die Finger.
-
-„Bei uns hätte es das nicht gegeben“, sagt Oma, „dass ein Kind mit den Händen isst.“
-
-„Bei uns schon“, sagt Tom.
-
-Rein sachlich hätte er noch die Kinderärztin auf seiner Seite gehabt. Er lässt sie weg.
-
-Emil betrachtet Oma. Oma betrachtet die Hähnchenkeule in ihrer Hand.
-
-„Ich bin vierundachtzig“, sagt sie.
-
-Schimpft jemand direkt mit deinem Kind, geh in die Knie und sprich zuerst mit dem Kind. Danach zum Erwachsenen: „Wenn was ist, sag es mir. Ich regle das.“
+**Die Erziehung** kommt in Kapitel 10. Dort sitzen die Kinder schon unterm Tisch und hören mit.
 
 **Beim Geld** hilft es, einfach nicht nachzufragen.
 
@@ -112,11 +116,11 @@ Schimpft jemand direkt mit deinem Kind, geh in die Knie und sprich zuerst mit de
 
 „Freut mich für euch“, sagt Lena.
 
-Birgit wartet. „Mit Seeblick.“
+„Mit Seeblick.“
 
 „Schön.“
 
-„Vom Bad aus“, sagt Birgit. Und nach einer Weile: „Wenn man auf den Wannenrand steigt.“
+„Vom Bad aus.“ Birgit rührt in ihrem Kaffee. „Wenn man auf den Wannenrand steigt.“
 
 **Und dann das Haus.** „Apropos, wer kriegt eigentlich mal Omas Haus?“ Oma sitzt daneben. Oma hört ausgezeichnet.
 
@@ -126,7 +130,7 @@ Birgit wartet. „Mit Seeblick.“
 
 ## 7 und 8. „Weißt du noch?“ und der Streit um nichts
 
-Worüber streiten Paare im Haushalt am häufigsten? In Nordrhein-Westfalen laut einer Umfrage über das Einräumen der Spülmaschine.[^spuel] Mit Geschwistern geht es auch.
+Worüber streiten Paare im Haushalt am häufigsten? In Nordrhein-Westfalen laut einer Umfrage über das Einräumen der Spülmaschine.[^spuel] Geschwister können das auch, und sie haben mehr Material.
 
 > **Du:** *(stellst einen Teller hinein)*
 >
@@ -149,8 +153,6 @@ In der Familie bleibt man, was man als Kind war: der Faule, die Brave, der aus d
 > **Du:** „Nein.“
 >
 > **Deine Schwester:** *(setzt sich auf die Arbeitsplatte)* „Dann erzähl.“
-
-Der Teller steht jetzt hinten.
 
 ## Zwei Brüder und ein Auto
 
@@ -208,7 +210,7 @@ Auf dem Tisch stehen zwei Schüsseln Kartoffelsalat. Eine mit Mayonnaise, eine m
 
 Da zeigt Emil in die Ecke. „Ist das der Stuhl, den du umgeworfen hast?“
 
-Keiner kaut mehr. Gerda holt Luft, vermutlich für Würstchen. Jürgen studiert die Zimmerdecke. Lena merkt, wie ihr Mund schon aufgeht, um schnell etwas Nettes darüberzulegen. Sie macht ihn wieder zu. *Füße. Ausatmen.*
+Keiner kaut mehr. Gerda holt Luft, vermutlich für Würstchen. Jürgen zählt die Kerzen am Baum. Lena merkt, wie ihr Mund schon aufgeht, um schnell etwas Nettes darüberzulegen. Sie macht ihn wieder zu. *Füße. Ausatmen.*
 
 Peters Ohren sind rot. Er mustert den Stuhl mit den Zeitungen, und man sieht ihm an, dass ihm zuerst etwas anderes einfällt.
 

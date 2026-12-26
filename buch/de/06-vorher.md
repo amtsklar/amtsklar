@@ -10,7 +10,7 @@ Auf dem Boot bespricht man das Anlegen, bevor man im Hafen ist. Wer welche Leine
 2. **Was wäre für mich ein gutes Fest?** Ein Satz. „Mit Papa spazieren gehen und keinen Streit mit Jürgen“ ist ein gutes Ziel. „Harmonie“ ist keines, da müssten zehn andere mitmachen.
 3. **Wie viele Stunden schaffe ich, ohne unausstehlich zu werden?** Diese Zahl ist deine Aufenthaltsdauer.
 
-Zu Frage 1: Eine Einladung ist ein Recht und keine Pflicht. An der Börse heißt so etwas Option. Wer sie dort verfallen lässt, verliert nur Geld. Hier ruft deine Mutter an.
+Zu Frage 1: Eine Einladung ist keine Vorladung. Auch wenn sie von deiner Mutter kommt und mit „Um zwölf wird gegessen“ anfängt.
 
 Und zu Frage 3: Kürzer ist oft besser. Überleg kurz, wann du auf der Heimfahrt zuletzt gesagt hast: „Wir hätten länger bleiben sollen.“
 
@@ -23,6 +23,40 @@ Viele Feiertagsstreite fangen damit an, dass zwei Leute etwas für selbstverstä
 > Wir freuen uns auf den 25.! Wir kommen um 12 und fahren um 17 Uhr. Wir bringen Nachtisch und Getränke mit. Geschenke nur für die Kinder, eins pro Kind, was meint ihr?
 
 Beachte, was fehlt: eine Entschuldigung und eine Begründung. Die Geschenke sind eine Frage, denn die gehen alle an. Wann du fährst, nicht.
+
+## „Wir schenken uns nichts“
+
+Das ist der gefährlichste Satz im ganzen Advent. Bei Gerda haben ihn vor ein paar Jahren alle unterschrieben, sogar Oma.
+
+Heiligabend, halb sechs. Gerda hat für jeden „nur eine Kleinigkeit“. Es sind neun Kleinigkeiten, mit Schleife.
+
+„Wir haben doch gesagt, nichts!“, sagt Tom und geht seine Tüte holen. Er hat sie hinter den Gummistiefeln versteckt.
+
+Birgit hat Kerzen. Renate hat Socken. „Socken sind kein Geschenk“, sagt Renate. „Socken sind Socken.“ Oma verteilt Umschläge. Das ist auch kein Geschenk, das ist Geld.
+
+Nur Jürgen hat nichts. Er ist der Einzige im Raum, der sich an die Abmachung gehalten hat, und er steht da wie ein Einbrecher.
+
+„Meine sind noch im Auto“, sagt er.
+
+Man hört den Kofferraum. Man hört ihn ziemlich lange. Dann kommt Jürgen wieder herein, die Arme voll, alles eingewickelt in den Sportteil vom Samstag.
+
+Gerda bekommt einen Eiskratzer. Tom bekommt einen halben Kanister Frostschutz. Birgit packt eine Warnweste aus und hält sie sich an. „Die ist ja in XL“, sagt sie. „Kann man umtauschen“, sagt Jürgen.
+
+Peter bekommt den Verbandskasten. Er sucht das Datum. „Abgelaufen.“
+
+Und Oma bekommt das Warndreieck. Sie klappt es auf und stellt es vor ihren Nachtisch. Den Rest des Abends greift ihr keiner mehr in den Teller.
+
+Um elf fährt Jürgen heim. Hinter dem Ortsschild winkt ihn die Polizei heraus.
+
+„Haben Sie etwas getrunken?“
+
+„Apfelschorle“, sagt Jürgen. Es stimmt. Er ist sehr stolz darauf.
+
+„Schön. Dann zeigen Sie mir bitte noch Warndreieck, Warnweste und Verbandskasten.“
+
+„Die hab ich verschenkt“, sagt Jürgen.
+
+Unter „nichts“ versteht nämlich jeder etwas anderes: nichts Großes, nichts Teures, nichts, und dann bin ich gekränkt. Darum steht in deiner Nachricht eine Zahl. Eins pro Kind. Darunter kann sich sogar Gerda nichts anderes vorstellen.
 
 ## „Wir schlafen im Hotel“
 
@@ -96,7 +130,7 @@ Am Ende sind es einundvierzig Nachrichten, und keiner ist für die Getränke zus
 
 > „Dieter, ich freu mich auf dich. Eine Bitte: Politik halt ich dieses Jahr nicht aus. Bringst du dafür den Kindern Pokern bei?“
 
-Eine Freude, eine Bitte, eine Aufgabe. Dasselbe stand auf Lenas Zettel. Die Aufgabe ist das Wichtigste, denn das ist die Versetzung, noch vor Dienstantritt. Am Telefon verliert keiner das Gesicht, es schaut ja niemand zu. Und wenn er trotzdem stichelt, wie Peter bei Lena, hast du deinen Satz schon fertig. (Wer dir Angst macht, bekommt keinen Anruf.)
+Eine Freude, eine Bitte, eine Aufgabe. Dasselbe stand auf Lenas Zettel. Die Aufgabe ist das Wichtigste. Sie ist die Versetzung, noch vor Dienstantritt. Am Telefon verliert keiner das Gesicht, es schaut ja niemand zu. Und wenn er trotzdem stichelt, wie Peter bei Lena, hast du deinen Satz schon fertig. (Wer dir Angst macht, bekommt keinen Anruf.)
 
 ## Eine Woche vorher: ein Zettel
 
@@ -134,11 +168,11 @@ Feiert mittags statt abends, stellt früh Essen hin und den Schnaps in den Schra
 
 ## Der Stuhl: Dieses Jahr, halb drei
 
-Noch einmal zurück zum Nachmittag. Warum es erst um Viertel vor fünf geklingelt hat, weiß am Tisch bis heute keiner. Peter war nämlich längst da. Um halb drei steht er in Gerdas Straße, eine halbe Stunde zu früh, wie immer. Nur auf der anderen Seite.
+Noch einmal zurück zum Nachmittag. Warum es erst um Viertel vor fünf geklingelt hat, weiß am Tisch bis heute keiner. Dabei war Peter längst da. Um halb drei steht er in Gerdas Straße, eine halbe Stunde zu früh, wie immer. Nur auf der anderen Seite.
 
 Unter dem Arm hat er den Stollen. Es ist sein dritter. Die ersten zwei liegen daheim auf dem Balkon, für die Vögel. Die Vögel waren noch nicht da.
 
-Hinter Gerdas Fenster trägt jemand eine Schüssel vorbei. Das ist Lena. Peter studiert den Stromkasten.
+Hinter Gerdas Fenster trägt jemand eine Schüssel vorbei. Das ist Lena. Peter interessiert sich sehr für den Stromkasten.
 
 „Suchen Sie jemanden?“, fragt eine Frau mit Dackel.
 

@@ -66,7 +66,7 @@ So läuft es meistens ab:
 
 Jeder am Tisch hat dabei das Gefühl, nur zu **reagieren.** Angefangen hat immer der andere.
 
-Schuld bist du deshalb noch lange nicht. Aber du sitzt an einer der Stellen, an denen der Kreis reißen kann, und musst nicht warten, bis sich alle anderen ändern.
+Schuld bist du deshalb noch lange nicht. Aber an einer Stelle im Kreis sitzt du, und dort kann er reißen. Auf die anderen musst du dafür nicht warten.
 
 ## Was du ändern kannst und was nicht
 

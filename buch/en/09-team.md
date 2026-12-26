@@ -60,7 +60,7 @@ His father reaches for the potatoes.
 
 **You can borrow that minute in the car,** with or without a vegetable: What are you dreading? How will I know you need help? What should I do then: step in, distract, or go outside with you? And when are we leaving?
 
-Same goes for whose house you're driving to in the first place. Thanksgiving there, Christmas here, swap next year, and you only have to have that fight once. Decide as a couple, then announce it. "We've decided" is a complete sentence. "Josh doesn't want to" is how Josh gets discussed until Easter.
+Same goes for whose house you're driving to in the first place. Thanksgiving there, Christmas here, swap next year, and you only have to have that fight once. Decide as a couple, then announce it as a couple. "Josh doesn't want to" is how Josh gets discussed until Easter.
 
 ## "Honey, Just Let It Go"
 

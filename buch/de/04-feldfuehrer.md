@@ -183,7 +183,7 @@ Hier hört das Flüstern auf. Will er noch selbst fahren: Taxi oder Sofa. Setzt 
 
 ## Und wenn er früher ganz anders war?
 
-Manchmal passt keine Art. Jemand war immer friedlich und ist seit einem Jahr misstrauisch, grob oder erzählt dieselbe Geschichte dreimal am Abend. Dann such keinen Zähmsatz, sondern einen Arzttermin. Kommt die Veränderung plötzlich, innerhalb von Stunden, ruf die 112. Hinter so einer Veränderung kann eine Krankheit stecken, und wer das früh weiß, erspart allen eine Menge Streit über etwas, wofür der Kranke nichts kann.
+Manchmal passt keine Art. Jemand war immer friedlich und ist seit einem Jahr misstrauisch, grob oder erzählt dieselbe Geschichte dreimal am Abend. Dann such keinen Zähmsatz, sondern einen Arzttermin. Kommt die Veränderung plötzlich, innerhalb von Stunden, ruf die 112. Hinter so einer Veränderung kann eine Krankheit stecken. Dann kann er nichts dafür, und ihr streitet mit dem Falschen.
 
 ## Feldnotiz
 

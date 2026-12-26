@@ -86,7 +86,7 @@ A few days later, Rachel calls. She has three questions written on the back of a
 
 "No, really."
 
-For a while her sister doesn't say anything. "The kids asked if you guys are still coming next year."
+"Really? The kids asked if you guys are still coming next year."
 
 The second question was going to be what the worst part was. Rachel crosses it out.
 
@@ -100,7 +100,7 @@ Pick a quiet day of your own, and call. Don't text.
 
 ## The Performance Review
 
-In a performance review, nobody ever writes that a person was unbearable. You write that they were "passionate." I think every family needs this. Fill one out after the holiday, for your eyes only, and put it in a drawer.
+In a performance review, nobody ever writes that a person was unbearable. You write that they were "passionate." Fill one out after the holiday, for your eyes only, and put it in a drawer.
 
 > **Annual Review: Uncle Pete**
 >
@@ -108,7 +108,7 @@ In a performance review, nobody ever writes that a person was unbearable. You wr
 >
 > **Expertise:** All subjects. Shares it proactively.
 >
-> **Communication:** Passionate. The neighbors feel included.
+> **Communication:** Excellent. Can be reached from the kitchen, the porch, and the house next door.
 >
 > **Teamwork:** Got three cars moved without lifting a finger.
 >

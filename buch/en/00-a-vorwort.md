@@ -12,7 +12,7 @@ Then one of the two comes along, picks it up, and puts it somewhere else.
 
 "You're not the only one here! You're not the only one who doesn't eat bacon!"
 
-She's not even wrong. But she says it from about two floors up, and what it means is: Pipe down, nobody asked you.
+She's not even wrong. But she says it like she's leaning out of a second-floor window, and what it means is: Pipe down, nobody asked you.
 
 My wife tells her there's a nicer way to put that, and that we're not in grade school.
 

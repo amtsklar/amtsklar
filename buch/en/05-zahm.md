@@ -135,7 +135,7 @@ The candidate thinks it over.
 
 "You know what? Kiss my ass."
 
-He turns around and leaves. So does the bikini.
+He turns around and leaves. So does his girlfriend.
 
 I've done this job for a lot of years, and that's still the strangest interview I've ever had. But I'll give him this: he had no shirt, no shoes, and no résumé, and he still didn't lose face. It was the only thing he'd brought.
 
@@ -164,30 +164,6 @@ That's it for almost three hours. At 4:40 the food finally hits the table, late 
 **E:** "Grandma, is it true that Grandpa set the turkey on fire your first Thanksgiving?"
 
 It's true. It's a very good story. Uncle Pete tells it better than Grandma, and he knows it. He holds out for about two sentences, then he takes over.
-
-## Two Brothers and a Car
-
-![Two brothers stand on either side of a red car.](bilder/{L}/brueder.png)
-
-Sometimes you want more than peace and quiet. You'd like to save the evening, or even the relationship. Back in 1955, the sociologist Erving Goffman pointed out that everybody in company is guarding their "face."[^face] **People who are about to lose face rarely back down. Mostly, they double down.** So leave them a way out. Not for their sake. A person in a corner bites.
-
-Easter Sunday. Josh, Megan's husband, has a new car. His older brother, Greg, walks around it in the driveway like it's a rental and he's looking for the scratch.
-
-**Greg** *(later, at the table, loudly)*: "Joshy's gotta have something to show off. The guy couldn't even fix a bike."
-
-Josh's first thought: *You're just jealous.* His second: *At least mine starts.* Both are good. Either one will cost him the evening.
-
-**Josh** *(pause, sip of water)*: "That's true. You're the one who fixed my bike."
-
-Greg was braced for a counterpunch. Now he's sitting there with his fists up, facing a compliment.
-
-**Josh:** "Now lay off the car, okay? That one stings. Want to take it for a drive later?"
-
-**Greg:** "…Does it have heated seats?"
-
-It does. Half an hour later, two grown men are sitting in a parked car in the driveway, going nowhere, comparing level two to level three.
-
-The true part first, then the line, then somewhere to go. And if somebody humiliates you year after year, you don't owe them a way out. "I'm not doing this again" is plenty, and then you leave.
 
 ## The Quiche Again, This Time with the Formula
 

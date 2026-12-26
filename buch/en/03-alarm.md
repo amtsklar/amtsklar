@@ -79,4 +79,4 @@ It works for couples, too. One of you mumbles "three," and the other one gets th
 
 ![An anger curve shoots up steeply and comes down slowly.](bilder/{L}/kurve.png)
 
-And when is the storm over? Later than anybody thinks. It goes up fast and comes down slow. Ten minutes of fresh air will get you back in your chair. It won't get you through a heart-to-heart.
+And when is the storm over? Later than anybody thinks. It goes up fast and comes down slow. Ten minutes of fresh air will get you back in your chair. It'll even get you through a ten-second apology. It won't get you through a heart-to-heart. That can wait till Sunday.

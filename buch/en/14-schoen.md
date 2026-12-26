@@ -64,13 +64,17 @@ And see each other when it's not a holiday. If you only meet on holidays, the wh
 
 ## What If He Never Changes?
 
-Then he never changes. But he won't be around forever, either. That's no reason to put up with everything, and none of this applies to anyone who truly harmed you.
+Then he never changes. Measure something else: **the shower argument.** That's the one you keep having with him after you get home, in the shower, at red lights, at three in the morning. You're brilliant in it. He isn't there.
+
+The first year, it runs till New Year's. The next year, till Monday. And one year you're merging onto the interstate, and it's over, and the two of you are discussing which drive-through is still open. He hasn't changed a bit. It worked anyway.
+
+He won't be around forever, either. That's no reason to put up with everything, and none of this applies to anyone who truly harmed you.
 
 He may talk too loud right to the end. He may also be the only one left who remembers how your grandfather laughed. Ask him.
 
 And maybe nothing happens at all. The two from the quiche story have never once pleasantly surprised me.
 
-On the drive home, I thought: Man, those two have a lot to learn. It's a wonderful feeling, being above it all. I was so far above it, I wrote a whole book.
+On the drive home, I thought: Man, those two have a lot to learn. It's a wonderful feeling, being above it all. People who really are above it all, of course, don't write a book about it.
 
 ## Your Goals for Next Year
 

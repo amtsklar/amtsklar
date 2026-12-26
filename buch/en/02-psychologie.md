@@ -20,7 +20,7 @@ So why do they do what they do? Usually it isn't malice so much as something the
 
 A man who always has to be right looks like he's got too much confidence. Often he's one correction away from having none. He doesn't care about Canberra. But eleven people just saw that phone.
 
-Back in the nineties, researchers went through the studies on aggression, and the trouble seemed to come less from low self-esteem than from **inflated self-esteem that somebody had just poked**.[^ego] They were looking at real violence, not geography. But the pattern sounds familiar.
+The touchy ones usually aren't the people with low self-esteem. They're the ones with **inflated self-esteem that somebody just poked**.[^ego] We know that from studies of violent people. It probably holds for geography.
 
 You don't have to flatter him. You just have to stop proving him wrong in front of everyone.
 
@@ -108,7 +108,7 @@ Mom's moving to a smaller place. Two siblings, both over fifty, are standing in 
 
 It's 1987 in that kitchen now, and it's about a dent. Listen for the words that take you there: "always," "never," and "you got the."
 
-In a study of 708 adult children from 274 American families, siblings were less close when they felt their mother played favorites. And that was true **no matter who the favorite was.**[^favorite] So the guy with the Chevette didn't come out ahead, either.
+When siblings feel their mother plays favorites, they're less close, **no matter who the favorite is.**[^favorite] So the guy with the Chevette didn't come out ahead, either.
 
 > **Him:** "I should've said something."
 >

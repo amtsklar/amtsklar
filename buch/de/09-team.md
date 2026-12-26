@@ -94,7 +94,7 @@ Miriam hätte da noch ein paar Fragen. Zum Beispiel, ob er wieder den ganzen Tag
 
 (Zeit und Ort hatten die beiden schon im Oktober schriftlich geklärt. Das gilt für Ex-Partner, die nur anstrengend sind. Wenn du oder dein Kind Angst habt, dann mach keine Übergabe allein. Beratungsstellen wissen, wie es sicher geht.)
 
-Ein Stiefkind muss übrigens niemanden Oma nennen. Es bekommt nicht das kleinere Geschenk, und es darf vom anderen Elternteil erzählen, ohne dass es am Tisch still wird.
+**Und wenn ein Stiefkind mitkommt:** Es muss niemanden Oma nennen. Es bekommt nicht das kleinere Geschenk. Und es darf vom anderen Elternteil erzählen, ohne dass es am Tisch still wird.
 
 ## Der Stuhl: Zweiter Feiertag
 

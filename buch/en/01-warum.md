@@ -70,7 +70,7 @@ It usually goes like this:
 
 The whole time, everyone at the table feels like they're only **reacting**. The other person always started it.
 
-It's not your fault. But you happen to be sitting at one of the spots where the cycle can break, and you don't have to wait for everyone else to change.
+It's not your fault. But one of the seats in that circle is yours, and it can break there. You don't have to wait for the others.
 
 ## What You Can Change and What You Can't
 

@@ -2,6 +2,18 @@
 
 You could type up the agenda in October. It's the same eight items every year. Here they are, with lines you can steal.
 
+## First, Watch His Eyes
+
+By now you've got a pocketful of lines, and at the table you've got about three seconds to pick one. So don't listen to what he's saying. Look at where he's looking.
+
+| He wants | You can tell because | So you |
+|---|---|---|
+| **to be heard** | he's looking at you | show him you heard. He'll get quieter. |
+| **a laugh** | he's looking at everybody else | don't laugh. "What do you mean by that?" |
+| **to win** | he's looking at you and waiting for you to stop | say your line and change rooms |
+
+Guessed wrong? You'll know after one sentence. Go to the next row.
+
 ## 1. Politics
 
 You're not going to convince anyone today. You didn't convince anyone last time, either. And yet every year two people get back in the ring while everyone else holds on to the gravy boat.
@@ -32,9 +44,9 @@ Pete, for all his faults, will eventually take a hint. Uncle Ray won't:
 >
 > **Your cousin:** "Well, actually, Ray…"
 
-And now your cousin's in the ring, and somebody's new boyfriend says his first word of the day. It's "Constitution."
+And now your cousin's in the ring, and somebody's new boyfriend, who hasn't said a word all day, picks this moment to bring up the Constitution.
 
-You did nothing wrong. Ray didn't want to be understood, he wanted to win. Acknowledging won't help with that. Another room will. Take the kids, the dog, and the pie, and move the party one room over. Fifteen minutes later, your cousin will turn up in the doorway, still red in the face, asking if there's any pie left. Ray's still making his point. To the turkey.
+You did nothing wrong. Ray's the bottom row. Take the kids, the dog, and the pie, and move the party one room over. Fifteen minutes later, your cousin will turn up in the doorway, still red in the face, asking if there's any pie left. Ray's still making his point. To the turkey.
 
 **But never skip the line about Dana.** When someone gets put down for where they come from, their religion, their gender, or who they love, it's no longer a difference of opinion. To the person it's aimed at, your silence is louder than the remark. And if it's your house and he says it again, he doesn't get pie. He gets his coat.
 
@@ -94,19 +106,7 @@ Erin turns off the water.
 
 When they get back to the table, there's a slice of pie at Erin's place. It's the size of a phone book.
 
-**Parenting** is mostly about fingers.
-
-"I never let my kids eat with their hands," says Grandma.
-
-"We do," says Josh.
-
-Technically, he's got the pediatrician on his side. He leaves her out of it.
-
-Eli considers Grandma. Grandma considers the drumstick in her fist.
-
-"I'm eighty-four," she says.
-
-If somebody scolds your child directly, get down on their level and talk to your child first. Then, to the adult: "If there's a problem, tell me. I'll handle it."
+**Parenting** gets its own chapter. It's Chapter 10, and it takes place under the table.
 
 **With other people's money,** the trick is not to ask.
 
@@ -114,11 +114,11 @@ If somebody scolds your child directly, get down on their level and talk to your
 
 "Good for you," says Megan.
 
-Barb waits. "It's got a view."
+"It's got a view."
 
 "Nice."
 
-"From the bathroom," says Barb. And after a while: "If you stand on the tub."
+"From the bathroom." Barb stirs her coffee. "If you stand on the tub."
 
 **And then there's Grandma's house.** "Speaking of houses, who's getting Grandma's?" Grandma is sitting right there. Grandma hears just fine.
 
@@ -152,7 +152,29 @@ In your family, you stay who you were as a kid: the lazy one, the good one, the 
 >
 > **Your sister:** *(hops up on the counter)* "Go."
 
-The plate's in the back now.
+## Two Brothers and a Car
+
+![Two brothers stand on either side of a red car.](bilder/{L}/brueder.png)
+
+Sometimes you want more than peace and quiet. You'd like to save the evening, or even the relationship. Back in 1955, the sociologist Erving Goffman pointed out that everybody in company is guarding their "face."[^face] **People who are about to lose face rarely back down. Mostly, they double down.** So leave them a way out. Not for their sake. Cornered people bite.
+
+Easter at Linda's again, an hour before the ham. Josh has a new car. Greg walks around it in the driveway like it's a rental and he's looking for the scratch.
+
+**Greg** *(over the deviled eggs, loudly)*: "Joshy's gotta have something to show off. The guy couldn't even fix a bike."
+
+Josh's first thought: *You're just jealous.* His second: *At least mine starts.* Both are good. Either one will cost him the evening.
+
+**Josh** *(pause, sip of water)*: "That's true. You're the one who fixed my bike."
+
+Greg was braced for a counterpunch. Now he's sitting there with his fists up, facing a compliment.
+
+**Josh:** "Now lay off the car, okay? That one stings. Want to take it for a drive later?"
+
+**Greg:** "…Does it have heated seats?"
+
+It does. After the bourbon, two grown men are sitting in a parked car in the driveway, going nowhere, comparing level two to level three.
+
+The true part first, then the line, then somewhere to go. And if somebody humiliates you year after year, you don't owe them a way out. "I'm not doing this again" is plenty, and then you leave.
 
 ## When Other People Fight
 

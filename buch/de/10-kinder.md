@@ -1,6 +1,6 @@
 # Kinder am Tisch: Die Einzigen mit gutem Grund für einen Wutanfall
 
-Sie sind übermüdet und überzuckert, und die Schuhe drücken seit Stunden. Jetzt sollen sie auch noch der Großtante ein Küsschen geben. Beim letzten Treffen hatten sie noch keine Zähne. Die Großtante schon.
+Sie sind übermüdet und überzuckert, und die Schuhe drücken seit Stunden. Jetzt sollen sie auch noch der Großtante ein Küsschen geben. Angeblich kennt man sich. Da waren sie vier Monate alt.
 
 ## Kein Pflichtküsschen
 
@@ -38,11 +38,13 @@ Macht dein Kind um eine bestimmte Person plötzlich einen Bogen, frag später in
 
 Ich lese beruflich Lebensläufe. So genau schreibt kaum jemand: Uhrzeit, Ort, Zeugen. Ich würde sie nehmen.
 
-An der Gabel liegt es übrigens nicht. Mia hätte um halb fünf ein Butterbrot gebraucht, zwischendurch eine halbe Stunde draußen und irgendwo ein Zimmer mit einer Decke und einem Hörspiel. Vorspielen ist ein Angebot. Frag vorher, unter vier Augen, und nimm ein Nein als Nein.
+An der Gabel liegt es nicht. Mia hätte um halb fünf ein Butterbrot gebraucht, zwischendurch eine halbe Stunde draußen und irgendwo ein Zimmer mit einer Decke und einem Hörspiel. Vorspielen ist ein Angebot. Frag vorher, unter vier Augen, und nimm ein Nein als Nein.
 
 Den Bagger kann man üben. „Danke, dass du an mich gedacht hast“ geht mit fünf so gut wie mit fünfzig. Und wenn es trotzdem herausrutscht, lach, denn ehrlicher wird der Abend nicht mehr.
 
-Um halb acht sagst du dann: „Die Kinder sind müde.“ Einen besseren Abschiedssatz gibt es nicht. Nutz ihn, solange sie klein sind.
+Um halb acht sagst du dann: „Die Kinder sind müde.“ Dagegen kommt nicht einmal das „So“ an. Nutz ihn, solange sie klein sind.
+
+**Und wenn jemand dein Kind direkt schimpft:** Geh in die Knie und sprich zuerst mit dem Kind. Danach zum Erwachsenen: „Wenn was ist, sag es mir. Ich regle das.“ Wie Oma ihre Kinder erzogen hat, war übrigens anders. Das hörst du gleich.
 
 ## Wenn die Großen streiten
 
