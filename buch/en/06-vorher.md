@@ -96,11 +96,11 @@ Forty-one messages, and the potatoes are still an open position. So don't ask th
 
 **The easy one.** Every family has at least one person who rolls their eyes at the same moment you do. Call them, and agree on who steps in for whom. You'll need a **code phrase** for "rescue me." "Have you seen my keys?" is good. Just not in front of Greg. He'll go move his car.
 
-**The hard one.** The whole family talks **about** Uncle Pete, and hardly anyone talks **to** him. Yet a phone call beforehand is so much easier than a line in front of an audience:
+**The hard one.** The whole family talks **about** Uncle Ray, and hardly anyone talks **to** him. Yet a phone call beforehand is so much easier than a line in front of an audience:
 
-> "Pete, I'm looking forward to seeing you. One favor: I can't do politics this year. Would you teach the kids poker instead?"
+> "Ray, I'm looking forward to seeing you. One favor: I can't do politics this year. Would you teach the kids poker instead?"
 
-One nice thing, one request, one job. The job matters most, because that's the transfer from Chapter 2, and it goes through before he's even clocked in. That's the call Megan made in Chapter 4. It didn't stop the crack. It did get her a pie. (Someone who scares you doesn't get a call.)
+One nice thing, one request, one job. The job matters most, because that's the transfer from Chapter 2, and it goes through before he's even clocked in. It's the call Megan made to Pete in Chapter 4, only hers was about her job. It didn't stop the crack. It did get her a pie. (Someone who scares you doesn't get a call.)
 
 ## One Week Out: One Note
 

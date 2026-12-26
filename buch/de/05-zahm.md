@@ -34,7 +34,7 @@ Der erste Satz, der dir einfällt, ist fast immer der falsche und leider auch de
 
 Also kauf dir Zeit. Trink einen Schluck Wasser. Stell beide Füße auf den Boden. Atme langsam aus, länger als ein. Und sag dir im Kopf, was gerade los ist: *Ich bin wütend.* Oder: *Das hat wehgetan.*
 
-Auf dem Boot heißt das Beidrehen. Man stellt das Vorsegel absichtlich falsch herum in den Wind, legt das Ruder dagegen, und das Boot steht fast still, mitten im Sturm. Man kann in Ruhe nachdenken oder ein Brot essen. Ich habe es auch schon falsch gemacht. Dann steht man nicht still. Dann hat man immer noch Sturm, und das Brot ist auch weg. Am Tisch ist es genauso: Üb es, solange die See ruhig ist. Sag deinen Satz vorher laut, im Auto, unter der Dusche, vor der Katze. Was dein Mund schon kennt, kommt auch heraus, wenn der Kopf brennt.
+Auf dem Boot heißt das Beidrehen. Man stellt das Vorsegel absichtlich falsch herum in den Wind, legt das Ruder dagegen, und das Boot steht fast still, mitten im Sturm. Man kann in Ruhe nachdenken oder ein Brot essen. Ich habe es auch schon falsch gemacht. Dann steht man nicht still. Dann hat man immer noch Sturm, und das Brot ist auch weg. Darum übt man es, solange die See ruhig ist. Mit deinem Satz ist es genauso: Sag ihn vorher laut, im Auto, unter der Dusche, vor der Katze. Was dein Mund schon kennt, kommt auch heraus, wenn der Kopf brennt.
 
 Das Nächste klingt albern, aber es hört ja keiner: Sprich dich im Kopf mit deinem Namen an. Nicht „Warum trifft mich das immer?“, sondern „Ruhig, Martin.“ Oder: „Okay, Sabine, was ist jetzt klug?“ Du redest dann mit dir wie mit einem Freund, und zu Freunden ist man meistens klüger.
 
@@ -75,7 +75,7 @@ Und wenn es nichts anzuerkennen gibt, weil der Satz schlicht gemein war? Dann ü
 
 ## H: Haltung zeigen
 
-Jetzt kommt dein Satz. Einer. Er handelt von dir, enthält keine Diagnose des Gegenübers und passt auf einen Bierdeckel.
+Jetzt kommt dein Satz. Einer. Er handelt von dir und nicht vom anderen, und er passt auf einen Bierdeckel.
 
 - „Über mein Gewicht rede ich nicht.“
 - „Wenn du so mit den Kindern redest, geh ich mit ihnen nach nebenan.“

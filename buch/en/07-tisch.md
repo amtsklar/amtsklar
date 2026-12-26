@@ -100,7 +100,7 @@ When they get back to the table, there's a slice of pie at Erin's place. It's th
 
 "We do," says Josh.
 
-Technically, he had the pediatrician on his side, too. He leaves her out of it.
+Technically, he's got the pediatrician on his side. He leaves her out of it.
 
 Eli considers Grandma. Grandma considers the drumstick in her fist.
 
@@ -108,7 +108,7 @@ Eli considers Grandma. Grandma considers the drumstick in her fist.
 
 If somebody scolds your child directly, get down on their level and talk to your child first. Then, to the adult: "If there's a problem, tell me. I'll handle it."
 
-**With money,** the trick is not to ask.
+**With other people's money,** the trick is not to ask.
 
 "We just closed on a little place at the lake," says Cousin Barb.
 

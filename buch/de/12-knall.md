@@ -30,7 +30,7 @@ Nimm die Hausschuhe.
 
 ## Der Kamerablick
 
-Wenn du dich beruhigt hast, probier Folgendes: Stell dir den Streit so vor, wie ihn eine neutrale Person gesehen hätte, die allen Beteiligten das Beste wünscht. Was hätte sie an dir verstanden, was an deinem Gegenüber?
+Wenn du dich beruhigt hast, probier Folgendes: Stell dir vor, jemand hat den Streit durchs Fenster gesehen, kennt keinen von euch und wünscht allen das Beste. Was hätte er an dir verstanden, was am anderen?
 
 Ich mache das auch. (Am Abend der Quiche war ich verhindert.) Ich gehe innerlich einen Schritt hinaus, schaue mir das Ganze von außen an und frage mich: Ist es das wert? Meistens nicht. Dann lasse ich es bleiben. Es ist schade um die Lebenszeit.
 
@@ -40,7 +40,35 @@ In einer Studie mit 120 Ehepaaren schrieb die Hälfte im zweiten Jahr dreimal si
 
 Schau dir noch einmal an, was Katrin in Socken gesagt hat. Was sie getan hat, vor wem, dass es falsch war und was sie nächstes Mal anders macht. Vier Teile, zehn Sekunden, kein „aber“.
 
-Bei „Tut mir leid, **wenn** du dich verletzt fühlst“ entschuldigst du dich für die Gefühle des anderen. Bei „Tut mir leid, **aber** du hast angefangen“ gar nicht.
+Leicht ist das nicht. Jürgen hat an Silvester Birgits Schichtsalat „Sediment“ genannt. Jetzt sitzt er bei Tom im Auto und übt.
+
+> **Jürgen:** „Birgit, es tut mir leid, wenn du das falsch verstanden hast.“
+>
+> **Tom:** „Nein. Damit ist sie schuld.“
+>
+> **Jürgen:** „Es tut mir leid, aber man sieht die Schichten wirklich.“
+>
+> **Tom:** „Nein.“
+>
+> **Jürgen:** „Es tut mir leid, dass du da so empfindlich bist.“
+>
+> **Tom:** „Das ist jetzt schlimmer als Sediment.“
+>
+> **Jürgen** *(holt Luft)*: „Ich hab deinen Salat Sediment genannt. Vor allen. Das war falsch.“
+>
+> **Tom:** „Gut. Und nächstes Mal?“
+>
+> **Jürgen:** „Nehm ich den Nudelsalat.“
+>
+> **Tom:** „Jürgen.“
+>
+> **Jürgen:** „Nächstes Mal halt ich den Mund.“
+
+Er ruft sie an. Er sagt alles richtig auf, in der richtigen Reihenfolge.
+
+„*Sediment* hast du gesagt?“, fragt Birgit. „Ich hab ‚exzellent‘ verstanden.“
+
+Auch damit muss man rechnen.
 
 Und vielleicht holt dir keiner Hausschuhe. Dann stehst du eben noch eine Weile in Socken da.
 
@@ -82,7 +110,7 @@ In meinem Beruf darf man über niemanden schreiben, dass er unerträglich war. M
 >
 > Er verfügt über Fachwissen auf allen Gebieten und stellte es auch ungefragt zur Verfügung.
 >
-> Seine Meinung vertrat er jederzeit klar und bis über das Gartentor hinaus.
+> Seine Meinung vertrat er jederzeit klar und bis zur Haustür.
 >
 > Von seinem Platz erhob er sich mit Nachdruck.
 >

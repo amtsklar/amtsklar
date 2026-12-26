@@ -10,8 +10,6 @@ Der Satz dafür: „Mama, wenn du Jana kritisierst, kritisierst du mich. Bitte l
 
 In meiner Quiche-Geschichte war es meine Frau, die als Erste etwas gegen den Ton gesagt hat. Zu ihrer eigenen Verwandtschaft, vor allen. Sie hat es geregelt wie eine Erwachsene. Ich wie einer, dem man die Quiche weggenommen hat.
 
-Und der Satz, der **nicht** geht: „Du kennst sie ja, sie meint es nicht so.“ Übersetzt heißt das: Ich habe es gesehen, und du stehst allein.
-
 **Und wenn dein Partner das Problem nicht sieht?** Lass den Charakter seiner Eltern weg. Eine Szene, eine Bitte: „Letztes Jahr hat dein Vater mich vor allen aufgezogen. Du hast nichts gesagt, und das war schlimmer als der Spruch. Ruf ihn bitte vorher an.“ Will er nicht anrufen, dann sag vorher, was **du** tust: „Kommt der Spruch wieder, geh ich eine Runde raus. Bleib ruhig sitzen. Aber lach nicht mit.“
 
 ## Sandra und der Teilzeitwitz

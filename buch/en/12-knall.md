@@ -34,13 +34,41 @@ Once you've calmed down, try this: picture the fight the way a neutral person wo
 
 I do this, too. (The night of the quiche, I was busy.) In my head, I step outside, look at the whole thing through the window, and ask: Is this worth my energy? Mostly it isn't. So I let it go. I only get so many Thursdays.
 
-One study followed 120 married couples for two years. In the second year, half of them wrote about a fight from exactly that point of view: three times, seven minutes each. Their satisfaction stopped sinking. The other couples' kept going down.[^camera] Those were spouses, not cousins. But twenty-one minutes is worth a shot.
+One study followed 120 married couples for two years. In the second year, half of them wrote about a fight from exactly that point of view: three times, seven minutes each. Their satisfaction with the marriage leveled off. The other couples' kept sliding.[^camera] Those were spouses, not cousins. But twenty-one minutes is worth a shot.
 
 ## An Apology That Works
 
 Go back and look at what Rachel said in her socks. What she did, who was there, that it was wrong, and what she'll do differently. Four parts, ten seconds, no "but."
 
-With "I'm sorry **if** you feel hurt," you're apologizing for the other person's feelings. With "I'm sorry, **but** you started it," you're filing a countersuit.
+It's harder than it looks. On New Year's Eve, Greg called Cousin Barb's marshmallow thing "insulation." Now he's sitting in Josh's car, practicing.
+
+> **Greg:** "Barb, I'm sorry if you took that the wrong way."
+>
+> **Josh:** "No. Now it's her fault."
+>
+> **Greg:** "I'm sorry, but it *is* pink."
+>
+> **Josh:** "No."
+>
+> **Greg:** "I'm sorry you're so sensitive about it."
+>
+> **Josh:** "That's worse than insulation."
+>
+> **Greg** *(takes a breath)*: "I called your marshmallow thing insulation. In front of everybody. That was wrong."
+>
+> **Josh:** "Good. And next time?"
+>
+> **Greg:** "I'll have the potatoes."
+>
+> **Josh:** "Greg."
+>
+> **Greg:** "Next time I'll keep my mouth shut."
+
+He calls her. He gets all four parts right, in the right order.
+
+"*Insulation?*" says Barb. "I thought you said 'sensational.'"
+
+That can happen, too.
 
 And sometimes nobody goes to get the slippers. You apologize anyway, and you go home in your socks.
 

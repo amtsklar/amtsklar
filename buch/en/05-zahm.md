@@ -65,7 +65,7 @@ Now you're both doing math. You'll be doing math all afternoon, and you'll win. 
 >
 > **Your dad:** "Your mother would, too."
 
-Talk like yourself. If you've never said "I hear you" in your life, don't start with Uncle Pete. This feels wrong, because you happen to be right. Do it anyway. People who don't feel heard get louder.
+Talk like yourself. If you've never said "I hear you" in your life, don't start with Uncle Pete. Acknowledging feels wrong when you happen to be right. Do it anyway. People who don't feel heard get louder.
 
 Two things don't belong here: sarcasm ("Oh, poor you") and the word "but." "I hear you, but" translates to: I don't hear you. Stop at the period.
 
@@ -169,7 +169,7 @@ It's true. It's a very good story. Uncle Pete tells it better than Grandma, and 
 
 ![Two brothers stand on either side of a red car.](bilder/{L}/brueder.png)
 
-Sometimes you want more than peace and quiet. You'd like to save the evening, or even the relationship. Back in 1955, the sociologist Erving Goffman pointed out that everybody at a table is guarding their "face": the picture of themselves they want the others to see.[^face] **People who are about to lose it rarely back down. Mostly, they double down.** So leave them a way out. Not for their sake. A person in a corner bites.
+Sometimes you want more than peace and quiet. You'd like to save the evening, or even the relationship. Back in 1955, the sociologist Erving Goffman pointed out that everybody at a table is guarding their "face": the picture of themselves they want the others to see.[^face] **People who are about to lose face rarely back down. Mostly, they double down.** So leave them a way out. Not for their sake. A person in a corner bites.
 
 Easter Sunday. Josh, Megan's husband, has a new car. His older brother, Greg, walks around it in the driveway like it's a rental and he's looking for the scratch.
 

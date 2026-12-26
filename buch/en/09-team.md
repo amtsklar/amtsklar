@@ -8,9 +8,7 @@ If your mother is the one needling, **you** talk to her. Not your partner. Comin
 
 The line for this: "Mom, when you criticize Jenna, you're criticizing me. Please stop."
 
-In my quiche story, my wife was the first one to call out the tone. To her own relatives, in front of everybody. After that, I could have let it go. You've read how well that went. She handled it like family. I handled it like a man who'd lost a quiche.
-
-And the line that does **not** work: "You know how she is, she doesn't mean it." Translated: I saw it, and you're on your own.
+In my quiche story, my wife was the first one to call out the tone. To her own relatives, in front of everybody. After that, I could have let it go. You've read how well that went.
 
 **What if your partner doesn't see the problem?** Leave their parents' character out of it. One scene, one request: "Last year your dad made fun of me in front of everyone. You didn't say anything, and that was worse than the joke. Please call him before we go." If they won't call, say beforehand what **you'll** do: "If that joke comes up again, I'm taking a walk. You can stay put. Just don't laugh along."
 
@@ -62,7 +60,7 @@ His father reaches for the potatoes.
 
 **You can borrow that minute in the car,** with or without a vegetable: What are you dreading? How will I know you need help? What should I do then: step in, distract, or go outside with you? And when are we leaving?
 
-Same goes for whose house you're driving to in the first place. Thanksgiving there, Christmas here, swap next year, and you never have to negotiate again. Decide as a couple, then announce it. "We've decided" is a complete sentence. "Josh doesn't want to" is how Josh ends up on the menu.
+Same goes for whose house you're driving to in the first place. Thanksgiving there, Christmas here, swap next year, and you only have to have that fight once. Decide as a couple, then announce it. "We've decided" is a complete sentence. "Josh doesn't want to" is how Josh ends up on the menu.
 
 ## "Honey, Just Let It Go"
 
@@ -116,7 +114,7 @@ Saturday. Megan and Josh are in their own kitchen, eating turkey over the sink. 
 
 Josh keeps eating. Then he puts his sandwich down. "Should I have?"
 
-Not really, Megan thinks. Her uncle, her line. "You could've stopped chewing."
+Megan thinks about it. Her uncle, her line. "You could've stopped chewing."
 
 "I stopped on the inside."
 

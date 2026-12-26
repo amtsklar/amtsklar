@@ -61,7 +61,7 @@
 
 - **Oma:** Mutter von Gerda, Peter und Lenas Vater. Hört alles, außer man will was von ihr.
 - **Tante Gerda:** Gastgeberin seit 1994.
-- **Onkel Peter:** ihr Bruder. Zwanzig Minuten zu Fuß. Redet er in den Beispielen über Politik, ist es der Peter von anderen Leuten.
+- **Onkel Peter:** ihr Bruder. Zwanzig Minuten zu Fuß.
 - **Renate:** Peters Frau. Übersetzt im Familienchat seine Sprachnachrichten.
 - **Lena:** Peters Nichte. Ihr Vater ist auf Teneriffa.
 - **Tom, Emil, Jürgen:** Lenas Mann, ihr Sohn und Toms geschiedener Bruder. Jürgen sitzt in diesem Buch auch an Tischen, an die er nicht gehört. Er kommt halt immer mit.

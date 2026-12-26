@@ -2,8 +2,6 @@
 
 Zurück in Gerdas Esszimmer, letztes Jahr, 19.52 Uhr. Eben ging es noch um die Frage, ob in den Kartoffelsalat Brühe gehört. Jetzt liegt ein Stuhl am Boden.
 
-Da sind zwei Alarmanlagen losgegangen: eine in Peter und eine in Lena.
-
 ## Dieselben vierzig Sekunden, zweimal erzählt
 
 Lena bringt den Kartoffelsalat. Peter sagt: „Mit Brühe wär's einer. Aber zwischen deinen Gedichten kommt man halt nicht zum Kochen.“ Lena stellt die Schüssel ab, etwas zu fest, und sagt: „Du hast doch überhaupt keine Ahnung.“ Peter steht auf. Der Stuhl fällt um. „Dann macht euren Mist doch allein!“
@@ -12,15 +10,13 @@ Lena bringt den Kartoffelsalat. Peter sagt: „Mit Brühe wär's einer. Aber zwi
 
 **In Peter:** *Das war doch lustig. Warum lacht keiner? Früher haben sie gelacht. Und da gehört Brühe dran. Da war immer Brühe dran. „Überhaupt keine Ahnung.“ Vor dem Kleinen sagt sie das. Vierzig Jahre hab ich gearbeitet, und dann keine Ahnung. Alle schauen mich an. Ich muss hier raus. Warum ist der verdammte Stuhl so laut?*
 
-Zwei Leute fühlen sich klein, und jeder hält den anderen für den Großen.
+Beide fühlen sich klein. Beide halten den anderen für den Großen.
 
 Quitt sind sie deshalb nicht. Peter hat angefangen, und sein Spruch war gemein. Aber wer ahnt, dass in dem Lauten ein Beschämter sitzt, hat eine halbe Sekunde Vorsprung.
 
 ## Wer da gerade spricht
 
-In jedem Kopf arbeiten zwei. Eine **Professorin,** klug, geduldig, etwas langsam. Und ein **Wachmann,** schnell, laut und nur an einer Frage interessiert: *Gefahr oder nicht?*
-
-An ruhigen Tagen leitet die Professorin den Betrieb. Unter Stress wird genau der Teil des Gehirns ausgebremst, der für Überlegung zuständig ist.[^stirn] Dann hat der Wachmann das Mikrofon.
+In jedem Kopf arbeiten zwei: eine **Professorin,** klug, geduldig, etwas langsam, und ein **Wachmann,** schnell, laut und nur an einer Frage interessiert: *Gefahr oder nicht?* Unter Stress wird genau der Teil des Gehirns ausgebremst, der für Überlegung zuständig ist.[^stirn] Dann hat der Wachmann das Mikrofon.
 
 ![Im Kopf übernimmt der Wachmann das Steuer, die Vernunft sitzt gefesselt daneben.](bilder/{L}/zentrale.png)
 
@@ -30,13 +26,11 @@ Besonders schnell ist er, wenn man **vor anderen beurteilt wird** und nichts dag
 
 **Wenn die Reaktion größer ist als der Anlass, geht es selten um den Anlass.**
 
-Den Wachmann kann man übrigens erziehen. Nur nicht, während er brüllt.
-
-An Gerdas Tisch hatte jeder seinen eigenen Wachmann. Der von Lena griff an. Der von Peter flüchtete, ohne Mantel. Der von Gerda bot Würstchen an. Die anderen erstarrten und sahen eine Garderobe an, bis auf Emil, der war fünf und wollte etwas wissen.
+Den Wachmann kann man übrigens erziehen. Nur nicht, während er brüllt. Geübt wird vorher, und wie das geht, steht in Kapitel 5.
 
 ## Dieselben vierzig Sekunden, dritter Versuch
 
-Spielen wir die Szene noch einmal. Peter steht, der Stuhl liegt, und diesmal wollen alle helfen.
+Peter steht, der Stuhl liegt, und diesmal wollen alle helfen.
 
 > **Jürgen:** „Jetzt beruhig dich doch mal!“
 >

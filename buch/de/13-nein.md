@@ -97,7 +97,7 @@ Bei Gewalt, Drohungen, Übergriffen oder Angst gelten die Tipps in diesem Buch *
 
 **Worte zählen mit.** Wenn dich jemand über Jahre abwertet, beschämt oder dir einredet, du hättest dir alles nur eingebildet, dann ist das seelische Gewalt. Sie hinterlässt keine blauen Flecken, und deshalb fragen sich viele jahrelang, ob sie übertreiben. Du hast es nicht ausgelöst, indem du falsch reagiert hast, und du musst nicht beweisen, dass es schlimm genug war. „Ich melde mich, wenn ich so weit bin. Bis dahin bitte keine Anrufe“ reicht.
 
-Die Nummern stehen am Ende. Sie sind für beides da.
+Die Nummern am Ende sind für beides da, für Schläge und für Worte.
 
 ## Allein feiern
 

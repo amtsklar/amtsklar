@@ -63,8 +63,6 @@ Im Feldführer fehlt noch jemand. Stell dir vor, Onkel Peter hätte diesen Eintr
 
 **Zähmsatz:** „Schön, dass du da bist.“
 
-Den letzten Satz würde Peter nie laut sagen.
-
 ## Warum wir uns selbst nicht sehen
 
 Bei anderen sehen wir das Verhalten. Bei uns sehen wir die Absicht. Wenn Jürgen zu spät kommt, ist er rücksichtslos. Wenn du zu spät kommst, war Stau. Das ist sogar untersucht: Wir rechnen uns gute Absichten eher an als anderen und schneiden deshalb im eigenen Urteil besser ab als sie.[^absicht]

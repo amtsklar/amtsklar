@@ -2,7 +2,7 @@
 
 Nobody is just one of these, and most people are perfectly fine the rest of the year. The field guide helps with the part that matters most: spotting the pattern **before** you're in it.
 
-Every species has a **food** (what makes the behavior bigger), a **taming line** (what makes it smaller), and a **new job** (where the same trait would come in handy). The first four come with labels. For the rest, we're going out in the field. Say the taming line calmly, don't explain it, and help yourself to some mashed potatoes. As for why they do it, I'm guessing.
+Every species has a **food** (what makes the behavior bigger, and what you've been catering all these years), a **taming line** (what makes it smaller), and a **new job** (where the same trait would come in handy). The first four come with labels. For the rest, we're going out in the field. Say the taming line calmly, don't explain it, and help yourself to some mashed potatoes. As for why they do it, I'm guessing.
 
 ## 1. The Explainer
 
@@ -66,7 +66,7 @@ Transcript of an interview, Thanksgiving, 1:20 p.m. The detective is sitting nex
 >
 > **Him:** "Slow? What are you now, thirty-six? You still renting?"
 
-Most of the time he's not being mean. If you only see someone twice a year, the big questions are all you've got left. Marriage, house, kid: that's the form he filled out for his own life, and the blanks on yours make him nervous.
+Most of the time he's not being mean. If you only see someone twice a year, the big questions are all you've got left. Marriage, house, kid: that's the form he filled out for his own life. Maybe the blanks on yours make him nervous.
 
 He may be stepping right on something he knows nothing about. You're allowed to let it show without explaining it.
 

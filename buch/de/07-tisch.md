@@ -6,11 +6,11 @@ Das Essen ist jedes Jahr ein bisschen anders. Die Themen sind vom letzten Mal, a
 
 Du wirst heute niemanden überzeugen. Ihr habt schon beim letzten Mal niemanden überzeugt. Trotzdem steigen jedes Jahr zwei Leute in denselben Ring, und alle anderen halten sich an der Soße fest.
 
-In einer Umfrage von 2023 sagten 27 Prozent: „In meiner Familie können wir über alles reden.“[^chrismon]
+In einer Umfrage von 2023 sagten 27 Prozent: „In meiner Familie können wir über alles reden.“[^chrismon] Der Rest hat vermutlich einen Dieter. Zu dem kommen wir gleich.
 
 Sag es deshalb vorher: „Bei uns ist der Tisch heute politikfreie Zone. Wer diskutieren will: Der Balkon hat drei Grad und Nieselregen und ist frei.“ Bist du selbst nur Gast, reicht: „Heute ohne mich.“
 
-Bei den meisten reicht das. Bei Dieter nicht. Dieter hält jeden Wink für ein Gegenargument:
+Bei den meisten ist damit Ruhe. Bei Dieter nicht. Dieter hält jeden Wink für ein Gegenargument:
 
 > **Dieter:** „Leute wie du machen dieses Land kaputt.“
 >
@@ -32,7 +32,7 @@ Bei den meisten reicht das. Bei Dieter nicht. Dieter hält jeden Wink für ein G
 
 Und schon steht Jürgen im Ring, und der neue Freund der Cousine sagt zum ersten Mal an diesem Tag etwas. Es ist das Wort „Verfassung“.
 
-Du hast nichts falsch gemacht. Dieter wollte nicht verstanden werden, er wollte gewinnen. Da hilft kein Anerkennen, da hilft ein anderes Zimmer. Nimm die Kinder, den Hund und den Nachtisch und verleg das Fest ins Nebenzimmer. Eine Viertelstunde später steht Jürgen in der Tür, noch rot im Gesicht, und will wissen, ob vom Kuchen noch was da ist. Dieter diskutiert weiter. Man hört ihn durch die Wand.
+Du hast nichts falsch gemacht. Dieter wollte nicht verstanden werden, er wollte gewinnen. Da hilft kein Anerkennen, da hilft ein anderes Zimmer. Nimm die Kinder, den Hund und den Nachtisch und feier nebenan weiter. Eine Viertelstunde später steht Jürgen in der Tür, noch rot im Gesicht, und will wissen, ob vom Kuchen noch was da ist. Dieter diskutiert weiter. Man hört ihn durch die Wand.
 
 **Den Satz über Dana lass aber nie aus.** Wird jemand wegen Herkunft, Religion, Geschlecht oder Liebe heruntergemacht, ist das keine Meinungsverschiedenheit mehr. Wer gemeint war, hört das Schweigen lauter als den Spruch. Und wenn es dein Fest ist und er sagt es noch einmal, dann holst du ihm nicht den Kuchen, sondern die Jacke.
 

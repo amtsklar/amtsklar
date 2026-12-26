@@ -1,6 +1,6 @@
 # Emergency Card
 
-*Take a picture, keep it on your phone, read it in the bathroom.*
+*Take a picture, keep it on your phone, read it in the bathroom. You're not catering tonight.*
 
 > **T – Take a beat.** Sip water. Feet on the floor. Breathe out longer than in.
 >

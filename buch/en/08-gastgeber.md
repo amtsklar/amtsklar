@@ -40,7 +40,7 @@ And if yours turns down both the gravy and the wine, let it go. Then he's a gues
 
 ## If You're the Martyr
 
-You do it yourself, because otherwise it doesn't happen, and because it always happens, everyone thinks it happens by itself. Every company has somebody like that. You find out who it is on their first day of vacation.
+If you don't do it, it doesn't get done. And since it always gets done, everyone thinks it does itself. Every company has somebody like that. You find out who it is on their first day of vacation.
 
 The cycle only breaks in one place: **just once, something has to go undone.**
 
@@ -86,7 +86,7 @@ If someone ignores that, say so once in private ("Hey, we agreed on this") and o
 
 ## The Driveway: The Morning After
 
-Friday, nine o'clock. Half of America is shopping in its pajamas. Linda's in her bathrobe, up to her elbows in the roasting pan, when there's a knock at the back door.
+Friday, nine o'clock. Linda's in her bathrobe, up to her elbows in the roasting pan, when there's a knock at the back door.
 
 "Forgot my jumper cables," says Pete.
 

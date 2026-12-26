@@ -2,7 +2,7 @@
 
 Back to Linda's dining room, last year, 4:52 p.m. A minute ago the question was whether you roast a turkey at 325 or 350. Now there's a man in the driveway with his headlights on.
 
-Twenty-five degrees doesn't do that. Two alarm systems went off: one in Pete and one in Megan.
+Twenty-five degrees doesn't do that.
 
 ## The Same Forty Seconds, Told Twice
 
@@ -18,9 +18,7 @@ That doesn't make it fifty-fifty. Pete started it, and his crack was mean. But i
 
 ## Who's Talking Right Now
 
-There are two people working in every head. A **professor,** smart, patient, a little slow. And a **security guard,** fast, loud, and interested in one question only: *Danger, or no danger?*
-
-On a quiet day, the professor runs the place. Under stress, the part of the brain that thinks things through is the very part that slows down.[^prefrontal] The guard ties the professor to her chair and takes over the microphone.
+There are two people working in every head: a **professor,** smart, patient, a little slow, and a **security guard,** fast, loud, and interested in one question only: *Danger, or no danger?* Under stress, the part of the brain that thinks things through is the very part that slows down.[^prefrontal] That's when the guard gets the microphone.
 
 ![Inside the head, the security guard has taken the controls while reason sits tied up next to him.](bilder/{L}/zentrale.png)
 
@@ -30,13 +28,11 @@ He's quickest when you're being **judged in front of other people** and can't do
 
 **When the reaction is bigger than the reason, it's rarely about the reason.**
 
-The guard can be trained, by the way. Just not while he's yelling.
-
-Everyone at Linda's had a guard on duty. Megan's attacked. Pete's ran, as far as Greg's Subaru. Linda's offered stuffing. The rest froze, forks in the air, in the headlights. Except Eli's. Eli was five, and he had a question.
+The guard can be trained, by the way. Just not while he's yelling. You train him ahead of time, and Chapter 5 has the drill.
 
 ## The Same Forty Seconds, Take Three
 
-Let's run it again. Pete's on his feet, and this time everybody wants to help.
+Pete's on his feet, and this time everybody wants to help.
 
 > **Greg:** "Whoa, whoa. Calm down!"
 >
@@ -66,9 +62,9 @@ And you? Ask yourself whether something's really on fire or just loud. If the me
 
 ## The Family Storm Scale
 
-Hurricanes get a number, so people know when to board up the windows. They even get a name. Dining rooms get "Well, isn't this nice."
+Hurricanes get a number, so people know when to board up the windows. Dining rooms get "Well, isn't this nice."
 
-The name comes later. At Linda's, it's "the Turkey Thing."
+Hurricanes also get a name. So do dinners, but only afterward. At Linda's, it's "the Turkey Thing."
 
 | Level | What you'll notice |
 |---|---|

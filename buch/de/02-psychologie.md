@@ -44,7 +44,7 @@ Samstag, 15 Uhr. Deine Schwester hat eine neue Küche. Du bist eingeladen, sie z
 >
 > **Du:** „Viel zu putzen halt.“
 
-Da war er. Auf den Milliardär im Fernsehen ist kaum jemand richtig neidisch. Der Psychologe Abraham Tesser hat das gut erklärt: Der Erfolg eines anderen tut dann besonders weh, wenn der andere uns **nahesteht** und wenn er ausgerechnet in dem gut ist, **was uns selbst wichtig ist.**[^naehe] Ist dir Kochen egal, freust du dich für deine Schwester. War Kochen immer *deine* Sache, hasst du eine Schublade.
+Da war er, der Neid. Auf den Milliardär im Fernsehen ist kaum jemand richtig neidisch. Der Psychologe Abraham Tesser hat das gut erklärt: Der Erfolg eines anderen tut dann besonders weh, wenn der andere uns **nahesteht** und wenn er ausgerechnet in dem gut ist, **was uns selbst wichtig ist.**[^naehe] Ist dir Kochen egal, freust du dich für deine Schwester. War Kochen immer *deine* Sache, hasst du eine Schublade.
 
 Sag nur nie: „Du bist ja nur neidisch.“ Vor allem dann nicht, wenn es stimmt.
 
