@@ -47,7 +47,7 @@ Don't fake the flu. Somebody will show up with soup, and now you have to cough.
 
 Feeling guilty is normal. It shows up even when you're doing everything right.
 
-**If you're working the holiday:** Nurses, cooks, cops, and gas station clerks know this one. "I'm working" is all the explanation anyone needs, and you don't owe them guilt on top of it. Pick your own date: Thanksgiving on Saturday tastes exactly the same. And if you secretly volunteered for that shift, look at the sign-up sheet. You weren't the first.
+**If you're working the holiday:** "I'm working" is all the explanation anyone needs. Pick your own date: Thanksgiving on Saturday tastes exactly the same. And if you secretly volunteered for that shift, look at the sign-up sheet. You weren't the first.
 
 ## Nicole Stays Home
 
@@ -81,15 +81,13 @@ After an hour, the son stands up.
 
 "For today."
 
-That's plenty for a first time. It doesn't have to be Christmas dinner with thirteen people.
+For a Wednesday, that's a lot. At Christmas dinner, with thirteen people, they wouldn't have made it to the coffee.
 
 Sometimes going no-contact is the healthiest way out, and sometimes it's a door you wish you'd left open a crack. Often you don't find out which until later. If you're thinking about it, talk first with someone outside the family: a friend, a counselor, a therapist.
 
 And if you're the one somebody cut off: one short message without blame beats ten with it. "I'm thinking of you. You don't have to answer. If you want to talk, I'll listen." Then stick to it. If the person has asked you not to write at all, even that message is one too many.
 
 Hardly anyone tells you beforehand that you'll grieve, even when the decision was right. Often you're grieving the mother or father you wish you'd had. Crying on Christmas doesn't mean you have to go back.
-
-And if they send a messenger ("Just call her"): "I know you mean well. This is between her and me."
 
 ## When It's Not About Manners Anymore
 

@@ -108,7 +108,7 @@ In einer amerikanischen Studie mit 708 erwachsenen Kindern waren Geschwister ein
 >
 > **Er:** „Du bist da oft zu kurz gekommen.“
 
-Darauf hat sie über vierzig Jahre gewartet. (Sag so etwas nur, wenn du es ehrlich meinst. Und warst du selbst das Kind, das zu kurz kam, musst du hier niemanden trösten.)
+Darauf hat sie über vierzig Jahre gewartet. (Sag so etwas nur, wenn es stimmt. Und wenn du selbst zu kurz gekommen bist, musst du hier niemanden trösten.)
 
 Die Uhr wollte am Ende immer noch keiner. Sie hängt jetzt in Mamas neuer Wohnung und geht falsch.
 

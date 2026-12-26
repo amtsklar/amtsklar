@@ -99,7 +99,7 @@ Ich führe solche Gespräche seit vielen Jahren, und es war das schrägste von a
 
 ## Der Stuhl: Dieses Jahr, 19.40 Uhr
 
-Heiligabend, wieder bei Gerda. Abgemacht war drei. Um Viertel vor fünf klingelt es, und im Wohnzimmer wird es still. Lena geht aufmachen. Vor der Tür steht Peter mit einem Christstollen. Selbst gebacken. Man sieht es ihm an.
+Heiligabend, wieder bei Gerda. Abgemacht war drei. Um vier hat Gerda die Würstchen wieder aus dem Topf genommen, und keiner hat gefragt, warum. Um Viertel vor fünf klingelt es, und im Wohnzimmer wird es still. Lena geht aufmachen. Vor der Tür steht Peter mit einem Christstollen. Selbst gebacken. Man sieht es ihm an.
 
 „Kalt heute“, sagt Lena.
 

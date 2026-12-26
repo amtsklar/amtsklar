@@ -4,11 +4,25 @@ Dieselben Menschen, die das ganze Jahr den Müll trennen, an roten Ampeln warten
 
 Das liegt selten am Kartoffelsalat.
 
-## Du bist nicht allein
+## Dasselbe wie jedes Jahr
 
-In einer YouGov-Umfrage von 2019 sagte rund ein Viertel der Deutschen, dass es zu Weihnachten immer oder gelegentlich Streit gibt.[^yougov] Am häufigsten kracht es mit dem Partner, knapp dahinter mit den Eltern. Und worüber? An erster Stelle steht **die Organisation der Feiertage.** Wer holt wen, wer kocht was, wer fährt wann wohin.
+**Zweiter Feiertag, abends im Auto.** „Nie wieder“, sagst du. „Nie wieder“, sagt dein Partner. So einig wart ihr euch das ganze Jahr nicht.
 
-Man kann das auch umgekehrt lesen: Die Mehrheit meldet keinen Streit. Es geht also.
+**Januar.** Nie wieder. Du erzählst es im Büro, mit verstellten Stimmen.
+
+**Februar.** Nächstes Jahr fahren wir weg. Du schaust dir Teneriffa an.
+
+**Juni.** So schlimm war es eigentlich gar nicht.
+
+**September.** Im Supermarkt liegen die Lebkuchen. Du gehst schneller.
+
+**Oktober.** Jemand schreibt in die Familiengruppe: „Wie machen wir's denn dieses Jahr?“ Drei Tage lang antwortet niemand. Dann schickt jemand einen Kürbis.
+
+**24. Dezember, 17 Uhr.** Du stehst vor der Tür, eine Flasche Wein in der Hand. Drinnen lacht jemand zu laut. Du weißt, wer. „Noch können wir umdrehen“, sagt dein Partner und klingelt.
+
+An Silvester setzen wir uns vor den Fernseher und schauen freiwillig zu, wie ein Abendessen jedes Jahr genau gleich schiefgeht. *Same procedure as every year.* Wir lachen Tränen. Es ist ja nicht unser Tisch.
+
+Damit bist du nicht allein. In einer YouGov-Umfrage von 2019 sagte rund ein Viertel der Deutschen, dass es zu Weihnachten immer oder gelegentlich Streit gibt.[^yougov] Und worüber? An erster Stelle steht **die Organisation der Feiertage.** Wer holt wen, wer kocht was, wer fährt wann wohin.
 
 ## Die Eckbank
 
@@ -70,7 +84,7 @@ Die linke Spalte ist die, über die wir auf der ganzen Anreise reden. Die rechte
 
 „Das muss einmal raus!“ klingt gesund. Die Forschung sieht es anders: Was den Körper **herunterfährt**, etwa Atmen und Entspannen, senkt die Wut. Was ihn aufdreht, hilft im Schnitt nicht.[^dampf]
 
-Wer eine Stunde lang auf ein Kissen einschlägt, ist danach nicht ruhig. Er ist verschwitzt und wütend, und das Kissen hat sich nicht entschuldigt.
+Wer eine Stunde lang auf ein Kissen einschlägt, ist danach nicht ruhig. Er ist immer noch wütend und hat jetzt auch noch Muskelkater.
 
 ## Der Stuhl: Elf Monate später
 

@@ -4,11 +4,25 @@ The same people who file taxes, coach Little League, and say "Per my last email"
 
 It's rarely about the casserole.
 
-## It's Not Just Your Family
+## Same Time Next Year
 
-In late November 2024, 72 percent of American adults in a national poll said they hoped to avoid discussing politics with family over the holidays. Thirty-eight percent said they were avoiding relatives they disagree with.[^politics]
+**Thanksgiving night, in the car.** "Never again," you say. "Never again," says your spouse. You two haven't agreed on anything this fast all year.
 
-Two years later, a different poll asked a different question: Do you expect an actual argument about politics at your Thanksgiving? Ten percent did.[^yougov]
+**December.** It turns out "never" lasts about four weeks. Then it's Christmas.
+
+**January.** Never again, and this time you mean it. You tell the story at work. You do the voices.
+
+**March.** Next year, we're going to Cancún.
+
+**July.** Honestly, it wasn't *that* bad.
+
+**September.** Pumpkin spice is back. So is that feeling in your stomach.
+
+**October.** The group text lights up: "So what are we doing this year?" Three days of silence. Then somebody sends a pumpkin.
+
+**The fourth Thursday in November.** You're on the porch, holding a pie. Inside, somebody's laughing too loud, and you know exactly who. "We could still make a run for it," says your spouse, and rings the bell.
+
+It's not just your family. In late November 2024, 72 percent of American adults in a national poll said they hoped to avoid discussing politics with family over the holidays.[^politics] Two years later, a different poll asked who expected an actual argument about politics at their Thanksgiving. Ten percent did.[^yougov]
 
 Nobody polled the other fights. Who's hosting. Who hosted last time. What "I'll bring something" means. Whether two o'clock means two o'clock.
 
@@ -44,7 +58,7 @@ And now Dan says something. For one sentence, it's about the draft. Then it's ab
 
 "Where did *that* come from?" asks his mother.
 
-It came from the hallway. It had help: a day that's supposed to be magical, ten people in a small house, four hours of sleep, two beers, the kid he used to be, and an aunt who missed the last twenty years of updates. On a Tuesday in February, Dan can handle any one of those. On December 25, they all show up together, and none of them brought a side.
+It came from the hallway. It had help: a day that's supposed to be magical, ten people in a small house, four hours of sleep, two beers, the kid he used to be, and an aunt who missed the last twenty years of updates. On a Tuesday in February, Dan can handle any one of those. On December 25, they all show up together.
 
 ## The Vicious Cycle, with Gravy
 
@@ -74,7 +88,7 @@ The left column is what we talk about for the entire drive there. The right colu
 
 "I just need to let it out!" sounds healthy. The research says otherwise: things that **calm** the body, like breathing and relaxation, bring anger down. Things that rev it up, on average, don't.[^steam]
 
-Punch a pillow for an hour, and you're still mad, and now you're sweaty.
+Punch a pillow for an hour, and you're still mad, and now you have to sleep on it.
 
 ## The Driveway: Eleven Months Later
 

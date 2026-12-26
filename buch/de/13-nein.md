@@ -47,7 +47,7 @@ Erfinde keine Grippe. Sonst steht Tante Gerda mit Hühnersuppe vor der Tür, und
 
 Schuldgefühle sind dabei normal. Sie kommen auch, wenn du alles richtig machst.
 
-**Wenn du an Feiertagen arbeitest:** In der Pflege, in der Küche, bei der Polizei und an der Tankstelle kennt man das. „Ich hab Dienst“ reicht als Erklärung, und ein schlechtes Gewissen schuldest du niemandem obendrauf. Such dir ein eigenes Datum. Und falls du dich heimlich freiwillig für den Dienst gemeldet hast: Schau auf die Liste. Du bist nicht der Einzige.
+**Wenn du an Feiertagen arbeitest:** „Ich hab Dienst“ reicht als Erklärung. Such dir ein eigenes Datum. Und falls du dich heimlich freiwillig für den Dienst gemeldet hast: Schau auf die Liste. Du bist nicht der Einzige.
 
 ## Nora fährt nicht hin
 
@@ -81,15 +81,13 @@ Nach einer Stunde steht der Sohn auf.
 
 „Für heute.“
 
-Mehr muss beim ersten Mal nicht passieren. Und es muss nicht Heiligabend sein, mit dreizehn Leuten.
+Für einen Mittwoch ist das viel. An Heiligabend, mit dreizehn Leuten, wären sie nicht einmal bis zum Kaffee gekommen.
 
 Ein Kontaktabbruch ist manchmal der gesündeste Weg und manchmal eine Tür, die man lieber angelehnt hätte. Wenn du darüber nachdenkst, sprich vorher mit jemandem, der nicht zur Familie gehört: einer Freundin, einer Beratungsstelle, einer Therapeutin.
 
 Bist du selbst die Person, zu der jemand den Kontakt abgebrochen hat, dann ist eine kurze Nachricht ohne Vorwurf besser als zehn mit. „Ich denke an dich. Du musst nicht antworten. Wenn du reden magst, höre ich zu.“ Und dann hältst du dich daran. Hat die Person dich gebeten, gar nicht zu schreiben, dann ist auch diese Nachricht eine zu viel.
 
 Kaum jemand sagt einem vorher, dass man trauert, auch wenn die Entscheidung richtig war. Oft trauert man um die Mutter oder den Vater, den man gern gehabt hätte. Dass du an Weihnachten weinst, heißt nicht, dass du zurückmusst.
-
-Und wenn jemand als Bote kommt („Ruf sie halt an“): „Ich weiß, dass du es gut meinst. Das ist eine Sache zwischen ihr und mir.“
 
 ## Wenn es nicht mehr um Benehmen geht
 
@@ -129,7 +127,7 @@ Am anderen Ende wird ein Stuhl gerückt.
 
 Sie hält das Telefon über den Topf.
 
-„Gut“, sagt Peter. „Jetzt drüber. Alles. Und nicht rühren wie ein Betonmischer, die zerfallen dir.“
+„Gut“, sagt Peter. „Jetzt drüber. Alles. Und nicht so rühren, die zerfallen dir.“
 
 Er bleibt dran, bis die Schüssel voll ist. Es dauert vierzig Minuten, und über den Kartoffelsalat reden sie davon vielleicht zehn.
 

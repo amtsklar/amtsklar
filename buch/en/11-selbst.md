@@ -37,7 +37,7 @@ It was somebody's birthday, or something like that. Fifteen people at the table.
 >
 > **My wife**, perfectly calm: "You'll hit forty before I do. And when you do, I'm trading you in for two twenties."
 
-Fifteen people laughed. I looked for a comeback. I'm still looking.
+The whole table laughed. I looked for a comeback. I'm still looking.
 
 You should know that my wife is the quiet one. She can go a whole evening without saying much. She's not being shy. She's reloading.
 
@@ -80,7 +80,7 @@ Try it the other way around. Assume Greg hit traffic, too. And with yourself, sk
 
 ## "That's Just Who I Am"
 
-No. That's just what you **do**.
+No. That's just what you **do**. And you've never once done it to your boss.
 
 ## If Somebody Gave You This Book
 

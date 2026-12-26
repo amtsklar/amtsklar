@@ -58,11 +58,11 @@ Markus legt den Löffel hin.
 
 „Papa.“
 
-Mehr sagt er nicht. Der Schwiegervater schaut in seine Suppe.
+Der Schwiegervater schaut in seine Suppe.
 
 **Die fünf Minuten im Auto könnt ihr übernehmen,** auch ohne Brotkorb: Wovor graut dir? Woran merke ich, dass du Hilfe brauchst? Was soll ich dann tun, eingreifen, ablenken oder mit dir rausgehen? Und wann fahren wir?
 
-Dasselbe gilt für die Frage, zu wem ihr überhaupt fahrt. Gerade Jahre dort, ungerade Jahre hier, dann müsst ihr nie wieder verhandeln. Entscheidet zu zweit und teilt es dann mit. „Wir haben entschieden“ ist ein kompletter Satz. „Stefan will nicht“ ist Verrat.
+Dasselbe gilt für die Frage, zu wem ihr überhaupt fahrt. Gerade Jahre dort, ungerade Jahre hier, dann müsst ihr nie wieder verhandeln. Entscheidet zu zweit und teilt es dann mit. „Wir haben entschieden“ ist ein kompletter Satz. „Stefan will nicht“ ist auch einer, aber den hört Stefan dann bis Ostern.
 
 ## „Lass doch gut sein“
 
@@ -104,4 +104,4 @@ Wenn jemand neu dazukommt, ob als neuer Partner, Stiefkind oder Freundin der Toc
 
 Ein Stiefkind braucht noch etwas mehr: Es muss niemanden Oma nennen, bekommt nicht das kleinere Geschenk und darf vom anderen Elternteil erzählen, ohne dass es am Tisch still wird.
 
-Eine Garantie ist das nicht. Bei uns in der Arbeit hatten wir einmal einen, der hat den Arbeitsvertrag unterschrieben und die komplette Ausstattung bekommen: Arbeitskleidung, nagelneue Schuhe, Helm, Kappe, Regenschirm, Sonnenbrille. Am nächsten Tag war er weg. Handy tot, das Bett in der Unterkunft unberührt. Vermutlich saß er noch am selben Abend im Zug nach Hause. Wir haben ihn nie wieder gesehen. Den Regenschirm auch nicht.
+Ob jemand bleibt, weißt du damit noch nicht. Bei uns in der Arbeit hatten wir einmal einen, der hat den Arbeitsvertrag unterschrieben und die komplette Ausstattung bekommen: Arbeitskleidung, nagelneue Schuhe, Helm, Kappe, Regenschirm, Sonnenbrille. Am nächsten Tag war er weg. Handy tot, das Bett in der Unterkunft unberührt. Vermutlich saß er noch am selben Abend im Zug nach Hause. Wir haben ihn nie wieder gesehen. Den Regenschirm auch nicht.

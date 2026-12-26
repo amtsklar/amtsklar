@@ -6,9 +6,7 @@ Vielleicht ist es der Onkel, der nach dem zweiten Bier die Welt erklärt. Vielle
 
 Oder die Schwiegermutter. Sie fährt mit dem Finger über dein Regal und schaut dann den Finger an. Sie sagt nichts. Sie holt ein Taschentuch heraus, wischt den Finger ab, faltet das Taschentuch zusammen und steckt es wieder ein. Du fragst dich, was sie damit vorhat.
 
-Den Rest des Jahres geht das gut, denn ihr seht euch nicht. Dann kommt ein Feiertag, und plötzlich sitzt ihr zu elft um einen Tisch für acht, das Fleisch ist trocken, das Zimmer ist zu heiß, und jemand sagt: „Man wird ja wohl noch fragen dürfen.“
-
-Dieses Buch ist für genau diesen Moment und für die vier Wochen davor. Andere Menschen umbauen kann es nicht. Aber du bestimmst, was du fütterst, wem du welche Aufgabe gibst, wie lange du bleibst und wo die Tür ist. Du zähmst nicht den Onkel, du zähmst den Abend. Erstaunlich oft reicht das.
+Dieses Buch ist für den Moment, in dem ihr alle wieder an einem Tisch sitzt, und für die vier Wochen davor. Andere Menschen umbauen kann es nicht. Aber du bestimmst, was du fütterst, wem du welche Aufgabe gibst, wie lange du bleibst und wo die Tür ist. Du zähmst nicht den Onkel, du zähmst den Abend. Erstaunlich oft reicht das.
 
 ## Kurzer Test: Brauchst du das überhaupt?
 
@@ -32,10 +30,10 @@ Hast du noch Wochen Zeit, dann lies von vorn. Peter, Lena und der Stuhl kommen m
 
 - **Es ist morgen?** Kapitel 5 und der passende Kandidat aus Kapitel 4.
 - **Dir hat jemand dieses Buch geschenkt, und du bist nicht sicher, wie das gemeint war?** Kapitel 11, „Falls dir jemand dieses Buch geschenkt hat“.
-- **Du sitzt gerade auf dem Klo der Schwiegereltern?** Die Notfallkarte, gleich nach Kapitel 14. Atme. Spül zur Tarnung.
+- **Du sitzt gerade auf dem Klo der Schwiegereltern?** Die Notfallkarte, gleich nach Kapitel 14.
 
 ## Wann dieses Buch das falsche ist
 
 Hier geht es um Sticheleien, Besserwisserei, alte Rechnungen und schlechtes Benehmen. Es geht nicht um Gewalt. Wenn du vor jemandem in deiner Familie Angst hast, wenn jemand schlägt, droht, dich kontrolliert oder dich sexuell bedrängt, dann brauchst du Schutz und Menschen, die sich auskennen. Die Nummern stehen am Ende des Buches. Du musst dort nichts beweisen, um anrufen zu dürfen.
 
-**Auch Worte können Gewalt sein.** Wenn dich jemand seit Jahren kleinmacht, beschämt oder dir einredet, du würdest dir alles nur einbilden, dann musst du nichts zähmen. Lies Kapitel 13 zuerst.
+**Auch Worte können Gewalt sein.** Wenn dich jemand seit Jahren kleinmacht, musst du nichts zähmen. Lies Kapitel 13 zuerst.

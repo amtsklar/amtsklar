@@ -92,7 +92,7 @@ The last line is the hard one. If nothing comes to mind, ask the person next to 
 
 ## And Then Comes Next Year
 
-You don't have to get it all done in one holiday. Give it five years. There's a logbook in the back.
+You don't have to get it all done in one holiday. Give it five years.
 
 **Year one.** You change one line. One. Nobody notices. You do.
 

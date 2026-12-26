@@ -80,7 +80,7 @@ Dreh es einmal um. Gib Jürgen einen Stau. Und frag dich bei dir selbst nicht, w
 
 ## „So bin ich halt“
 
-Nein. So **machst** du halt.
+Nein. So **machst** du halt. Und bei deinem Chef hast du es noch nie so gemacht.
 
 ## Falls dir jemand dieses Buch geschenkt hat
 

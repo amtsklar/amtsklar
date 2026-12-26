@@ -30,7 +30,7 @@ He's quickest when you're being **judged in front of other people** and can't do
 
 **When the reaction is bigger than the reason, it's rarely about the reason.**
 
-Pete never yelled at his boss, by the way. So the guard can be trained. Hang on to that for the moment somebody says, "That's just who I am."
+Pete never yelled at his boss, by the way. So the guard can be trained.
 
 Everyone at Linda's had a guard on duty. Megan's attacked. Pete's ran, as far as Greg's Subaru. Linda's offered stuffing. The rest froze, forks in the air, in the headlights. Except Eli's. Eli was five, and he had a question.
 

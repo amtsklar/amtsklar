@@ -104,6 +104,6 @@ When someone new joins, whether a new partner, a stepchild, or your daughter's g
 
 A stepkid needs a little more than that: nobody they have to call Grandma, a present that isn't the small one, and a table that doesn't go quiet when they mention their other parent.
 
-It's no guarantee. We once had a new hire who signed the paperwork and picked up a full set of gear: work clothes, brand-new shoes, a hard hat, a cap, an umbrella, sunglasses. The next day he was gone. Phone dead. We'd given him a place to stay, too, and the bed hadn't been slept in. Our best guess is that he was on a train home that same night. We never saw him again. Or the umbrella.
+Whether they'll stay is another question. We once had a new hire who signed the paperwork and picked up a full set of gear: work clothes, brand-new shoes, a hard hat, a cap, an umbrella, sunglasses. The next day he was gone. Phone dead. We'd given him a place to stay, too, and the bed hadn't been slept in. Our best guess is that he was on a train home that same night. We never saw him again. Or the umbrella.
 
 

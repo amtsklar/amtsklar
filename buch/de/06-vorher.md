@@ -132,7 +132,7 @@ Feiert mittags statt abends, stellt früh Essen hin und den Schnaps in den Schra
 
 ## Der Stuhl: Dieses Jahr, halb drei
 
-Noch einmal zurück zum Heiligabend, bevor es geklingelt hat. Abgemacht war drei. Peter steht um halb drei in Gerdas Straße, wie immer. Nur auf der anderen Seite.
+Noch einmal zurück, zwei Stunden bevor es geklingelt hat. Abgemacht war drei. Peter steht um halb drei in Gerdas Straße, wie immer. Nur auf der anderen Seite.
 
 Unter dem Arm hat er den Stollen. Es ist sein dritter. Die ersten zwei liegen daheim auf dem Balkon, für die Vögel. Die Vögel waren noch nicht da.
 

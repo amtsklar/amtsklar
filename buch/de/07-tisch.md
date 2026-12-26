@@ -10,7 +10,7 @@ In einer Umfrage von 2023 sagten 27 Prozent: „In meiner Familie können wir ü
 
 Sag es deshalb vorher: „Bei uns ist der Tisch heute politikfreie Zone. Wer diskutieren will: Der Balkon hat drei Grad und Nieselregen und ist frei.“
 
-Peter versteht irgendwann einen Wink. Dieter, der in einer anderen Familie sitzt, vielleicht in deiner, hält ihn für ein Gegenargument:
+Peter versteht irgendwann einen Wink. Dieter nicht. Er sitzt in einer anderen Familie, vielleicht in deiner, und hält jeden Wink für ein Gegenargument:
 
 > **Dieter:** „Leute wie du machen dieses Land kaputt.“
 >
@@ -98,7 +98,7 @@ Als die beiden zurückkommen, steht auf Julias Platz ein zweites Eis. Es ist das
 
 „Bei uns schon“, sagt der Vater.
 
-Mehr nicht. Er hätte noch die Kinderärztin auf seiner Seite gehabt. Dann wäre es bis zum Nachtisch um die Kinderärztin gegangen.
+Er hätte noch die Kinderärztin auf seiner Seite gehabt. Dann wäre es bis zum Nachtisch um die Kinderärztin gegangen.
 
 Das Kind schaut den Opa an. Der Opa schaut auf die Gänsekeule in seiner Hand.
 

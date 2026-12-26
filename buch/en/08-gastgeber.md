@@ -34,7 +34,7 @@ Better: **one name, one job, one time.**
 - "Megan and Josh, you're on dishes after dinner."
 - "Mom, you're in charge of the stuffing. Yours is the only one that gets finished."
 
-And now the hard part: **let them do it their way.** If you follow Greg around because he bought the wrong ginger ale, you've got the job back and you'll never get Greg back.
+And now the hard part: **let them do it their way.** If you follow Greg around because he bought the wrong ginger ale, you've got the job back, and Greg's got the couch back.
 
 If you're a guest and you get to pick: take the drinks. I do it at Easter. Everybody's happy to see you coming, nobody keeps you long, and whenever things get touchy, there's an empty glass somewhere.
 
@@ -50,7 +50,7 @@ You give it ten minutes. Then you stop asking whether and start asking which. "G
 
 Warren takes the gravy.
 
-At one, the turkey's done. At one thirty, Warren's still at the stove. He's got four pans going and he won't let anyone taste. At two, nine people sit down to cold turkey and the best gravy of their lives.
+At one, the turkey's done. At one thirty, Warren's still at the stove. He's got four pans going and he won't let anyone taste. At two, eleven people sit down to cold turkey and the best gravy of their lives.
 
 And for the first time in years, Warren doesn't give it a grade. He's too busy checking everybody's plate to see if they're leaving any.
 
@@ -76,7 +76,7 @@ Pick something people will survive. Greg's drinks, for instance. Remind him once
 
 No sigh, no lecture. Next year, Greg shows up with four coolers.
 
-**With the person you live with,** have the talk weeks ahead, sitting down: "You take the shopping and the dishes, all of it, including the remembering. If that's too much, we'll have a smaller holiday. I'm not doing it alone anymore." And if all you get is "Yeah, yeah," it's soup and bread this year. That's a holiday, too.
+**With the person you live with,** have the talk weeks ahead, sitting down: "You take the shopping and the dishes, all of it, including the remembering. If that's too much, we'll have a smaller holiday. I'm not doing it alone anymore." And if all you get is "Yeah, yeah," it's frozen pizza this year. That's a holiday, too.
 
 And one question only you can answer: What if nobody needed you anymore and they all came anyway? Some people never hand anything over because they're afraid of exactly that answer. I can't tell you how it would turn out at your house. Stay in your chair for once and find out.
 

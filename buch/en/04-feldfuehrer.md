@@ -2,7 +2,7 @@
 
 Nobody is just one of these, and many of them are perfectly fine the rest of the year. The field guide helps with the part that matters most: spotting the pattern **before** you're in it.
 
-Three things matter: its **food** (what makes the behavior bigger), a **taming line** (what makes it smaller), and a **new job** (where the same trait would come in handy). Say the taming line calmly, don't explain it, and help yourself to some mashed potatoes. As for why they do it, I'm guessing.
+Three things matter: its **food** (what makes the behavior bigger), a **taming line** (what makes it smaller), and a **new job** (where the same trait would come in handy). The first four come with labels. For the rest, we're going out in the field. Say the taming line calmly, don't explain it, and help yourself to some mashed potatoes. As for why they do it, I'm guessing.
 
 ## 1. The Explainer
 
@@ -112,13 +112,17 @@ Meanwhile you're sitting there with your coffee, feeling like a thief. Guilt tur
 
 **New job:** management. She says what goes where, and she doesn't touch a thing. The first half hour will be agony for her.
 
-## 5. The Accountant
+## 5 to 8. In the Wild
+
+The other four are best observed together, in one living room, over one afternoon. We're behind the couch. Please keep your voice down.
+
+**3:00 p.m.** Movement by the bar cart. **The Drinker at Cruising Altitude.** You'll know him by his call: "One more won't hurt." At this hour he's charming. He's telling your aunt he likes her hair.
+
+![A man with a red nose next to a thermometer that's about to max out.](bilder/{L}/trinker.png)
+
+**3:20.** From the head of the table: "You didn't bring anything in 2009, either." **The Accountant.** He keeps a running tab, accurate to the penny and only on one side of the ledger:
 
 ![A man with an adding machine holds a list that rolls out across the floor.](bilder/{L}/buchhalter.png)
-
-**Call:** "You didn't bring anything in 2009, either."
-
-He keeps a running tab, accurate to the penny and only on one side of the ledger:
 
 | Date | Item | Status |
 |---|---|---|
@@ -128,41 +132,21 @@ He keeps a running tab, accurate to the penny and only on one side of the ledger
 | Summer 2011 | Paid for the drinks. All of them. | Open |
 | Fall 2014 | In the hospital. No visit. | – |
 
-Look at the last line. That's the one. He can't say it out loud, so he bills you for the pie.
+Stay down. I know, *you* paid for the drinks in 2011, and you can prove it. But for every item you knock off, he's got another one in the glove compartment. Look at the last line. That's the one. He can't say it out loud, so he bills everybody for the pie.
 
-Your first instinct is to audit him. *You* paid for the drinks in 2011, and you can prove it. Don't. For every item you knock off, he's got another one in the glove compartment.
+There. Your cousin noticed. She's sitting down next to him. "I should have come to see you in the hospital."
 
-Pay the last line instead, if it's true: "I should have come to see you in the hospital." He never asked for that. He won't know which column to put it in.
+He never asked for that. He doesn't know which column to put it in.
 
-Then make him treasurer for the group gift.
+**4:30.** The Drinker is very charming now. He's telling your uncle he likes his hair. Your uncle doesn't have any.
 
-## 6. The Drinker at Cruising Altitude
-
-![A man with a red nose next to a thermometer that's about to max out.](bilder/{L}/trinker.png)
-
-**Call:** "One more won't hurt."
-
-He's been flying this route for years, and he's never once been delayed:
-
-- **3:00** charming
-- **4:30** very charming
-- **6:00** loud
-- **7:15** "You want to know the truth?"
-- **8:00** weepy or mean, and they never announce which
-
-Don't argue after six. Say your line early, while he's still sober: "We're eating at one and heading out at five." By 7:15 you're on your own couch. And line up his ride before dinner, not in the driveway. If he's been drinking and reaches for his keys anyway, offer the ride, offer the couch, lose the keys in a casserole dish. If he drives off, call 911. He can be mad at you tomorrow.
-
-I don't have another job for him. If the drinking runs the show every single year, no line will fix it, and no job will, either. There's support for families, too. It's called Al-Anon, and it's listed in the back. And if he gets threatening when he drinks, go to Chapter 13.
-
-## 7. The Side Hustler
-
-![A beaming woman presents a table full of little bottles and a chart shaped like a pyramid.](bilder/{L}/neun.png)
+**4:45.** Don't move. That buzzing is your own pocket. **The Side Hustler.**
 
 > **Cousin Tammy:** Hey girl!! 💕 Long time no talk!!
 >
-> **You:** Hi Tammy! Wow, it's been what, three years? Everything okay?
+> **You:** Tammy I'm in the same room
 >
-> **Cousin Tammy:** SO okay. Are you coming Thursday?? I've been working on something really exciting
+> **Cousin Tammy:** omg hiii
 >
 > **Cousin Tammy:** Quick question do you ever feel tired
 >
@@ -170,41 +154,39 @@ I don't have another job for him. If the drinking runs the show every single yea
 >
 > **Cousin Tammy:** OMG perfect
 
-Last year it was leggings. The year before that, essential oils. Her brother does the same thing with crypto, minus the hearts. Somewhere between the pie and the coffee, there will be an opportunity, and you're it. (I trade options myself, so I know what a pitch feels like from the inside. It feels like doing everybody a favor.)
+![A beaming woman presents a table full of little bottles and a chart shaped like a pyramid.](bilder/{L}/neun.png)
 
-Don't buy one to be nice. You won't close the sale. You'll open an account. Try "I don't mix family and money. But how are *you* doing?" Then wait, because the second half is the real question. She's selling to family because family is who's left.
+Somewhere between the pie and the coffee, there will be an opportunity, and you're it. (I trade options myself, so I know what a pitch feels like from the inside. It feels like doing everybody a favor.) Don't buy one to be nice. It won't be one. It'll be one a month. Try "I don't mix family and money. But how are *you* doing?" Then wait, because the second half is the real question. She's selling to family because family is who's left.
 
-And next year, put her in charge of getting fourteen relatives to commit to a date.
-
-## 8. The Comedian at Your Expense
+**5:30.** Laughter, but only from one person. **The Comedian at Your Expense.** He's got four jokes. You're in three of them. He's in none.
 
 ![A man in a jester's hat laughs loudly and points his finger at someone.](bilder/{L}/witzbold.png)
 
-He's got four jokes. You're in three of them. He's in none.
-
 > **Him:** "Careful, everybody. She made it herself this year!"
 >
-> *(One person laughs. He waits for the rest.)*
+> *(He waits for the rest of the room.)*
 >
 > **Him:** "Herself! With the oven!"
 >
-> **You:** *(chewing)*
->
-> **Him:** "What? It was just a joke."
->
-> **You:** "I don't think that's funny."
+> **Your sister:** "I don't think that's funny."
 >
 > *(Somebody salts something that was already salted.)*
 >
 > **Grandma:** "I didn't get it last year, either."
+>
+> *(Somebody cracks up. It's Tammy. For a second there, she forgets to sell anything.)*
 
-If you've always laughed along even though it hurt, welcome. It's a big club.
-
-He runs on applause, and polite laughter counts. "I don't think that's funny" is all you need. Your voice is allowed to shake. Just skip the lecture. If the target is someone else, even better: "Leave her alone, Pete."
-
-If he's good with kids, give him the kids' table, within earshot, on one condition: no jokes about kids. It's the most honest audience in America. They don't do polite laughter.
+Your sister's line is all it takes. Your voice is allowed to shake. Just skip the lecture. He runs on applause, and polite laughter counts. If he's good with kids, give him the kids' table, within earshot, on one condition: no jokes about kids. It's the most honest audience in America.
 
 I've been this one, too, by the way. For exactly one joke. My wife handled it, and you'll get to watch in Chapter 11.
+
+**6:00.** The Drinker is loud. From here on, nobody wins an argument.
+
+**7:15.** "You want to know the truth?" he asks somebody. It isn't your sister. She announced at the door that she was leaving at six, and at six she left.
+
+**8:00.** Weepy or mean, and they never announce which. We're packing up.
+
+You can stop whispering now. If he's been drinking and reaches for his keys, offer a ride, offer the couch, lose the keys in a casserole dish. If he drives off, call 911. He can be mad at you tomorrow. And if the drinking runs the show every single year, no line will fix it, and no job will, either. There's support for families, too. It's called Al-Anon, and it's listed in the back. If he gets threatening when he drinks, go to Chapter 13.
 
 ## What If He Never Used to Be Like This?
 
@@ -250,7 +232,7 @@ There's a game on in the background. Then there isn't.
 
 "Is it Mom?"
 
-"No, she's fine. I just wanted to call you."
+"No, Grandma's fine. I just wanted to call you."
 
 "Huh."
 

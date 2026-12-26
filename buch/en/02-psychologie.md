@@ -134,7 +134,7 @@ You can't fire Uncle Pete. But take a look at what he does all day at your place
 
 So post a different one. A man who's carving the turkey is in no position to complain about the turkey. There are three conditions:
 
-- **The work has to be real.** People can smell busywork in four minutes.
+- **The work has to be real.** Nobody was ever won over by folding napkins.
 - **He has to be better at it than you are.** Otherwise it's detention.
 - **You stay out of it.** Even if the slices come out like paperbacks.
 

@@ -62,14 +62,6 @@ And if you make up with Pete later, let your child see it. They already know how
 
 This is where the author usually brings up his terrible childhood. I can't help you there. When I was little, Christmas at our house was relaxed. In my line of writing, that's a handicap. I had to marry into my material. But it's also how I know it can be done.
 
-## The Kids' Table
-
-It wobbles, it's in another room, and it's the best seat in the house. Nobody there has ever asked about anyone's mortgage. The rules:
-
-- There's no graduation ceremony. If you're thirty-one and still sitting there, count your blessings and pass the rolls.
-- One grown-up sits with them. The first year, you have to assign somebody. By the second year, there's a waiting list.
-- What's said at the kids' table stays at the kids' table. Unless somebody swallowed something, or somebody got hurt or scared. Then it goes straight to a grown-up.
-
 ## Teenagers
 
 Don't demand enthusiasm from a teenager. Negotiate the hours.

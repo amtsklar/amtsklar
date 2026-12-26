@@ -1,4 +1,4 @@
-# The TAME Formula: Say Your Line, Keep Your Face
+# The TAME Formula: Say Your Line, Save Your Face
 
 ## The Driveway: The Night Before Thanksgiving
 
