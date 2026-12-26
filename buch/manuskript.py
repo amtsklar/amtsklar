@@ -1,4 +1,4 @@
-"""Fügt Kapitel zusammen, nummeriert Kapitel 1-15, ergänzt Impressum und Anmerkungen."""
+"""Fügt Kapitel zusammen, nummeriert Kapitel 1-14, ergänzt Impressum und Anmerkungen."""
 import sys, glob, re, subprocess
 L=sys.argv[1]
 def cfg(k): return subprocess.check_output(['bash','-c',f'source ./config.sh; printf %s "${k}"'],text=True)

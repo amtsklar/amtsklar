@@ -1,4 +1,4 @@
-# Die ZAHM-Formel
+# Die ZAHM-Formel: Satz sagen, Gesicht behalten
 
 ## Der Stuhl: Drei Tage vor Heiligabend
 
@@ -77,6 +77,28 @@ Nach deinem Satz entsteht ein Loch. Lass es nicht offen, sonst fällt jemand hin
 2. **Etwas tun.** Teller abräumen, mit dem Hund raus, Flaschen in den Keller bringen.
 3. **Gehen.** Für zehn Minuten oder für heute. Ohne Türenknallen.
 
+Das Gehen habe ich übrigens von einem Profi.
+
+## Der Mann in der Badehose
+
+Sommer 2003, die große Hitze. Ein Bewerber hatte ein paar Tage vorher angerufen und einen Termin ausgemacht. Er hatte also Zeit, sich etwas zu überlegen. Zum Beispiel ein T-Shirt.
+
+Die Tür geht auf, und da steht er: barfuß, in der Badehose. Sonst nichts. Keine Unterlagen, wo hätte er sie auch hintun sollen. Neben ihm seine Freundin, auch barfuß, im knappen Bikini.
+
+„Servus“, sagt er. „Ich hab ein Bewerbungsgespräch.“
+
+Mein damaliger Kollege schaut ihn an, von oben bis unten. Das geht schnell. „Was ist denn das für eine Art?“
+
+Der Mann überlegt kurz.
+
+„Wissen Sie was? Leckt mich am Arsch.“
+
+Dreht sich um und geht. Die Freundin auch.
+
+Ich führe solche Gespräche seit vielen Jahren, und es war das schrägste von allen. Aber eins muss ich ihm lassen: Er hatte kein Hemd, keine Schuhe und keine Unterlagen, und trotzdem hat er sein Gesicht nicht verloren. Es war das Einzige, was er dabeihatte.
+
+Nimm dir ein Beispiel an ihm. Nicht an der Hose.
+
 ## Der Stuhl: Dieses Jahr, 19.40 Uhr
 
 Heiligabend, wieder bei Gerda. Abgemacht war drei. Um Viertel vor fünf klingelt es, und im Wohnzimmer wird es still. Lena geht aufmachen. Vor der Tür steht Peter mit einem Christstollen. Selbst gebacken. Man sieht es ihm an.
@@ -105,17 +127,35 @@ Versetzung um 19.41 Uhr. Er hat nichts gemerkt.
 
 ## Und wenn Peter nicht aufhört?
 
-Schön wär's, wenn alle nach zwei Sätzen Ruhe gäben. Es hätte auch so weitergehen können:
+Nicht jeder gibt nach zwei Sätzen Ruhe. Dann sagst du deinen Satz ein drittes Mal, und danach redest du nicht mehr, du **bewegst** dich. „Ich bin kurz in der Küche. Wer mag Kaffee?“ Wer weitermacht, macht es ohne dich.
 
-**Peter:** „Na bitte, jetzt ist sie auch noch beleidigt.“
+Geht es nach dem Kaffee von vorn los: Jacke, danke, tschüss. Will dein Partner noch bleiben, fährt einer, und der andere kommt nach. Das macht ihr vorher aus, auch wer nichts trinkt. Und Peter lässt du das letzte Wort. Du hast den Autoschlüssel.
 
-**Lena:** „Meine Arbeit ist heute kein Thema.“
+## Zwei Brüder und ein Auto
 
-**Peter** *(in die Runde)*: „Die Jugend hält ja gar nichts mehr aus!“
+![Zwei Brüder stehen links und rechts von einem roten Auto.](bilder/{L}/brueder.png)
 
-**Lena:** *(steht auf, nimmt zwei Teller)* „Ich bin kurz in der Küche. Wer mag Kaffee?“
+Vielleicht willst du den Abend aber retten, oder sogar den Menschen behalten. Dann hilft dir ein Soziologe: Erving Goffman hat schon 1955 beschrieben, dass am Tisch jeder auf sein „Gesicht“ aufpasst, auf das Bild, das die anderen von ihm haben sollen.[^gesicht] **Wer es zu verlieren droht, gibt selten nach. Meistens legt er nach.** Also lass ihm eine Tür offen. Nicht ihm zuliebe. Einer in der Ecke beißt.
 
-Dreimal reicht. Danach redest du nicht mehr, du **bewegst** dich. Wer weitermacht, macht es ohne dich. Und wenn es nach dem Kaffee von vorn losgeht: Jacke, danke, tschüss. Will dein Partner noch bleiben? Dann fährt einer, und der andere kommt nach. Das macht ihr vorher aus. Wer fährt, hat nichts getrunken. Und Peter lässt du das letzte Wort. Du hast den Autoschlüssel.
+Ostern. Tom hat ein neues Auto. Jürgen, sein älterer Bruder, umrundet es in der Einfahrt zweimal und tritt gegen einen Reifen. Warum, weiß er selbst nicht.
+
+**Jürgen** *(später, bei Tisch, laut)*: „Unser Tom braucht halt was zum Angeben. Früher konnte er nicht mal ein Fahrrad flicken.“
+
+Toms erster Gedanke: *Du bist ja nur neidisch.* Sein zweiter: *Meins springt wenigstens an.* Beide sind gut. Beide kosten ihn den Abend.
+
+**Tom** *(Pause, Schluck Wasser)*: „Stimmt. Mein Fahrrad hast immer du repariert.“
+
+Stille. Jürgen hat mit einem Gegenschlag gerechnet und steht jetzt mit erhobenen Fäusten vor einem Kompliment.
+
+**Tom:** „Und das mit dem Angeben lass bitte. Das trifft mich. Willst du nachher eine Runde fahren?“
+
+**Jürgen:** „… Hat der Sitzheizung?“
+
+Hat er. Eine halbe Stunde später sitzen zwei erwachsene Männer in der Einfahrt im Auto, fahren nirgendwohin und vergleichen Stufe zwei mit Stufe drei.
+
+Erst der wahre Teil, dann die Bitte, dann ein Ausgang. Das „Na also!“ hat Tom sich verkniffen.
+
+Hast du gerade kein Auto da, geht auch: „Vielleicht hast du es anders gemeint.“ Schau, wie schnell er zugreift: „Nein, nein, ich mein ja nur die *Farbe*.“ Du musst es nicht glauben. Kommt derselbe Spruch wieder, ist die Tür zu. Und wer dich Jahr für Jahr erniedrigt, bekommt gar keine Tür. Da reicht „Nein, so nicht“, und dann gehst du.
 
 ## Noch einmal die Quiche, diesmal mit Formel
 
@@ -123,8 +163,8 @@ Du erinnerst dich: zwei Quiches, ein Grinsen, ein Wort, das jetzt auf einem Umsc
 
 - **Z:** ausgelassen.
 - **A:** auch ausgelassen. Dabei stimmte es ja, es gab noch jemanden ohne Speck.
-- **H:** vorhanden, aber streng genommen eine Forderung und keine Grenze. Im Ton noch Luft nach oben. Und dass „Arschloch“ in diesem Buch ein Verhalten ist und keine Person, hätte ich dazusagen können.
-- **M:** Weitergemacht habe ich. So war das M nur nicht gemeint.
+- **H:** vorhanden, aber streng genommen eine Forderung und keine Grenze. Und dass „Arschloch“ in diesem Buch ein Verhalten ist und keine Person, hätte ich dazusagen können.
+- **M:** Weitergemacht habe ich. So war das M nur nicht gemeint. Nach zwei Sätzen wäre ich ein souveräner Mann ohne Quiche gewesen. Danach kamen noch drei.
 
 Und merk dir den Trick mit dem Bewirten. Eben ging es noch um ihren Ton. Einen Satz später geht es darum, ob ich faul bin. Der Spieß ist umgedreht, und wer jetzt seine Weingläser aufzählt, hat schon verloren. (Ich weiß. Du hast die Liste ja gelesen.) Besser: „Darüber können wir gern reden. Gerade ging es um den Ton.“
 
@@ -132,10 +172,16 @@ Mit Formel hätte schon der Anfang anders geklungen: „Stimmt, wir sind zwei oh
 
 Bereue ich meine Sätze? Nein. Empfehle ich sie? Auch nicht.
 
-Ob die zwei zur Familie gehören, hat mich keiner gefragt. Ob ich ihnen beim nächsten Mal wieder gegenübersitze, entscheide ich, und wie man das macht, steht in Kapitel 14.
+Ob die zwei zur Familie gehören, hat mich keiner gefragt. Ob ich ihnen beim nächsten Mal wieder gegenübersitze, entscheide ich, und wie man das macht, steht in Kapitel 13.
 
-## Falls es schiefgeht
+## Falls du der bist, der laut wird
 
-Dann hat die Formel trotzdem etwas gebracht: Die Geschichte, die nächstes Jahr alle erzählen, handelt nicht von dir.
+Dann such dir dein **Frühzeichen.** Fast jeder hat eines: der Kiefer, die heißen Ohren, die Stimme, die eine Stufe höher rutscht. Da hast du noch die Wahl, zehn Sekunden später kaum mehr. Sag also: „Ich merk, ich werd laut. Ich geh kurz raus und komm wieder.“ Der zweite Teil ist wichtig. Wer nur geht, lässt die anderen mit dem umgefallenen Stuhl allein.
 
-Üb den Satz vorher laut. Im Auto, unter der Dusche, vor der Katze. Ein Satz, den dein Mund schon kennt, kommt auch heraus, wenn der Kopf gerade brennt.
+Wenn das öfter passiert, wenn andere Angst vor dir haben oder du über dich selbst erschrickst: Hol dir Hilfe. Mit Wut umgehen kann man lernen, und Beratungsstellen helfen dabei.
+
+## Zum Üben
+
+Sag deinen Satz vorher laut. Im Auto, unter der Dusche, vor der Katze. Ein Satz, den dein Mund schon kennt, kommt auch heraus, wenn der Kopf gerade brennt.
+
+Und falls dir am Tisch ein besserer einfällt: Stell dir vor, er wird nächstes Jahr nacherzählt. Willst du dann der sein, der ihn gesagt hat? Falls ja, raus damit. Falls nein, weiterkauen.

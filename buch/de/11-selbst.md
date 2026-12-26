@@ -99,7 +99,7 @@ Das erklärt es. Es entschuldigt nicht, wenn du jemandem wehtust. Aber man kann 
 
 Und noch etwas: Man verschenkt so ein Buch selten an Leute, die einem egal sind.
 
-Eine Ausnahme gibt es: Kommt es von jemandem, der dich seit Jahren kleinmacht, dann ist es kein Wink, sondern der nächste Stich. Leg es weg oder lies Kapitel 14.
+Eine Ausnahme gibt es: Kommt es von jemandem, der dich seit Jahren kleinmacht, dann ist es kein Wink, sondern der nächste Stich. Leg es weg oder lies Kapitel 13.
 
 ## Der Stuhl: Im Januar
 

@@ -38,8 +38,6 @@ Bist du auch einmal erstarrt? Du hast das nicht beschlossen. Dein Körper stand 
 
 ## Dieselben vierzig Sekunden, dritter Versuch
 
-![Eine Wutkurve steigt steil an und fällt langsam ab.](bilder/{L}/kurve.png)
-
 Spielen wir die Szene noch einmal. Peter steht, der Stuhl liegt, und diesmal wollen alle helfen.
 
 > **Jürgen:** „Jetzt beruhig dich doch mal!“
@@ -74,8 +72,6 @@ Und wenn es doch brennt, weil jemand droht, schlägt oder dir Angst macht, gilt 
 
 Auf See misst man den Wind in Beaufort, von 0 bis 12. Denn „ganz schön windig“ ist keine Auskunft. Und an Bord gilt: Segel kleiner machen, sobald du zum ersten Mal daran denkst. Wer wartet, bis alle dafür sind, macht es im Sturm.
 
-Am Esstisch sagt man stattdessen: „Ist doch gemütlich.“
-
 | Stärke | Heißt | Woran du es merkst |
 |---|---|---|
 | **0** | Windstille | Alle kauen. Jemand lobt den Rotkohl. |
@@ -93,4 +89,6 @@ Das geht auch zu zweit. Einer murmelt „neun“, der andere holt die Mäntel.
 
 (Peters Stuhl ist umgekippt. Wer einen wirft, droht oder schlägt, steht nicht auf der Skala. Das ist kein Wetter. Das macht jemand.)
 
-Und wann ist der Sturm vorbei? Später, als alle glauben. Zehn Minuten frische Luft reichen, um wieder am Tisch zu sitzen. Zum Aussprechen reichen sie nicht.
+![Eine Wutkurve steigt steil an und fällt langsam ab.](bilder/{L}/kurve.png)
+
+Und wann ist der Sturm vorbei? Später, als alle glauben. Hinauf geht es schnell, herunter langsam. Zehn Minuten frische Luft reichen, um wieder am Tisch zu sitzen. Zum Aussprechen reichen sie nicht.

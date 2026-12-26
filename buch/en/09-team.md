@@ -62,7 +62,7 @@ Mark puts down his fork.
 
 His father reaches for the potatoes.
 
-**You can borrow that minute in the car,** with or without a vegetable: What are you dreading? How will I know you need help? What should I do then: step in, distract, or go outside with you? And when are we leaving? On the drive home, a lot of couples aren't fighting about the mother-in-law. They're fighting about the potatoes.
+**You can borrow that minute in the car,** with or without a vegetable: What are you dreading? How will I know you need help? What should I do then: step in, distract, or go outside with you? And when are we leaving? On the drive home, a lot of couples aren't fighting about the in-laws. They're fighting about the potatoes.
 
 Same goes for whose house you're driving to in the first place. Thanksgiving there, Christmas here, swap next year, and you never have to negotiate again. Decide as a couple, then announce it. "We've decided" is a complete sentence. "Josh doesn't want to" is how Josh ends up on the menu.
 
@@ -76,7 +76,7 @@ Tell her: "Mom, I didn't start it. If you want peace, talk to him." And if she l
 
 Maybe she never talks to him. That still doesn't make it your job.
 
-## Handoff, 2 p.m., in the Driveway
+## The Backpack
 
 The day after Thanksgiving. On one side of the backpack, there's Laura. On the other, there's Scott, her ex. The backpack belongs to Ivy, who's seven.
 

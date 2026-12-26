@@ -99,7 +99,7 @@ That explains it. It doesn't excuse hurting someone. But you can do something wi
 
 And one more thing: people rarely give a book like this to someone they don't care about.
 
-There's one exception: if it comes from someone who's been cutting you down for years, it's just the next jab, gift-wrapped. Put it away, or read Chapter 14.
+There's one exception: if it comes from someone who's been cutting you down for years, it's just the next jab, gift-wrapped. Put it away, or read Chapter 13.
 
 ## The Driveway: In January
 

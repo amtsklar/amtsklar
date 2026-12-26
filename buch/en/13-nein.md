@@ -12,7 +12,7 @@ And I am. I won't be seeing those two for at least two years. Next Christmas we 
 
 And if those two don't like it, that's their problem, not ours. They say there are eight or nine billion people in the world. I haven't counted. I like all of them. I just don't have to get along with every single one. With two of them, I tried.
 
-At the start of this book, I said I'd like to keep getting invited to Christmas. That's still true. Invited. An invitation is an option, remember, and I'm letting the next couple expire. It also says up there that you can't get rid of the asshole. True, too. But you don't have to eat with him.
+At the start of this book, I said I'd like to keep getting invited to Christmas. That's still true. I didn't say anything about going. I also told you that you can't get rid of the asshole. Also true. But you don't have to eat with him.
 
 I've already taken the test you're about to take. Have I said clearly what bothers me? You could say that. Did anything change? He grinned.
 

@@ -80,7 +80,7 @@ Lass ihn überlegen.
 
 **Zähmsatz:** Steht schon im Protokoll. Wichtig sind die drei Wörter „Und bei dir?“. Ab da führst du die Vernehmung.
 
-**Neue Stelle:** Setz ihn neben Oma, und wenn beide einverstanden sind, läuft ein Handy mit. Endlich fragt jemand sie alles, und sie hat Antworten mit Datum.
+**Neue Stelle:** Setz ihn neben Oma. Endlich fragt jemand sie alles, und sie hat Antworten mit Datum.
 
 ## 4. Die Märtyrerin
 
@@ -146,21 +146,17 @@ Er fährt nach Plan, und jeder in der Familie kennt die Haltestellen:
 - **21.15** erzählt dir „jetzt mal die Wahrheit“
 - **22.00** Endstation: weint oder wird gemein
 
-Und du? Zählst Gläser und hörst auf die Tonlage, während du so tust, als würdest du Salat essen. Wer mit so jemandem aufgewachsen ist, macht das oft, ohne es zu merken. Heute hat jemand anders Dienst, oder keiner.
-
-Nach 20 Uhr wird nicht mehr diskutiert. Dein Satz kommt vorher, solange er noch nüchtern ist: „Wir essen um eins und fahren um fünf.“ Um 21.15 Uhr sitzt du dann schon auf deinem eigenen Sofa.
+Nach 20 Uhr wird nicht mehr diskutiert. Dein Satz kommt vorher, solange er noch nüchtern ist: „Wir essen um eins und fahren um fünf.“ Um fünf ist er charmant, und du hast schon die Schuhe an.
 
 Will er noch selbst fahren: Taxi oder Sofa. Setzt er sich trotzdem ans Steuer, ruf die Polizei. Er darf morgen sauer auf dich sein.
 
-Eine neue Stelle habe ich für ihn nicht. Wenn das Trinken jedes Jahr den Abend bestimmt, hilft kein Satz und keine Aufgabe. Suchtberatungsstellen beraten auch Angehörige. Und wenn er betrunken bedrohlich wird, lies Kapitel 14.
+Eine neue Stelle habe ich für ihn nicht. Wenn das Trinken jedes Jahr den Abend bestimmt, hilft kein Satz und keine Aufgabe. Suchtberatungsstellen beraten auch Angehörige. Und wenn er betrunken bedrohlich wird, lies Kapitel 13.
 
 ## 7. Das Handtuch
 
 ![Ein junger Mann hängt wie ein Handtuch über der Sofalehne und starrt aufs Telefon.](bilder/{L}/handtuch.png)
 
 Seit vier liegt auf dem Sofa ein Neffe, neunzehn Jahre, eins fünfundachtzig, das Gesicht bläulich beleuchtet. Um fünf hat ihn jemand gerufen. „Gleich“, hat er gesagt. Um sechs hat jemand um ihn herum gesaugt, und er hat ein Bein gehoben.
-
-Vielleicht sind wir ihm alle egal. Vielleicht ist es ihm nur zu laut. Mit neunzehn weiß man das oft selbst nicht, also frag ihn, bevor du es glaubst.
 
 Sag nur nicht: „Schau, der Herr Sohn ist auch noch da!“ Sonst ist er es gleich nicht mehr.
 
@@ -188,8 +184,6 @@ Er hat vier Witze. In dreien kommst du vor, in keinem er.
 >
 > **Oma:** „Ich hab den letztes Jahr schon nicht verstanden.“
 
-Lachen war wohl einmal seine Eintrittskarte. Wer witzig ist, darf dableiben, und wer das Ziel aussucht, wird selbst keines. Falls du bisher immer mitgelacht hast, obwohl es wehtat: Das machen fast alle so, man will ja heil durch den Abend.
-
 Er lebt von Applaus, und dazu zählt auch höfliches Mitlachen. Mehr als „Ich find's nicht lustig“ brauchst du nicht, ohne Zittern, ohne Vortrag. Trifft es jemand anderen, noch besser: „Lass sie in Ruhe, Peter.“
 
 Mag er Kinder, dann gib ihm den Kindertisch, in Hörweite und mit einer Bedingung: keine Witze über Kinder. Es ist das ehrlichste Publikum, das es gibt. Wenn etwas nicht lustig war, sagen sie: „Das war nicht lustig.“
@@ -204,7 +198,7 @@ Jetzt du. Such dir **eine** Person aus. Nicht acht. Wann legt sie los, was macht
 
 Und noch etwas: **Futter ist nicht Schuld.** Verantwortlich für eine Gemeinheit ist, wer sie sagt. Du suchst nur den Hebel, der dir gehört.
 
-(Hast du bei einer Art kurz an dich gedacht, dann sag es keinem. Das klären wir in Kapitel 12, unter uns.)
+(Hast du bei einer Art kurz an dich gedacht, dann sag es keinem. Das klären wir in Kapitel 11, unter uns.)
 
 ## Der Stuhl: Lenas Feldnotiz
 

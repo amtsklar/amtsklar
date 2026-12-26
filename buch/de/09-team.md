@@ -62,7 +62,7 @@ Markus legt den Löffel hin.
 
 Mehr sagt er nicht. Der Schwiegervater schaut in seine Suppe.
 
-**Die fünf Minuten im Auto könnt ihr übernehmen,** auch ohne Brotkorb: Wovor graut dir? Woran merke ich, dass du Hilfe brauchst? Was soll ich dann tun, eingreifen, ablenken oder mit dir rausgehen? Und wann fahren wir? Viele Paare streiten auf der Heimfahrt nicht über die Schwiegermutter, sondern darüber, dass der andere nichts gesagt hat oder das Falsche.
+**Die fünf Minuten im Auto könnt ihr übernehmen,** auch ohne Brotkorb: Wovor graut dir? Woran merke ich, dass du Hilfe brauchst? Was soll ich dann tun, eingreifen, ablenken oder mit dir rausgehen? Und wann fahren wir?
 
 Dasselbe gilt für die Frage, zu wem ihr überhaupt fahrt. Gerade Jahre dort, ungerade Jahre hier, dann müsst ihr nie wieder verhandeln. Entscheidet zu zweit und teilt es dann mit. „Wir haben entschieden“ ist ein kompletter Satz. „Stefan will nicht“ ist Verrat.
 

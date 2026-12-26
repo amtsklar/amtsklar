@@ -102,7 +102,7 @@ One nice thing, one request, one job. The job matters most, because that's the t
 
 ## One Week Out: One Note
 
-"This year I'll stay calm" lasts until somebody takes your coat. A plan with a trigger works better: **If** Uncle Pete starts in on politics, **then** I'll ask him about his truck. **If** my voice gets louder, **then** I'll step outside for ten minutes. This format is well studied and clearly beats good intentions alone.[^ifthen] Two or three will fit on a note, and the note will fit in your pocket.
+"This year I'll stay calm" lasts until somebody takes your coat. A plan with a trigger works better: **If** Uncle Pete starts in on my job, **then** I'll say my one line and take some salad. **If** my voice gets louder, **then** I'll step outside for ten minutes. This format is well studied and clearly beats good intentions alone.[^ifthen] Two or three will fit on a note, and the note will fit in your pocket.
 
 And if you're flying in, **rent the car.** Yes, your dad offered to pick you up. A person without a car leaves when Dad's done with his coffee. Day one is for hugging, day two is for the holiday, and day three is for leaving. By day four, somebody will bring up your haircut.
 
@@ -131,7 +131,7 @@ Serve at one instead of five, put out snacks and good nonalcoholic drinks from t
 ## The Day Of
 
 - Eat something before you leave.
-- Park where nobody can block you in. This is the most important practical advice in this book, and Uncle Pete paid full price for it.
+- Park where nobody can block you in. The best exit line in the world is worthless with a Subaru behind you. Ask Uncle Pete.
 - Sit in the car for two minutes. Read your note. Then go in and hug the people you like first.
 
 **If the party's at your place:** Ten minutes before the doorbell rings, apron off, sit down, door closed. Whatever isn't done by then goes to the first person who asks if they can help.

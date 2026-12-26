@@ -26,7 +26,7 @@ On a quiet day, the professor runs the place. Under stress, the part of the brai
 
 You've met mine. He had the line about the assholes back at the quiche. The professor had prepared some remarks about wineglasses.
 
-He's quickest when you're being **judged in front of other people** and can't do a thing about it.[^judged] In my business, that's called a job interview. In Pete's case, it's called a turkey. He doesn't hear "no idea about turkey." He hears "no idea," and so does the whole table. That's shame, and in a lot of people, shame comes out as a grudge.[^shame]
+He's quickest when you're being **judged in front of other people** and can't do a thing about it.[^judged] He doesn't hear "no idea about turkey." He hears "no idea," and so does the whole table. That's shame, and in a lot of people, shame comes out as a grudge.[^shame]
 
 **When the reaction is bigger than the reason, it's rarely about the reason.**
 
@@ -34,11 +34,9 @@ Pete never yelled at his boss, by the way. So the guard can be trained. Hang on 
 
 Everyone at Linda's had one. Megan's attacked. Pete's ran, as far as Greg's Subaru. Linda's offered stuffing. The rest froze, forks in the air, in the headlights. Except Eli's. Eli was five, and he had a question.
 
-Ever frozen like that? You didn't decide to. Your body hit the brakes without asking.[^freeze] The good line shows up later, in the shower, and at three in the morning you're giving the perfect speech. Pete is speechless. Even Grandma nods.[^brooding]
+Ever frozen like that? You didn't decide to. Your body hit the brakes without asking.[^freeze] The good line shows up later, in the shower, and at three in the morning you're giving the perfect speech. Pete is speechless. Even Grandma nods. It feels like practice. Mostly it keeps you mad.[^brooding]
 
 ## The Same Forty Seconds, Take Three
-
-![An anger curve shoots up steeply and comes down slowly.](bilder/{L}/kurve.png)
 
 Let's run it again. Pete's on his feet, and this time everybody wants to help.
 
@@ -87,7 +85,7 @@ Dining rooms get "Well, isn't this nice."
 | **Category 4** | "Fine! Kids, get your shoes on!" |
 | **Category 5** | The driveway. |
 
-Up to a storm warning, keep eating. At Category 1, change the subject. At Category 2, no more jokes, just short sentences. At Category 3, go get some air. At Category 4, let them go, and find out who's blocking the driveway.
+Up to a storm warning, keep eating. Category 1, change the subject. Category 2, short sentences, no jokes. Category 3, get some air. Category 4, let them go, and find out who's blocking the driveway.
 
 And don't wait till everybody agrees it's a storm. By then you're the guy on the Weather Channel, in a rain jacket, holding on to a stop sign.
 
@@ -95,4 +93,6 @@ It works for couples, too. One of you mumbles "three," and the other one gets th
 
 (Threatening, hitting, and throwing things aren't on the scale. That's not weather. That's somebody doing it.)
 
-And when is the storm over? Later than anybody thinks. Ten minutes of fresh air will get you back in your chair. It won't get you through a heart-to-heart.
+![An anger curve shoots up steeply and comes down slowly.](bilder/{L}/kurve.png)
+
+And when is the storm over? Later than anybody thinks. It goes up fast and comes down slow. Ten minutes of fresh air will get you back in your chair. It won't get you through a heart-to-heart.

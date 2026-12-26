@@ -40,13 +40,13 @@ Falls du Gast bist und dir etwas aussuchen darfst: Nimm die Getränke. Ich mache
 
 ## Wenn die Versetzung schiefgeht
 
-Anjas Schwager Bernd benotet seit Jahren jede Soße. Also soll er sie dieses Jahr machen.
+Dein Schwager Bernd benotet seit Jahren jede Soße. Also soll er sie dieses Jahr machen.
 
 „Machst du die Soße, Bernd?“
 
 „Ich bin zum Essen hier.“
 
-Anja wartet zehn Minuten. Dann fragt sie nicht mehr, ob. Sie fragt, was. „Soße oder Wein?“
+Du wartest zehn Minuten. Dann fragst du nicht mehr, ob. Du fragst, was. „Soße oder Wein?“
 
 Bernd nimmt die Soße.
 
@@ -56,19 +56,15 @@ Und zum ersten Mal seit Jahren gibt Bernd keine Note. Er hat keine Zeit. Er muss
 
 Nächstes Jahr bekommt er wieder die Soße. Und eine Uhrzeit.
 
-Lehnt deiner auch beim zweiten Mal ab, dann lass es gut sein. Dann ist er Gast, und für Gäste gilt Kapitel 5.
+Lehnt er auch beim zweiten Mal ab, dann lass es gut sein. Dann ist er Gast, und für Gäste gilt Kapitel 5.
 
 ## Weniger Fest
-
-Frag jeden: „Wenn wir dieses Jahr nur drei Dinge machen, welche sind dir wichtig?“ Vielleicht hängt niemand an den sieben Beilagen. Vielleicht hängt jeder an einer anderen. Dann bringt sie eben jeder selbst mit.
 
 Suppe und Brot sind auch ein Fest. Gekaufte Plätzchen auf Omas gutem Teller sind erlaubt, solange die Packung in der Gelben Tonne ganz unten liegt. Und am 28. sind es dieselben Leute, nur ausgeschlafen, und die Lebkuchen kosten die Hälfte.
 
 ## Falls du die Märtyrerin bist
 
-(Oder der Märtyrer. Es gibt mehr von euch, als man denkt.)
-
-Du sagst seit Jahren, was du brauchst. Keiner hört es. Also machst du es selbst, weil es sonst nicht passiert, und weil es passiert, glaubt jeder, es geht von allein. In jeder Firma gibt es so jemanden. Wer es ist, merken die anderen an seinem ersten Urlaubstag.
+Du machst es selbst, weil es sonst nicht passiert, und weil es passiert, glaubt jeder, es geht von allein. In jeder Firma gibt es so jemanden. Wer es ist, merken die anderen an seinem ersten Urlaubstag.
 
 Der Kreis reißt nur an einer Stelle: **Es muss einmal etwas wirklich nicht passieren.**
 
@@ -106,7 +102,7 @@ Du darfst nach zehn, zwanzig oder dreißig Jahren aufhören. Sag es im Sommer, w
 >
 > *(Du nimmst dir noch eine Wurst.)*
 
-Und falls sich gar keiner findet: Ein ruhiger Abend mit den Menschen, die du wirklich sehen willst, ist auch ein Fest.
+Und falls sich gar keiner findet: Feier mit den Menschen, die du wirklich sehen willst. Vielleicht reichen dafür sogar Jürgens zwei Stühle.
 
 ## Hausordnung für Erwachsene
 

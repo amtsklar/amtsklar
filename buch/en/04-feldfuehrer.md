@@ -2,7 +2,7 @@
 
 Purebreds are rare. Most people are mutts, and many of them are perfectly fine the rest of the year. The field guide helps with the part that matters most: spotting the pattern **before** you're in it.
 
-Three things matter: its **food** (what makes the behavior bigger), a **taming line** (what makes it smaller), and a **new job** (where the same trait would come in handy). The first four come with all three spelled out. After that, you'll see it yourself. You say the taming line calmly, you don't explain it, and then you help yourself to some mashed potatoes. What's behind the behavior is, as always, my best guess.
+Three things matter: its **food** (what makes the behavior bigger), a **taming line** (what makes it smaller), and a **new job** (where the same trait would come in handy). Say the taming line calmly, don't explain it, and help yourself to some mashed potatoes. As for why they do it, I'm guessing.
 
 ## 1. The Explainer
 
@@ -12,7 +12,7 @@ Three things matter: its **food** (what makes the behavior bigger), a **taming l
 
 **Habitat:** the head of the table, the grill, the comments section.
 
-He watched eleven minutes of a forty-minute video, and now you're getting the other twenty-nine. He can fix the climate, the traffic, and your furnace. He starts with the furnace, because he's standing next to it.
+He watched twelve minutes of a forty-minute video, and now you're getting the other twenty-eight. He can fix the climate, the traffic, and your furnace. He starts with the furnace, because he's standing next to it.
 
 **What may be behind it:** Maybe people used to line up at his desk for advice. Then he retired, and the phone went quiet. Being right is the replacement. So he doesn't hear disagreement as another opinion. He hears, "We don't need you anymore."
 
@@ -146,11 +146,9 @@ He's been flying this route for years, and he's never once been delayed:
 - **7:15** "You want to know the truth?"
 - **8:00** weepy or mean, and they never announce which
 
-And you? You're counting glasses and listening for the change in tone while you pretend to eat salad. People who grew up with someone like that often do it without noticing. Tonight, let somebody else take the shift.
-
 Don't argue after six. Say your line early, while he's still sober: "We're eating at one and heading out at five." By 7:15 you're on your own couch. And line up his ride before dinner, not in the driveway. If he's been drinking and reaches for his keys anyway, offer the ride, offer the couch, lose the keys in a casserole dish. If he drives off, call 911. He can be mad at you tomorrow.
 
-I don't have another job for him. If the drinking runs the show every single year, no line will fix it, and no job will, either. There's support for families, too. It's called Al-Anon, and it's listed in the back. And if he gets threatening when he drinks, go to Chapter 14.
+I don't have another job for him. If the drinking runs the show every single year, no line will fix it, and no job will, either. There's support for families, too. It's called Al-Anon, and it's listed in the back. And if he gets threatening when he drinks, go to Chapter 13.
 
 ## 7. The Side Hustler
 
@@ -196,7 +194,7 @@ He's got four jokes. You're in three of them. He's in none.
 >
 > **Grandma:** "I didn't get it last year, either."
 
-Getting laughs was probably his ticket in once, and the guy who picks the target never has to be it. If you've always laughed along even though it hurt, so has practically everybody. You were getting through dinner.
+If you've always laughed along even though it hurt, so has practically everybody.
 
 He runs on applause, and polite laughter counts. "I don't think that's funny" is all you need. Your voice is allowed to shake. Just skip the lecture. If the target is someone else, even better: "Leave her alone, Pete."
 
@@ -212,7 +210,7 @@ Your turn. Pick **one** person. Not eight. When do they start, what makes it big
 
 One more thing: **food is not fault.** The person responsible for a mean remark is the person who makes it. You're only looking for the part you control.
 
-(If one of the species made you think of yourself for a second, don't tell anybody. We'll deal with it in Chapter 12, just the two of us.)
+(If one of the species made you think of yourself for a second, don't tell anybody. We'll deal with it in Chapter 11, just the two of us.)
 
 ## The Driveway: Megan's Field Notes
 

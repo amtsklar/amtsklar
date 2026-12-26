@@ -98,7 +98,7 @@ Eine Freude, eine Bitte, eine Aufgabe. Die Aufgabe ist das Wichtigste, denn das 
 
 ## Eine Woche vorher: ein Zettel
 
-„Dieses Jahr bleib ich ruhig“ hält ungefähr bis zur Vorspeise. Besser ist ein Plan mit Auslöser: **Wenn** Onkel Peter von der Politik anfängt, **dann** frag ich ihn nach unserem Dach. **Wenn** meine Stimme lauter wird, **dann** geh ich zehn Minuten raus. Diese Bauart ist gut untersucht und schlägt den bloßen Vorsatz deutlich.[^wenndann] Zwei, höchstens drei davon passen auf einen Zettel, und der Zettel passt in die Hosentasche.
+„Dieses Jahr bleib ich ruhig“ hält ungefähr bis zur Vorspeise. Besser ist ein Plan mit Auslöser: **Wenn** Onkel Peter etwas über meine Arbeit sagt, **dann** sag ich meinen einen Satz und nehm mir Salat. **Wenn** meine Stimme lauter wird, **dann** geh ich zehn Minuten raus. Diese Bauart ist gut untersucht und schlägt den bloßen Vorsatz deutlich.[^wenndann] Zwei, höchstens drei davon passen auf einen Zettel, und der Zettel passt in die Hosentasche.
 
 ## Die Sitzordnung: Ein Küchendrama
 
@@ -125,7 +125,7 @@ Feiert mittags statt abends, stellt früh Essen hin und den Schnaps in den Schra
 ## Am Tag selbst
 
 - Iss etwas, bevor du losfährst.
-- Park so, dass du nicht zugeparkt wirst. Das ist der wichtigste praktische Rat in diesem Buch. Mit der Bahn da oder für vier Tage bei den Eltern einquartiert? Dann such dir vorher deinen Ausgang: die Zugverbindung, das Taxi, die Cousine mit dem Sofa.
+- Park so, dass du nicht zugeparkt wirst. Der beste Abschiedssatz nützt nichts, wenn hinter dir der Kombi vom Schwager steht. Mit der Bahn da oder für vier Tage bei den Eltern einquartiert? Dann such dir vorher deinen Ausgang: die Zugverbindung, das Taxi, die Cousine mit dem Sofa.
 - Bleib zwei Minuten im Auto sitzen. Lies deinen Zettel. Dann geh rein und umarm die, die du magst, zuerst.
 
 **Und wenn das Fest bei dir ist:** Zehn Minuten, bevor es klingelt, Schürze runter, hinsetzen, Tür zu. Was bis dahin nicht fertig ist, macht der Erste, der fragt, ob er helfen kann.

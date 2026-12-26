@@ -28,18 +28,18 @@ Dieses Buch ist für genau diesen Moment und für die vier Wochen davor. Andere 
 
 In diesem Buch ist „Arschloch“ ein **Verhalten**: Jemand tritt anderen auf die Zehen, merkt es oder könnte es merken, und macht weiter.
 
-Ein Verhalten kann aufhören. Und es kann jedem passieren. Auch mir, siehe Quiche. Auch dir, und dafür gibt es Kapitel 12.
+Ein Verhalten kann aufhören. Und es kann jedem passieren. Auch mir, siehe Quiche. Auch dir, und dafür gibt es Kapitel 11.
 
 ## Wo du anfängst
 
 Hast du noch Wochen Zeit, dann lies von vorn. Peter, Lena und der Stuhl kommen mit. (Wer mit wem verwandt ist, steht im Anhang.) Sonst gibt es drei Abkürzungen:
 
 - **Es ist morgen?** Kapitel 5 und der passende Kandidat aus Kapitel 4.
-- **Dir hat jemand dieses Buch geschenkt, und du bist nicht sicher, wie das gemeint war?** Kapitel 12, „Falls dir jemand dieses Buch geschenkt hat“.
-- **Du sitzt gerade auf dem Klo der Schwiegereltern?** Die Notfallkarte, gleich nach Kapitel 15. Atme. Spül zur Tarnung.
+- **Dir hat jemand dieses Buch geschenkt, und du bist nicht sicher, wie das gemeint war?** Kapitel 11, „Falls dir jemand dieses Buch geschenkt hat“.
+- **Du sitzt gerade auf dem Klo der Schwiegereltern?** Die Notfallkarte, gleich nach Kapitel 14. Atme. Spül zur Tarnung.
 
 ## Wann dieses Buch das falsche ist
 
 Hier geht es um Sticheleien, Besserwisserei, alte Rechnungen und schlechtes Benehmen. Es geht nicht um Gewalt. Wenn du vor jemandem in deiner Familie Angst hast, wenn jemand schlägt, droht, dich kontrolliert oder dich sexuell bedrängt, dann brauchst du Schutz und Menschen, die sich auskennen. Die Nummern stehen am Ende des Buches. Du musst dort nichts beweisen, um anrufen zu dürfen.
 
-**Auch Worte können Gewalt sein.** Wenn dich jemand seit Jahren kleinmacht, beschämt oder dir einredet, du würdest dir alles nur einbilden, dann musst du nichts zähmen. Lies Kapitel 14 zuerst.
+**Auch Worte können Gewalt sein.** Wenn dich jemand seit Jahren kleinmacht, beschämt oder dir einredet, du würdest dir alles nur einbilden, dann musst du nichts zähmen. Lies Kapitel 13 zuerst.

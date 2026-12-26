@@ -40,13 +40,13 @@ If you're a guest and you get to pick: take the drinks. I do it at Easter. Every
 
 ## When the Transfer Goes Wrong
 
-Denise's brother-in-law Gary has been grading the gravy for years. So this year, he's making it.
+Your brother-in-law Gary has been grading the gravy for years. So this year, he's making it.
 
 "Gary, would you do the gravy?"
 
 "I'm a guest."
 
-Denise gives it ten minutes. Then she stops asking whether and starts asking which. "Gravy or wine?"
+You give it ten minutes. Then you stop asking whether and start asking which. "Gravy or wine?"
 
 Gary takes the gravy.
 
@@ -56,21 +56,17 @@ And for the first time in years, Gary doesn't give it a grade. He's too busy che
 
 Next year he gets the gravy again. And a deadline.
 
-If yours says no the second time, too, let it go. Then he's a guest, and guests get Chapter 5.
+If he says no the second time, too, let it go. Then he's a guest, and guests get Chapter 5.
 
 ## Do Less
-
-Ask everyone: "If we only did three things this year, which ones matter to you?" Maybe the seven side dishes don't have a single fan. Maybe everyone is attached to a different one.
 
 Soup and bread is a holiday. Store-bought pie on a nice plate is homemade. And you're allowed to celebrate on Saturday, when everyone's calmer. (Void in Ohio and Michigan, where that's the day of The Game.)
 
 ## If You're the Martyr
 
-(Men, too. The sigh is just lower.)
+You do it yourself, because otherwise it doesn't happen, and because it always happens, everyone thinks it happens by itself. Every company has somebody like that. You find out who it is on their first day of vacation.
 
-You've been saying what you need for years. Nobody hears it. So you do it yourself, because otherwise it doesn't happen, and because it always happens, everyone thinks it happens by itself. Every company has somebody like that. Everybody finds out who it is on that person's first day of vacation.
-
-The cycle only breaks in one place: **just once, something has to actually not get done.**
+The cycle only breaks in one place: **just once, something has to go undone.**
 
 Pick something people will survive. Greg's drinks, for instance. Remind him once, and don't buy a backup.
 

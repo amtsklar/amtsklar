@@ -102,7 +102,7 @@ Mom's moving to a smaller place. Two siblings, both over fifty, are standing in 
 >
 > *(He takes a real interest in the gravy boat.)*
 
-Nobody's fighting about gravy anymore. It's 1987, and it's about a dent. You can always hear it in the words: "always," "never," and "you got to."
+It's 1987 in that kitchen now, and it's about a dent. Listen for the words that take you there: "always," "never," and "you got the."
 
 In a study of 708 adult children from 274 American families, siblings were less close when they felt their mother played favorites. And that was true **no matter who the favorite was.**[^favorite] So the guy with the Chevette didn't come out ahead, either.
 
