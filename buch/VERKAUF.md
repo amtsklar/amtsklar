@@ -2,12 +2,14 @@
 
 Gebühren und Regeln stammen aus einer Recherche auf den offiziellen Seiten am 26.12.2026. Vor dem Hochladen kurz gegenprüfen. Keine Rechts- oder Steuerberatung.
 
-## Empfehlung: überall 3,99 € / 3,99 $
+## Empfehlung: überall 4,99 € / 4,99 $
+
+Vergleichbare deutsche eBooks kosten meist 8 bis 10 €, in den USA gelten rund 4,99 $ als mittlerer Preis für selbst verlegte Kindle-Bücher. Gegenüber 3,99 bleiben rund 25 % mehr pro Buch. Mit guten Bewertungen vor Weihnachten 2027 Erhöhung auf 5,99 oder 6,99 prüfen, das deutsche Buch dann in allen Shops zugleich.
 
 | Reihenfolge | Plattform | Was hochladen | Was dir bleibt | Wichtig |
 |---|---|---|---|---|
-| 1 | **Amazon KDP** (kdp.amazon.com) | EPUB, Deutsch + Englisch | 70 %, ca. 2,50 € bzw. 2,70 $ pro Stück (Schätzung) | KDP Select **nicht** ankreuzen, sonst darfst du das eBook nirgends sonst verkaufen |
-| 2 | **tolino media** (tolino-media.de) | EPUB Deutsch | ca. 2,44 € pro Verkauf bei Thalia | Gratis-ISBN; Google/Apple dort abwählen, falls du sie direkt belieferst |
+| 1 | **Amazon KDP** (kdp.amazon.com) | EPUB, Deutsch + Englisch | 70 %, ca. 3,20 € bzw. 3,40 $ pro Stück (Schätzung) | KDP Select **nicht** ankreuzen, sonst darfst du das eBook nirgends sonst verkaufen |
+| 2 | **tolino media** (tolino-media.de) | EPUB Deutsch | ca. 3,05 € pro Verkauf bei Thalia (hochgerechnet von 2,44 € bei 3,99 €) | Gratis-ISBN; Google/Apple dort abwählen, falls du sie direkt belieferst |
 | 3 | **Google Play Books** (play.google.com/books/publish) | EPUB, Deutsch + Englisch | 70 % | führt die EU-Umsatzsteuer ab |
 | 4 | **Payhip** (payhip.com) | **PDF + EPUB** im Paket | Preis minus 5 % und Zahlungsgebühr | für Verkauf über deine eigenen Kanäle; wickelt EU-Umsatzsteuer ab |
 
@@ -20,7 +22,7 @@ Später möglich: **Apple Books** direkt (70 %, KI-Kennzeichnung nötig).
 - **Kobo direkt:** nennt „ganz oder teilweise KI-generiert“ als Ablehnungsgrund
 - **BoD:** schließt überwiegend mit KI erstellte Bücher aus (laut bod.ch)
 - **Draft2Digital:** lehnt KI-Sachbücher ohne intensive Überarbeitung ab, dazu 20 $ Startgebühr
-- **Gumroad, Digistore24:** Fixgebühr pro Verkauf frisst bei 3,99 € zu viel weg
+- **Gumroad, Digistore24:** Fixgebühr pro Verkauf frisst bei 4,99 € zu viel weg
 - **Lemon Squeezy:** nimmt keine neuen Verkäufer mehr
 
 ## Drei Dinge, die du wissen musst
@@ -52,7 +54,7 @@ Später möglich: **Apple Books** direkt (70 %, KI-Kennzeichnung nötig).
 4. Steuerfragen beantworten (siehe Checkliste)
 5. „Kindle eBook“ anlegen, für jedes Buch einmal: Sprache, Titel, Autor „Noel Truce“, Verlag Stratify Group Ltd, Verkaufstext von unten
 6. KI-Frage mit Ja beantworten, EPUB und Cover hochladen, ISBN leer lassen, Vorschau durchblättern
-7. KDP Select nicht ankreuzen, 70 % wählen, 3,99 € bzw. 3,99 $, veröffentlichen
+7. KDP Select nicht ankreuzen, 70 % wählen, 4,99 € bzw. 4,99 $, veröffentlichen
 
 ## Wann starten?
 
@@ -100,6 +102,6 @@ Weihnachten 2026 ist vorbei. Sinnvoll: jetzt hochladen und mit echten Lesern tes
 
 **Kategorien (je 3, Bezeichnung im KDP-Menü kann leicht abweichen):** Humor/Familie · Familienbeziehungen, Schwiegereltern · Konflikte, Kommunikation
 
-**KDP-Antworten:** sexuell eindeutig: Nein · KI: Text Ja, Bilder Ja, Übersetzung Nein, Werkzeug Claude · Rechte weltweit · KDP Select Nein · 70 % · 3,99
+**KDP-Antworten:** sexuell eindeutig: Nein · KI: Text Ja, Bilder Ja, Übersetzung Nein, Werkzeug Claude · Rechte weltweit · KDP Select Nein · 70 % · 4,99
 
-**Rechnung (KDP-Regeln, geprüft 26.12.2026):** Amazon.de rund 2,55 €, Amazon.com rund 2,70 $ pro Stück, vor Steuern
+**Rechnung (KDP-Regeln, geprüft 26.12.2026):** bei 4,99: Amazon.de rund 3,20 €, Amazon.com rund 3,40 $ pro Stück, vor Steuern
