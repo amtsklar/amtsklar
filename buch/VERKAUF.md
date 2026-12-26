@@ -32,12 +32,12 @@ Später möglich: **Apple Books** direkt (70 %, KI-Kennzeichnung nötig).
 ## Checkliste vor dem Hochladen
 
 - [ ] Beide Texte selbst ganz lesen und freigeben
-- [x] Impressum ausgefüllt: STAR:HORIZON LTD, Manchester (Anschrift laut Companies House)
-- [ ] Künstlername „Noel Truce“ bei KDP und tolino als Autorenname eintragen; Konten, Steuerangaben und Bankkonto auf die STAR:HORIZON LTD anlegen, damit sie zum Impressum passen
-- [ ] Testmail an business@star-horizon.uk schicken und prüfen, ob sie ankommt
-- [ ] ISBN: für KDP nicht nötig, bei tolino gratis. Für einen britischen Verlag ist die britische ISBN-Agentur (Nielsen) zuständig, die folgenden Preise gelten für österreichische Verlage. Eigene österreichische ISBN: 83 € für eine, 170 € für zehn (zzgl. USt), Agentur bis 7.1.2027 geschlossen. EPUB und PDF brauchen getrennte Nummern
+- [x] Impressum ausgefüllt: Stratify Group Ltd, Paphos, HE 461536 (Anschrift laut Firmenwebsite und Registerauszug)
+- [ ] Künstlername „Noel Truce“ bei KDP und tolino als Autorenname eintragen; Konten, Steuerangaben und Bankkonto auf die Stratify Group Ltd anlegen, damit sie zum Impressum passen
+- [ ] Testmail an management@stratify.holdings schicken und prüfen, ob sie ankommt
+- [ ] ISBN: für KDP nicht nötig, bei tolino gratis. Für einen Verlag in Zypern ist die dortige ISBN-Agentur zuständig, die folgenden Preise gelten für österreichische Verlage. Eigene österreichische ISBN: 83 € für eine, 170 € für zehn (zzgl. USt), Agentur bis 7.1.2027 geschlossen. EPUB und PDF brauchen getrennte Nummern
 - [ ] Titel auf Amazon.de und Amazon.com suchen, dazu Marken bei DPMA, Österreichischem Patentamt und USPTO. Geprüft wurden nur Websuche, Deutsche Nationalbibliothek und Open Library, das ist keine Rechtsfreigabe
-- [ ] Steuerfragen im KDP-Konto beantworten: als Firma (ergibt W-8BEN-E), Land Großbritannien, britische Firmen-Steuernummer (UTR). Ziel: 0 % statt 30 % US-Quellensteuer. Ob die Firma die Bedingungen des Steuerabkommens erfüllt, bestätigt die Steuerberatung
+- [ ] Steuerfragen im KDP-Konto beantworten: als Firma (ergibt W-8BEN-E), Land Zypern, zypriotische Steuernummer der Firma (TIC). Ziel: 0 % statt 30 % US-Quellensteuer. Bedingung im Abkommen USA–Zypern (Art. 26): in der Regel müssen mehr als 75 % der Anteile natürlichen Personen gehören, die in Zypern steuerlich ansässig sind. Das bestätigt die Steuerberatung
 - [ ] Mit Steuerberatung klären: Buchung der Bucheinnahmen in der Ltd., US-Formular, Umsatzsteuer
 - [ ] Ablieferung an die Österreichische Nationalbibliothek klären
 - [ ] Notrufnummern am Tag der Veröffentlichung noch einmal prüfen
@@ -46,11 +46,11 @@ Später möglich: **Apple Books** direkt (70 %, KI-Kennzeichnung nötig).
 
 ## Amazon KDP Schritt für Schritt
 
-1. Auf kdp.amazon.com ein Konto anlegen, Kontotyp Firma: STAR:HORIZON LTD mit der Anschrift aus dem Firmenregister
+1. Auf kdp.amazon.com ein Konto anlegen, Kontotyp Firma: Stratify Group Ltd mit der Anschrift aus dem Firmenregister
 2. Identität bestätigen: Amazon kann einen Ausweis einer vertretungsberechtigten Person verlangen
 3. Bankkonto der Firma eintragen
 4. Steuerfragen beantworten (siehe Checkliste)
-5. „Kindle eBook“ anlegen, für jedes Buch einmal: Sprache, Titel, Autor „Noel Truce“, Verlag STAR:HORIZON LTD, Verkaufstext von unten
+5. „Kindle eBook“ anlegen, für jedes Buch einmal: Sprache, Titel, Autor „Noel Truce“, Verlag Stratify Group Ltd, Verkaufstext von unten
 6. KI-Frage mit Ja beantworten, EPUB und Cover hochladen, ISBN leer lassen, Vorschau durchblättern
 7. KDP Select nicht ankreuzen, 70 % wählen, 3,99 € bzw. 3,99 $, veröffentlichen
 

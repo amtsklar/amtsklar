@@ -37,8 +37,8 @@ Schwierige Verwandte zähmen leicht gemacht
 
 Medieninhaber, Herausgeber und Hersteller:\\
 {n}, {a}\\
-Registriert in England und Wales, Firmennummer 13583376\\
-Verlags- und Herstellungsort: Manchester\\
+Registriert in der Republik Zypern, Registernummer HE 461536\\
+Verlags- und Herstellungsort: Paphos\\
 Kontakt: {m}
 
 Text, Karikaturen und Covergestaltung wurden mit Unterstützung von KI (Claude von Anthropic) erstellt.
@@ -55,7 +55,7 @@ How to Tame Difficult Relatives, Survive Every Holiday, and Still Get Dessert
 
 Published by {n}\\
 {a}\\
-Registered in England and Wales, company number 13583376\\
+Registered in the Republic of Cyprus, registration number HE 461536\\
 Contact: {m}
 
 Text, cartoons, and cover design were created with the help of AI (Claude by Anthropic).

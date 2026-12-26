@@ -1,8 +1,8 @@
 # AUTOR ist der Künstlername. Name und Adresse im Impressum müssen ECHT sein.
-# Firmendaten laut Companies House, Firmennummer 13583376 (geprüft 26.12.2026). Nach Änderungen ./build.sh ausführen
+# Firmendaten laut stratify.holdings/legal und Registerauszug, Nummer HE 461536 (geprüft 26.12.2026). Nach Änderungen ./build.sh ausführen
 AUTOR="Noel Truce"
-IMPRESSUM_NAME="STAR:HORIZON LTD"
-IMPRESSUM_ADRESSE="Office 620, Initial Business Centre, Wilsons Park, Manchester M40 8WN, United Kingdom"
-IMPRESSUM_MAIL="business@star-horizon.uk"
+IMPRESSUM_NAME="Stratify Group Ltd"
+IMPRESSUM_ADRESSE="Apostolou Pavlou 16, 2nd Floor, 8046 Paphos, Cyprus"
+IMPRESSUM_MAIL="management@stratify.holdings"
 ISBN_DE=""
 ISBN_EN=""
