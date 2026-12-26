@@ -25,6 +25,8 @@ For everybody else: Count how often you think, "Well, yeah, actually." This isn'
 
 **7 to 10:** That was unpleasant, and you still counted honestly. Very few people can do that. Start with one single item.
 
+I didn't think of myself on number 10, either, by the way. I thought of two people. That probably counts double.
+
 ## Why We Don't See Ourselves
 
 With other people, we see the behavior. With ourselves, we see the intention. When Greg is late, he's inconsiderate. When you're late, there was traffic. That's been studied, too: we give ourselves credit for good intentions more readily than we give it to others, and so we come out looking better than they do, at least in our own eyes.[^intent]

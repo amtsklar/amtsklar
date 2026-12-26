@@ -2,6 +2,8 @@
 
 Die meisten Feiertagskatastrophen sind keine Überraschungen. Es sind Wiederholungen. Und was sich wiederholt, kann man planen.
 
+Auf dem Boot bespricht man das Anlegen, bevor man im Hafen ist. Wer welche Leine nimmt, wer springt, wer den Mund hält. Die Paare, die sich am Steg anschreien, erkennt man daran, dass sie das Gespräch auf später verschoben haben. Heiligabend ist der Steg.
+
 ## Vier Wochen vorher: drei ehrliche Fragen
 
 1. **Will ich da hin?** Nicht: Muss ich? Die Antwort darf „teilweise“ lauten.

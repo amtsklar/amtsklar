@@ -184,7 +184,7 @@ She has a perfect holiday in her head, and none of you got the script. There's a
 
 **Habitat:** next to anyone who can't get up easily.
 
-Last year it was leggings. The year before that, essential oils. Her brother has the male version, which is crypto. Somewhere between the pie and the coffee, there's an opportunity, and you're it.
+Last year it was leggings. The year before that, essential oils. Her brother has the male version, which is crypto. (I trade crypto and options myself, so I know what a pitch feels like from the inside. My rule: if you say "options" at the table and then take a breath, just let the breath back out.) Somewhere between the pie and the coffee, there's an opportunity, and you're it.
 
 **What may be behind it:** She may be in for more money than she's told anyone, and there's a garage full of inventory to prove it. The more cheerful the pitch, the worse the month. She's selling to family because family is who's left.
 

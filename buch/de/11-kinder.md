@@ -2,8 +2,6 @@
 
 Sie sind übermüdet, überzuckert, haben seit Stunden Schuhe an, die drücken, und sollen jetzt der Großtante ein Küsschen geben, die sie zuletzt gesehen haben, als sie noch keine Zähne hatten.
 
-Dass sie irgendwann unter dem Tisch liegen und schreien, ist kein schlechtes Benehmen. Es ist eine sehr ehrliche Zusammenfassung des Abends.
-
 ## Kein Pflichtküsschen
 
 Ein Kind darf entscheiden, wen es umarmt. Das ist nicht unhöflich, sondern etwas, das es noch brauchen wird: Mein Körper gehört mir, auch wenn jemand Geschenke dabeihat.

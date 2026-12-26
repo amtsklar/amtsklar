@@ -22,6 +22,8 @@ Better: **one name, one job, one time.**
 
 And now the hard part: **let them do it their way.** If you follow Greg around because he bought the wrong napkins, you've got the job back and you'll never get Greg back.
 
+If you're a guest and you get to pick: take the drinks. I do it at Easter. Everybody's happy to see you coming, nobody keeps you long, and whenever things get touchy, there's an empty glass somewhere.
+
 ## Less Holiday
 
 Ask everyone: "If we only did three things this year, which ones matter to you?" Maybe nobody is attached to the seven side dishes. Maybe everyone is attached to a different one. In that case, everyone can bring their own.

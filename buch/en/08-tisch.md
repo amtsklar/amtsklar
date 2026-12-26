@@ -55,6 +55,8 @@ And now Greg's in the ring, somebody's crying, and somebody else says "Constitut
 
 **Line:** "My body's not on the menu. Could you pass the salt?"
 
+**When someone doesn't eat something:** Put what they do eat in front of them, and leave it there. I have my reasons for bringing this up.
+
 **When they push food:** "It was delicious, and I'm full." Repeat until the bowl moves along. The "delicious" matters. Often it's just about whether anyone noticed the work.
 
 **When they push drinks:** "No thanks, none for me." You don't owe anyone more than that. Pregnancy, medication, recovery, not in the mood: nobody's business. And if you see someone else being pressured, slide the water over and change the subject.
@@ -127,7 +129,7 @@ In every family you stay who you were at twelve: the lazy one, the good one, the
 
 ## 8. The Classic Fight About Nothing
 
-Sometimes it's about nothing at all. The dishwasher. The thermostat. Whether it's dressing or stuffing. Usually somebody's tired, cramped, or still hearing an old "You never listen to me."
+Sometimes it's about nothing at all. Whose Tupperware that is. Whether the game goes off for grace. Whether it's dressing or stuffing. Usually somebody's tired, cramped, or still hearing an old "You never listen to me."
 
 **Line:** "I think we're both fried. Want to take ten minutes?"
 

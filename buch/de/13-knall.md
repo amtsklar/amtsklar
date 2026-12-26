@@ -35,6 +35,8 @@ Diese hier funktionieren **nicht:**
 
 Und dann musst du aushalten, dass der andere nicht sofort sagt: „Schon gut.“ Eine Entschuldigung ist ein Geschenk. Man steht nicht daneben und wartet auf das Gegengeschenk.
 
+Ich bin für dieses Kapitel ein schlechtes Vorbild. Ich bereue nichts, das steht schon in Kapitel 5. Nimm lieber Katrin.
+
 ## Die Schiebetür
 
 Zweiter Feiertag. Katrin ist so wütend auf ihre Schwester, dass sie eine Tür zuknallen will. Zur Verfügung steht nur die Schiebetür zur Terrasse. Es dauert vier Sekunden, macht *schhhhh*, und am Ende rollt sie wieder einen Spalt auf.
@@ -76,3 +78,27 @@ Bevor du es vergisst, schreib drei Zeilen auf:
 - Nächstes Jahr mache ich genau eine Sache anders:
 
 Leg den Zettel in die Kiste mit dem Weihnachtsschmuck. Du findest ihn genau dann wieder, wenn du ihn brauchst.
+
+## Das Arbeitszeugnis
+
+In meinem Beruf darf man über niemanden schreiben, dass er unerträglich war. Man schreibt: „Er war stets bemüht.“ Jeder weiß Bescheid, und keiner kann klagen. Ich finde, das gehört in jede Familie. Stell es nach dem Fest aus, für dich allein, und leg es in die Schublade.
+
+> **Zeugnis**
+>
+> Herr Onkel Peter war vom 24. Dezember, 15 Uhr, bis zum 24. Dezember, 19.52 Uhr, in unserer Familie tätig.
+>
+> Er verfügt über Fachwissen auf allen Gebieten und stellte es auch ungefragt zur Verfügung.
+>
+> Seine Meinung vertrat er jederzeit klar und bis in die Nachbarwohnung.
+>
+> Mit seiner geselligen Art trug er zur Leerung der Bestände bei.
+>
+> Beim Abwasch zeigte er Verständnis für die Arbeit der anderen.
+>
+> Das Arbeitsverhältnis endete auf eigenen Wunsch. Der Mantel kann abgeholt werden.
+>
+> Wir wünschen ihm für die Zukunft alles Gute und vor allem Gesundheit.
+
+Für die zwei von der Quiche habe ich auch eines geschrieben. Es ist kürzer: „Sie waren sehr von sich überzeugt. Entwicklungspotenzial ist reichlich vorhanden.“
+
+Und falls du mutig bist, stell dir selbst eines aus. Meines beginnt mit: „Im Umgang mit Schafskäse zeigte er sich durchsetzungsstark.“

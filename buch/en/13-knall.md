@@ -35,6 +35,8 @@ These do **not** work:
 
 And then you have to live with the fact that the other person doesn't say "It's fine" right away. An apology is a gift. You don't stand there waiting to get one back.
 
+I'm a bad role model for this chapter. I don't regret a thing, as you know from Chapter 5. Go with Rachel instead.
+
 ## The Sliding Door
 
 Christmas night. Rachel is so mad at her sister that she wants to slam a door. The only one available is the slider to the deck. It takes her four seconds, it goes *shhhhhh*, and at the end it bounces back open two inches.
@@ -76,3 +78,27 @@ Before you forget, write down three lines:
 - Next year I'll do exactly one thing differently:
 
 Put the note in the box with the holiday decorations. You'll find it again exactly when you need it.
+
+## The Performance Review
+
+I work in hiring, and in my line of work nobody ever writes that a person was unbearable. You write that they were "passionate." Everybody knows what it means, and nobody gets sued. I think every family needs this. Fill one out after the holiday, for your eyes only, and put it in a drawer.
+
+> **Annual Review: Uncle Pete**
+>
+> **Period covered:** Thanksgiving, 1:50 p.m. to 4:52 p.m.
+>
+> **Expertise:** All subjects. Shares it proactively.
+>
+> **Communication:** Clear. Also clear next door.
+>
+> **Teamwork:** Shows great respect for people who do dishes. Has been observed watching them for up to an hour.
+>
+> **Attendance:** Left early. Was unable to leave.
+>
+> **Goals for next year:** Street parking.
+>
+> **Overall:** Meets expectations. That's the problem.
+
+I wrote one for the two from the quiche story, too. It's shorter: "Very confident. Lots of room for growth."
+
+And if you're feeling brave, do your own. Mine starts with "Shows strong leadership around feta."

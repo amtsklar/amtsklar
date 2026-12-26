@@ -40,6 +40,8 @@ Maybe he'll be a man who talks too loud right to the end. But maybe he's also th
 
 And if none of that ever happens at your house: it hasn't at mine, either. The two from the quiche story have yet to pleasantly surprise me even once. Some people you don't change. Then again, you don't have to live with them. You just have to know where you parked.
 
+And then, on the drive home, you think: Man. Those two still have a lot to learn in life. It's a wonderful feeling, being above it all. While you're up there, take a quick look at the speedometer. People who are truly above it all don't do ninety-five.
+
 ## The Driveway: The Fourth of July
 
 Ninety-one degrees, and Megan's late. Linda's street is parked solid on both sides, all the way down to the stop sign. The driveway is a used-car lot. The Kia is back, at the same angle. It has learned nothing.

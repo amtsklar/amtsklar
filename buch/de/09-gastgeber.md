@@ -22,6 +22,8 @@ Besser: **ein Name, eine Aufgabe, eine Uhrzeit.**
 
 Und jetzt der schwere Teil: **Lass sie es auf ihre Art machen.** Wenn du hinter Jürgen herräumst, weil er die falschen Servietten gekauft hat, hast du die Aufgabe zurück und ihn nie wieder.
 
+Falls du Gast bist und dir etwas aussuchen darfst: Nimm die Getränke. Ich mache das zu Ostern. Alle freuen sich, wenn du kommst, keiner hält dich lange auf, und bei jedem heiklen Thema ist irgendwo ein Glas leer.
+
 ## „Ihr müsst nichts mitbringen“
 
 Diesen Satz sagst du jedes Jahr, und jedes Jahr meinst du ihn ungefähr zur Hälfte. Deine Gäste wissen das. Sie wissen nur nicht, welche Hälfte.

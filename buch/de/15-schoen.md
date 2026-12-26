@@ -40,6 +40,8 @@ Vielleicht bleibt er bis zum Schluss ein Mann, der zu laut redet. Vielleicht ist
 
 Und falls bei dir nichts davon passiert: Bei mir auch nicht. Die zwei von der Quiche haben mich bis heute kein einziges Mal positiv überrascht. Manche Leute änderst du nicht. Du musst ja auch nicht mit ihnen leben. Du musst nur wissen, wo dein Auto steht.
 
+Und auf der Heimfahrt denkst du dir dann: Mensch. Die haben noch viel zu lernen im Leben. Das ist ein herrliches Gefühl, so ganz über den Dingen. Schau dabei kurz auf den Tacho. Wer wirklich drübersteht, fährt nicht hundertsechzig.
+
 ## Der Stuhl: Im Juli
 
 Gerdas Garten, achtundzwanzig Grad. Gleiche Leute, Grillwürstchen. Die Getränke hat Jürgen gebracht, und zwar vor elf. Gerda sitzt. Alle tun so, als wäre das normal.

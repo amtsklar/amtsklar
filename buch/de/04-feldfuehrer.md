@@ -24,6 +24,8 @@ Er hat ein Video gesehen, und jetzt hat er einen Vortrag. Er kennt die Lösung f
 
 **Warum das wirkt:** Er bekommt Beachtung für etwas, das er wirklich kann. Stell die Frage nur, wenn du die Antwort hören willst. Gespieltes Interesse merkt er.
 
+Ein Geständnis: Ich handle in meiner Freizeit mit Kryptos und Optionen. Ich weiß also, wie sich ein Vortrag von innen anfühlt. Wer am Tisch „Optionen“ sagt und danach Luft holt, sollte sie einfach wieder ausatmen.
+
 ## 2. Die Stichlerin
 
 ![Eine lächelnde Frau mit Kaktusfrisur und einer Stecknadel in der Hand.](bilder/{L}/stichlerin.png)
@@ -177,8 +179,6 @@ Sie hat ein perfektes Fest im Kopf, mit echter Blockflöte, und ihr seid alle fa
 **Futter:** Sabotage. Und der Satz „Jetzt entspann dich doch mal“.
 
 **Zähmsatz:** „Was ist dir heute das Allerwichtigste? Das machen wir. Beim Rest lassen wir's laufen.“
-
-Wer eine Sache sicher hat, kann zehn andere leichter loslassen.
 
 ## 9. Das Handtuch
 

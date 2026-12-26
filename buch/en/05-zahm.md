@@ -117,7 +117,7 @@ And then me, future author of the TAME formula:
 
 Now the other one of the two, the quiche mover's husband, jumps in to defend her. All I do, he says, is sit there and get waited on.
 
-For the record: at Easter, at my in-laws', I volunteered to handle all the drinks. Wine, beer, glasses in, glasses out, and I cleared the table, too. Today I'm a guest. Guests sit. That's the concept. He's a guest, too, by the way. He's sitting right across from me.
+For the record: at Easter, at my in-laws', I volunteered to handle all the drinks. Wine, beer, glasses in, glasses out, and I cleared the table, too. And I've been helping out tonight, too, even though I'm a guest. He's also a guest. He's sitting. Right across from me, in fact.
 
 And grinning in my face. There's a kind of grin that makes you understand why boxing is a sport.
 

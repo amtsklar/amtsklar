@@ -2,6 +2,8 @@
 
 Most holiday disasters aren't surprises. They're reruns. And you can plan for a rerun.
 
+On a boat, you talk through the docking before you're in the harbor. Who takes which line, who jumps, who keeps quiet. You can always spot the couples who put that talk off until later. They're the ones screaming at the dock. Thanksgiving is the dock.
+
 ## Four Weeks Out: Three Honest Questions
 
 1. **Do I want to go?** Not: Do I have to? "Partly" is an acceptable answer.

@@ -54,6 +54,8 @@ Und schon steht Jürgen im Ring, jemand weint, und jemand anders sagt „Verfass
 
 **Bei vegan oder vegetarisch:** „Da ist doch nur ein bisschen Speck drin.“ Satz: „Ich hab mir was mitgebracht. Es reicht auch für dich.“ An alle anderen: Niemand nimmt euch die Gans weg. Und an alle, die gern bekehren: Wenn sie schon auf dem Tisch steht, ist es für die Gans zu spät.
 
+Und wenn du weißt, was jemand isst, dann stell es ihm hin und lass es dort stehen. Ich schreibe das aus gegebenem Anlass.
+
 **Bei Nötigung zum Essen:** „Es war sehr gut, und ich bin satt.“ Wiederholen, bis die Schüssel weiterzieht. Das „sehr gut“ ist wichtig. Oft geht es nur darum, ob jemand die Arbeit gesehen hat.
 
 **Bei Alkohol:** „Nein danke, für mich nicht.“ Mehr musst du nicht erklären. Schwangerschaft, Medikamente, Entzug, keine Lust: geht niemanden etwas an. Und wenn du siehst, dass jemand anders bedrängt wird, schieb das Wasser rüber und wechsle das Thema.

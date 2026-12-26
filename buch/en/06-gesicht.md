@@ -10,7 +10,7 @@ My most important rule for this chapter: **People who are about to lose face rar
 
 **1. Get slower, not louder.** If you can sit through a pause, you look confident. Even if there's a five-alarm fire inside.
 
-**2. Say less.** By the third sentence, you're defending yourself.
+**2. Say less.** By the third sentence, you're defending yourself. At the quiche, I could have stopped after "I think that one's for me." This book would be one chapter shorter.
 
 **3. Admit the true part.** "It's true, I'm always late." That takes the air right out of it. Nobody can trip you with something you already said yourself.
 
@@ -22,7 +22,7 @@ My most important rule for this chapter: **People who are about to lose face rar
 
 **7. Leave before you have to.** Meaning before the yelling.
 
-**The next-year test:** Imagine your line being retold at next year's dinner. Do you want to be the one who said it? If yes, let it fly. If no: mashed potatoes.
+**The next-year test:** Imagine your line being retold at next year's dinner. Do you want to be the one who said it? If yes, let it fly. If no: mashed potatoes. (My line about the assholes passes the test. Then again, I had nothing to lose, and I'd already lost the quiche.)
 
 ## What If You Already Blew Up?
 

@@ -25,6 +25,8 @@ Für alle anderen: Zähl, wie oft du „Ja, eigentlich schon“ denkst. Das ist 
 
 **7 bis 10:** Das war jetzt unangenehm, und du hast trotzdem ehrlich gezählt. Das können die wenigsten. Fang mit einem einzigen Punkt an.
 
+Ich habe bei Nummer 10 übrigens auch nicht an mich gedacht. Ich habe an zwei gedacht. Das zählt vermutlich doppelt.
+
 ## Warum wir uns selbst nicht sehen
 
 Bei anderen sehen wir das Verhalten. Bei uns sehen wir die Absicht. Wenn Jürgen zu spät kommt, ist er rücksichtslos. Wenn du zu spät kommst, war Stau. Das ist sogar untersucht: Wir rechnen uns gute Absichten eher an als anderen und schneiden deshalb im eigenen Urteil besser ab als sie.[^absicht]
