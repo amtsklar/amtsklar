@@ -83,6 +83,8 @@ After an hour, the son stands up.
 
 "For today."
 
+The next Wednesday, the father sits there alone. The Wednesday after that, too. On the third one, the son walks in, and there's a black coffee waiting.
+
 If you're thinking about cutting contact yourself, talk first with someone outside the family: a friend, a counselor, a therapist.
 
 And if you're the one somebody cut off, one short message without blame beats ten with it. "I'm thinking of you. You don't have to answer." If the person has asked you not to write at all, even that is one too many.
@@ -117,7 +119,7 @@ On March 9, a Tuesday, Pete's phone rings. He picks up on the first ring.
 
 "I know it's March."
 
-The kitchen clock. Then a chair scrapes.
+For a second, there's nothing. Then a chair scrapes.
 
 "How many pounds?"
 

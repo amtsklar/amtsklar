@@ -75,7 +75,7 @@ Und wenn der Satz gemein war? Schau kurz, ob eine Sorge oder eine Kränkung dahi
 
 ## H: Haltung zeigen
 
-Jetzt kommt dein Satz. Einer. Er handelt von dir und nicht vom anderen, und er passt auf einen Bierdeckel.
+Jetzt kommt dein Satz. Einer. Hast du aus Kapitel 4 einen Zähmsatz mitgebracht, dann ist es der. Er handelt von dir und nicht vom anderen, und er passt auf einen Bierdeckel.
 
 - „Über mein Gewicht rede ich nicht.“
 - „Wenn du so mit den Kindern redest, geh ich mit ihnen nach nebenan.“
@@ -105,9 +105,11 @@ Drei Gründe später hast du ein Leiden, die Nummer von einem sehr guten Interni
 >
 > *(Sie schaut den Kuchen an, ob etwas mit ihm ist.)*
 
-Wird trotzdem nachgebohrt, sag **denselben Satz noch einmal.** Gleiche Worte, gleiche Lautstärke. Nach dem dritten Mal wird es für alle langweilig.
+Wird trotzdem nachgebohrt, sag **denselben Satz noch einmal.** Gleiche Worte, gleiche Lautstärke. Nach dem dritten Mal wird es für alle langweilig. Nur wer unbedingt gewinnen will, hält länger durch als du. Bei dem reicht einmal, und dann gehst du nach nebenan.
 
 **Eine Grenze ist keine Forderung.** „Hör auf damit!“ ist eine Forderung, und ob sie erfüllt wird, entscheidet der andere. „Wenn das Thema weitergeht, geh ich eine Runde raus“ ist eine Grenze, denn sie beschreibt, was **du** tust. Bitten darfst du trotzdem: „Lass das bitte.“ Du brauchst nur einen Plan für den Fall, dass er es nicht lässt. Die Reihenfolge ist also: dein Satz, bis zu dreimal. Dann einmal die Grenze. Und dann gehst du wirklich.
+
+**Und wenn dir der Satz erst beim Nachtisch einfällt?** Dann sag ihn beim Nachtisch: „Vorhin, das mit meiner Arbeit. Das lass bitte.“ Fällt er dir erst daheim ein, ruf am nächsten Tag an. Verspätet zählt er genauso. Die anderen kommen ja auch nie pünktlich.
 
 ## M: Mach weiter
 

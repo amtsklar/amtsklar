@@ -45,7 +45,7 @@ Gefallen hat es mir trotzdem, sogar sehr. Wir sind seit sechzehn Jahren zusammen
 
 ## Art Nummer 9: Du
 
-Im Feldführer fehlt noch jemand. Stell dir vor, Onkel Peter hätte diesen Eintrag geschrieben.
+Im Feldführer fehlt noch jemand. Stell dir vor, Onkel Peter hätte diesen Eintrag geschrieben. Ob du Männchen oder Weibchen bist, war hinter der Kühlschranktür nicht zu erkennen, darum schreibt er „es“.
 
 **Ruf:** „Darüber rede ich nicht. Gibst du mir das Salz?“
 

@@ -58,7 +58,7 @@ Which leaves Greg. Greg is the only person in the house who did exactly what eve
 
 They hear the Subaru back out of the driveway. There's one place open on Christmas Eve, and it sells gas.
 
-He's gone for twenty minutes. Linda gets a gallon of washer fluid. "It's the winter kind," says Greg. Josh gets beef jerky. Barb gets a charger that doesn't fit her phone. "You could get a different phone," says Greg. Pete gets an air freshener in the shape of a pine tree, looks at it for a second, and hangs it on the Christmas tree. It's the right shape.
+He's gone for twenty minutes. Linda gets a gallon of washer fluid. "It's the winter kind," says Greg. Josh gets beef jerky. Barb gets a charger that doesn't fit her phone. "You could get a different phone," says Greg. Pete gets an air freshener in the shape of a pine tree. He hangs it on the Christmas tree. It's the right shape.
 
 And Grandma gets a scratch-off. She does it with a butter knife, at her own speed. By the time she's done, everybody's back to smelling Barb's candles.
 
@@ -106,7 +106,7 @@ You didn't apologize, you didn't explain, and you didn't tell anybody what the a
 
 ## Two Phone Calls
 
-**The easy one.** Every family has at least one person who rolls their eyes at the same moment you do. Call them, and agree on who steps in for whom. You'll need a **code phrase** for "rescue me." "Have you seen my keys?" is good. Just not in front of Greg. He'll go move his car.
+**The easy one.** Every family has at least one person who rolls their eyes at the same moment you do. Call them, and agree on who steps in for whom. You'll need a **code phrase** for "rescue me." "Have you seen my keys?" is good.
 
 **The hard one.** The whole family talks **about** Uncle Ray, and hardly anyone talks **to** him. Yet a phone call beforehand is so much easier than a line in front of an audience:
 

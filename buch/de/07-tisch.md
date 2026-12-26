@@ -4,21 +4,19 @@ Das Essen ist jedes Jahr ein bisschen anders. Die Themen sind vom letzten Mal, a
 
 ## Vorher eine Frage: Was will er gerade?
 
-Du hast inzwischen ein paar Sätze zur Auswahl, und am Tisch hast du drei Sekunden. Eine Frage reicht zum Sortieren. Schau ihm zu, während er redet.
+Die Formel aus Kapitel 5 hat vier Buchstaben, und am Tisch hast du drei Sekunden. Welcher Buchstabe jetzt dran ist, siehst du ihm an.
 
-| Er will | Das siehst du | Das hilft |
+| Er will | Das siehst du | Das nimmst du |
 |---|---|---|
-| **gehört werden** | Er schaut dich an. | Zeig, dass du es gehört hast. Er wird leiser. |
-| **einen Lacher** | Er schaut in die Runde. | Lach nicht mit. Frag: „Wie meinst du das?“ |
-| **gewinnen** | Er schaut dich an und hört nichts. | Ein Satz, und dann ein anderes Zimmer. |
-
-Und wenn du danebenliegst? Dann merkst du es nach einem Satz und nimmst die nächste Zeile.
+| **gehört werden** | Er schaut dich an und wartet. | **A.** Zeig, dass du es gehört hast. |
+| **einen Lacher** | Er schaut in die Runde. | **H.** Und lach nicht mit. |
+| **gewinnen** | Er antwortet, bevor du fertig bist. | **H,** einmal. Dann **M,** und zwar nebenan. |
 
 ## 1. Politik
 
 Du wirst heute niemanden überzeugen. Ihr habt schon beim letzten Mal niemanden überzeugt. Trotzdem steigen jedes Jahr zwei Leute in denselben Ring, und alle anderen halten sich an der Soße fest.
 
-In einer Umfrage von 2023 sagten 27 Prozent: „In meiner Familie können wir über alles reden.“[^chrismon] Ich wüsste gern, was der Rest der Familie dazu sagt.
+In einer Umfrage von 2023 sagten 27 Prozent: „In meiner Familie können wir über alles reden.“[^chrismon] Vermutlich haben sie es noch nicht versucht.
 
 Für alle anderen gibt es die Ansage vorher: „Bei uns ist der Tisch heute politikfreie Zone. Wer diskutieren will: Der Balkon hat drei Grad und Nieselregen und ist frei.“ Bist du selbst nur Gast, reicht: „Heute ohne mich.“
 
@@ -44,7 +42,7 @@ Bei den meisten ist damit Ruhe. Bei Dieter nicht. Dieter hält jeden Wink für e
 
 Und schon steht Jürgen im Ring, und der neue Freund der Cousine sagt zum ersten Mal an diesem Tag etwas. Es ist das Wort „Verfassung“.
 
-Du hast nichts falsch gemacht. Dieter ist die dritte Zeile. Nimm die Kinder, den Hund und den Nachtisch und feier nebenan weiter. Eine Viertelstunde später steht Jürgen in der Tür, noch rot im Gesicht, und will wissen, ob vom Kuchen noch was da ist. Dieter diskutiert weiter.
+Du hast nichts falsch gemacht. Dieter ist die dritte Zeile. Nimm die Kinder, den Hund und den Nachtisch und feier nebenan weiter. (Bist du nur Gast, dann nimm den Hund und geh mit ihm raus. Einen Hund, der muss, hat noch keiner aufgehalten.) Eine Viertelstunde später steht Jürgen in der Tür, noch rot im Gesicht, und will wissen, ob vom Kuchen noch was da ist. Dieter diskutiert weiter.
 
 **Den Satz über Dana lass aber nie aus.** Wird jemand wegen Herkunft, Religion, Geschlecht oder Liebe heruntergemacht, ist das keine Meinungsverschiedenheit mehr. Wer gemeint war, hört das Schweigen lauter als den Spruch. Und wenn es dein Fest ist und er sagt es noch einmal, dann holst du ihm nicht den Kuchen, sondern die Jacke.
 
@@ -104,8 +102,6 @@ Heinz steckt den Kopf zur Tür herein. „Das war eine blöde Frage vorhin“, s
 
 „Die war 1978 schon blöd“, sagt Marianne.
 
-Heinz bekommt ein Geschirrtuch.
-
 **Falls du der mit der Gabel bist:** Frag lieber, welche Serie sie gerade schaut.
 
 **Die Erziehung** kommt in Kapitel 10. Dort sitzen die Kinder schon unterm Tisch und hören mit.
@@ -121,12 +117,6 @@ Heinz bekommt ein Geschirrtuch.
 „Schön.“
 
 „Vom Bad aus.“ Birgit rührt in ihrem Kaffee. „Wenn man auf den Wannenrand steigt.“
-
-**Und dann das Haus.** „Apropos, wer kriegt eigentlich mal Omas Haus?“ Oma sitzt daneben. Oma hört ausgezeichnet.
-
-„Das besprechen wir an einem eigenen Termin“, sagt Gerda. „Mit allen, die es betrifft.“
-
-„Da komm ich auch“, sagt Oma.
 
 ## 7 und 8. „Weißt du noch?“ und der Streit um nichts
 

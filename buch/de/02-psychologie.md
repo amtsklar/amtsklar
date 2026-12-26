@@ -22,7 +22,7 @@ Warum also tun sie, was sie tun? Meistens steckt keine Bosheit dahinter, sondern
 
 Wer immer recht haben muss, wirkt, als hätte er zu viel Selbstbewusstsein. Oft ist es eher eines, das wackelt. Um Ankara geht es dem Onkel nicht. Es hat nur gerade der ganze Tisch das Handy gesehen.
 
-Heikel ist nämlich weniger ein kleines Selbstwertgefühl als ein **aufgeblasenes, an dem jemand kratzt**.[^ego] Das weiß man aus Studien über Gewalttäter. Für Hauptstädte gilt es vermutlich auch.
+Heikel ist nämlich weniger ein kleines Selbstwertgefühl als ein **aufgeblasenes, an dem jemand kratzt**.[^ego] Das weiß man aus Studien über Gewalttäter, nicht über Onkel. Aber man erkennt ihn wieder.
 
 Du musst ihn nicht loben. Du musst nur aufhören, ihn vor allen zu widerlegen.
 

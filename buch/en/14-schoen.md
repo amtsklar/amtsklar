@@ -72,7 +72,7 @@ He won't be around forever, either. That's no reason to put up with everything, 
 
 He may talk too loud right to the end. He may also be the only one left who remembers how your grandfather laughed. Ask him.
 
-And maybe nothing happens at all. The two from the quiche story have never once pleasantly surprised me.
+And maybe he never surprises you, not once. The two from the quiche story have never once pleasantly surprised me.
 
 On the drive home, I thought: Man, those two have a lot to learn. It's a wonderful feeling, being above it all. People who really are above it all, of course, don't write a book about it.
 

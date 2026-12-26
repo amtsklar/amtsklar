@@ -60,7 +60,7 @@ Der Schwiegervater schaut in seine Suppe.
 
 **Die fünf Minuten im Auto könnt ihr übernehmen,** auch ohne Brotkorb: Wovor graut dir? Woran merke ich, dass du Hilfe brauchst? Was soll ich dann tun, eingreifen, ablenken oder mit dir rausgehen? Und wann fahren wir?
 
-Dasselbe gilt für die Frage, zu wem ihr überhaupt fahrt. Gerade Jahre dort, ungerade Jahre hier, dann müsst ihr nie wieder verhandeln. Entscheidet zu zweit und teilt es dann mit. „Wir haben entschieden“ ist ein kompletter Satz. „Stefan will nicht“ ist auch einer, aber den hört Stefan dann bis Ostern.
+Dasselbe gilt für die Frage, zu wem ihr überhaupt fahrt. Gerade Jahre dort, ungerade Jahre hier, dann müsst ihr nie wieder verhandeln. Entscheidet zu zweit und teilt es dann mit. „Wir haben entschieden“ ist ein kompletter Satz. Sag nie „Stefan will nicht“. Sonst fragt deine Mutter Stefan bei jedem Besuch, ob er heute wenigstens Kuchen will.
 
 ## „Lass doch gut sein“
 
@@ -69,6 +69,40 @@ Der Spruch vom Onkel tut weh. Schlimmer ist, wenn deine Mutter danach zu **dir**
 Bei ihm ist der Stuhl umgefallen, und du sollst leiser sitzen. Denn du bist die Vernünftige, und bei dir ist die Chance größer, dass es klappt.
 
 Sag ihr: „Mama, ich hab nicht angefangen. Wenn du Ruhe willst, red mit ihm.“ Und wenn sie traurig schaut: „Ich weiß, du sitzt dazwischen. Ich will dich da raushaben.“
+
+## Wenn der Satz nichts hilft
+
+Nadine hat ihren Satz im Auto geübt. Bei Stefans Eltern sitzt sie noch keine Viertelstunde, da ist es so weit.
+
+„Bist du wieder schwanger?“, fragt ihre Schwiegermutter. „Oder ist das der Pullover?“
+
+„Über mein Gewicht rede ich nicht.“
+
+„Man wird ja noch fragen dürfen.“
+
+„Über mein Gewicht rede ich nicht.“
+
+„Ich mein's doch nur gut.“
+
+„Über mein Gewicht rede ich nicht.“
+
+„Eben“, sagt die Schwiegermutter. „Weil es dich belastet.“
+
+Stefans Bruder kennt da eine Diät mit Kohlsuppe. Der Schwiegervater hat die auch gemacht und erzählt, wie es war. Er erzählt es genau. Beim Kaffee wissen alle, wie es war.
+
+Nadine steht auf. „Ich fahr jetzt. Stefan kommt nach.“
+
+„Wegen so was?“
+
+„Ja.“
+
+Die Jacken liegen im Schlafzimmer auf dem Bett, alle dreizehn. Sie zieht eine schwarze heraus und geht. Keiner läuft ihr nach. Keiner sagt, dass es ihm leidtut. Durchs Fenster sieht sie, wie sich jemand ihren Kuchen nimmt.
+
+Erst an der Tankstelle greift sie in die Tasche und findet fremde Hustenbonbons. Es ist die Jacke der Schwiegermutter.
+
+Sie passt wie angegossen.
+
+**Hat der Satz versagt?** Nein. Er ist keine Fernbedienung. Manchmal wird der andere still, und manchmal kennt er eine Diät. Der Satz ist dafür da, dass du nicht zurückschreist und hinterher weißt, dass du alles versucht hast, was in einen Satz passt. Danach kommt der Autoschlüssel, und der funktioniert immer.
 
 ## Übergabe, 14 Uhr, vor der Haustür
 
@@ -90,7 +124,7 @@ Zwei Tage später zieht Ida im Flur die Schuhe aus.
 
 Miriam hätte da noch ein paar Fragen. Zum Beispiel, ob er wieder den ganzen Tag telefoniert hat. Sie hängt den Rucksack auf.
 
-„Papa hat auch nur gefragt, ob's schön war“, sagt Ida. „Ihr seid ganz schön langweilig geworden.“
+„Papa hat auch nur gefragt, ob's schön war“, sagt Ida. „Habt ihr das geübt?“
 
 (Zeit und Ort hatten die beiden schon im Oktober schriftlich geklärt. Das gilt für Ex-Partner, die nur anstrengend sind. Wenn du oder dein Kind Angst habt, dann mach keine Übergabe allein. Beratungsstellen wissen, wie es sicher geht.)
 
@@ -123,5 +157,3 @@ Eigentlich nicht, findet Lena. Ihr Onkel, ihr Satz. „Du hättest aufhören kö
 „Mama?“, kommt es von unten. „Wie schreibt man ‚dünn‘?“
 
 „Wie man's spricht.“
-
-Eine Zeit lang hört man nur den Filzstift.

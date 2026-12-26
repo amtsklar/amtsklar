@@ -4,15 +4,13 @@ You could type up the agenda in October. It's the same eight items every year. H
 
 ## First, Watch His Eyes
 
-By now you've got a pocketful of lines, and at the table you've got about three seconds to pick one. So don't listen to what he's saying. Look at where he's looking.
+The formula from Chapter 5 has four letters, and at the table you've got about three seconds. To find out which letter you need, don't listen to him. Look where he's looking.
 
-| He wants | You can tell because | So you |
+| He wants | You can tell because | You need |
 |---|---|---|
-| **to be heard** | he's looking at you | show him you heard. He'll get quieter. |
-| **a laugh** | he's looking at everybody else | don't laugh. "What do you mean by that?" |
-| **to win** | he's looking at you and waiting for you to stop | say your line and change rooms |
-
-Guessed wrong? You'll know after one sentence. Go to the next row.
+| **to be heard** | he looks at you and waits | the **A.** Show him you got it. |
+| **a laugh** | he looks at everybody else | the **M.** And don't laugh. |
+| **to win** | he answers before you're done | the **M,** once. Then **E,** as in "exit the room." |
 
 ## 1. Politics
 
@@ -46,7 +44,7 @@ Pete, for all his faults, will eventually take a hint. Uncle Ray won't:
 
 And now your cousin's in the ring, and somebody's new boyfriend, who hasn't said a word all day, picks this moment to bring up the Constitution.
 
-You did nothing wrong. Ray's the bottom row. Take the kids, the dog, and the pie, and move the party one room over. Fifteen minutes later, your cousin will turn up in the doorway, still red in the face, asking if there's any pie left. Ray's still making his point. To the turkey.
+You did nothing wrong. Ray's the bottom row. Take the kids, the dog, and the pie, and move the party one room over. (Not your house? Take the dog out. Nobody has ever argued with a dog that has to go.) Fifteen minutes later, your cousin will turn up in the doorway, still red in the face, asking if there's any pie left. Ray's still making his point. The salt shaker is Ohio now.
 
 **But never skip the line about Dana.** When someone gets put down for where they come from, their religion, their gender, or who they love, it's no longer a difference of opinion. To the person it's aimed at, your silence is louder than the remark. And if it's your house and he says it again, he doesn't get pie. He gets his coat.
 
@@ -104,11 +102,11 @@ Erin turns off the water.
 
 "They always asked me, too. I had a joke I used to tell." Peggy looks for a dry spot on the towel. "It was a pretty good joke. Yours is better, and it isn't even funny."
 
-When they get back to the table, there's a slice of pie at Erin's place. It's the size of a phone book.
+When they get back to the table, there's a slice of pie at Erin's place. Nobody says who cut it. Uncle Jim has whipped cream on his sleeve.
 
 **Parenting** gets its own chapter. It's Chapter 10, and it takes place under the table.
 
-**With other people's money,** the trick is not to ask.
+**Houses** come up twice. First there's the one somebody just bought. They'd love for you to ask about it.
 
 "We just closed on a little place at the lake," says Cousin Barb.
 
@@ -120,7 +118,7 @@ When they get back to the table, there's a slice of pie at Erin's place. It's th
 
 "From the bathroom." Barb stirs her coffee. "If you stand on the tub."
 
-**And then there's Grandma's house.** "Speaking of houses, who's getting Grandma's?" Grandma is sitting right there. Grandma hears just fine.
+**And then there's Grandma's.** "Speaking of houses, who's getting Grandma's?" Grandma is sitting right there. Grandma hears just fine.
 
 "Let's pick another day for that," says Linda, "and get everybody together who needs to be there."
 

@@ -37,7 +37,7 @@ You give it ten minutes. Then you stop asking whether and start asking which. "G
 
 Warren takes the gravy.
 
-At one, the turkey's done. At one thirty, Warren's still at the stove. He's got four pans going and he won't let anyone taste. At two, eleven people sit down to cold turkey and the best gravy of their lives.
+At one, the turkey's done. At one thirty, Warren's still at the stove. He's got four pans going and he won't let anyone taste. At two, fourteen people sit down to cold turkey and the best gravy of their lives.
 
 And for the first time in years, Warren doesn't give it a grade. He's too busy checking everybody's plate to see if they're leaving any.
 
@@ -97,7 +97,7 @@ Your mother's is the picture. Twelve people on the stairs, in matching pajamas. 
 
 **Fourth.** The baby's perfect. Your brother is blinking.
 
-**Ninth.** Everybody's perfect. The phone was on video. There are now eleven seconds of twelve people not moving.
+**Ninth.** Everybody's perfect. The phone was on video. There are now nineteen seconds of twelve people not moving.
 
 **Thirteenth.** The dog's gone. It's somewhere on Maple Street, in plaid.
 
@@ -119,7 +119,7 @@ If you do the inviting, you get to make the rules. Announce them ahead of time, 
 
 > "We're so glad you're coming. Two requests: politics stays outside, and smoking's on the patio. We'll wrap up around five."
 
-If someone ignores that, say so once in private ("Hey, we agreed on this") and once out loud ("If this keeps going, we're calling it a night"). After that you call him an Uber, calmly, no speech.
+If someone ignores that, say so once in private ("Hey, we agreed on this") and once out loud ("If this keeps going, we're calling it a night"). After that you call him an Uber, calmly, no speech. That's fewer chances than in Chapter 5, but he got the rules in advance.
 
 ## The Driveway: The Morning After
 

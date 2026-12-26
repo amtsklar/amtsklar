@@ -20,7 +20,7 @@ Das liegt selten am Kartoffelsalat.
 
 **24. Dezember, 17 Uhr.** Du stehst vor der Tür, eine Flasche Wein in der Hand. Drinnen lacht jemand zu laut. Du weißt, wer. „Noch können wir umdrehen“, sagt dein Partner und klingelt.
 
-An Silvester setzen wir uns vor den Fernseher und schauen freiwillig zu, wie ein Abendessen jedes Jahr genau gleich schiefgeht. *Same procedure as every year.* Wir lachen Tränen. Es ist ja nicht unser Tisch.
+An Silvester setzen wir uns vor den Fernseher und schauen freiwillig zu, wie ein Abendessen jedes Jahr genau gleich schiefgeht. *Same procedure as every year.* Wir lachen Tränen. Dabei benehmen sich die vier Gäste dort besser als unsere. Sie sind nicht da.
 
 Mit deinem Tisch bist du nicht allein. In einer YouGov-Umfrage von 2019 sagte rund ein Viertel der Deutschen, dass es zu Weihnachten immer oder gelegentlich Streit gibt.[^yougov] Und worüber? An erster Stelle steht **die Organisation der Feiertage.** Wer holt wen, wer kocht was, wer fährt wann wohin.
 

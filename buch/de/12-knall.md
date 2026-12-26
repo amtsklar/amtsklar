@@ -90,9 +90,21 @@ Die zweite Frage wäre gewesen, was das Schlimmste war. Katrin streicht sie durc
 
 „Und was machen wir nächstes Mal anders?“
 
-„Wir bauen eine normale Tür ein.“
+„Du schreist gleich auf der Terrasse. Da stehst du ja dann sowieso.“
 
-Am Ende einigen sie sich auf ein Wort. Wer merkt, dass er laut wird, sagt „Hausschuhe“ und geht raus.
+Am Ende einigen sie sich auf ein Wort. Wer laut wird, bekommt „Hausschuhe“ gesagt und geht raus.
+
+„Und wer entscheidet, wer laut ist?“, fragt Katrin.
+
+„Das hört man doch.“
+
+„Ich bin aber nicht laut. Ich rede deutlich.“
+
+„Du bist jetzt gerade laut.“
+
+„Ich bin *nicht* laut!“
+
+„Hausschuhe“, sagt ihre Schwester.
 
 Such dir auch so einen ruhigen Tag, und ruf an, statt zu schreiben. Danach trag das Fest hinten ins Logbuch ein, solange du noch weißt, an welcher Stelle es gekippt ist.
 

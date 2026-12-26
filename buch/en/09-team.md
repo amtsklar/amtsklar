@@ -70,6 +70,42 @@ He stormed out, and you're the one who's supposed to be quieter. There's a reaso
 
 Tell her: "Mom, I didn't start it. If you want peace, talk to him." And if she looks sad: "I know you're stuck in the middle. I'd like to get you out of there."
 
+## When the Line Doesn't Work
+
+Monica practiced hers in the car. She hasn't even gotten her coat off when it comes up.
+
+"Still renting?" says her father-in-law.
+
+"We're not discussing that today, Don."
+
+"You're throwing your money away."
+
+"We're not discussing that today."
+
+"I bought this place for thirty-one thousand dollars."
+
+"We're not discussing that today."
+
+"See, that's the problem," says Don, to the room. "Nobody wants to discuss it."
+
+It turns out the room does. Her brother-in-law knows a guy. Her mother-in-law has printed something out. By the time the rolls come around, there's a spreadsheet, and Monica and her husband are in column B.
+
+Monica puts down her napkin. "I'm heading out. Paul's getting a ride with your brother."
+
+"Over *that?*" says Don.
+
+"Yep."
+
+It's a very good exit. She gets all the way to the car before she remembers that her keys are in her coat, and her coat is on the bed in the guest room.
+
+So she goes back in. She walks past the whole table. Nobody says a word. In the guest room, an uncle is asleep on the coats. It takes a while. Then she walks past the whole table again, with the coat.
+
+"Change your mind?" says Don.
+
+"Nope," says Monica, and leaves for the second time.
+
+**So did the line fail?** No. It's not a remote control. Some days the other person goes quiet, and some days he has a spreadsheet. The line is there so you don't scream, and so you know you said the one thing you came to say. After that it's up to your car keys, and they always work. Keep them in your pocket.
+
 ## The Backpack
 
 The day after Thanksgiving. Laura's in Scott's doorway, holding one strap of a backpack. Scott, her ex, is reaching for the other. The backpack belongs to Ivy, who's seven.
@@ -94,7 +130,7 @@ Laura has follow-up questions. Whether he was on his phone all weekend, for one.
 
 (They'd settled the time and place in writing back in October. This is for exes who are merely annoying. If you or your child is afraid of yours, get advice from a hotline or a lawyer before any handoff.)
 
-A stepkid, by the way, doesn't have to call anybody Grandma. The present shouldn't be the small one, and the table shouldn't go quiet when they mention their other parent.
+A stepkid, by the way, doesn't have to call anybody Grandma. Just make sure theirs isn't the smallest present under the tree. And when they bring up their other parent, keep chewing. "Oh yeah? What'd you guys do?" is plenty.
 
 ## The Driveway: Leftovers
 
@@ -123,5 +159,3 @@ Megan thinks about it. Her uncle, her line. "You could've stopped chewing."
 "Mom?" says the table. "How do you spell 'metal'?"
 
 "Just like it sounds."
-
-For a minute, all you can hear is the marker.

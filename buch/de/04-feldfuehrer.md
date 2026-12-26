@@ -46,9 +46,9 @@ Vermutlich hat sie nie gelernt, offen zu sagen, was sie stört, oder es hat nie 
 >
 > **Du:** *(schaust sie freundlich an und wartest)*
 >
-> **Sie:** „… Die Farbe steht dir.“
+> **Sie:** „… Ist das Baumwolle?“
 
-Eine Stichelei lebt davon, dass niemand sie ausspricht. Wer sie erklären muss, steht entweder dazu oder rudert zurück.
+Eine Stichelei lebt davon, dass niemand sie ausspricht. Wer sie erklären muss, steht dazu oder redet über Baumwolle.
 
 **Und wenn sie sagt „Sei doch nicht so empfindlich!“:** „Doch, bei dem Thema schon. Darüber rede ich nicht.“
 
@@ -156,7 +156,7 @@ Er braucht elf Minuten. Danach bleibt er neben ihr sitzen. Sie zeigt ihm Fotos v
 >
 > **Deine Schwester:** „Ich find's nicht lustig.“
 >
-> *(Man hört den Kühlschrank.)*
+> *(Dein Vater lobt die Tischdecke.)*
 >
 > **Oma:** „Ich hab den letztes Jahr schon nicht verstanden.“
 >
@@ -187,7 +187,7 @@ Manchmal passt keine Art. Jemand war immer friedlich und ist seit einem Jahr mis
 
 ## Feldnotiz
 
-Jetzt du. Such dir **eine** Person aus. Nicht acht. Wann legt sie los, was macht es größer, und welchen Satz probierst du?
+Jetzt du. Such dir **eine** Person aus. Nicht acht. Schreib drei Zeilen: Wann legt sie los? Was mache ich dann, das es größer macht? Welchen Satz sage ich stattdessen? Und wenn dir noch eine vierte einfällt: Was kann sie besser als ich? Das ist ihre neue Stelle.
 
 **Futter ist nicht Schuld.** Verantwortlich für eine Gemeinheit ist, wer sie sagt.
 

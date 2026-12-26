@@ -64,7 +64,7 @@ Und trefft euch im Juli. Gleiche Leute, Grillwürstchen, null Bedeutung. Wer sic
 
 ## Und wenn er sich nie ändert?
 
-Dann ändert er sich eben nicht. Miss etwas anderes: die **Nachspielzeit.** Das ist die Zeit, in der du nach dem Fest mit ihm weiterstreitest, unter der Dusche, an der Ampel, nachts um drei. Du bist brillant dabei. Er ist nicht da.
+Dann ändert er sich eben nicht. Ob es trotzdem besser wird, misst du an der **Nachspielzeit.** Das ist die Zeit, in der du nach dem Fest mit ihm weiterstreitest, unter der Dusche, an der Ampel, nachts um drei. Du bist brillant dabei. Er ist nicht da.
 
 Beim ersten Mal geht sie bis Dreikönig. Im Jahr darauf bis Silvester. Und irgendwann biegst du auf die Autobahn, und es ist vorbei, und ihr redet darüber, wo man um die Zeit noch Pommes bekommt. Er hat sich nicht verändert. Funktioniert hat es trotzdem.
 

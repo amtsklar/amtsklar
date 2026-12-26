@@ -48,7 +48,7 @@ Just never say, "You're just jealous." Nobody has ever answered, "You know what?
 
 **What about your own envy?**
 
-Maybe what bugs you about your sister isn't *how* she talks about her vacation. Maybe it's that you haven't had one in three years.
+Maybe what bugs you about your sister isn't *how* she talks about her vacation. Maybe it's that you haven't had one in three years. Then don't work on your sister. Put in for a week off, and ask her which hotel. She'll be thrilled. She has pictures.
 
 ## The Reference Check
 

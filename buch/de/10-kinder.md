@@ -42,9 +42,9 @@ An der Gabel liegt es nicht. Mia hätte um halb fünf ein Butterbrot gebraucht, 
 
 Den Bagger kann man üben. „Danke, dass du an mich gedacht hast“ geht mit fünf so gut wie mit fünfzig. Und wenn es trotzdem herausrutscht, lach, denn ehrlicher wird der Abend nicht mehr.
 
-Um halb acht sagst du dann: „Die Kinder sind müde.“ Dagegen kommt nicht einmal das „So“ an. Nutz ihn, solange sie klein sind.
+Um halb acht sagst du dann: „Die Kinder sind müde.“ Dagegen kommt nicht einmal das „So“ an. Nutz den Satz, solange sie klein sind.
 
-**Und wenn jemand dein Kind direkt schimpft:** Geh in die Knie und sprich zuerst mit dem Kind. Danach zum Erwachsenen: „Wenn was ist, sag es mir. Ich regle das.“ Wie Oma ihre Kinder erzogen hat, war übrigens anders. Das hörst du gleich.
+**Und wenn jemand dein Kind direkt schimpft:** Geh in die Knie und sprich zuerst mit dem Kind. Danach zum Erwachsenen: „Wenn was ist, sag es mir. Ich regle das.“ Und wenn Oma sagt: „Das hätte es bei uns nicht gegeben“, dann gib ihr recht: „Stimmt. Bei uns schon.“ Mehr nicht. Wer jetzt Erziehungsbücher zitiert, bekommt 1974 zurück.
 
 ## Wenn die Großen streiten
 

@@ -166,7 +166,7 @@ Megan has to look out the window for a second. Her car's down there, between two
 
 "And don't keep opening the oven."
 
-The clock again.
+It takes him a moment.
 
 "Who told you that?"
 

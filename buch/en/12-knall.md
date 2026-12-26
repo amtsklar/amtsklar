@@ -26,8 +26,6 @@ Her sister opens it. The screen sticks, too. It takes both of them.
 
 "Next time take shoes," says her sister, and holds out a pair of slippers.
 
-Take the slippers.
-
 ## The Camera Angle
 
 Once you've calmed down, try this: picture the fight the way a neutral person would have seen it, someone who wants the best for everyone involved. What would they have understood about you? And about the other person?
@@ -94,7 +92,19 @@ The second question was going to be what the worst part was. Rachel crosses it o
 
 "We put in a real door."
 
-In the end they settle on one word. Whoever notices she's getting loud says "slippers" and goes outside.
+In the end they settle on one word. Whoever gets loud hears "slippers" and goes outside.
+
+"Who decides who's loud?" says Rachel.
+
+"You can kind of tell."
+
+"I'm not loud. I'm *clear*."
+
+"You're being loud right now."
+
+"I am *not* being loud!"
+
+"Slippers," says her sister.
 
 Pick a quiet day of your own, and call. Don't text.
 

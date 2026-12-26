@@ -73,7 +73,7 @@ And if the comment was mean? Take a quick look for a worry or a hurt behind it. 
 
 ## M: Make Your Line Clear
 
-Now comes your line. One. It's about you, contains no diagnosis of the other person, and fits on a cocktail napkin.
+Now comes your line. One. If you picked a taming line in Chapter 4, this is where it goes. It's about you, contains no diagnosis of the other person, and fits on a cocktail napkin.
 
 - "I don't discuss my weight."
 - "I don't let anyone talk to the kids like that."
@@ -103,9 +103,11 @@ Three reasons in, you've got a condition, the name of a wonderful doctor in Scot
 >
 > *(That's it. That's the whole conversation.)*
 
-If they keep digging, say **the same line again.** Same words, same volume. After the third time, it gets boring for everyone.
+If they keep digging, say **the same line again.** Same words, same volume. After the third time, it gets boring for everyone. The exception is somebody who needs to win. He can outlast you. He gets it once, and then you change rooms.
 
 **A boundary is not a demand.** "Stop it!" is a demand, and whether it's met is up to the other person. "If we stay on this topic, I'm taking a walk" is a boundary, because it describes what **you** will do. You can still ask: "Please drop it." Just know what you'll do if they don't. So here's the order: your line, up to three times. Then the boundary, once. Then you actually take the walk.
+
+**What if you don't think of it until dessert?** Then say it at dessert: "That thing about my job, before. Please don't do that again." If it doesn't come to you till you're home, call the next day. It counts just as much late. Nobody else in your family is on time, either.
 
 ## E: Exit the Topic (or the Room)
 

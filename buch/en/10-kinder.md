@@ -40,7 +40,7 @@ If your child suddenly steers clear of one particular person, ask about it later
 >
 > **5:40.** Everybody says I'm overtired. I'm not overtired. I'm crying because of the corn.
 
-Most résumés aren't this precise: times, places, witnesses. I'd hire her.
+Exact times, no exaggeration, and she can keep quiet about Uncle Rob. I'd hire her.
 
 What Chloe needed was a sandwich at two, half an hour outside, and a room with a blanket and an audiobook in it. If dinner's called for two, feed the kids at two. You know when dinner's going to be.
 
@@ -48,7 +48,7 @@ Gifts take a rehearsal, too: "Thank you for thinking of me." If you still get an
 
 And around six, you say, "The kids are exhausted." It's the best exit line there is. Use it while they're small.
 
-**And if somebody scolds your child directly,** get down on one knee and talk to your child first. Then, to the adult: "If there's a problem, tell me. I'll handle it." You'll now hear how Grandma raised hers. Let it go by. She was outnumbered.
+**And if somebody scolds your child directly,** get down on one knee and talk to your child first. Then, to the adult: "If there's a problem, tell me. I'll handle it." And when Grandma says, "I never let mine get away with that," agree with her: "I believe it." Then stop. If you quote a parenting book, you'll get 1974.
 
 ## When the Grown-Ups Fight
 
