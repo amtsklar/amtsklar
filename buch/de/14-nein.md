@@ -8,7 +8,7 @@ Du darfst. Es steht in keinem Gesetz, dass erwachsene Menschen Feiertage mit Leu
 
 Nach dem Weihnachten mit der Quiche habe ich zu meiner Frau gesagt: „Ich brauch die nicht. Ich bin nicht auf sie angewiesen. Den Scheiß mach ich nicht mehr mit.“
 
-Ganz vorne in diesem Buch steht, ich möchte zu Weihnachten weiterhin eingeladen werden. Das stimmt auch, nur bitte nicht neben jeden.
+Ganz vorne in diesem Buch steht, ich möchte zu Weihnachten weiterhin eingeladen werden. Das stimmt auch. Ich würde nur gern bei der Sitzordnung mitreden.
 
 Es geht ja auch nur um zwei Leute. Die anderen am Tisch können nichts dafür. Meine Frau hat zu mir gehalten, und irgendwer hat mir extra die Quiche ohne Speck hingestellt. Solchen Leuten sagt man nicht gleich mit ab. Mit denen trifft man sich eben an einem anderen Tag.
 

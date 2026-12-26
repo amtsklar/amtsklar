@@ -2,17 +2,13 @@
 
 Irgendwo in deiner Familie sitzt jemand, bei dessen Namen auf dem Handydisplay dein linkes Augenlid zuckt.
 
-Vielleicht ist es der Onkel, der nach dem zweiten Bier die Welt erklärt. Vielleicht die Schwiegermutter, die mit dem Finger über dein Regal fährt und dann den Finger anschaut. Vielleicht der Bruder, der seit 1998 beleidigt ist und bis heute nicht verraten hat, weshalb.
+Vielleicht ist es der Onkel, der nach dem zweiten Bier die Welt erklärt. Vielleicht der Bruder, der seit 1998 beleidigt ist und bis heute nicht verraten hat, weshalb.
+
+Oder die Schwiegermutter. Sie fährt mit dem Finger über dein Regal und schaut dann den Finger an. Sie sagt nichts. Sie holt ein Taschentuch heraus, wischt den Finger ab, faltet das Taschentuch zusammen und steckt es wieder ein. Du fragst dich, was sie damit vorhat. Du siehst es vor dir: eine Schublade bei ihr zu Hause, lauter gefaltete Taschentücher, beschriftet nach Jahrgang. Und eines Tages, wenn du sagst, bei euch sei es doch immer sauber gewesen, macht sie die Schublade auf.
 
 Den Rest des Jahres geht das. Ihr seht euch nicht. Dann kommt ein Feiertag, und plötzlich sitzt ihr zu elft um einen Tisch für acht, das Fleisch ist trocken, das Zimmer ist zu heiß, und jemand sagt: „Man wird ja wohl noch fragen dürfen.“
 
-Dieses Buch ist für genau diesen Moment und für die vier Wochen davor.
-
-**Was es kann:** dir helfen, dass du ruhiger hinfährst, klarer antwortest und früher heimkommst. Mit Sätzen, die du wörtlich benutzen kannst, und mit einer Formel, die man sich auch nach zwei Gläsern Sekt noch merkt.
-
-**Was es nicht kann:** andere Menschen umbauen. Das haben schon ganze Generationen von Schwiegertöchtern versucht. Die Schwiegermütter sind unverändert im Einsatz.
-
-Das ist die unbequeme Nachricht gleich zu Beginn: Du zähmst nicht den Onkel. Du zähmst die Situation. Du bestimmst, was du fütterst, wie lange du bleibst und wo die Tür ist. Erstaunlich oft reicht das.
+Dieses Buch ist für genau diesen Moment und für die vier Wochen davor. Andere Menschen umbauen kann es nicht. Das haben schon ganze Generationen von Schwiegertöchtern versucht, und die Schwiegermütter sind unverändert im Einsatz. Aber du bestimmst, was du fütterst, wie lange du bleibst und wo die Tür ist. Du zähmst nicht den Onkel, du zähmst den Abend. Erstaunlich oft reicht das.
 
 ## Kurzer Test: Brauchst du das überhaupt?
 
@@ -32,24 +28,17 @@ Das ist die unbequeme Nachricht gleich zu Beginn: Du zähmst nicht den Onkel. Du
 
 In diesem Buch ist „Arschloch“ ein **Verhalten**: Jemand tritt anderen auf die Zehen, merkt es oder könnte es merken, und macht weiter.
 
-Das hat zwei Vorteile. Erstens kann ein Verhalten aufhören, ein Charakter eher nicht. Zweitens kann es jedem passieren. Auch dir, und dafür gibt es Kapitel 12.
+Ein Verhalten kann aufhören. Und es kann jedem passieren. Auch mir, siehe Quiche. Auch dir, und dafür gibt es Kapitel 12.
 
-## So benutzt du das Buch
+## Wo du anfängst
 
-- **Du hast noch Wochen Zeit?** Lies von vorn.
-- **Dir hat jemand dieses Buch geschenkt, und du bist nicht sicher, wie das gemeint war?** Lies zuerst in Kapitel 12 den Abschnitt „Falls dir jemand dieses Buch geschenkt hat“.
-- **Du willst wissen, warum sie so sind?** Kapitel 2: Ego, Neid und die alte Rangordnung.
-- **Bei euch hat gerade jemand einen Stuhl umgeworfen?** Kapitel 3: was in ihm passiert, was in dir passiert und was jetzt hilft.
-- **Es ist morgen?** Lies Kapitel 5 (die ZAHM-Formel) und such dir in Kapitel 4 deinen Kandidaten.
-- **Du sitzt gerade auf dem Klo der Schwiegereltern?** Blättere zur Notfallkarte gleich nach dieser Gebrauchsanweisung. Atme. Spül zur Tarnung.
+Hast du noch Wochen Zeit, dann lies von vorn. Die Geschichte von Peter, Lena und dem Stuhl läuft mit, immer unter der Überschrift „Der Stuhl“. Wer da mit wem verwandt ist, steht zur Sicherheit im Anhang.
 
-Und was ist mit Peter, Lena und dem Stuhl? Ihre Geschichte läuft durchs ganze Buch. Du erkennst sie an der Überschrift „Der Stuhl“. Damit du nicht den ganzen Abend rätselst, wer hier zu wem gehört:
+Sonst gibt es drei Abkürzungen:
 
-- **Oma:** Mutter von Gerda und Peter. Hört alles, außer man will was von ihr.
-- **Tante Gerda:** Gastgeberin seit 1994.
-- **Onkel Peter:** ihr Bruder. Seit ein paar Jahren allein.
-- **Lena:** seine Nichte. Ihr Vater ist Peters Bruder und verbringt Weihnachten auf Teneriffa. Der Mann weiß, was er tut.
-- **Tom, Emil, Jürgen:** Lenas Mann, ihr Sohn und Toms geschiedener Bruder.
+- **Es ist morgen?** Kapitel 5 und der passende Kandidat aus Kapitel 4.
+- **Dir hat jemand dieses Buch geschenkt, und du bist nicht sicher, wie das gemeint war?** Kapitel 12, „Falls dir jemand dieses Buch geschenkt hat“.
+- **Du sitzt gerade auf dem Klo der Schwiegereltern?** Die Notfallkarte, gleich nach dieser Gebrauchsanweisung. Atme. Spül zur Tarnung.
 
 ## Wann dieses Buch das falsche ist
 

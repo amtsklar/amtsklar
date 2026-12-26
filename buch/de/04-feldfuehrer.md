@@ -14,7 +14,7 @@ Zwei Dinge stehen bei jeder Art: das **Futter** (was das Verhalten größer mach
 
 Er hat ein Video gesehen, und jetzt hat er einen Vortrag. Er kennt die Lösung für das Klima, die Bahn und deine Heizung, und mit der Heizung fängt er an, weil er gerade davorsteht.
 
-**Was dahinterstecken kann:** Vielleicht haben ihn vierzig Jahre lang Leute um Rat gefragt. Dann kam der Ruhestand, und das Telefon blieb still. Recht zu haben ist der Ersatz dafür. Widerspruch hört er deshalb nicht als andere Meinung, sondern als „Dich brauchen wir nicht mehr“.
+**Was dahinterstecken kann:** Vielleicht haben ihn sein halbes Leben lang Leute um Rat gefragt. Dann kam der Ruhestand, und das Telefon blieb still. Recht zu haben ist der Ersatz dafür. Widerspruch hört er deshalb nicht als andere Meinung, sondern als „Dich brauchen wir nicht mehr“.
 
 **Was es in dir macht:** Du wirst klein und trotzig, wie damals bei den Hausaufgaben. Dein Puls steigt bei jedem „Pass auf“. Und plötzlich verteidigst du eine Zahl, die dir vor zehn Minuten noch egal war.
 

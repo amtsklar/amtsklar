@@ -1,23 +1,57 @@
-# First: Who's Writing This, Anyway?
+# First: The Quiche
 
-I'd like to keep getting invited to Christmas. That's why the name on the cover isn't mine.
+So you know who's talking. This one really happened. All I've disguised is the food and the people.
 
-If you really have to know, the real one is on the copyright page. But who in the family ever reads the copyright page?
+I married in. In our family, the holidays rotate, and every time it's somebody else's turn to host. The Christmas in question, we're at an aunt's house. Also invited: two people who think they're better than everybody else. That's not just me talking. The whole family says so. Minus two.
 
-So Noel Truce is a pen name, and it's also the short version of this book: a Christmas truce. There really was one. In December 1914, soldiers along parts of the Western Front put down their weapons over Christmas, sang carols, and traded tobacco. If they could do it in the trenches, we can do it between the turkey and the pie.
+There are two quiches on the table, one with bacon, one with feta and olives. I don't eat bacon. People know that, so somebody puts the feta one right in front of me. The holiday should have ended right there.
 
-I work with people for a living. In hiring, to be exact. That job keeps coming back to one question: Who's a good fit? You look at a person, you talk to them, you think it over. And if it isn't a fit, you send a friendly no.
+Then one of the two comes along, picks it up, and puts it somewhere else.
 
-Families skip the interview. Nobody ever asked Uncle Pete where he sees himself in five years. He sees himself at your table, at the head of it.
+"I think that one's for me," I say. "That's why it was here."
 
-I know what I'm talking about. I married in. Ever since, I've spent the holidays at a table with two people who went to college and act like the rest of us are still on the waiting list. I've got nothing against college. I just don't like being graded at dinner. And these two think they're better than everybody else. That's not just me talking. The whole family says so. Minus two.
+"You're not the only one here! Other people eat that, too!"
 
-In my free time, I like to sail. A boat teaches you two things that also apply around a Christmas tree. One: yelling at the wind does nothing. Two: it's cramped, nobody can leave, and somebody always knows a better way to dock.
+She's not even wrong. But she says it like she's looking down from a balcony, and what it means is: Shut your mouth, you don't get a say here.
+
+My wife says there's a nicer way to put that. We're not in grade school.
+
+And then me, future author of a book about staying calm:
+
+"Cut the crap."
+
+Now the other one of the two, the quiche mover's husband, jumps in to defend her. All I do, he says, is sit there and get waited on.
+
+For the record: at Easter, at my in-laws', I volunteered to handle all the drinks. Wine, beer, glasses in, glasses out, and I cleared the table, too. And tonight I've been helping out again, even though I'm a guest. He's also a guest. He's sitting. Right across from me, in fact.
+
+And grinning in my face. There's a kind of grin that makes you understand why boxing is a sport.
+
+"You two are downright primitive," I say. "I want nothing to do with assholes."
+
+Then I went and wrote a whole book about them.
+
+## The Whole Book in Two Sentences
+
+He grinned, and I delivered. One line, then a better one, then the word on the cover. He'd accused me of getting waited on, and nobody at that table got better service than he did. From me.
+
+So here's what I know now:
+
+> **You can't get rid of the asshole. But you can stop catering.**
+
+The rest of this book is the menu.
+
+## So Who's Noel Truce?
+
+Me. It's a pen name, because I'd like to keep getting invited to Christmas. My real name is on the copyright page, but who in the family ever reads the copyright page?
+
+It's also what I'm after: a Christmas truce. There really was one. In December 1914, soldiers along parts of the Western Front put down their weapons, sang carols, and traded tobacco. If they could do it in the trenches, we can do it between the turkey and the pie.
+
+I work in hiring. You look at a person, you talk to them, you think it over, and if it isn't a fit, you send a friendly no. Families skip the interview. Nobody ever asked Uncle Pete where he sees himself in five years. He sees himself at your table, at the head of it.
+
+On weekends, I'd rather be sailing. Same problem, less gravy: it's cramped, nobody can leave, and somebody always knows a better way to dock. And yelling at the wind does nothing.
 
 Between the job and the water, I've come to believe that most people aren't mean. They're tired, hurt, envious, insecure, or hungry. That doesn't make them any more pleasant. But it does make them more predictable.
 
-This isn't a textbook, and it isn't therapy. Where I lean on research, the notes in the back tell you which. And Pete, Megan, Greg, Aunt Linda, and everybody else who goes by a first name in here are made up. The one about the quiche, in Chapter 5, is real. Unfortunately. So is the man in the swim trunks, in Chapter 6. Fortunately. So is the new hire in Chapter 10, wherever he is. And what my wife says to me in Chapter 8, she really said. There were witnesses.
-
-If you recognize somebody anyway: so do I.
+Whatever I tell you about myself in here happened: the quiche, the man in the swim trunks, the new hire who lasted a day, and what my wife said to me. Pete, Megan, Aunt Linda, and everybody else who goes by a first name are made up. If you recognize somebody anyway: so do I.
 
 *Noel Truce*

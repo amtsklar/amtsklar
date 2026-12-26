@@ -8,7 +8,7 @@ It's rarely about the casserole.
 
 In late November 2024, 72 percent of American adults in a national poll said they hoped to avoid discussing politics with family over the holidays. Thirty-eight percent said they were avoiding relatives they disagree with.[^politics]
 
-And here's the funny part: when pollsters asked in November 2026, only 10 percent of the people planning to celebrate expected an actual political argument at their Thanksgiving.[^yougov] So a lot of us are ducking a punch that hardly any of us expect.
+Then again, when pollsters asked in November 2026, only 10 percent of the people planning to celebrate expected an actual political argument at their Thanksgiving.[^yougov] So a lot of us are ducking a punch that hardly any of us expect.
 
 Which leaves the fights nobody polls about. Who's hosting. Who hosted last time. What "I'll bring something" means. Whether two o'clock means two o'clock.
 
@@ -16,7 +16,7 @@ Which leaves the fights nobody polls about. Who's hosting. Who hosted last time.
 
 **1. Expectation.** No other time of year comes with its own genre of music telling us how to feel. On a Tuesday in February, a grumpy father is a grumpy father. Next to a Christmas tree, he's a scandal.
 
-**2. Close quarters.** Ten people, one bathroom, and a thermostat set to seventy-eight by the only person wearing a cardigan.
+**2. Close quarters.** Ten people, one bathroom, and a thermostat set to seventy-eight by the only person wearing a cardigan. Somebody turns it down to seventy. Ten minutes later it's at seventy-nine, with interest. By four o'clock, three different people have gone to "look at the family photos" in that hallway, your brother-in-law is eating his pie on the back steps in a T-shirt, and the cardigan announces that there's a draft. An entire war has been fought, and nobody has said a word about it. They'll say it later, about something else.
 
 **3. Exhaustion.** You flew in on the busiest travel day of the year with a toddler and a connection in Charlotte. Now you're supposed to glow.
 
@@ -64,9 +64,9 @@ In early November, Linda texts the family group: *Thanksgiving at my place, same
 
 For four hours, nobody answers. This is a group that once produced sixty-one messages about a lost Tupperware lid.
 
-Pete's reading glasses are still on Linda's windowsill, next to the African violets, where he left them that day. He went to Walgreens and bought another pair rather than ask. He and Megan haven't spoken. She texted him on his birthday. He sent back a thumbs-up.
+Pete's reading glasses are still on Linda's windowsill, next to the African violets, where he left them that day. He went to Walgreens and bought another pair rather than ask. Megan is his niece. Her dad, the third sibling, moved to Arizona and sends a fruit basket. Smart man. Niece and uncle haven't spoken since. She texted him on his birthday. He sent back a thumbs-up.
 
-At 5:40, Greg answers. He's come along every year since his divorce. *I'm in. I'll park on the lawn.*
+At 5:40, Greg answers. He's Megan's brother-in-law, and he's come along every year since his divorce. *I'm in. I'll park on the lawn.*
 
 Nobody hearts it.
 

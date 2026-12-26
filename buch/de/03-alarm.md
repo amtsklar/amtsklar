@@ -10,7 +10,7 @@ Stell dir vor, in deinem Kopf arbeiten zwei Leute. Eine **Professorin**: klug, g
 
 Normalerweise hat die Professorin das Sagen. Unter Stress ändert sich das. Schon milder Stress, den man nicht im Griff hat, kann genau jenen Teil des Gehirns rasch ausbremsen, der für Überlegung und Selbstkontrolle zuständig ist.[^stirn] Der Wachmann schiebt die Professorin in die Besenkammer, dreht den Schlüssel um und greift zum Mikrofon.
 
-![Im Kopf übernimmt der Alarmwächter das Steuer, die Vernunft sitzt gefesselt daneben.](bilder/{L}/zentrale.png)
+![Im Kopf übernimmt der Wachmann das Steuer, die Vernunft sitzt gefesselt daneben.](bilder/{L}/zentrale.png)
 
 Und was der Wachmann für Gefahr hält, muss keine Zähne haben. Der Körper reagiert in Versuchen dann besonders stark, wenn zwei Dinge zusammenkommen: Man wird **von anderen beurteilt** und man hat es **nicht unter Kontrolle.**[^bewertung] In meinem Beruf heißt das Vorstellungsgespräch. Bei dir heißt es Heiligabend. Der Unterschied: Im Vorstellungsgespräch darf keiner fragen, wann ihr Kinder bekommt.
 
@@ -20,7 +20,7 @@ So ging es letztes Jahr zu, kurz bevor der Stuhl fiel. Lena bringt den Kartoffel
 
 **In Lena:** *Schon wieder. Vor allen. Ich bin vierunddreißig und muss mich rechtfertigen wie mit vierzehn. Gerda schaut weg. Natürlich schaut sie weg. Meine Hände zittern, hoffentlich sieht das keiner. Sag was. Sag irgendwas. „Du hast doch überhaupt keine Ahnung.“ Jetzt steht er auf. Jetzt bin ich wieder schuld.*
 
-**In Peter:** *Das war doch lustig. Warum lacht keiner? Früher haben sie gelacht. „Überhaupt keine Ahnung.“ Vor den Kindern sagt sie das. Vierzig Jahre hab ich gearbeitet, und dann keine Ahnung. Alle schauen mich an. Ich muss hier raus. Warum ist der verdammte Stuhl so laut?*
+**In Peter:** *Das war doch lustig. Warum lacht keiner? Früher haben sie gelacht. „Überhaupt keine Ahnung.“ Vor dem Kleinen sagt sie das. Vierzig Jahre hab ich gearbeitet, und dann keine Ahnung. Alle schauen mich an. Ich muss hier raus. Warum ist der verdammte Stuhl so laut?*
 
 Zwei Leute, die sich beide klein fühlen. Und beide sind sicher, dass der andere gerade der Große ist.
 
@@ -30,7 +30,7 @@ Damit ist nicht alles gleich verteilt. Peter hat angefangen, und sein Spruch war
 
 ![Über dem Wasser schwimmt ein kleiner Kartoffelsalat, darunter hängt ein riesiger Eisberg.](bilder/{L}/eisberg.png)
 
-Der Spruch ist nur das, was oben herausschaut. Darunter liegt zu wenig Schlaf, zu wenig im Magen und zu viel im Glas.[^schlaf]^,^[^hunger]^,^[^tunnel] Wenn vor den Würstchen noch vier Strophen gesungen werden, ist das ein Sicherheitsrisiko.
+Der Spruch ist nur das, was oben herausschaut. Darunter liegt zu wenig Schlaf, zu wenig im Magen und zu viel im Glas.[^schlaf]^,^[^hunger]^,^[^tunnel]
 
 Ganz unten liegt **Scham.** Wer sich bloßgestellt fühlt, will verschwinden. Und wenn das nicht geht, sollen die anderen verschwinden.[^scham] Du hörst einen Satz über Mayonnaise. Er hört etwas ganz anderes, und er sagt dir nicht, was.
 

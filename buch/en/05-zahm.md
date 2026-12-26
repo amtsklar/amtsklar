@@ -20,7 +20,7 @@ So buy yourself some time. Take a sip of water. Put both feet on the floor. Brea
 
 Sailors call this heaving to. You set the front sail against the wind on purpose, turn the rudder against it, and the boat all but stops, right in the middle of the storm. You can think. You can have a sandwich. I've also done it wrong. Then you don't stop. You've still got the storm, and now you've got no sandwich. It's the same at the table: practice before the weather turns.
 
-It sounds silly and it's free: use your own name when you do it. Not "Why does this always get to me?" but "Easy, Mark." Or: "Okay, Sarah, what's the smart move here?" Now you're talking to yourself the way you'd talk to a friend, and most of us are wiser with our friends.
+This next part sounds silly, but nobody can hear it: use your own name. Not "Why does this always get to me?" but "Easy, Mark." Or: "Okay, Sarah, what's the smart move here?" Now you're talking to yourself the way you'd talk to a friend, and most of us are wiser with our friends.
 
 Both have been tested in the lab: putting feelings into words and calling yourself by name can turn the inner alarm down.[^label]^,^[^name] Granted, the lab wasn't a dinner table. But trying it costs you two seconds.
 
@@ -95,48 +95,20 @@ It would be nice if everyone gave up after two sentences. It could also have gon
 
 **Megan:** *(stands up, takes two plates)* "I'll be in the kitchen. Who wants coffee?"
 
-Three times is enough. After that you don't talk anymore, you **move**. If he keeps going, he keeps going without you. And if it starts all over after coffee: coat, thank you, home. Your partner wants to stay? Then one of you goes now and the other one follows. Work that out beforehand. Let Pete have the last word. You have the car keys. (That's why you didn't drink. Or picked a driver.)
+Three times is enough. After that you don't talk anymore, you **move**. If he keeps going, he keeps going without you. And if it starts all over after coffee: coat, thank you, home. Your partner wants to stay? Then one of you goes now and the other one follows. Work that out beforehand. Whoever's driving hasn't been drinking. And let Pete have the last word. You have the car keys.
 
-## From My Own Family: The Quiche
+## The Quiche Again, This Time with the Formula
 
-In case you think a saint is writing this. This one really happened. All I've disguised is the food and the people.
-
-In our family, the holidays rotate. Every time, it's somebody else's turn to host. The Christmas in question, we're at an aunt's house. Also invited: the two who think they're better than everybody else. There are two quiches on the table, one with bacon, one with feta and olives. I don't eat bacon. People know that, so somebody puts the feta one right in front of me. The holiday should have ended right there.
-
-Then one of the two comes along, picks it up, and puts it somewhere else.
-
-"I think that one's for me," I say. "That's why it was here."
-
-"You're not the only one here! Other people eat that, too!"
-
-She's not even wrong. But she says it like she's looking down from a balcony, and what it means is: Shut your mouth, you don't get a say here.
-
-My wife says there's a nicer way to put that. We're not in grade school.
-
-And then me, future author of the TAME formula:
-
-"Cut the crap."
-
-Now the other one of the two, the quiche mover's husband, jumps in to defend her. All I do, he says, is sit there and get waited on.
-
-For the record: at Easter, at my in-laws', I volunteered to handle all the drinks. Wine, beer, glasses in, glasses out, and I cleared the table, too. And tonight I've been helping out again, even though I'm a guest. He's also a guest. He's sitting. Right across from me, in fact.
-
-And grinning in my face. There's a kind of grin that makes you understand why boxing is a sport.
-
-"You two are downright primitive," I say. "I want nothing to do with assholes."
-
-Then I went and wrote a whole book about them.
-
-Here's my scorecard:
+You remember: two quiches, one grin, and a word that's now on a book cover. Here's my scorecard.
 
 - **T:** skipped.
 - **A:** also skipped. And she had a point: there was somebody else at the table who didn't eat bacon.
 - **M:** present. Tone needs work. Also, this book defines "asshole" as a behavior, not a person. The behavior was sitting across from me, grinning.
 - **E:** missed it. I went into overtime.
 
-And watch out for the move her husband made. One second we're talking about her tone. The next, we're talking about whether I'm lazy. She was on trial, and now I am. The minute you start listing your wineglasses, you've lost. (I know. I just listed mine.) Better: "Happy to talk about that. Right now we were talking about the tone."
+And watch out for the move her husband made. One second we're talking about her tone. The next, we're talking about whether I'm lazy. She was on trial, and now I am. The minute you start listing your wineglasses, you've lost. (I know. You've read the list.) Better: "Happy to talk about that. Right now we were talking about the tone."
 
-With the formula, even the beginning would have sounded different: "Right, that makes two of us. Let's put it in the middle. And please talk to me like a normal person." Three sentences, and we both would've had quiche.
+With the formula, even the beginning would have sounded different: "Right, that makes two of us with no bacon. Let's put it in the middle. And please talk to me like a normal person." Three sentences, and we both would've had quiche.
 
 Do I regret what I said? No. Do I recommend it? Also no.
 

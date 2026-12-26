@@ -1,6 +1,6 @@
 # Last Year, 4:52 p.m.
 
-Dinner had been called for two.
+Dinner had been called for two o'clock.
 
 "Then do the whole damn thing without me!" said Uncle Pete, and he pushed back his chair and walked out.
 

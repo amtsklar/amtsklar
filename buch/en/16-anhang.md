@@ -119,6 +119,14 @@
 - ☐ Sunday call
 - ☐ Three lines in the decorations box, one in the logbook
 
+## Who's Who
+
+- **Grandma:** mother of Linda, Pete, and one who got away. Hears everything, unless you need something.
+- **Aunt Linda:** has hosted since 1994.
+- **Uncle Pete:** her brother. Was married to Carol.
+- **Megan:** Pete's niece. Her dad is the one who got away.
+- **Josh, Eli, Greg:** Megan's husband, their son, and Josh's divorced brother.
+
 # Where to Get Help
 
 *United States, as of December 2026. If you are in immediate danger, call 911.*

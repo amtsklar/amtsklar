@@ -33,7 +33,7 @@ Diese hier funktionieren **nicht:**
 
 - „Tut mir leid, **wenn** du dich verletzt fühlst.“ (Du entschuldigst dich für die Gefühle des anderen.)
 - „Tut mir leid, **aber** du hast angefangen.“ (Alles vor dem „aber“ ist gestrichen.)
-- „Ich hab mich doch schon entschuldigt!“ (Offenbar nicht erfolgreich.)
+- „Ich hab mich doch schon entschuldigt!“
 
 Und dann musst du aushalten, dass der andere nicht sofort sagt: „Schon gut.“ Eine Entschuldigung ist kein Pfandautomat. Nur weil du etwas eingeworfen hast, kommt noch lange kein Bon.
 

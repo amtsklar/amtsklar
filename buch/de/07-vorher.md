@@ -96,12 +96,19 @@ In Amerika ist Weihnachten nach einem Tag vorbei. Wir haben zweieinhalb, und jed
 - **Erster Feiertag:** Gans, Rotkohl, gute Bluse. Viel Sitzen. Plant den Spaziergang fest ein, und zwar bevor es dunkel wird, also ungefähr um elf.
 - **Zweiter Feiertag:** die Rundreise zur anderen Familie. Alle sind satt, keiner will noch. Hier reicht Kaffee und Kuchen, von drei bis fünf.
 
-**Und sonst im Jahr:**
+## Der Stuhl: Drei Tage vorher
 
-- **Silvester:** Raclette. Vier Stunden lang bewacht jeder sein Pfännchen, und trotzdem isst es ein anderer. Klärt vor dem Sekt, wer die Raketen anzündet. Der bekommt keinen Sekt.
-- **Omas Achtzigster:** Restaurant, lange Tafel, eine Rede. Setz dich in die Nähe der Tür und weit weg vom Beamer.
-- **Konfirmation und Kommunion:** Es geht einen Tag lang um ein Kind. Merk dir das, falls du über das Erbe reden willst.
-- **Hochzeiten:** Die offiziellen Reden sind um zehn vorbei. Nach Mitternacht kommen die inoffiziellen. Geh um halb zwölf.
+Gerda hängt Peters alten Mantel hinaus an die Wäscheleine. Ein Jahr Garderobe, der riecht nach allen anderen Mänteln.
+
+Vorher leert sie die Taschen. Ein Hustenbonbon. Ein Einkaufschip. Ein Umschlag vom Finanzamt, schon aufgerissen. Sie hat ihn halb im Altpapier, da sieht sie, dass hinten etwas draufsteht. Es ist nicht Peters Schrift.
+
+Sie liest es im Stehen. Dann liest sie es im Sitzen.
+
+Am Nachmittag geht sie noch einmal los und kauft Kartoffeln. Sie hat schon Kartoffeln.
+
+„Kriegen wir so viel Besuch?“, fragt Oma.
+
+„Nein“, sagt Gerda.
 
 ## Das Gespräch, das vorher stattfinden muss
 

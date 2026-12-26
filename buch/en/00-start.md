@@ -2,17 +2,13 @@
 
 Somewhere in your family there is a person whose name on your phone screen makes your left eyelid twitch.
 
-Maybe it's the uncle who has the whole world figured out by his second beer. Maybe it's the mother-in-law who runs a finger along your shelf and then looks at the finger. Maybe it's the brother who's been mad since 1998 and still won't say about what.
+Maybe it's the uncle who has the whole world figured out by his second beer. Maybe it's the mother-in-law who runs a finger along your shelf and then looks at the finger.
+
+Or it's the brother who's been mad since 1998 and won't say about what. Everybody has a theory. For years, the leading one was the canoe. So one Christmas somebody apologized for the canoe. He said it wasn't the canoe. "You know what you did," he said, to a room of nine people, and all nine went home and thought about it. Two of them confessed to things nobody had known. It wasn't those, either. By now he may have forgotten it himself, but he can't ask, because then he'd have to admit it. So he's staying mad until somebody remembers.
 
 The rest of the year, it's fine. You don't see each other. Then a holiday comes along, and suddenly there are eleven of you around a table built for eight, the turkey is dry, the room is boiling, and somebody says, "What? I'm just asking."
 
-This book is for that exact moment. And for the four weeks before it.
-
-**What it can do:** help you show up calmer, answer more clearly, and get home earlier. It gives you lines you can use word for word, and one formula you can remember even after two glasses of wine.
-
-**What it can't do:** fix other people. Generations of daughters-in-law have already tried.
-
-So here's the uncomfortable news up front: You're not taming your uncle. You're taming the situation. You decide what you feed, how long you stay, and where the door is. It's surprising how often that's enough.
+This book is for that exact moment, and for the four weeks before it. It can't fix other people. Generations of daughters-in-law have already tried. But you decide what you feed, how long you stay, and where the door is. You're not taming your uncle. You're taming the evening. It's surprising how often that's enough.
 
 ## Quick Quiz: Do You Even Need This Book?
 
@@ -32,24 +28,17 @@ So here's the uncomfortable news up front: You're not taming your uncle. You're 
 
 In this book, "asshole" is a **behavior**: someone treats other people badly, notices or could notice, and keeps going.
 
-That definition has two advantages. First, a behavior can stop. A personality, not so much. Second, it can happen to anyone. Including you, which is what Chapter 12 is for.
+A behavior can stop. And it can happen to anyone. It happened to me, over quiche. It can happen to you, which is what Chapter 12 is for.
 
 ## Where to Start
 
-- **You still have weeks?** Start at the beginning.
-- **Somebody gave you this book, and you're not sure how they meant it?** Start with "If Somebody Gave You This Book" in Chapter 12.
-- **You want to know why they're like that?** Chapter 2: ego, envy, and the old pecking order.
-- **Somebody just stormed out?** Chapter 3: what's going on in them, what's going on in you, and what helps right now.
-- **It's tomorrow?** Read Chapter 5 (the TAME formula) and find your suspect in Chapter 4.
-- **You're hiding in your in-laws' bathroom right now?** Go straight to the emergency card, right after this introduction. Breathe. Flush for cover.
+If you still have weeks, start at the beginning. The story of Pete, Megan, and the parking situation comes along for the ride. Look for the heading "The Driveway." Who's related to whom is in the back, in case you feel like somebody's new boyfriend.
 
-And what about Uncle Pete? His story runs through the whole book. Look for the heading "The Driveway." So you don't spend the whole dinner guessing, like somebody's new boyfriend:
+Otherwise, there are three shortcuts:
 
-- **Grandma:** mother of Linda and Pete. Hears everything, unless you need something.
-- **Aunt Linda:** has hosted since 1994.
-- **Uncle Pete:** her brother. Been on his own for a few years.
-- **Megan:** his niece. Her dad is the third sibling. He moved to Arizona and sends a fruit basket. Smart man.
-- **Josh, Eli, Greg:** Megan's husband, their son, and Josh's divorced brother.
+- **It's tomorrow?** Chapter 5, plus your suspect from Chapter 4.
+- **Somebody gave you this book, and you're not sure how they meant it?** Chapter 12, "If Somebody Gave You This Book."
+- **You're hiding in your in-laws' bathroom right now?** The emergency card, right after this introduction. Breathe. Flush for cover.
 
 ## When This Is the Wrong Book
 

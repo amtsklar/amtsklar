@@ -20,7 +20,7 @@ When researchers looked at phone location data from Thanksgiving 2016, right aft
 - *The meme in the family chat:* Mute. Not a comment, not a thumbs-down. Mute.
 - *"So who did you vote for?":* "Secret ballot. Greatest thing about this country."
 
-**When the formula fails.** For this we need a different uncle. Let's call him Ray. Next to Ray, Pete is a spa day:
+**When the formula fails.** For this we need a different uncle. Let's call him Ray. Ray makes Pete look like Switzerland:
 
 > **Uncle Ray:** "Say what you want, your side is ruining this country."
 >
@@ -198,7 +198,7 @@ Grandma laughs first.
 
 At eight o'clock, Greg's Subaru won't start. Linda had vetoed the lawn, so he'd backed in at the very end of the driveway, pointed at the street for a quick getaway. Now nobody else is going anywhere, either. Eight people stand on the porch with foil-covered plates and look at it.
 
-One person can leave. Pete, who's been nursing ginger ale all day and letting people think it was bourbon, zips up his jacket and walks down to the street, and everybody hears the truck start on the first try. The headlights swing around. Then they turn in at the driveway, slowly, and stop nose to nose with the Subaru.
+One person can leave. Pete, who's been on ginger ale all day and has made sure everybody knows it, zips up his jacket and walks down to the street, and everybody hears the truck start on the first try. The headlights swing around. Then they turn in at the driveway, slowly, and stop nose to nose with the Subaru.
 
 Of course he has jumper cables.
 

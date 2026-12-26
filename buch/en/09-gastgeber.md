@@ -110,7 +110,7 @@ He dries the glass some more. It's been dry for a while.
 
 It'll be three years in March. There's still an index card on his refrigerator, in her handwriting. *325. Do NOT keep opening the oven, Pete.*
 
-"Does Megan know that?" asks Linda. "Why you get like that about the turkey?"
+"Does Megan know that?" asks Linda.
 
 "It's just a turkey," says Pete.
 

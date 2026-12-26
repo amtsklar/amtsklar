@@ -115,17 +115,17 @@ Diese drei kommen im Rudel. Ein Hauptgang dauert zweiundzwanzig Minuten, das rei
 
 **Zu 12.39 Uhr:** Schimpft jemand mit deinem Kind, geh in die Knie und sprich zuerst mit dem Kind. Danach zum Erwachsenen: „Wenn was ist, sag es mir. Ich regle das.“
 
-**Zu 12.48 Uhr:** Geld ist in Familien selten nur Geld. Es ist Liebe mit Kassenbon. Darum gibt es fürs Erbe einen eigenen Termin, eine Tagesordnung und bei Bedarf einen Notar oder Mediator, niemals einen Dessertlöffel. Und bei Geschenken reicht „Danke, dass du an mich gedacht hast“. Das stimmt sogar beim dritten Raclettegerät.
+**Zu 12.48 Uhr:** Geld ist in Familien selten nur Geld. Meistens rechnet da jemand nach, wer lieber gemocht wurde. Darum gibt es fürs Erbe einen eigenen Termin, eine Tagesordnung und bei Bedarf einen Notar oder Mediator, niemals einen Dessertlöffel. Und bei Geschenken reicht „Danke, dass du an mich gedacht hast“. Das stimmt sogar beim dritten Raclettegerät.
 
 ## 7. „Weißt du noch, damals?“
 
-In jeder Familie bleibt man das, was man mit zwölf war: der Faule, die Brave, das Sensibelchen. Du bist bis heute der, der in den Gartenteich gefallen ist. Keine Firma der Welt würde dich nach dem Zeugnis der zweiten Klasse beurteilen. In der Familie ist es das einzige, das vorliegt.
+In jeder Familie bleibt man das, was man mit zwölf war: der Faule, die Brave, das Sensibelchen. Du bist bis heute der, der in den Gartenteich gefallen ist. Keine Firma der Welt würde dich nach dem Zeugnis der sechsten Klasse beurteilen. In der Familie ist es das einzige, das vorliegt.
 
 **Satz:** „Die Geschichte ist alt. Willst du eine neue hören?“ Und dann hab eine parat.
 
 ## 8. Der Klassiker ohne Thema
 
-Manchmal geht es um gar nichts. Zum Beispiel darum, wie man die Spülmaschine richtig einräumt. In einer Umfrage unter gut tausend Menschen in Nordrhein-Westfalen war das der häufigste Haushaltsstreit unter Paaren.[^spuel] Meistens ist da jemand müde, hungrig oder hört noch immer ein altes „Du hörst mir nie zu“.
+Manchmal geht es um gar nichts. Zum Beispiel darum, wie man die Spülmaschine richtig einräumt. In Nordrhein-Westfalen ist das laut einer Umfrage der häufigste Haushaltsstreit unter Paaren.[^spuel] Meistens ist da jemand müde, hungrig oder hört noch immer ein altes „Du hörst mir nie zu“.
 
 **Satz:** „Ich glaub, wir sind beide fertig. Machen wir zehn Minuten Pause?“
 
@@ -149,7 +149,7 @@ Fünfzehn Leute haben gelacht. Ich habe nach einer Antwort gesucht. Ich suche no
 
 Man muss dazu wissen: Meine Frau ist die Ruhigere von uns beiden. Sie sagt lange nichts. Sie lädt.
 
-Gefallen hat es mir trotzdem, sogar sehr. Wir sind seit sechzehn Jahren zusammen. Nachmachen bitte nur bei Leuten, die dich gernhaben. Bei Onkel Peter fliegt dafür ein Stuhl. Und wer austeilt, muss mitlachen können, wenn es zurückkommt.
+Gefallen hat es mir trotzdem, sogar sehr. Wir sind seit sechzehn Jahren zusammen. Nachmachen bitte nur bei Leuten, die dich gernhaben. Bei Onkel Peter fliegt dafür ein Stuhl.
 
 ## Wenn andere streiten
 

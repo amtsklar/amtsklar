@@ -8,7 +8,7 @@ Wenn deine Mutter stichelt, redest **du** mit ihr. Nicht dein Partner. Aus dem M
 
 Der Satz dafür: „Mama, wenn du Jana kritisierst, kritisierst du mich. Bitte lass das.“
 
-In meiner Quiche-Geschichte aus Kapitel 5 war es meine Frau, die als Erste etwas gegen den Ton gesagt hat. Zu ihrer eigenen Verwandtschaft, vor allen. Danach hätte mir der Rest egal sein können. Wie gut mir das gelungen ist, hast du gelesen. Sie hat es geregelt wie eine Erwachsene. Ich wie einer, dem man die Quiche weggenommen hat.
+In meiner Quiche-Geschichte war es meine Frau, die als Erste etwas gegen den Ton gesagt hat. Zu ihrer eigenen Verwandtschaft, vor allen. Danach hätte mir der Rest egal sein können. Wie gut mir das gelungen ist, hast du gelesen. Sie hat es geregelt wie eine Erwachsene. Ich wie einer, dem man die Quiche weggenommen hat.
 
 Und der Satz, der **nicht** geht: „Du kennst sie ja, sie meint es nicht so.“ Übersetzt heißt das: Ich habe es gesehen, und du stehst allein.
 

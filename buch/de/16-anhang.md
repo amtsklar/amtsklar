@@ -119,6 +119,14 @@
 - ☐ Donnerstagsanruf
 - ☐ Drei Zeilen in die Kiste mit dem Weihnachtsschmuck, eine ins Logbuch
 
+## Wer ist hier wer?
+
+- **Oma:** Mutter von Gerda, Peter und Lenas Vater. Hört alles, außer man will was von ihr.
+- **Tante Gerda:** Gastgeberin seit 1994.
+- **Onkel Peter:** ihr Bruder. War mit Renate verheiratet.
+- **Lena:** Peters Nichte. Ihr Vater ist auf Teneriffa.
+- **Tom, Emil, Jürgen:** Lenas Mann, ihr Sohn und Toms geschiedener Bruder.
+
 # Hier bekommst du Hilfe
 
 *Stand: Dezember 2026. Bei akuter Gefahr immer zuerst den Notruf wählen.*

@@ -101,10 +101,17 @@ Three-day visits are where good intentions go to die. A few rules from people wh
 - **Schedule an errand a day.** Costco, a run, "I promised I'd see a friend." You'll come back nicer. So will they.
 - **Book the flight home before you book the flight there.** "Our flight's at eleven" is the only goodbye nobody argues with.
 
-## Not Just Thanksgiving
+## The Driveway: The Night Before
 
-- **Christmas:** Thanksgiving with an invoice. Settle the gift rules before Black Friday, not after.
-- **Weddings:** Assigned seats and an open bar. Find your table before your uncle finds the bar.
+Wednesday, almost dark. Linda is on her knees in the driveway with a bucket of sidewalk chalk.
+
+She's thought it through. KIA goes up by the garage, with STRAIGHT underlined twice. Then the minivan. Then GREG, with a line around the lawn and an X through the lawn. And down at the end, right by the street, where nobody can get behind him, she writes PETE. She makes that one bigger than the others. She draws an arrow next to it, pointing out.
+
+"Is he coming?" the neighbor calls over the hedge.
+
+"There's a spot," says Linda.
+
+That night it rains. In the morning, the whole plan is a pale blue puddle by the garage. Only the arrow is left.
 
 ## The Conversation That Has to Happen First
 
@@ -136,7 +143,7 @@ If you're hosting, don't try to change the people. Change the setup. That sounds
 
 Have the kids make the place cards. Nobody argues with a place card that has a unicorn on it.
 
-The other four fixes are quicker. **The time:** lunch instead of dinner. **The alcohol:** slow it down, don't ban it. Food from the start, good nonalcoholic drinks on the table, hard liquor out of sight. That alcohol can fuel aggression has been shown in experiments.[^alc] **The activity:** cookies, cards, old photos, a walk around the block. **The end:** It goes on the invitation. For many guests, "noon to five" is a relief.
+The other four fixes are quicker. **The time:** lunch instead of dinner. **The alcohol:** slow it down, don't ban it. Food from the start, good nonalcoholic drinks on the table, hard liquor out of sight. Alcohol can fuel aggression, and not just at your house: it's been tested.[^alc] **The activity:** cookies, cards, old photos, a walk around the block. **The end:** It goes on the invitation. For many guests, "noon to five" is a relief.
 
 ## The Day Of
 

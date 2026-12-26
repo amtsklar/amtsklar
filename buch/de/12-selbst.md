@@ -57,7 +57,7 @@ Dreh es einmal um. Gib Jürgen einen Stau. Und frag dich bei dir selbst nicht, w
 
 - **Frag eine Person, der du vertraust:** „Was mache ich bei Familienfesten, das dich nervt?“ Dann sag nur: „Danke.“ Nicht: „Aber.“ Schreib es auf und schweig bis zum nächsten Tag.
 - **Rede die Hälfte.** Wenn du gerade etwas erzählt hast, stell danach zwei Fragen.
-- **Spar dir den Ratschlag.** Frag vorher: „Willst du einen Tipp oder soll ich nur zuhören?“ Meistens ist es Zuhören. Das geht auch mit vollem Mund.
+- **Spar dir den Ratschlag.** Frag vorher: „Willst du einen Tipp oder soll ich nur zuhören?“ Meistens ist es Zuhören.
 - **Mach den Abwasch.** Unaufgefordert, ohne Ansage, ohne Fotobeweis.
 
 ## „So bin ich halt“
@@ -84,7 +84,7 @@ Eine Ausnahme gibt es: Kommt es von jemandem, der dich seit Jahren kleinmacht, d
 
 ## Der Stuhl: Im Januar
 
-*(Gerade erst dazugekommen? Peter hat seiner Nichte Lena zwei Jahre hintereinander vor allen den Beruf schlechtgeredet. Beim ersten Mal ist ein Stuhl umgefallen. Wer die Geschichte von vorn lesen will, blättert jetzt zurück. Der Stuhl wartet.)*
+*(Direkt hierhergeblättert? Diese Geschichte beginnt auf der ersten Seite, mit einem Stuhl. Lies sie von dort.)*
 
 Im Januar klingelt bei Lena das Telefon. Kein Fernseher im Hintergrund.
 

@@ -53,8 +53,6 @@ Treat a teenager like a hard-to-find hire with other offers: don't demand enthus
 
 The week before Christmas, there's an envelope in Pete's mailbox. No letter, just a drawing in marker: a truck, a Subaru, and a very tall man with two pairs of glasses on his cap. Between the cars run a red line and a black line. The black one doesn't go to the battery. It goes to a gray spot, and next to the gray spot, with an arrow, it says *METUL*.
 
-Somebody was listening.
-
 In the corner, in a grown-up's handwriting: *He wants you to check it. M.*
 
 Pete checks it. He gets out a pen. He looks at *METUL* for a while, and then he puts the pen back in the drawer.

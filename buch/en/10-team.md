@@ -8,7 +8,7 @@ If your mother is the one needling, **you** talk to her. Not your partner. Comin
 
 The line for this: "Mom, when you criticize Jenna, you're criticizing me. Please stop."
 
-In my quiche story from Chapter 5, my wife was the first one to call out the tone. To her own relatives, in front of everybody. After that, I could have let it go. You've read how well that went. She handled it like family. I handled it like a man who'd lost a quiche.
+In my quiche story, my wife was the first one to call out the tone. To her own relatives, in front of everybody. After that, I could have let it go. You've read how well that went. She handled it like family. I handled it like a man who'd lost a quiche.
 
 And the line that does **not** work: "You know how she is, she doesn't mean it." Translated: I saw it, and you're on your own.
 
@@ -44,7 +44,7 @@ Around eight, something slips out anyway, about daycare. This time Mark puts dow
 
 "Dad."
 
-One word. Kim has rarely found her husband so attractive.
+His father reaches for the potatoes.
 
 ## "Honey, Just Let It Go"
 
@@ -65,7 +65,7 @@ Before you leave, in the car or, better, the night before, go over this:
 3. What should I do then? Step in, distract, or go outside with you?
 4. When are we leaving? And who says it?
 
-Number 3 is worth its weight in gold. On the drive home, a lot of couples aren't fighting about the mother-in-law. They're fighting because one of them said nothing, or the wrong thing.
+If you only get through one, make it number 3. On the drive home, a lot of couples aren't fighting about the mother-in-law. They're fighting because one of them said nothing, or the wrong thing.
 
 ## Whose House This Year?
 
@@ -91,7 +91,5 @@ The holiday belongs to the kid, not to the score between the two of you. (This i
 When someone new joins, whether a new partner, a stepchild, or your daughter's girlfriend, give them three pieces of information up front (who's who, what's the touchy subject, where's the bathroom) and one job. In hiring, that's called onboarding. Most families skip it and just wait to see who cracks. But it's hard to feel like a stranger while you're in charge of the ice.
 
 Just don't overdo it right away. We once had a new hire who signed the contract and picked up the full kit: work clothes, brand-new shoes, a hard hat, a cap, an umbrella, sunglasses. The next day he was gone. Phone dead. The bed in the company housing hadn't been slept in. Our best guess is that he was on a train home that same night, ready for any weather. We never saw him again. Or the umbrella.
-
-Ever since, I've believed your daughter's new boyfriend shouldn't get a stocking with his name on it until year two.
 
 

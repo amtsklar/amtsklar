@@ -14,7 +14,7 @@ Back in the nineties, researchers went through the studies on aggression and cam
 
 **How to spot it:** He can laugh at anything except himself.
 
-**What helps:** Don't poke it in front of an audience. You don't have to flatter him. You just have to stop proving him wrong in front of everyone.
+**What helps:** Don't poke it in front of an audience. You don't have to flatter him. You just have to stop proving him wrong in front of everyone. Let him be wrong about the capital of Australia. Australia can take it.
 
 ## 2. Envy: It Starts Close to Home
 
@@ -65,11 +65,11 @@ Tell people they can't, and they want to. Psychologists call it reactance: we pu
 
 That's why "Would you shut up about politics!" so often makes everything worse.
 
-**What helps:** Leave them a choice. "Do you want to talk about it after coffee, just us, or skip it today?" You're fine with either one. He gets to be captain. You picked the harbor.
+**What helps:** Leave them a choice. "Do you want to talk about it after coffee, just us, or skip it today?" You're fine with either one.
 
 ## The Reference Check
 
-Before you hire somebody, you call a reference. Nobody ever did that with Uncle Pete. I can't leave it like that, professionally. So let's call his sister.
+Before you hire somebody, you call a reference. Uncle Pete got his seat without one. So let's call his sister.
 
 > **Me:** "How long have you known the candidate?"
 >

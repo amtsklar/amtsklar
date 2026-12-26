@@ -50,7 +50,7 @@ Dreht sich um und geht. Die Freundin auch.
 
 Ich führe solche Gespräche seit vielen Jahren, und es war das schrägste von allen. Aber eins muss ich ihm lassen: Er hatte kein Hemd, keine Schuhe und keine Unterlagen, und trotzdem hat er sein Gesicht nicht verloren. Es war das Einzige, was er dabeihatte.
 
-Wer vor Publikum gefragt wird, was das für eine Art ist, zieht sich nicht um. Er geht. Auch die mit Hemd.
+Wer vor Publikum gefragt wird, was das für eine Art ist, zieht sich nicht um. Er geht. Das gilt auch für Leute mit Hemd.
 
 ## Sein Gesicht: Bau ihm eine Brücke
 

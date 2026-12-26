@@ -65,7 +65,7 @@ You can say once, clearly, what you need: "What you said at the table hurt me. I
 
 A few days later, pick a quiet moment and call. Don't text, call. Three questions are enough:
 
-1. "How was it for you?"
+1. "What did it look like from your chair?"
 2. "What was the worst part for you?"
 3. "What do we do differently next time?"
 
@@ -101,4 +101,4 @@ In a performance review, nobody ever writes that a person was unbearable. You wr
 >
 > **Overall:** Meets expectations. That's the problem.
 
-And if you're feeling brave, do your own.
+

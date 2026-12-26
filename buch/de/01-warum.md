@@ -8,13 +8,13 @@ Das liegt selten am Kartoffelsalat.
 
 In einer YouGov-Umfrage von 2019 sagte rund ein Viertel der Deutschen, dass es zu Weihnachten immer oder gelegentlich Streit gibt.[^yougov] Am häufigsten kracht es mit dem Partner, knapp dahinter mit den Eltern. Und worüber? An erster Stelle steht **die Organisation der Feiertage.** Wer holt wen, wer kocht was, wer fährt wann wohin.
 
-Man kann das auch umgekehrt lesen: Bei der Mehrheit kracht es nicht jedes Jahr.
+Man kann das auch umgekehrt lesen: Die Mehrheit meldet keinen Streit. Frag dort mal den, der ständig den Müll rausbringt.
 
 ## Die sechs Zutaten der Feiertagsexplosion
 
 **1. Erwartung.** Kein anderer Tag im Jahr hat eine eigene Musikrichtung, die uns erklärt, wie wir uns fühlen sollen. An einem Dienstag im Februar ist ein mürrischer Vater ein mürrischer Vater. Unterm Weihnachtsbaum ist er ein Skandal.
 
-**2. Enge.** Elf Leute, ein Badezimmer, und die Eckbank lässt den in der Mitte erst raus, wenn vier andere aufstehen.
+**2. Enge.** Elf Leute, ein Badezimmer, eine Eckbank. Wer auf der Eckbank in der Mitte sitzt, der sitzt da. Will er aufs Klo, müssen vier andere aufstehen, und eine davon ist Oma. Also trinkt er lieber nichts. Vom Nichtstrinken bekommt er Kopfweh, vom Kopfweh wird er gereizt, und wenn er um neun endlich etwas sagt, wundern sich alle, wo das auf einmal herkommt. Es kommt von der Eckbank.
 
 **3. Müdigkeit.** Jahresabschluss, drei Weihnachtsfeiern, Stau am Kamener Kreuz. Und dann sollst du strahlen.
 
@@ -62,9 +62,9 @@ Im November schreibt Gerda in den Familienchat: *Heiligabend wie immer bei mir?*
 
 Vier Stunden lang antwortet niemand. Man sieht nur, wer es gelesen hat. Alle haben es gelesen.
 
-Peters Mantel hängt noch immer in Gerdas Garderobe. Er hat sich im Januar lieber einen neuen gekauft. Der Stuhl steht in der Ecke des Esszimmers, weil er seit damals wackelt, und Gerda stapelt Zeitungen darauf, damit sich keiner hinsetzt. Lena und Peter haben seither nicht miteinander gesprochen. Zu seinem Geburtstag hat sie ihm geschrieben. Er hat einen Daumen geschickt.
+Peters Mantel hängt noch immer in Gerdas Garderobe. Er hat sich im Januar lieber einen neuen gekauft. Der Stuhl steht in der Ecke des Esszimmers, weil er seit damals wackelt, und Gerda stapelt Zeitungen darauf, damit sich keiner hinsetzt. Lena ist seine Nichte. Ihr Vater ist der dritte von den Geschwistern und verbringt Weihnachten auf Teneriffa. Der Mann weiß, was er tut. Nichte und Onkel haben seither nicht miteinander gesprochen. Zu Peters Geburtstag hat Lena geschrieben. Er hat einen Daumen geschickt.
 
-Um 17.40 Uhr schreibt Jürgen, der seit seiner Scheidung immer mitkommt: *Passt.*
+Um 17.40 Uhr schreibt Jürgen, der Bruder von Lenas Mann, der seit seiner Scheidung immer mitkommt: *Passt.*
 
 Um 17.41 Uhr schreibt Peter: *Mal sehen.*
 

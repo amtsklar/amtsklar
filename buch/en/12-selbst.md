@@ -84,7 +84,7 @@ There's one exception: if it comes from someone who's been cutting you down for 
 
 ## The Driveway: In January
 
-*(Just got here? Two Thanksgivings running, Pete insulted his niece Megan's work in front of everybody. The first time, he stormed out and couldn't get out of the driveway. If you'd rather read it from the start, go back now. He's not going anywhere.)*
+*(Skipped straight here? This story starts on page one, in a driveway. Read it from there. He's not going anywhere.)*
 
 In January, Megan's phone rings. No game in the background.
 
