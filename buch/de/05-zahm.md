@@ -99,9 +99,9 @@ Dreimal reicht. Danach redest du nicht mehr, du **bewegst** dich. Wer weitermach
 
 Damit du nicht glaubst, hier schreibt ein Heiliger. Diese Geschichte ist passiert. Verkleidet habe ich nur das Essen und die Beteiligten.
 
-Die Feste gehen bei uns reihum, jedes Mal ist eine andere Familie dran. Dieses Weihnachten sind es die zwei, die sich für was Besseres halten. Auf dem Tisch stehen zwei Quiches, eine mit Speck, eine mit Schafskäse und Oliven. Speck esse ich nicht. Das weiß man, und darum stellt mir jemand die mit Schafskäse extra hin. Es gibt also doch einen Gott.
+Die Feste gehen bei uns reihum, jedes Mal ist eine andere Familie dran. Dieses Weihnachten sind wir bei einer Tante. Eingeladen sind auch die zwei, die sich für was Besseres halten. Auf dem Tisch stehen zwei Quiches, eine mit Speck, eine mit Schafskäse und Oliven. Speck esse ich nicht. Das weiß man, und darum stellt mir jemand die mit Schafskäse extra hin. Es gibt also doch einen Gott.
 
-Dann kommt die Gastgeberin, nimmt sie und stellt sie woandershin.
+Dann kommt die eine von den zweien, nimmt sie und stellt sie woandershin.
 
 „Ich glaub, die ist für mich“, sage ich. „Darum steht sie ja da.“
 
@@ -117,9 +117,9 @@ Und dann ich, künftiger Verfasser der ZAHM-Formel:
 
 Jetzt mischt sich ihr Mann ein und verteidigt sie. Ich säße ja nur da und ließe mich bewirten.
 
-Fürs Protokoll: Zu Ostern, bei meinen Schwiegereltern, habe ich freiwillig die kompletten Getränke gemacht. Wein, Bier, Gläser hin, Gläser weg, und abgeräumt habe ich auch. Heute bin ich eingeladen. Eingeladene sitzen. Das ist das Konzept.
+Fürs Protokoll: Zu Ostern, bei meinen Schwiegereltern, habe ich freiwillig die kompletten Getränke gemacht. Wein, Bier, Gläser hin, Gläser weg, und abgeräumt habe ich auch. Heute bin ich eingeladen. Eingeladene sitzen. Das ist das Konzept. Er ist übrigens auch eingeladen. Er sitzt mir genau gegenüber.
 
-Sie grinst mir ins Gesicht. Es gibt ein Grinsen, bei dem man versteht, warum Boxen eine Sportart ist.
+Und grinst mir ins Gesicht. Es gibt ein Grinsen, bei dem man versteht, warum Boxen eine Sportart ist.
 
 „Ihr seid so was von primitiv“, sage ich. „Mit Arschlöchern will ich nichts zu tun haben.“
 

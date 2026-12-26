@@ -99,9 +99,9 @@ Three times is enough. After that you don't talk anymore, you **move**. If he ke
 
 In case you think a saint is writing this. This one really happened. All I've disguised is the food and the people.
 
-In our family, the holidays rotate. Every time, it's somebody else's turn to host. This Christmas, it's the two who think they're better than everybody else. There are two quiches on the table, one with bacon, one with feta and olives. I don't eat bacon. People know that, so somebody puts the feta one right in front of me. There is a God.
+In our family, the holidays rotate. Every time, it's somebody else's turn to host. This Christmas, we're at an aunt's house. Also invited: the two who think they're better than everybody else. There are two quiches on the table, one with bacon, one with feta and olives. I don't eat bacon. People know that, so somebody puts the feta one right in front of me. There is a God.
 
-Then the hostess comes along, picks it up, and puts it somewhere else.
+Then one of the two comes along, picks it up, and puts it somewhere else.
 
 "I think that one's for me," I say. "That's why it was here."
 
@@ -117,9 +117,9 @@ And then me, future author of the TAME formula:
 
 Now her husband jumps in to defend her. All I do, he says, is sit there and get waited on.
 
-For the record: at Easter, at my in-laws', I volunteered to handle all the drinks. Wine, beer, glasses in, glasses out, and I cleared the table, too. Today I'm a guest. Guests sit. That's the concept.
+For the record: at Easter, at my in-laws', I volunteered to handle all the drinks. Wine, beer, glasses in, glasses out, and I cleared the table, too. Today I'm a guest. Guests sit. That's the concept. He's a guest, too, by the way. He's sitting right across from me.
 
-She grins right in my face. There's a kind of grin that makes you understand why boxing is a sport.
+And grinning in my face. There's a kind of grin that makes you understand why boxing is a sport.
 
 "You two are so primitive," I say. "I want nothing to do with assholes."
 
