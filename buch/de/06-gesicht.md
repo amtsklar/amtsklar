@@ -20,7 +20,7 @@ Die wichtigste Regel dazu: **Wer sein Gesicht zu verlieren droht, gibt selten na
 
 **6. Red nicht für das Publikum.** Du musst den Tisch nicht überzeugen. Die meisten hoffen ohnehin nur, dass jemand das Thema wechselt.
 
-**7. Geh, bevor du musst.** Also vor dem Brüllen.
+**7. Geh, bevor du musst.** Wer erst nach dem Brüllen geht, vergisst den Mantel.
 
 **Der Nächstes-Jahr-Test:** Stell dir vor, dein Satz wird beim nächsten Fest nacherzählt. Willst du dann der sein, der ihn gesagt hat? Falls ja: raus damit. Falls nein: Kartoffelsalat.
 

@@ -78,6 +78,10 @@ He may be stepping right on something he knows nothing about. You're allowed to 
 
 Let him think. Nobody's asked him in years.
 
+**Food:** any answer with a date in it.
+
+**Taming line:** "If there's news, you'll hear it. What about you?" From there on, you're running the interview.
+
 ## 4. The Martyr
 
 ![A woman with a halo balances a towering stack of plates.](bilder/{L}/maertyrerin.png)
@@ -152,7 +156,7 @@ He's been flying this route for years, and he's never once been delayed:
 - **7:15** "You want to know the truth?"
 - **8:00** weepy or mean, depending on the gate
 
-What you hear at 7:15 isn't the truth, by the way. It's whatever was loudest in there, minus the brakes.
+What you hear at 7:15 isn't the truth, by the way. It's just the loudest passenger on board.
 
 And you? You're counting glasses and listening for the change in tone while you pretend to eat salad. People who grew up with someone like that often do it without noticing. Tonight somebody else can take the shift, or nobody can.
 

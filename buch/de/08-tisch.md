@@ -160,8 +160,6 @@ Fünfzehn Leute haben gelacht. Ich habe nach einer Antwort gesucht. Ich suche no
 
 Man muss dazu wissen: Meine Frau ist die Ruhigere von uns beiden. Sie sagt lange nichts. Sie lädt.
 
-Sie wurde nicht laut, und sie hat nichts erklärt. Sie hat kurz nachgerechnet, und dann hat sie weitergegessen.
-
 Gefallen hat es mir trotzdem, sogar sehr. Wir sind seit sechzehn Jahren zusammen. Nachmachen bitte nur bei Leuten, die dich gernhaben. Bei Onkel Peter fliegt dafür ein Stuhl. Und wer selbst austeilt, muss mitlachen können, wenn es zurückkommt. Kannst du das nicht, dann lass den Spruch stecken.
 
 ## Wenn andere streiten

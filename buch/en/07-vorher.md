@@ -12,7 +12,7 @@ On a boat, you talk through the docking before you're in the harbor. Who takes w
 
 About question 3: shorter is often better. Four good hours beat three grim days. Nobody has ever said, "That was lovely, but I wish we'd had one more day of not speaking to each other."
 
-One more word on question 1, from the stock market. An option is the right to do something, not the obligation. So is an invitation. And both lose value by the hour. By eleven at night, you're only holding on because you're hoping for a rebound. There is no rebound. There's cold coffee and somebody saying, "While I've got you all here." Get out before that.
+One more word on question 1, from the stock market. An option is the right to do something, not the obligation. So is an invitation. And both lose value by the hour. By eleven at night, you're only holding on because you're hoping for a rebound. There is no rebound. There's cold coffee and somebody saying, "While I've got you all here."
 
 ## Three Weeks Out: Send the Facts
 

@@ -6,7 +6,7 @@ The topics barely change. Here are the eight classics, with lines you can steal.
 
 You're not going to convince anyone today. You didn't convince anyone last time, either. And yet every year two people get back in the ring while everyone else holds on to the gravy boat.
 
-If you'd rather have peace, remember the 72 percent from Chapter 1: most people at your table probably feel the same way. And when researchers looked at phone location data from Thanksgiving 2016, right after the presidential election, dinners that mixed guests from politically opposing precincts were 30 to 50 minutes shorter.[^turkey] You can find that sad or you can find it efficient.
+When researchers looked at phone location data from Thanksgiving 2016, right after the presidential election, dinners that mixed guests from politically opposing precincts were 30 to 50 minutes shorter.[^turkey] You can find that sad or you can find it efficient.
 
 **Beforehand:** "The table's a politics-free zone today. If you want to debate, the porch is ten degrees and all yours."
 
@@ -35,7 +35,7 @@ If you'd rather have peace, remember the 72 percent from Chapter 1: most people 
 >
 > **You:** *(help yourself to salad)*
 >
-> **Uncle Ray** *(turning to the rest of the table)*: "People like your friend Dana are what's wrong with this country."
+> **Uncle Ray** *(turning to the rest of the table)*: "And that friend of yours, Dana? She's exactly the kind of person I'm talking about."
 >
 > **You:** "Dana's my friend. We don't talk about people that way here."
 >
@@ -158,8 +158,6 @@ We were celebrating somebody's birthday, or something like it. Fifteen people at
 Fifteen people laughed. I looked for a comeback. I'm still looking.
 
 You should know that my wife is the quiet one. She can go a whole evening without saying much. She's not being shy. She's reloading.
-
-She didn't get loud, and she didn't explain. She did the math out loud and went back to her plate.
 
 The thing is, I loved it. We've been together sixteen years. So only try this with people who love you. With Uncle Pete, it costs you a dinner. And if you dish it out, you have to laugh when it comes back. If you can't, keep the joke to yourself.
 

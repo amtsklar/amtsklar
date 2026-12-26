@@ -29,7 +29,7 @@ Das hat zwei Vorteile. Erstens kann ein Verhalten aufhören, ein Charakter eher 
 - **Es ist morgen?** Lies Kapitel 5 (die ZAHM-Formel) und such dir in Kapitel 4 deinen Kandidaten.
 - **Du sitzt gerade auf dem Klo der Schwiegereltern?** Blättere zur Notfallkarte gleich nach dieser Gebrauchsanweisung. Atme. Spül zur Tarnung.
 
-Und was ist mit Peter, Lena und dem Stuhl? Ihre Geschichte geht zwischen den Kapiteln weiter. Du erkennst sie an der Überschrift „Der Stuhl“. Damit du nicht den ganzen Abend rätselst wie der neue Freund der Cousine:
+Und was ist mit Peter, Lena und dem Stuhl? Ihre Geschichte geht zwischen den Kapiteln weiter. Du erkennst sie an der Überschrift „Der Stuhl“. Damit du nicht den ganzen Abend rätselst, wer hier zu wem gehört:
 
 - **Oma:** Mutter von Gerda und Peter. Hört alles, außer man will was von ihr.
 - **Tante Gerda:** Gastgeberin seit 1994.

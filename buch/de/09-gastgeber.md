@@ -84,7 +84,7 @@ Du darfst nach zehn, zwanzig oder dreißig Jahren aufhören. Mach es schriftlich
 >
 > Meinen Resturlaub nehme ich am ersten Feiertag, auf dem Sofa.
 >
-> Den Schlüssel zur Gans übergebe ich persönlich.
+> Die Dienstkleidung liegt gewaschen in der Küche. Die Soßenflecken sind von euch.
 
 Dann wird es still im Familienchat. Elf Leute haben das gelesen. Der Erste schreibt nach zwei Stunden, und zwar: „Und wer macht jetzt den Rotkohl?“ Antworte nicht. Du arbeitest dort nicht mehr.
 

@@ -43,7 +43,7 @@ Zweiter Feiertag. Katrin ist so wütend auf ihre Schwester, dass sie eine Tür z
 
 Jetzt steht Katrin in Socken auf der Terrasse, und durch den Spalt hört sie, wie drinnen alle nicht lachen.
 
-Nach zehn Minuten ist ihr kalt. Nach fünfzehn hat sie in allem recht, und ihr ist sehr kalt. Nach zwanzig klopft sie, denn drinnen hat jemand die Tür zugemacht. Es hat gezogen.
+Nach zehn Minuten ist ihr kalt. Nach zwanzig hat sie in allem recht, und ihr ist sehr kalt. Nach einer halben Stunde klopft sie, denn drinnen hat jemand die Tür zugemacht. Es hat gezogen.
 
 Ihre Schwester macht auf.
 

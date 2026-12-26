@@ -45,7 +45,7 @@ Christmas night. Rachel is so mad at her sister that she wants to slam a door. T
 
 So now she's standing on the deck in her socks, in December, and through the gap she can hear everybody not laughing.
 
-After ten minutes she's cold. After fifteen, she's right about everything and very cold. After twenty she knocks, because the door that wouldn't close now won't open.
+After ten minutes she's cold. After twenty, she's right about everything and very cold. After half an hour she knocks, because the door that wouldn't close now won't open.
 
 Her sister opens it. The screen sticks, too. It takes both of them.
 

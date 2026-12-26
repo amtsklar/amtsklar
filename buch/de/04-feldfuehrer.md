@@ -80,6 +80,10 @@ Dich trifft es vielleicht mitten in etwas, das er nicht weiß. Das darfst du zei
 
 Lass ihn überlegen. Das hat ihn seit Jahren keiner gefragt.
 
+**Futter:** Jede Antwort, in der ein Datum vorkommt.
+
+**Zähmsatz:** „Wenn es was zu erzählen gibt, erzähl ich es. Und bei dir?“ Ab da führst du die Vernehmung.
+
 ## 4. Die Märtyrerin
 
 ![Eine Frau mit Heiligenschein balanciert einen turmhohen Stapel Teller.](bilder/{L}/maertyrerin.png)

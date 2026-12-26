@@ -101,7 +101,7 @@ Before you hire somebody, you call a reference. Nobody ever did that with Uncle 
 >
 > **Linda:** "I didn't say that."
 
-On paper, I'd have to pass. But any recruiter will tell you to listen for the pause. That's where the reference is.
+On paper, I'd have to pass. But any recruiter will tell you: the reference is in the pause.
 
 ## The Family Phrasebook
 

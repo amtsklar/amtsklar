@@ -23,7 +23,7 @@ Für alle anderen: Zähl, wie oft du „Ja, eigentlich schon“ denkst. Das ist 
 
 **3 bis 6:** Willkommen bei den normalen Menschen. Such dir einen Punkt aus und lass ihn dieses Jahr sein.
 
-**7 bis 10:** Das war jetzt unangenehm, und du hast trotzdem ehrlich gezählt. Das können die wenigsten, also fang mit einem einzigen Punkt an.
+**7 bis 10:** Das war jetzt unangenehm, und du hast trotzdem ehrlich gezählt. Respekt. Fang mit einem einzigen Punkt an, am besten mit dem, bei dem du gerade gedacht hast: „Moment, das ist bei mir was anderes.“
 
 Ich habe bei Nummer 10 übrigens auch nicht an mich gedacht. Ich habe an zwei gedacht. Das zählt vermutlich doppelt.
 
@@ -66,7 +66,7 @@ Nein. So **machst** du halt. Eine Schuhgröße hat man. Unterbrechen tut man.
 
 ## Falls dir jemand dieses Buch geschenkt hat
 
-Das war vermutlich als Witz gemeint. Und es hat vermutlich ein bisschen wehgetan, und das ist in Ordnung.
+Das war vermutlich als Witz gemeint. Ein bisschen wehgetan hat es trotzdem.
 
 Vielleicht bist du der Peter in deiner Familie. Der, bei dem alle die Augen verdrehen, sich vorher absprechen und hinterher aufatmen. Das ist kein schönes Gefühl, und in den meisten Ratgebern steht dazu nichts, weil sie nur für die anderen geschrieben sind.
 

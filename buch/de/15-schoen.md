@@ -38,7 +38,7 @@ Er wird nicht ewig da sein. Das ist kein Grund, sich alles gefallen zu lassen, u
 
 Vielleicht bleibt er bis zum Schluss ein Mann, der zu laut redet. Vielleicht ist er auch der Einzige, der noch weiß, wie dein Großvater gelacht hat. Frag ihn aber vor dem Nachtisch. Danach erzählt er dir, wie man richtig lacht.
 
-Und falls bei dir nichts davon passiert: Bei mir auch nicht. Die zwei von der Quiche haben mich bis heute kein einziges Mal positiv überrascht. Eine Quiche würde mir schon reichen. Aber manche Leute änderst du nicht.
+Und falls dein Peter sich nie ändert: Meine zwei auch nicht. Die von der Quiche haben mich bis heute kein einziges Mal positiv überrascht. Eine Quiche würde mir schon reichen. Aber manche Leute änderst du nicht.
 
 Auf der Heimfahrt denkst du dir dann: Mensch. Die haben noch viel zu lernen im Leben. Das ist ein herrliches Gefühl, so ganz über den Dingen. Schau dabei kurz auf den Tacho. Wer wirklich drübersteht, fährt nicht hundertsechzig.
 

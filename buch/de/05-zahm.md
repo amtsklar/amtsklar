@@ -37,7 +37,7 @@ Rede dabei wie du. Sobald du klingst wie eine Fortbildung, hast du verloren.
 
 Das fühlt sich falsch an, weil du gerade recht hast. Mach es trotzdem. Wer sich nicht gehört fühlt, wird lauter. Wer sich gehört fühlt, muss nicht mehr schreien.
 
-Wer erkennbar auf die andere Seite eingeht, gilt als angenehmerer Gesprächspartner und wirkt sogar überzeugender.[^offen]
+Wer erkennbar auf die andere Seite eingeht, gilt als angenehmerer Gesprächspartner und wirkt sogar überzeugender.[^offen] Recht haben allein überzeugt niemanden. Frag jeden, der schon einmal recht hatte.
 
 Zwei Dinge gehören hier nicht hin: Sarkasmus („Ja, du Armer“) und das Wort „aber“. „Ich versteh dich, aber“ heißt übersetzt: Ich versteh dich nicht. Mach einen Punkt.
 

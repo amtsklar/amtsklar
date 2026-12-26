@@ -8,7 +8,7 @@ It's rarely about the casserole.
 
 In late November 2024, 72 percent of American adults in a national poll said they hoped to avoid discussing politics with family over the holidays. Thirty-eight percent said they were avoiding relatives they disagree with.[^politics]
 
-And here's the part that never makes the news: when pollsters asked in November 2026, only 10 percent of the people planning to celebrate expected an actual political argument at their Thanksgiving.[^yougov] So most of us are tiptoeing around a fight that hardly any of us expect.
+And here's the funny part: when pollsters asked in November 2026, only 10 percent of the people planning to celebrate expected an actual political argument at their Thanksgiving.[^yougov] So a lot of us are ducking a punch that hardly any of us expect.
 
 Which leaves the fights nobody polls about. Who's hosting. Who hosted last time. What "I'll bring something" means. Whether two o'clock means two o'clock.
 

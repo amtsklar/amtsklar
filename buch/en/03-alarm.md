@@ -32,7 +32,7 @@ He doesn't yell at his boss. He doesn't yell at the cashier, just at you people.
 
 A boss can fire you. A family, he hopes, can't. And from a stranger, a dumb remark is a dumb remark. From your own brother, it's a verdict.
 
-Don't be flattered. Anyone who can control himself around his boss **can** control himself. Hang on to that for the moment somebody says, "That's just how I am."
+That's not a compliment. Anyone who can control himself around his boss **can** control himself. Hang on to that for the moment somebody says, "That's just how I am."
 
 ## In You: Your Alarm Goes Off, Too
 

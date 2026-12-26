@@ -6,12 +6,12 @@ So far, you've had somebody specific in mind on every page. Now for a short, unp
 
 **First things first:** If you're the one who gets blamed for everything in your family anyway, skip this test. Setting boundaries, keeping your distance, and being hurt don't make anyone an asshole.
 
-For everybody else: Count how often you think, "Well, yeah, actually." This isn't a scientific test, just a gas station bathroom mirror.
+For everybody else: Count how often you think, "Well, yeah, actually." This isn't a scientific test. It's a gas station bathroom mirror: bad light, no mercy.
 
 1. I've said "It was just a joke" while the other person wasn't laughing.
 2. I know exactly what at least two relatives are doing wrong, and I tell them.
 3. I can't remember the last time I did the dishes at a family holiday.
-4. I give speeches while everyone else studies their plate.
+4. When I start a speech, people suddenly volunteer to do the dishes.
 5. I say "No, no, I'll do it" and then resent that nobody helps.
 6. I often say, "That's just who I am."
 7. After two drinks I get "honest."
