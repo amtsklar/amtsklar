@@ -113,9 +113,11 @@ Und dann ich, künftiger Verfasser der ZAHM-Formel:
 
 „Hör auf mit dem Scheiß.“
 
-Jetzt meldet sich ihr Mann. Das sei ja so was von primitiv, was wir da machen.
+Jetzt mischt sich ihr Mann ein und verteidigt sie. Ich säße ja nur da und ließe mich bewirten.
 
-„Mit Arschlöchern“, sage ich, „will ich nichts zu tun haben.“
+Fürs Protokoll: Ich hatte Teller hingetragen, Teller abgeräumt und bei den Getränken geholfen. Nur dagesessen hatte einer. Er.
+
+„Das ist so was von primitiv, was ihr da macht“, sage ich. „Mit Arschlöchern will ich nichts zu tun haben.“
 
 Dann habe ich ein ganzes Buch über sie geschrieben.
 
@@ -126,7 +128,9 @@ Hier meine Auswertung:
 - **H:** vorhanden. Im Ton noch Luft nach oben.
 - **M:** Fehlanzeige. Ich bin in die Verlängerung gegangen.
 
-Mit Formel hätte es so geklungen: „Stimmt, wir sind zu zweit. Stell sie doch in die Mitte. Und red bitte normal mit mir.“ Drei Sätze, und wir hätten beide Quiche gehabt.
+Und merk dir den Trick mit dem Bewirten, bei uns kommt er jedes Mal. Eben ging es noch um ihren Ton. Einen Satz später geht es darum, ob ich faul bin. Der Spieß ist umgedreht, und wer jetzt seine Teller aufzählt, hat schon verloren. (Ich weiß. Ich hab sie gerade aufgezählt.) Besser: „Darüber können wir gern reden. Gerade ging es um den Ton.“
+
+Mit Formel hätte schon der Anfang anders geklungen: „Stimmt, wir sind zu zweit. Stell sie doch in die Mitte. Und red bitte normal mit mir.“ Drei Sätze, und wir hätten beide Quiche gehabt.
 
 Bereue ich meine Sätze? Nein. Empfehle ich sie? Auch nicht.
 
