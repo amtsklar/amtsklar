@@ -1,6 +1,6 @@
 # Why They're Like That: Ego, Envy, and the Old Pecking Order
 
-You chose your friends because you fit together. And when you stop fitting, you just stop calling. Family is a table full of lifetime hires nobody interviewed, and every one of them has read your file. They know where your buttons are because they were there when the buttons got installed.
+You chose your friends because you fit together. And when you stop fitting, you just stop calling. Family is assigned seating, for life, and everybody at the table has read your file. They know where your buttons are because they were there when the buttons got installed.
 
 So why do they do what they do? Usually it isn't malice so much as something they're protecting.
 
@@ -48,7 +48,7 @@ Just never say, "You're just jealous." Nobody has ever answered, "You know what?
 
 **What about your own envy?**
 
-Caught you. Maybe what bugs you about your sister isn't *how* she talks about her vacation. Maybe it's that you haven't had one in three years. That part you can fix without her.
+Maybe what bugs you about your sister isn't *how* she talks about her vacation. Maybe it's that you haven't had one in three years. That part you can fix without her.
 
 ## The Reference Check
 
@@ -126,7 +126,7 @@ For forty years, Dad has run the grill. This year his son-in-law brought a meat 
 
 Dad does not sit down. Dad is now going to stand next to that grill until Labor Day.
 
-Everybody needs to belong somewhere,[^belong] and Dad's wondering if he's still needed here. On top of that, somebody told him what to do. Psychologists call it reactance: we push back when we feel somebody's taking away our freedom.[^reactance] It's also why "Would you shut up about politics!" gets you politics straight through dessert.
+Everybody needs to belong somewhere,[^belong] and Dad just got told to sit down. Psychologists call it reactance: we push back when we feel somebody's taking away our freedom.[^reactance] It's also why "Would you shut up about politics!" gets you politics straight through dessert.
 
 Two lines would have saved the burgers. Beforehand: "Dad, would you show Kevin how you do it?" And if he's already dug in, a real choice: "You want the grill or the cooler?"
 

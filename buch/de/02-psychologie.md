@@ -44,7 +44,7 @@ Samstag, 15 Uhr. Deine Schwester hat eine neue Küche. Du bist eingeladen, sie z
 >
 > **Du:** „Viel zu putzen halt.“
 
-Da war er, der Neid. Auf den Milliardär im Fernsehen ist kaum jemand richtig neidisch. Der Psychologe Abraham Tesser hat das gut erklärt: Der Erfolg eines anderen tut dann besonders weh, wenn der andere uns **nahesteht** und wenn er ausgerechnet in dem gut ist, **was uns selbst wichtig ist.**[^naehe] Ist dir Kochen egal, freust du dich für deine Schwester. War Kochen immer *deine* Sache, hasst du eine Schublade.
+Auf den Milliardär im Fernsehen ist kaum jemand richtig neidisch. Der Psychologe Abraham Tesser hat das gut erklärt: Der Erfolg eines anderen tut dann besonders weh, wenn der andere uns **nahesteht** und wenn er ausgerechnet in dem gut ist, **was uns selbst wichtig ist.**[^naehe] Ist dir Kochen egal, freust du dich für deine Schwester. War Kochen immer *deine* Sache, hasst du eine Schublade.
 
 Sag nur nie: „Du bist ja nur neidisch.“ Vor allem dann nicht, wenn es stimmt.
 
@@ -116,9 +116,11 @@ In einer amerikanischen Studie mit 708 erwachsenen Kindern waren Geschwister ein
 >
 > **Er:** „Du bist da oft zu kurz gekommen.“
 
-Darauf hat sie über vierzig Jahre gewartet. (Sag so etwas nur, wenn es stimmt. Und wenn du selbst zu kurz gekommen bist, musst du hier niemanden trösten.)
+Darauf hat sie über vierzig Jahre gewartet.
 
 Die Uhr wollte am Ende immer noch keiner. Sie hängt jetzt in Mamas neuer Wohnung und geht falsch.
+
+Sag so einen Satz aber nur, wenn er stimmt. Und wenn du selbst zu kurz gekommen bist, musst du hier niemanden trösten.
 
 ## Die Rangordnung und der Trotz: ein Braten, zwei Messer
 

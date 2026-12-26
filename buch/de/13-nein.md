@@ -27,7 +27,7 @@ Frag dich:
 
 Ich habe den Test selbst gemacht. Habe ich klar gesagt, was mich stört? Das kann man so sagen. Hat sich etwas geändert? Er hat gegrinst.
 
-Geht es dir jedes Mal schlecht, und Reden hat nichts geändert, dann probier zuerst die kleinere Dosis. Reicht auch die nicht, bleib daheim. Und hast du es noch nie gesagt, dann fang damit an, einmal. Angeblich geht das auch ohne das Wort „Arschloch“.
+Geht es dir jedes Mal schlecht, und Reden hat nichts geändert, dann probier zuerst die kleinere Dosis. Reicht auch die nicht, bleib daheim. Und hast du es noch nie gesagt, dann fang damit an, einmal.
 
 **Und wenn du gar nicht wegkannst,** weil ihr im selben Haus wohnt oder du jemanden pflegst? Dann such keinen Abstand in Kilometern, sondern in Stunden: eine Tür, die zugeht, ein fester freier Nachmittag und jemand, der dich an dem Tag ablöst. Frag bei der Pflegeberatung nach. Die kennt das.
 
@@ -133,4 +133,4 @@ Sie hält das Telefon über den Topf.
 
 Er bleibt dran, bis der Salat durchgezogen ist. Es dauert vierzig Minuten, und über den Kartoffelsalat reden sie davon vielleicht zehn.
 
-Das mit der Brühe hat er ihr im Januar schon gesagt. Er erwähnt es nicht. Er fragt auch nicht, warum heute. Sie sagt es auch nicht.
+Das mit der Brühe hat er ihr im Januar schon gesagt. Er erwähnt es nicht. Er fragt auch nicht, warum heute.

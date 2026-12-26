@@ -128,7 +128,7 @@ Die übrigen vier sieht man am besten zusammen, an einem Abend, in einem Wohnzim
 | Sommer 2011 | Getränke bezahlt (alle!) | ja |
 | Herbst 2014 | Im Krankenhaus gelegen. Kein Besuch. | – |
 
-Bleib unten. Ich weiß, die Getränke 2011 hast *du* bezahlt. Aber mit jedem Posten, den du widerlegst, bekommt er einen neuen. Schau lieber auf die letzte Zeile. Um die geht es, und weil er sie nicht ausspricht, rechnet er euch Kuchen vor.
+Bleib unten. Ich weiß, die Getränke 2011 hast *du* bezahlt. Aber mit jedem Posten, den du widerlegst, bekommt er einen neuen. Schau lieber auf die letzte Zeile.
 
 Da, deine Cousine hat es gemerkt. Sie setzt sich neben ihn. „Ich hätte dich damals im Krankenhaus besuchen sollen.“
 

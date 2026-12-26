@@ -71,7 +71,7 @@ Rede dabei wie du und nicht wie eine Fortbildung. Es fühlt sich falsch an, weil
 
 Zwei Dinge gehören hier nicht hin: Sarkasmus („Ja, du Armer“) und das Wort „aber“. „Ich versteh dich, aber“ heißt übersetzt: Ich versteh dich nicht. Mach einen Punkt.
 
-Und wenn es nichts anzuerkennen gibt, weil der Satz schlicht gemein war? Dann überspring das A, denn eine Beleidigung musst du nicht würdigen. Auch bei einem, der nur gewinnen will, ist es verschenkt. So einer sitzt in Kapitel 7.
+Und wenn der Satz gemein war? Schau kurz, ob eine Sorge oder eine Kränkung dahintersteckt. Findest du keine, dann überspring das A. Eine Beleidigung musst du nicht würdigen. Auch bei einem, der nur gewinnen will, ist es verschenkt. So einer sitzt in Kapitel 7.
 
 ## H: Haltung zeigen
 
@@ -143,7 +143,7 @@ Ich führe solche Gespräche seit vielen Jahren, und es war das schrägste von a
 
 ## Der Stuhl: Dieses Jahr, 19.40 Uhr
 
-Heiligabend, wieder bei Gerda. Abgemacht war drei. Um vier hat Gerda die Würstchen wieder aus dem Topf genommen, und keiner hat gefragt, warum. Um Viertel vor fünf klingelt es, und im Wohnzimmer wird es still. Lena geht aufmachen. Vor der Tür steht Peter mit einem Christstollen. Selbst gebacken. Man sieht es ihm an.
+Heiligabend, wieder bei Gerda. Abgemacht war drei. Um vier hat Gerda das zehnte Gedeck weggeräumt und um zehn nach vier wieder hingestellt, und keiner hat etwas gesagt. Um Viertel vor fünf klingelt es, und im Wohnzimmer wird es still. Lena geht aufmachen. Vor der Tür steht Peter mit einem Christstollen. Selbst gebacken. Man sieht es ihm an.
 
 „Kalt heute“, sagt Lena.
 
@@ -166,30 +166,6 @@ Mehr reden die zwei erst einmal nicht. Es geht gut bis 19.40 Uhr. Da sagt er que
 Es stimmt. Es ist eine sehr gute Geschichte. Onkel Peter erzählt sie besser als Oma, und das weiß er auch. Er hält es ungefähr zwei Sätze lang aus, dann übernimmt er.
 
 Versetzung um 19.41 Uhr. Er hat nichts gemerkt.
-
-## Zwei Brüder und ein Auto
-
-![Zwei Brüder stehen links und rechts von einem roten Auto.](bilder/{L}/brueder.png)
-
-Manchmal willst du mehr als deine Ruhe. Du willst den Abend retten, oder sogar den Menschen behalten. Dann hilft dir ein Soziologe: Erving Goffman hat schon 1955 beschrieben, dass unter Leuten jeder auf sein „Gesicht“ aufpasst, auf das Bild, das die anderen von ihm haben sollen.[^gesicht] **Wer es zu verlieren droht, gibt selten nach. Meistens legt er nach.** Also lass ihm eine Tür offen. Nicht ihm zuliebe. Wer in der Ecke steht, beißt.
-
-Ostern. Tom hat ein neues Auto. Jürgen, sein älterer Bruder, umrundet es in der Einfahrt zweimal und tritt gegen einen Reifen. Warum, weiß er selbst nicht.
-
-**Jürgen** *(später, bei Tisch, laut)*: „Unser Tom braucht halt was zum Angeben. Früher konnte er nicht mal ein Fahrrad flicken.“
-
-Toms erster Gedanke: *Du bist ja nur neidisch.* Sein zweiter: *Meins springt wenigstens an.* Beide sind gut. Beide kosten ihn den Abend.
-
-**Tom** *(Pause, Schluck Wasser)*: „Stimmt. Mein Fahrrad hast immer du repariert.“
-
-Stille. Jürgen hat mit einem Gegenschlag gerechnet und steht jetzt mit erhobenen Fäusten vor einem Kompliment.
-
-**Tom:** „Und das mit dem Angeben lass bitte. Das trifft mich. Willst du nachher eine Runde fahren?“
-
-**Jürgen:** „… Hat der Sitzheizung?“
-
-Hat er. Eine halbe Stunde später sitzen zwei erwachsene Männer in der Einfahrt im Auto, fahren nirgendwohin und vergleichen Stufe zwei mit Stufe drei.
-
-Erst der wahre Teil, dann die Bitte, dann ein Ausgang. Kommt derselbe Spruch nächstes Jahr wieder, sparst du dir das Kompliment und sagst gleich deinen Satz. Und wer dich Jahr für Jahr erniedrigt, dem schuldest du gar keinen Ausgang. „Nein, so nicht“, und dann gehst du.
 
 ## Noch einmal die Quiche, diesmal mit Formel
 

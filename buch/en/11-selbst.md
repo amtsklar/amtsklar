@@ -25,7 +25,7 @@ For everybody else: Count every one that makes you think, "Okay, guilty." This i
 
 **7 to 10:** You counted honestly, and most people with your score can't. Pick the one that stung the most, and find the person it happened to. Chapter 12 has the apology. It takes ten seconds.
 
-I didn't think of myself on number 10, either, by the way. I thought of two people.
+My own number 10, by the way: two people.
 
 ## From My Marriage: The Trade-In
 
@@ -41,7 +41,7 @@ The whole table laughed. I looked for a comeback. I'm still looking.
 
 You should know that my wife is the quiet one. She can go a whole evening without saying much. She's not being shy. She's reloading.
 
-The joke's older than both of us, and she still won with it. The thing is, I loved it. We've been together sixteen years. So only try this with people who love you, and only if you can laugh when it comes back.
+I loved it. We've been together sixteen years. So only try this with people who love you, and only if you can laugh when it comes back.
 
 ## Species Number 9: You
 

@@ -86,17 +86,17 @@ Du hast dich nicht entschuldigt, du hast nichts begründet, und du hast niemande
 
 **Renate:** Er sagt, wir bringen den Kartoffelsalat mit
 
-Einundvierzig Nachrichten, und keiner ist für die Getränke zuständig. Frag also nicht die Gruppe, wer was mitbringt. Schick eine Liste mit Namen, und lass Jürgen die Chips.
+Am Ende sind es einundvierzig Nachrichten, und keiner ist für die Getränke zuständig. Frag also nicht die Gruppe, wer was mitbringt. Schick eine Liste mit Namen, und lass Jürgen die Chips.
 
 ## Zwei Wochen vorher: zwei Anrufe
 
-**Der leichte.** In jeder Familie verdreht mindestens einer an derselben Stelle die Augen wie du. Ruf ihn an und macht aus, wer wem beispringt. Dazu braucht ihr ein **Codewort** für „Rette mich“. „Hast du den Schlüssel gesehen?“ ist gut. „Ist noch Senf da?“ ist schlecht. Dann bekommst du Senf.
+**Der leichte.** In jeder Familie verdreht mindestens einer an derselben Stelle die Augen wie du. Ruf ihn an und macht aus, wer wem beispringt. Dazu braucht ihr ein **Codewort** für „Rette mich“. „Hast du den Schlüssel gesehen?“ ist gut.
 
 **Der schwere.** Die ganze Familie redet **über** Onkel Dieter, und keiner redet **mit** ihm. Dabei ist ein Anruf vorher viel leichter als ein Satz vor Publikum:
 
 > „Dieter, ich freu mich auf dich. Eine Bitte: Politik halt ich dieses Jahr nicht aus. Bringst du dafür den Kindern Pokern bei?“
 
-Eine Freude, eine Bitte, eine Aufgabe. Die Aufgabe ist das Wichtigste, denn das ist die Versetzung, noch vor Dienstantritt. Am Telefon verliert keiner das Gesicht, es schaut ja niemand zu. Kommt nur ein „Aha“, reicht das. Er hat es gehört. Und wenn er trotzdem stichelt, wie Peter bei Lena, hast du deinen Satz schon fertig. (Wer dir Angst macht, bekommt keinen Anruf.)
+Eine Freude, eine Bitte, eine Aufgabe. Dasselbe stand auf Lenas Zettel. Die Aufgabe ist das Wichtigste, denn das ist die Versetzung, noch vor Dienstantritt. Am Telefon verliert keiner das Gesicht, es schaut ja niemand zu. Kommt nur ein „Aha“, reicht das. Er hat es gehört. Und wenn er trotzdem stichelt, wie Peter bei Lena, hast du deinen Satz schon fertig. (Wer dir Angst macht, bekommt keinen Anruf.)
 
 ## Eine Woche vorher: ein Zettel
 

@@ -126,7 +126,7 @@ Neun Leute schauen auf ihre Teller.
 
 Lena steht auf und drückt ihm die Grillzange in die Hand. „Deins“, sagt sie. „Alles.“
 
-Peter wartet auf den Haken. Es kommt keiner. Dann stellt er sich an den Grill, und eine halbe Stunde lang hört man von ihm nur einen einzigen Satz, und den sagt er zu Jürgen: „Da redet man nicht hinein.“
+Peter wartet auf den Haken. Es kommt keiner. Dann stellt er sich an den Grill, und eine halbe Stunde lang hört man von ihm nur einen einzigen Satz. Er geht an Jürgen: „Da redet man nicht hinein.“
 
 Neben dem Grill stehen zwei Schüsseln Kartoffelsalat, links mit Brühe, rechts mit Mayonnaise. Beide hat Lena gemacht. Peter nimmt sich aus der linken. Dann schaut er, ob jemand schaut, und nimmt noch einen Löffel aus der rechten.
 

@@ -6,7 +6,7 @@ Dieses Kapitel gilt für Streit auf Augenhöhe. Wenn jemand geschlagen oder bedr
 
 ## Die erste halbe Stunde
 
-Rede jetzt nicht. Du bist randvoll mit Adrenalin, und am Mikrofon steht immer noch der Wachmann. Geh raus, geh um den Block, spül Gläser.
+Rede jetzt nicht. Du bist randvoll mit Adrenalin, und in dem Zustand hat noch keiner etwas Kluges gesagt. Geh raus, geh um den Block, spül Gläser.
 
 Sag aber dazu, **dass du wiederkommst:** „Ich brauch eine Pause. In einer halben Stunde bin ich wieder da.“ Die Uhrzeit macht den Unterschied zwischen einer Pause und dem Davonlaufen.
 
@@ -67,8 +67,6 @@ Leicht ist das nicht. Jürgen hat an Silvester Birgits Schichtsalat „Sediment�
 Er ruft sie an. Er sagt alles richtig auf, in der richtigen Reihenfolge.
 
 „*Sediment* hast du gesagt?“, fragt Birgit. „Ich hab ‚exzellent‘ verstanden.“
-
-Auch damit muss man rechnen.
 
 Und vielleicht holt dir keiner Hausschuhe. Dann stehst du eben noch eine Weile in Socken da.
 

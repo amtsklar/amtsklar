@@ -83,8 +83,6 @@ After an hour, the son stands up.
 
 "For today."
 
-For a Wednesday, that's a lot.
-
 If you're thinking about cutting contact yourself, talk first with someone outside the family: a friend, a counselor, a therapist.
 
 And if you're the one somebody cut off, one short message without blame beats ten with it. "I'm thinking of you. You don't have to answer." If the person has asked you not to write at all, even that is one too many.

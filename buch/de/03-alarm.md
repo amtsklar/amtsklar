@@ -14,19 +14,13 @@ Beide fühlen sich klein. Beide halten den anderen für den Großen.
 
 Quitt sind sie deshalb nicht. Peter hat angefangen, und sein Spruch war gemein. Aber wer ahnt, dass in dem Lauten ein Beschämter sitzt, hat eine halbe Sekunde Vorsprung.
 
-## Wer da gerade spricht
+## Es geht nicht um die Brühe
 
-In jedem Kopf arbeiten zwei: eine **Professorin,** klug, geduldig, etwas langsam, und ein **Wachmann,** schnell, laut und nur an einer Frage interessiert: *Gefahr oder nicht?* Unter Stress wird genau der Teil des Gehirns ausgebremst, der für Überlegung zuständig ist.[^stirn] Dann hat der Wachmann das Mikrofon.
+Unter Stress wird genau der Teil des Gehirns ausgebremst, der fürs Nachdenken zuständig ist.[^stirn] Darum fällt dir die gute Antwort immer erst ein, wenn du schon wieder daheim die Schuhe ausziehst.
 
-![Im Kopf übernimmt der Wachmann das Steuer, die Vernunft sitzt gefesselt daneben.](bilder/{L}/zentrale.png)
-
-Meinen kennst du schon. Er hat im Vorwort den Satz mit den Arschlöchern gesagt. Die Professorin suchte noch nach einer höflichen Formulierung.
-
-Besonders schnell ist er, wenn man **vor anderen beurteilt wird** und nichts dagegen tun kann.[^bewertung] In meinem Beruf heißt das Vorstellungsgespräch. Bei Peter heißt es Kartoffelsalat. Der ganze Tisch hört mit. Er schämt sich, und Scham kommt bei vielen als Groll heraus.[^scham]
+Und kaum etwas stresst so zuverlässig, wie **vor anderen beurteilt zu werden** und nichts dagegen tun zu können.[^bewertung] In meinem Beruf heißt das Vorstellungsgespräch. Dazu wird man wenigstens eingeladen, und es gibt Wasser. Peter hatte seines zwischen Kartoffelsalat und Würstchen, und in der Kommission saß die ganze Familie. So etwas beschämt, und Scham kommt bei vielen als Groll heraus.[^scham]
 
 **Wenn die Reaktion größer ist als der Anlass, geht es selten um den Anlass.**
-
-Den Wachmann kann man übrigens erziehen. Nur nicht, während er brüllt. Geübt wird vorher, und wie das geht, steht in Kapitel 5.
 
 ## Dieselben vierzig Sekunden, dritter Versuch
 

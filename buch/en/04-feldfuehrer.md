@@ -50,7 +50,7 @@ She probably never learned to say straight out what bothers her, or it never got
 
 A dig only works as long as nobody asks what it means. Once somebody does, she has to either own it or back off.
 
-**And if she says "Oh, don't be so sensitive!":** "On this one, I am. Please drop it."
+**And if she says "Oh, don't be so sensitive!":** "About this, yes. Please drop it."
 
 **New job:** final inspection, before the guests get there. She can spot a smudge on a wineglass from the hallway. Let her find it while it's still on the glass and not on you.
 
@@ -160,7 +160,7 @@ Somewhere between the pie and the coffee, there will be an opportunity, and you'
 
 ![A man in a jester's hat laughs loudly and points his finger at someone.](bilder/{L}/witzbold.png)
 
-> **Him:** "Careful, everybody. She made it herself this year!"
+> **Him,** pointing at your sister's casserole: "Careful, everybody. She made it herself this year!"
 >
 > *(He waits for the rest of the room.)*
 >
@@ -174,7 +174,7 @@ Somewhere between the pie and the coffee, there will be an opportunity, and you'
 >
 > *(Somebody cracks up. It's Tammy. For a second there, she forgets to sell anything.)*
 
-Your sister's line is all it takes. Your voice is allowed to shake. Just skip the lecture. He runs on applause, and polite laughter counts. If he's good with kids, give him the kids' table, within earshot, on one condition: no jokes about kids. It's the most honest audience in America.
+Your sister's line is all it takes. Your voice is allowed to shake. Just skip the lecture. He runs on applause, and polite laughter counts. If he's good with kids, give him the kids' table, within earshot, on one condition: no jokes about kids.
 
 I've been this one, too, by the way. For exactly one joke. My wife handled it, and you'll get to watch in Chapter 11.
 
@@ -191,7 +191,7 @@ I've been this one, too, by the way. For exactly one joke. My wife handled it, a
 | **Side Hustler** | Polite interest | "But how are *you* doing?" | Selling the raffle tickets |
 | **Comedian** | Courtesy laughs | "I don't think that's funny." | The kids' table |
 
-You can stop whispering now. If he's been drinking and reaches for his keys, offer a ride, offer the couch, lose the keys in a casserole dish. If he drives off, call 911. He can be mad at you tomorrow. And if the drinking runs the show every single year, no line will fix it, and no job will, either. There's support for families, too. It's called Al-Anon, and it's listed in the back. If he gets threatening when he drinks, go to Chapter 13.
+You can stop whispering now. If he's been drinking and reaches for his keys, offer a ride, offer the couch, hide the keys. If he drives off, call 911. He can be mad at you tomorrow. And if the drinking runs the show every single year, no line will fix it, and no job will, either. There's support for families, too. It's called Al-Anon, and it's listed in the back. If he gets threatening when he drinks, go to Chapter 13.
 
 ## What If He Never Used to Be Like This?
 

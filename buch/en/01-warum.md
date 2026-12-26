@@ -16,7 +16,7 @@ It's rarely about the casserole.
 
 **July.** Honestly, it wasn't *that* bad.
 
-**September.** Pumpkin spice is back. So is that feeling in your stomach.
+**September.** A store plays one Christmas song, by mistake. You leave your cart in the aisle and go sit in the car.
 
 **October.** The group text lights up: "So what are we doing this year?" Three days of silence. Then somebody sends a pumpkin.
 

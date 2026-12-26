@@ -16,19 +16,13 @@ Each of them is sure the other one's winning.
 
 That doesn't make it fifty-fifty. Pete started it, and his crack was mean. But if you know there may be an embarrassed person inside the loud one, you've got a half-second head start.
 
-## Who's Talking Right Now
+## It's Not About the 325
 
-There are two people working in every head: a **professor,** smart, patient, a little slow, and a **security guard,** fast, loud, and interested in one question only: *Danger, or no danger?* Under stress, the part of the brain that thinks things through is the very part that slows down.[^prefrontal] That's when the guard gets the microphone.
+Under stress, the part of the brain that thinks things through is the very part that slows down.[^prefrontal] That's why your best comeback always shows up while you're brushing your teeth.
 
-![Inside the head, the security guard has taken the controls while reason sits tied up next to him.](bilder/{L}/zentrale.png)
-
-You've met mine. He had the line about the assholes back at the quiche. The professor had prepared some remarks about wineglasses.
-
-He's quickest when you're being **judged in front of other people** and can't do a thing about it.[^judged] The whole table's listening. That's shame, and in a lot of people, shame comes out as a grudge.[^shame]
+And few things stress people as reliably as being **judged in front of others** with no way to stop it.[^judged] In my line of work, that's called a panel interview. At least there you get a bottle of water and a parking pass. Pete got his between the turkey and the green beans, and the panel was his whole family. That's shame, and in a lot of people, shame comes out as a grudge.[^shame]
 
 **When the reaction is bigger than the reason, it's rarely about the reason.**
-
-The guard can be trained, by the way. Just not while he's yelling. You train him ahead of time, and Chapter 5 has the drill.
 
 ## The Same Forty Seconds, Take Three
 

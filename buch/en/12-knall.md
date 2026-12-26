@@ -68,8 +68,6 @@ He calls her. He gets all four parts right, in the right order.
 
 "*Insulation?*" says Barb. "I thought you said 'sensational.'"
 
-That can happen, too.
-
 And sometimes nobody goes to get the slippers. You apologize anyway, and you go home in your socks.
 
 ## If You're Waiting for an Apology
@@ -102,7 +100,7 @@ Pick a quiet day of your own, and call. Don't text.
 
 ## The Performance Review
 
-In a performance review, nobody ever writes that a person was unbearable. You write that they were "passionate." Everybody knows what it means, and nobody gets sued. I think every family needs this. Fill one out after the holiday, for your eyes only, and put it in a drawer.
+In a performance review, nobody ever writes that a person was unbearable. You write that they were "passionate." I think every family needs this. Fill one out after the holiday, for your eyes only, and put it in a drawer.
 
 > **Annual Review: Uncle Pete**
 >

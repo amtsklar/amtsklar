@@ -36,7 +36,9 @@ Macht dein Kind um eine bestimmte Person plötzlich einen Bogen, frag später in
 >
 > **19.30 Uhr.** Alle sagen, ich bin müde. Ich bin nicht müde. Ich weine nur, weil die Gabel falsch ist.
 
-An der Gabel liegt es nicht. Mia hätte um halb fünf ein Butterbrot gebraucht, zwischendurch eine halbe Stunde draußen und irgendwo ein Zimmer mit einer Decke und einem Hörspiel. Vorspielen ist ein Angebot. Frag vorher, unter vier Augen, und nimm ein Nein als Nein.
+Ich lese beruflich Lebensläufe. So genau schreibt kaum jemand: Uhrzeit, Ort, Zeugen. Ich würde sie nehmen.
+
+An der Gabel liegt es übrigens nicht. Mia hätte um halb fünf ein Butterbrot gebraucht, zwischendurch eine halbe Stunde draußen und irgendwo ein Zimmer mit einer Decke und einem Hörspiel. Vorspielen ist ein Angebot. Frag vorher, unter vier Augen, und nimm ein Nein als Nein.
 
 Den Bagger kann man üben. „Danke, dass du an mich gedacht hast“ geht mit fünf so gut wie mit fünfzig. Und wenn es trotzdem herausrutscht, lach, denn ehrlicher wird der Abend nicht mehr.
 

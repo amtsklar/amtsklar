@@ -69,7 +69,7 @@ Talk like yourself. If you've never said "I hear you" in your life, don't start 
 
 Two things don't belong here: sarcasm ("Oh, poor you") and the word "but." "I hear you, but" translates to: I don't hear you. Stop at the period.
 
-And if there's nothing to acknowledge, because the comment was plain mean? Skip the A. You don't have to honor an insult. It's also wasted on somebody who only wants to win. You'll meet him in Chapter 7.
+And if the comment was mean? Take a quick look for a worry or a hurt behind it. If you can't find one, skip the A. You don't have to honor an insult. It's also wasted on somebody who only wants to win. You'll meet him in Chapter 7.
 
 ## M: Make Your Line Clear
 
@@ -153,7 +153,7 @@ That's it for almost three hours. At 4:40 the food finally hits the table, late 
 
 **T:** *Water. Feet. The one thing I asked him on the phone. He almost made it to the pie. Okay, Megan, you're mad.*
 
-**A:** "I know you worry about me."
+**A:** *That was mean. It might also be worry. He gets one.* "I know you worry about me."
 
 **M:** "I'm not discussing my job today."
 

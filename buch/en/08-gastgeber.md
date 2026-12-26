@@ -58,7 +58,7 @@ No sigh, no lecture. Next year, Greg shows up with four coolers.
 
 **With the person you live with,** have the talk weeks ahead, sitting down: "You take the shopping and the dishes, all of it, including the remembering. If that's too much, we'll have a smaller holiday. I'm not doing it alone anymore." And if all you get is "Yeah, yeah," it's frozen pizza this year. That's a holiday, too.
 
-And one question only you can answer: What if nobody needed you anymore and they all came anyway? Some people never hand anything over because they're afraid to find out. Stay in your chair for once and find out.
+And one question only you can answer: What if nobody needed you anymore and they all came anyway? Some people never hand anything over because they're afraid of the answer. Stay in your chair for once.
 
 ## The Resignation Letter
 

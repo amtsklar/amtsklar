@@ -104,7 +104,7 @@ Der Stuhl steht da wie ein Stuhl. Dann nimmt Peter ein Geschirrtuch vom Haken, w
 
 „Ich hab ihn nach Renates Zettel gemacht. Der steckte in deinem Mantel.“
 
-„Ich weiß“, sagt Peter. „Fragen wollt ich nicht.“ Nach einer Weile sagt er: „Hab ich geschmeckt.“
+„Hab ich geschmeckt“, sagt Peter. Und nach einer Weile: „Ich wusste ja, wo er steckt. Nach dem Mantel fragen wollt ich nicht.“
 
 Am neunten März werden es drei Jahre, dass seine Frau gestorben ist. Den Ehering trägt er noch. Gerda nimmt den Zettel vom Kühlschrank und legt ihn neben die Gläser. Ein Briefumschlag vom Finanzamt, hinten beschrieben. *Brühe heiß drüber, nicht warm. HEISS, Peter.*
 

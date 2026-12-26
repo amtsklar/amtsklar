@@ -70,7 +70,7 @@ Easy for me to say. Somebody at the table once asked me why I wasn't eating ever
 
 "I watch what I eat. I take care of my body. I'm not going to shovel in any old garbage with poison in it."
 
-That wasn't a boundary. It was a health inspection.
+Nobody had asked me to grade the food.
 
 **For everybody else at the table:** If you see someone being pushed, slide the water over and change the subject. And if you know what somebody eats, put it in front of them, and leave it there.
 

@@ -6,7 +6,7 @@ Das Essen ist jedes Jahr ein bisschen anders. Die Themen sind vom letzten Mal, a
 
 Du wirst heute niemanden überzeugen. Ihr habt schon beim letzten Mal niemanden überzeugt. Trotzdem steigen jedes Jahr zwei Leute in denselben Ring, und alle anderen halten sich an der Soße fest.
 
-In einer Umfrage von 2023 sagten 27 Prozent: „In meiner Familie können wir über alles reden.“[^chrismon] Der Rest hat vermutlich einen Dieter. Zu dem kommen wir gleich.
+In einer Umfrage von 2023 sagten 27 Prozent: „In meiner Familie können wir über alles reden.“[^chrismon] Der Rest hat vermutlich einen Dieter.
 
 Sag es deshalb vorher: „Bei uns ist der Tisch heute politikfreie Zone. Wer diskutieren will: Der Balkon hat drei Grad und Nieselregen und ist frei.“ Bist du selbst nur Gast, reicht: „Heute ohne mich.“
 
@@ -66,7 +66,7 @@ Ich habe leicht reden. Mich hat am Tisch auch einmal jemand gefragt, warum ich n
 
 „Ich schau halt auf meine Ernährung und auf meinen Körper und hau mir nicht jeden Fraß rein, wo Gift drin ist.“
 
-Das war ehrlich. Eine Grenze war es nicht, eher eine Lebensmittelkontrolle.
+Das war ehrlich. Eine Grenze war es nicht.
 
 **Für alle anderen am Tisch:** Wird jemand bedrängt, schieb das Wasser rüber und wechsle das Thema. Und wenn du weißt, was jemand isst, dann stell es ihm hin und lass es dort stehen. Ich schreibe das aus gegebenem Anlass.
 
@@ -151,6 +151,30 @@ In der Familie bleibt man, was man als Kind war: der Faule, die Brave, der aus d
 > **Deine Schwester:** *(setzt sich auf die Arbeitsplatte)* „Dann erzähl.“
 
 Der Teller steht jetzt hinten.
+
+## Zwei Brüder und ein Auto
+
+![Zwei Brüder stehen links und rechts von einem roten Auto.](bilder/{L}/brueder.png)
+
+Manchmal willst du mehr als deine Ruhe. Du willst den Abend retten, oder sogar den Menschen behalten. Dann hilft dir ein Soziologe: Erving Goffman hat schon 1955 beschrieben, dass unter Leuten jeder auf sein „Gesicht“ aufpasst, auf das Bild, das die anderen von ihm haben sollen.[^gesicht] **Wer es zu verlieren droht, gibt selten nach. Meistens legt er nach.** Also lass ihm eine Tür offen. Nicht ihm zuliebe. Wer in der Ecke steht, beißt.
+
+Noch einmal Ostern bei Gerda, diesmal vor dem Braten. Tom hat ein neues Auto. Jürgen, sein älterer Bruder, umrundet es vor dem Haus zweimal und tritt gegen einen Reifen. Warum, weiß er selbst nicht.
+
+**Jürgen** *(bei der Suppe, laut)*: „Unser Tom braucht halt was zum Angeben. Früher konnte er nicht mal ein Fahrrad flicken.“
+
+Toms erster Gedanke: *Du bist ja nur neidisch.* Sein zweiter: *Meins springt wenigstens an.* Beide sind gut. Beide kosten ihn den Abend.
+
+**Tom** *(Pause, Schluck Wasser)*: „Stimmt. Mein Fahrrad hast immer du repariert.“
+
+Stille. Jürgen hat mit einem Gegenschlag gerechnet und steht jetzt mit erhobenen Fäusten vor einem Kompliment.
+
+**Tom:** „Und das mit dem Angeben lass bitte. Das trifft mich. Willst du nachher eine Runde fahren?“
+
+**Jürgen:** „… Hat der Sitzheizung?“
+
+Hat er. Nach dem Schnaps sitzen zwei erwachsene Männer vor dem Haus im Auto, fahren nirgendwohin und vergleichen Stufe zwei mit Stufe drei.
+
+Erst der wahre Teil, dann die Bitte, dann ein Ausgang. Kommt derselbe Spruch nächstes Jahr wieder, sparst du dir das Kompliment und sagst gleich deinen Satz. Und wer dich Jahr für Jahr erniedrigt, dem schuldest du gar keinen Ausgang. „Nein, so nicht“, und dann gehst du.
 
 ## Wenn andere streiten
 

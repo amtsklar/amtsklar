@@ -8,7 +8,7 @@ A child gets to decide who they hug. Even if someone brought presents. They're g
 
 **Line for relatives:** "Eli decides who he hugs. He does a great high five."
 
-**Alternatives for Eli:** a wave, a high five, a secret handshake. Most grandmas can be won over instantly with a secret handshake.
+**Alternatives for Eli:** a wave, a high five, a secret handshake.
 
 If your child suddenly steers clear of one particular person, ask about it later, when it's quiet. If they tell you something, believe them, don't quiz them, and keep them away from that person. Then call the Childhelp hotline. The number is in the back. You can also call if your child says nothing and you still have a bad feeling.
 
@@ -40,7 +40,9 @@ If your child suddenly steers clear of one particular person, ask about it later
 >
 > **5:40.** Everybody says I'm overtired. I'm not overtired. I'm crying because of the corn.
 
-Chloe needed a sandwich at two, half an hour outside, and a room with a blanket and an audiobook in it. If dinner's called for two, feed the kids at two. You know when dinner's going to be.
+I read résumés for a living, and hardly anybody is this precise: times, places, witnesses. I'd hire her.
+
+What Chloe needed was a sandwich at two, half an hour outside, and a room with a blanket and an audiobook in it. If dinner's called for two, feed the kids at two. You know when dinner's going to be.
 
 Gifts work the same way, so practice beforehand: "Thank you for thinking of me." If you still get an honest "I already have that," laugh. You thought the same thing about the scented candle.
 
@@ -84,7 +86,7 @@ At ten past four, an uncle leans across the table. "So, Zoe! Where are we applyi
 
 At five, she's free. Her mother taps her watch. Zoe waves her off. Grandma's telling the one about climbing out her bedroom window at seventeen, and so far she's only made it to the garage roof.
 
-It only works if "free" means free. Not "right after you say goodbye to everybody."
+It only works if "free" means free.
 
 ## The Driveway: Mail
 

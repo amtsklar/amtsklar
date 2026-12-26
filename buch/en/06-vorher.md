@@ -140,7 +140,7 @@ Serve at one instead of five, put out snacks and good nonalcoholic drinks from t
 
 ## The Driveway: Thanksgiving Morning, 11:30 a.m.
 
-Back up a few hours. You've met the pie. This is how it spent the morning. Linda said two. It's eleven thirty, and Pete is four minutes from her house, in the Kroger parking lot, with the engine off.
+Back up a few hours. You've met the pie. Linda said two. It's eleven thirty, and Pete is four minutes from her house, in the Kroger parking lot, with the engine off.
 
 The pie is in the passenger seat, wearing the seat belt. Nobody's sat there in a while. The road map's still in the door pocket on that side, upside down. It's his third pie. The first two are out behind his garage, for the raccoons. The raccoons have passed.
 
