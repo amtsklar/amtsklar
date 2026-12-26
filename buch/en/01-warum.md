@@ -16,7 +16,7 @@ Which leaves the fights the pollsters don't ask about. Who's hosting. Who hosted
 
 **1. Expectation.** No other time of year comes with its own genre of music telling us how to feel. On a Tuesday in February, a grumpy father is a grumpy father. Next to a Christmas tree, he's a scandal.
 
-**2. Close quarters.** Ten people, one bathroom, and a thermostat set to seventy-eight by the only person wearing a cardigan. Somebody turns it down to seventy. Ten minutes later it's at seventy-nine, with interest. By four o'clock, three different people have gone to "look at the family photos" in that hallway, your brother-in-law is eating his pie on the back steps in a T-shirt, and the cardigan announces that there's a draft. An entire war has been fought without a word. They'll say it later, about something else.
+**2. Close quarters.** Ten people, one bathroom, and a thermostat set to seventy-eight by the only person wearing a cardigan. Somebody turns it down to seventy. Ten minutes later it's at seventy-nine, with interest. By four o'clock, three different people have gone to "look at the family photos" in that hallway, your brother-in-law is eating his pie on the back steps in a T-shirt, and the cardigan announces that there's a draft. An entire war has been fought without a word. The words come later, about something else.
 
 **3. Exhaustion.** You flew in on the busiest travel day of the year with a toddler and a connection in Charlotte. Now you're supposed to glow.
 

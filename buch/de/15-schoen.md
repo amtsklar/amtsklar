@@ -8,25 +8,13 @@ Nimm dir für jedes Treffen **ein** gutes Gespräch mit **einem** Menschen vor. 
 
 Wenn dieses eine Gespräch gelungen ist, war das Fest ein Erfolg. Egal, was Peter gesagt hat.
 
-## Fragen, die Türen öffnen
+## Und wenn das Gespräch nicht in Gang kommt
 
-Schreib sie auf Zettel, leg sie in eine Schüssel, jeder zieht eine:
+Dann frag etwas, das hier noch keiner gefragt hat. Was hast du mit deinem ersten Lohn gemacht? Was hast du als Kind angestellt, das niemand weiß? Welche Person, die heute nicht mehr da ist, hätten die Jungen kennen sollen? Die letzte Frage kann Tränen bringen, meistens die guten.
 
-- Was war dein erster Job, und was hast du mit dem ersten Geld gemacht?
-- Welches Essen schmeckt für dich nach Kindheit?
-- Wann hast du dieses Jahr am meisten gelacht?
-- Was hast du als Kind angestellt, das niemand weiß? (Vielleicht antwortet Oma. Halt dich fest.)
-- Welche Person, die heute nicht mehr da ist, sollten die Jungen gekannt haben?
+Wenn Oma ins Erzählen kommt, frag sie, ob das Handy mitlaufen darf. In zwanzig Jahren streitet ihr darum, wer die Aufnahme hat.
 
-Die letzte Frage kann Tränen bringen, meistens die guten.
-
-## Neue Traditionen, die wenig kosten
-
-- **Der Kochtausch:** Die, die nie kochen, kochen. Es wird mittelmäßig und unvergesslich.
-- **Der Spaziergang um drei:** Wer will, geht mit.
-- **Die Familienaufnahme:** Einer fragt, das Handy nimmt auf, Oma erzählt. Vorher um Erlaubnis bitten. In zwanzig Jahren streitet ihr darum, wer sie hat.
-- **Das Resteessen am 27.:** Jogginghose, keine Deko, keine Erwartungen. In vielen Familien heimlich der schönste Tag.
-- **Das Fest im Juli:** Gleiche Leute, Grillwürstchen, null Bedeutung. Wer sich nicht nur an den aufgeladensten Tagen des Jahres sieht, muss an denen auch nicht alles unterbringen.
+Und trefft euch im Juli. Gleiche Leute, Grillwürstchen, null Bedeutung. Wer sich nicht nur an den aufgeladensten Tagen des Jahres sieht, muss an denen auch nicht alles unterbringen.
 
 ## Und wenn er sich nie ändert?
 

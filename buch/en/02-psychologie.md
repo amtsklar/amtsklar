@@ -4,7 +4,7 @@ You chose your friends because you fit together. And when you stop fitting, you 
 
 So why do they do what they do? Usually it isn't malice so much as something they're protecting.
 
-**Two warnings before you read on:** You can't see inside anyone's head, so these are possibilities, not diagnoses. And understanding isn't excusing. You understand why a wasp stings.
+**Two warnings before you read on:** You can't see inside anyone's head, so these are possibilities, not diagnoses. And understanding isn't excusing.
 
 ## Ego: Big and Thin-Skinned
 
@@ -32,7 +32,7 @@ Your brother bought a boat. He's mentioned it. Now you're all standing in his si
 
 And there it is. You don't care about insurance. You have never once asked anybody about insurance.
 
-Hardly anyone is truly envious of the billionaire on TV, and he has a boat that carries a smaller boat. The psychologist Abraham Tesser explained this well: somebody else's success stings most when that person is **close to us** and happens to be good at exactly the thing **that matters to us.**[^closeness] So it matters whose fridge has had the picture of the boat on it since college.
+Hardly anyone is truly envious of the billionaire on TV, and he has a boat that carries a smaller boat. The psychologist Abraham Tesser explained this well: somebody else's success stings most when that person is **close to us** and happens to be good at exactly the thing **that matters to us.**[^closeness] So it isn't really about his boat. It's about the picture of a boat that's been on your fridge since college.
 
 Envy also comes in two varieties.[^envy] One says, *I want to get there, too.* The other says, *They shouldn't have that.* The first one starts saving. The second one says at dinner, "Well, must be nice to have that kind of money."
 

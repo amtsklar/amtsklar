@@ -14,13 +14,7 @@ Zu Frage 3: Kürzer ist oft besser. Vier gute Stunden schlagen drei zähe Tage. 
 
 Zu Frage 1 noch ein Wort von der Börse. Eine Option ist das Recht, etwas zu tun, aber nicht die Pflicht. Eine Einladung ist genau das. Nur in Familien wird sie gehandelt, als hättest du schon unterschrieben. Und noch etwas haben die beiden gemeinsam: Sie verlieren mit jeder Stunde an Wert. Um elf Uhr nachts hältst du nur noch, weil du auf eine Erholung hoffst. Es kommt keine. Es kommt Onkel Peter mit dem Eierlikör.
 
-## Das Gespräch, das vorher stattfinden muss
-
-Manche Dinge gehören weder an den Tisch noch unter den Teppich. Das Erbe. Die Pflege der Eltern. Der Kredit. Die Sache von 2009.
-
-Wenn du weißt, dass so etwas im Raum steht, zieh es aus dem Fest heraus:
-
-> „Ich möchte mit dir über das Haus reden, aber nicht zu Weihnachten. Passt dir der 10. Januar?“
+Und falls eine alte Sache im Raum steht, das Erbe, die Pflege der Eltern, der Kredit: Zieh sie aus dem Fest heraus. „Ich möchte mit dir über das Haus reden, aber nicht zu Weihnachten. Passt dir der 10. Januar?“
 
 ## Drei Wochen vorher: Fakten verschicken
 
@@ -64,35 +58,21 @@ Beachte, was fehlt: eine Entschuldigung und eine Begründung. Die Geschenke sind
 
 Einundvierzig Nachrichten, und keiner ist für die Getränke zuständig. Frag also nicht die Gruppe, wer was mitbringt. Schick eine Liste mit Namen, und lass Jürgen die Chips.
 
-## Zwei Wochen vorher: Verbündete suchen
+## Zwei Wochen vorher: zwei Anrufe
 
-In jeder Familie verdreht mindestens einer an derselben Stelle die Augen wie du. Ruf ihn an und macht aus, wer wem beispringt. Es ist viel leichter, jemand anderen zu verteidigen als sich selbst.
+**Der leichte.** In jeder Familie verdreht mindestens einer an derselben Stelle die Augen wie du. Ruf ihn an und macht aus, wer wem beispringt. Dazu braucht ihr ein **Codewort** für „Rette mich“. „Hast du den Schlüssel gesehen?“ ist gut. „Ist noch Senf da?“ ist schlecht. Dann bekommst du Senf.
 
-Dazu braucht ihr ein **Codewort** für „Rette mich“. „Hast du den Schlüssel gesehen?“ ist gut. „Ist noch Senf da?“ ist schlecht. Dann bekommst du Senf.
-
-## Und der Schwierige selbst? Ruf ihn an.
-
-Das vergessen fast alle: Die ganze Familie redet **über** Onkel Peter, und keiner redet **mit** ihm. Dabei ist ein Anruf vorher viel leichter als ein Satz vor Publikum:
+**Der schwere.** Die ganze Familie redet **über** Onkel Peter, und keiner redet **mit** ihm. Dabei ist ein Anruf vorher viel leichter als ein Satz vor Publikum:
 
 > „Peter, ich freu mich auf dich. Eine Bitte: Politik halt ich dieses Jahr nicht aus. Bringst du dafür den Kindern Pokern bei?“
 
-Eine Freude, eine Bitte, eine Aufgabe. So hat es auch Lena in Kapitel 4 gemacht. Gestichelt hat er trotzdem. Aber er stand mit einem Stollen vor der Tür, und sie hatte ihren Satz schon fertig. Am Telefon verliert auch keiner das Gesicht, es schaut ja keiner zu. (Das gilt für Nervensägen. Wer dir Angst macht, bekommt keinen Anruf.)
+Eine Freude, eine Bitte, eine Aufgabe. So hat es auch Lena in Kapitel 4 gemacht. Gestichelt hat er trotzdem. Aber er stand mit einem Stollen vor der Tür, und sie hatte ihren Satz schon fertig. Am Telefon verliert auch keiner das Gesicht, es schaut ja keiner zu. (Wer dir Angst macht, bekommt keinen Anruf.)
 
-## Eine Woche vorher: Wenn-dann-Sätze
+## Eine Woche vorher: ein Zettel
 
-Gute Vorsätze („Dieses Jahr bleib ich ruhig“) halten ungefähr bis zur Vorspeise. Besser ist ein Plan mit Auslöser:
+„Dieses Jahr bleib ich ruhig“ hält ungefähr bis zur Vorspeise. Besser ist ein Plan mit Auslöser: **Wenn** Onkel Peter von der Politik anfängt, **dann** frag ich ihn nach unserem Dach. **Wenn** meine Stimme lauter wird, **dann** geh ich zehn Minuten raus. Diese Bauart ist gut untersucht und schlägt den bloßen Vorsatz deutlich.[^wenndann] Zwei, höchstens drei davon passen auf einen Zettel, und der Zettel passt in die Hosentasche.
 
-- **Wenn** Onkel Peter von der Politik anfängt, **dann** frag ich ihn nach unserem Dach.
-- **Wenn** meine Mutter meinen Teller kommentiert, **dann** sag ich: „Darüber rede ich nicht.“
-- **Wenn** ich merke, dass meine Stimme lauter wird, **dann** geh ich zehn Minuten raus.
-
-Diese Bauart ist gut untersucht und schlägt den bloßen Vorsatz deutlich.[^wenndann] Nimm höchstens drei und steck den Zettel ein.
-
-## Erst essen oder erst Bescherung?
-
-In Amerika ist Weihnachten nach einem Tag vorbei. Wir haben zweieinhalb. Klärt für Heiligabend vorher diese eine Frage, denn am Tisch sitzen zwei Familien, und jede hält ihre Reihenfolge für ein Naturgesetz. Einfachste Regel: Wer einlädt, entscheidet. Außer es sind kleine Kinder da. Dann entscheiden die.
-
-Für den ersten Feiertag plant ihr den Spaziergang ein, und zwar bevor es dunkel wird, also ungefähr um elf. Am zweiten sind alle satt und keiner will noch. Da reicht Kaffee und Kuchen, von drei bis fünf.
+Und klärt noch, ob ihr zuerst esst oder zuerst beschert, denn am Tisch sitzen zwei Familien, und jede hält ihre Reihenfolge für ein Naturgesetz. Wer einlädt, entscheidet. Außer es sind kleine Kinder da. Dann entscheiden die.
 
 ## Die Sitzordnung: Ein Küchendrama
 

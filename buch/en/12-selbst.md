@@ -106,7 +106,7 @@ She can hear his kitchen clock.
 
 So here it is, the sentence. It's been on the tip of her tongue for almost three years, and every time, she would have said it to win. She waits until it doesn't feel like that anymore.
 
-"I wrote Carol's. The one Linda read. She asked me to. We should have told you."
+"I wrote Carol's. The one Linda read. Linda asked me to. We should have told you."
 
 Nothing, for a long time. Just the clock.
 

@@ -41,7 +41,7 @@ Erfinde keine Grippe. Sonst steht Tante Gerda mit Hühnersuppe vor der Tür, und
 
 Schuldgefühle sind dabei normal. Sie kommen auch, wenn du alles richtig machst.
 
-**Wenn du an Feiertagen arbeitest:** In der Pflege, in der Küche, bei der Polizei und an der Tankstelle kennt man das. „Ich hab Dienst“ reicht als Erklärung, und ein schlechtes Gewissen schuldest du niemandem obendrauf. Such dir ein eigenes Datum: Weihnachten am 28. schmeckt genauso. Und falls du dich heimlich freiwillig für den Dienst gemeldet hast: Dieses Buch verrät nichts.
+**Wenn du an Feiertagen arbeitest:** In der Pflege, in der Küche, bei der Polizei und an der Tankstelle kennt man das. „Ich hab Dienst“ reicht als Erklärung, und ein schlechtes Gewissen schuldest du niemandem obendrauf. Such dir ein eigenes Datum: Weihnachten am 28. schmeckt genauso. Und falls du dich heimlich freiwillig für den Dienst gemeldet hast: Schau auf die Liste. Du bist nicht der Einzige.
 
 ## Wenn der Kontakt ganz abbricht
 
@@ -59,17 +59,13 @@ Man trauert, auch wenn die Entscheidung richtig war. Oft trauert man um die Mutt
 
 Und es kommen Boten. Der Bruder, die Tante, der Vater: „Sie meint es doch nicht so. Ruf sie halt an.“ Der Satz dafür: „Ich weiß, dass du es gut meinst. Das ist eine Sache zwischen ihr und mir, und ich will dich da nicht hineinziehen.“
 
-## Wenn Worte Gewalt sind
-
-Es gibt etwas zwischen „ein bisschen taktlos“ und einem Schlag. Wenn dich jemand über Jahre abwertet, beschämt, vor anderen kleinmacht oder dir einredet, du hättest dir alles nur eingebildet, dann ist das seelische Gewalt. Sie hinterlässt keine blauen Flecken, und deshalb fragen sich viele jahrelang, ob sie übertreiben.
-
-Du musst dafür keinen passenden Satz finden. Du hast es nicht ausgelöst, indem du falsch reagiert hast. Du darfst dich schützen. Die Beratungsstellen am Ende des Buches sind auch dafür da, nicht erst, wenn jemand zuschlägt.
-
-So kann Abstand klingen: „Ich melde mich, wenn ich so weit bin. Bis dahin bitte keine Anrufe.“ Du musst ihn nicht begründen und nicht beweisen, dass es schlimm genug war.
-
 ## Wenn es nicht mehr um Benehmen geht
 
-Bei Gewalt, Drohungen, Übergriffen oder Angst gelten die Tipps in diesem Buch **nicht**. Kein Zähmsatz, kein Anerkennen, kein „für die Oma“. Dann ist es richtig, wegzugehen und Hilfe zu holen, auch am 24. Dezember, auch mitten im Essen. Wenn du Angst hast, was beim Weggehen passiert, plan es nach Möglichkeit vorher mit einer Beratungsstelle. Bei akuter Gefahr ruf die Polizei. Die Nummern stehen am Ende.
+Bei Gewalt, Drohungen, Übergriffen oder Angst gelten die Tipps in diesem Buch **nicht**. Dann ist es richtig, wegzugehen und Hilfe zu holen, auch am 24. Dezember, auch mitten im Essen. Wenn du Angst hast, was beim Weggehen passiert, plan es nach Möglichkeit vorher mit einer Beratungsstelle. Bei akuter Gefahr ruf die Polizei.
+
+**Worte zählen mit.** Wenn dich jemand über Jahre abwertet, beschämt oder dir einredet, du hättest dir alles nur eingebildet, dann ist das seelische Gewalt. Sie hinterlässt keine blauen Flecken, und deshalb fragen sich viele jahrelang, ob sie übertreiben. Du hast es nicht ausgelöst, indem du falsch reagiert hast, und du musst nicht beweisen, dass es schlimm genug war. „Ich melde mich, wenn ich so weit bin. Bis dahin bitte keine Anrufe“ reicht.
+
+Die Nummern stehen am Ende. Sie sind für beides da.
 
 ## Nora fährt nicht hin
 

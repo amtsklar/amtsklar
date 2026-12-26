@@ -73,7 +73,7 @@ Spielen wir die Szene noch einmal. Peter steht, der Stuhl liegt, und diesmal wol
 >
 > *(Gut. Leiser werden, langsamer werden, kurze Sätze.)*
 >
-> **Lena:** „Kinder, wer hilft mir in der Küche?“
+> **Lena:** „Kommt, wer hilft mir in der Küche?“
 >
 > *(Sehr gut. Ohne Zuschauer gibt es weniger zu verteidigen.)*
 >
@@ -85,7 +85,7 @@ Vielleicht geht Peter trotzdem. Aber er geht langsamer, und er nimmt den Mantel 
 
 Und du? Für dich selbst reichen drei Dinge: beide Füße auf den Boden, drei Atemzüge, bei denen du länger aus- als einatmest, und die Frage, ob es wirklich brennt oder nur laut ist. Liegt der böse Satz schon auf der Zunge, geh aufs Klo. Auf dem Klo hat noch nie jemand etwas gesagt, das er an Ostern zurücknehmen musste.
 
-Und wenn es doch brennt, wenn also jemand droht, wirft, schlägt, dir den Weg versperrt oder du Angst vor ihm hast: Dann gilt dein Alarm. Bring dich und die Kinder in Sicherheit und hol Hilfe. Dafür gibt es Kapitel 14 und die Nummern am Ende.
+Und wenn es doch brennt, weil jemand droht, schlägt oder dir Angst macht, gilt dein Alarm. Bring dich und die Kinder in Sicherheit und hol Hilfe. Die Nummern stehen am Ende.
 
 ## Windstärke am Tisch
 

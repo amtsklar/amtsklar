@@ -6,7 +6,7 @@ Vielleicht ist es der Onkel, der nach dem zweiten Bier die Welt erklärt. Vielle
 
 Oder die Schwiegermutter. Sie fährt mit dem Finger über dein Regal und schaut dann den Finger an. Sie sagt nichts. Sie holt ein Taschentuch heraus, wischt den Finger ab, faltet das Taschentuch zusammen und steckt es wieder ein. Du fragst dich, was sie damit vorhat. Du siehst es vor dir: eine Schublade bei ihr zu Hause, lauter gefaltete Taschentücher, beschriftet nach Jahrgang. Und eines Tages, wenn du sagst, bei euch sei es doch immer sauber gewesen, macht sie die Schublade auf.
 
-Den Rest des Jahres geht das. Ihr seht euch nicht. Dann kommt ein Feiertag, und plötzlich sitzt ihr zu elft um einen Tisch für acht, das Fleisch ist trocken, das Zimmer ist zu heiß, und jemand sagt: „Man wird ja wohl noch fragen dürfen.“
+Den Rest des Jahres geht das gut, denn ihr seht euch nicht. Dann kommt ein Feiertag, und plötzlich sitzt ihr zu elft um einen Tisch für acht, das Fleisch ist trocken, das Zimmer ist zu heiß, und jemand sagt: „Man wird ja wohl noch fragen dürfen.“
 
 Dieses Buch ist für genau diesen Moment und für die vier Wochen davor. Andere Menschen umbauen kann es nicht. Aber du bestimmst, was du fütterst, wie lange du bleibst und wo die Tür ist. Du zähmst nicht den Onkel, du zähmst den Abend. Erstaunlich oft reicht das.
 

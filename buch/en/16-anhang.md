@@ -1,58 +1,16 @@
-# 33 Lines for Every Occasion
+# Twelve Lines for Every Occasion
 
-**When someone takes a dig**
+**When someone gets a dig in:** "What do you mean by that?" Or: "Want to try that one again?"
 
-1. "What do you mean by that?"
-2. "That wasn't kind."
-3. "I don't think that's funny."
-4. "Want to try that one again?"
-5. "I'm just going to let that sit."
+**When someone pries:** "I'm keeping that one to myself. How was your vacation?" Or: "Why do you ask?"
 
-**When someone pries**
+**When someone knows better:** "That's how we do it at our house." Or: "Tell me about it later. Right now I want to eat."
 
-6. "If there's news, you'll hear it."
-7. "I'm keeping that one to myself."
-8. "Why do you ask?"
-9. "Next question, please."
-10. "I don't discuss that. How was your vacation?"
+**When it gets loud:** "I want to hear this. Just not at this volume." Or: "We don't talk about people that way here."
 
-**When it's about your job or your money**
+**When you want to leave:** "We're heading out. It was good to see you." Or: "I'd love to take some of that pie with me."
 
-11. "Enough to bring the pie."
-12. "It's my day off. New topic."
-13. "You can ask. I'm just not answering."
-
-**When someone knows better**
-
-14. "Thanks, I'll think about it."
-15. "That's how we do it at our house."
-16. "I see it differently, and that's okay."
-17. "Tell me about it later. Right now I want to eat."
-18. "You could be right. You could also be eating pie." *(Only for people with a sense of humor.)*
-
-**When it gets loud**
-
-19. "I don't want to fight today."
-20. "That's important. Let's talk about it Sunday."
-21. "I want to hear this. Just not at this volume."
-22. "Let's take ten minutes."
-23. "We don't talk about people that way here."
-
-**When you want to leave**
-
-24. "We're heading out. It was good to see you."
-25. "I'm tired, and I'm going home now."
-26. "No, really, we have to go. But thank you."
-27. "I'd love to take some of that pie with me."
-28. "Let's talk on the phone." *(Only if you mean it.)*
-
-**When it was you**
-
-29. "That was unfair of me."
-30. "You're right." *(The rarest words at any family holiday.)*
-31. "Can I start over?"
-32. "I didn't know that. Thank you for telling me."
-33. "I'm sorry." *(Period. No "but.")*
+**When it was you:** "Can I start over?" Or: "You're right." *(The rarest words at any family holiday.)*
 
 # Family Holiday Bingo
 
@@ -81,45 +39,7 @@
 
 *The last column is mandatory. If you're stuck, write "the drive home."*
 
-# The Checklist
-
-**Four weeks out**
-
-- ☐ Do I want to go? How many hours?
-- ☐ My goal in one sentence
-- ☐ Touchy subject moved to its own date
-
-**Three weeks out**
-
-- ☐ Message sent: arrival, departure, what we're bringing, gift rule
-- ☐ Place to sleep sorted out
-
-**Two weeks out**
-
-- ☐ Allies called, code phrase agreed on
-- ☐ Called the difficult one (only the annoying kind, never someone who scares you or cuts you down)
-
-**One week out**
-
-- ☐ If-then plans written down (three at most)
-
-**The night before**
-
-- ☐ Five-minute briefing with my partner
-
-**The day of**
-
-- ☐ Ate something
-- ☐ Parked for a clean getaway
-- ☐ Note in my pocket
-- ☐ One good conversation with one person
-
-**Afterward**
-
-- ☐ Sunday call
-- ☐ Three lines in the decorations box, one in the logbook
-
-## Who's Who
+# Who's Who
 
 - **Grandma:** mother of Linda, Pete, and one who got away. Hears everything, unless you need something.
 - **Aunt Linda:** has hosted since 1994.

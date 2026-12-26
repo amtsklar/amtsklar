@@ -38,22 +38,11 @@ One study followed 120 married couples for two years. In the second year, half o
 
 ## An Apology That Works
 
-A good apology has four parts and takes fifteen seconds:
+Go back and look at what Rachel said in her socks. What she did, who was there, that it was wrong, and what she'll do differently. Four parts, ten seconds, no "but."
 
-1. **What I did:** "I yelled at you in front of everyone."
-2. **What it caused:** "That was humiliating, and the kids heard it."
-3. **No excuse:** "It was wrong."
-4. **What changes now:** "Next time I'll walk out before I get loud."
+With "I'm sorry **if** you feel hurt," you're apologizing for the other person's feelings. With "I'm sorry, **but** you started it," you're not apologizing.
 
-These do **not** work:
-
-- "I'm sorry **if** you feel hurt." (You're apologizing for the other person's feelings.)
-- "I'm sorry, **but** you started it." (Everything before the "but" is deleted.)
-- "I already said I was sorry!" (Apparently it didn't take.)
-
-And then you have to live with the fact that the other person doesn't say "It's fine" right away. An apology is a delivery. You leave it at the door. You don't wait around for a signature.
-
-Don't learn this part from me. Learn it from Rachel. She got most of it done in her socks.
+And then you have to live with it if nobody goes to get the slippers. An apology is a delivery. You leave it at the door. You don't wait around for a signature.
 
 ## If You're Waiting for an Apology
 
@@ -63,23 +52,25 @@ You can say once, clearly, what you need: "What you said at the table hurt me. I
 
 ## The Sunday Call
 
-A few days later, pick a quiet moment and call. Don't text, call. Three questions are enough:
+A few days later, Rachel calls. She has three questions written on the back of a receipt.
 
-1. "What did it look like from your chair?"
-2. "What was the worst part for you?"
-3. "What do we do differently next time?"
+"What was it like for you?"
 
-One agreement is enough. Thirty years won't fit into one phone call.
+"Drafty."
 
-## Debriefing Yourself
+"No, really."
 
-Before you forget, write down three lines:
+For a while her sister doesn't say anything. "The kids asked if you guys are still coming next year."
 
-- This worked:
-- This was the moment it tipped:
-- Next year I'll do exactly one thing differently:
+The second question was going to be what the worst part was. Rachel crosses it out.
 
-Put the note in the box with the holiday decorations. You'll find it again exactly when you need it.
+"So what do we do differently next time?"
+
+"We put in a real door."
+
+In the end they settle on one word. Whoever notices she's getting loud says "slippers" and goes outside. That's the whole agreement. Thirty years won't fit into one phone call.
+
+Pick a quiet day like that yourself, and call instead of texting. Then put the holiday in the logbook in the back, while you still remember where it tipped.
 
 ## The Performance Review
 
@@ -87,7 +78,7 @@ In a performance review, nobody ever writes that a person was unbearable. You wr
 
 > **Annual Review: Uncle Pete**
 >
-> **Period covered:** Thanksgiving before last, 1:50 p.m. to 4:52 p.m.
+> **Period covered:** The Turkey Thing, 1:50 p.m. to 4:52 p.m.
 >
 > **Expertise:** All subjects. Shares it proactively.
 >
@@ -101,6 +92,6 @@ In a performance review, nobody ever writes that a person was unbearable. You wr
 >
 > **Overall:** Meets expectations.
 
-Last year's review is one line long: "Did the dishes."
+The following year's review is one line long: "Did the dishes."
 
 

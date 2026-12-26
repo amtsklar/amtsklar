@@ -40,7 +40,7 @@ If your child suddenly steers clear of one particular person, ask about it later
 >
 > **5:40.** Everybody says I'm overtired. I'm not overtired. I'm crying because of the corn.
 
-It isn't the corn. Chloe needed a sandwich at two, half an hour outside, and a room with a blanket and an audiobook in it. If dinner's called for two, feed the kids at two. You know when dinner's going to be.
+Chloe needed a sandwich at two, half an hour outside, and a room with a blanket and an audiobook in it. If dinner's called for two, feed the kids at two. You know when dinner's going to be.
 
 Gifts work the same way, so practice beforehand: "Thank you for thinking of me." If you still get an honest "I already have that," laugh. You thought the same thing about the scented candle.
 
@@ -48,7 +48,7 @@ And around six, you say, "The kids are exhausted." It's the best exit line there
 
 ## When the Grown-Ups Fight
 
-Kids notice a fight long before it gets loud. Not every disagreement is bad for them. What's hard is when they don't get told what's going on, and when it never ends.
+Kids notice a fight long before it gets loud. Not every disagreement is bad for them. What's hard on them is a fight nobody explains, or one that never ends.
 
 Three things to say afterward:
 

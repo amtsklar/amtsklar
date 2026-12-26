@@ -85,7 +85,7 @@ Maybe Pete still leaves. But he leaves slower, he takes his glasses, and he gets
 
 And you? For yourself, three things are enough: both feet on the floor, three breaths that are longer going out than coming in, and the question of whether something's really on fire or just loud. If the mean line's already on the tip of your tongue, go to the garage fridge. No trip to the garage fridge has ever been questioned.
 
-And if something is on fire, meaning somebody threatens, throws things, hits, blocks your way, or scares you: then your alarm is right. Get yourself and the kids to safety and get help. That's what Chapter 14 and the numbers in the back are for.
+And if something is on fire, because somebody threatens, hits, or scares you, then your alarm is right. Get yourself and the kids to safety and get help. The numbers are in the back.
 
 ## The Family Storm Scale
 
@@ -112,4 +112,4 @@ It works for couples, too. One of you mumbles "two," and the other one gets the 
 
 (Threatening, hitting, and throwing things aren't on the scale. That's not weather. That's somebody doing it.)
 
-And when is the storm over? Later than anybody thinks. Ten minutes of fresh air will get you back in your chair. It won't get you through a heart-to-heart. At 5:05, the most anybody has to do is move a car.
+And when is the storm over? Later than anybody thinks. Ten minutes of fresh air will get you back in your chair. It won't get you through a heart-to-heart. Until then, the most anybody has to do is move a car.

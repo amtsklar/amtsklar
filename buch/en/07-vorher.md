@@ -14,13 +14,7 @@ About question 3: shorter is often better. Four good hours beat three grim days.
 
 One more word on question 1, from the stock market. An option is the right to do something, not the obligation. So is an invitation. And both lose value by the hour. By eleven at night, you're only holding on because you're hoping for a rebound. There is no rebound. There's cold coffee and somebody saying, "While I've got you all here."
 
-## The Conversation That Has to Happen First
-
-Some things belong neither on the table nor under the rug. The inheritance. Caring for Mom and Dad. The loan. The thing at the lake.
-
-If you know something like that is in the room, take it out of the holiday:
-
-> "I want to talk with you about the house, just not on Christmas. Does January 10 work?"
+And if there's something old in the room, the inheritance, caring for Mom and Dad, the loan, take it out of the holiday: "I want to talk with you about the house, just not on Christmas. Does January 10 work?"
 
 ## Three Weeks Out: Send the Facts
 
@@ -68,38 +62,21 @@ Notice what's missing: an apology and an explanation. The gifts are a question, 
 
 Forty-one messages, and the potatoes are still an open position. So don't ask the group who's bringing what. Send a list with names on it, and leave Greg the chips.
 
-## Two Weeks Out: Find Your Allies
+## Two Weeks Out: Two Phone Calls
 
-Every family has at least one person who rolls their eyes at the same moment you do. Call them, and agree on who steps in for whom. It's much easier to defend someone else than yourself.
+**The easy one.** Every family has at least one person who rolls their eyes at the same moment you do. Call them, and agree on who steps in for whom. You'll need a **code phrase** for "rescue me." "Have you seen my keys?" is good. "Mayday" is not. Neither is "Have you seen my keys?" while you're holding them.
 
-You'll need a **code phrase** for "rescue me." "Have you seen my keys?" is good. "Mayday" is not. Neither is "Have you seen my keys?" while you're holding them.
-
-## And the Difficult One? Call Him.
-
-Almost everybody forgets this: the whole family talks **about** Uncle Pete, and hardly anyone talks **to** him. Yet a phone call beforehand is so much easier than a line in front of an audience:
+**The hard one.** The whole family talks **about** Uncle Pete, and hardly anyone talks **to** him. Yet a phone call beforehand is so much easier than a line in front of an audience:
 
 > "Pete, I'm looking forward to seeing you. One favor: I can't do politics this year. Would you teach the kids poker instead?"
 
-One nice thing, one request, one job. That's how Megan did it, too, back in Chapter 4. As you've read, it didn't stop the crack. It got him to the door with a pie, and it meant she had her line ready. He doesn't lose face in front of anyone. (This is for people who get on your nerves. Someone who scares you doesn't get a call.)
+One nice thing, one request, one job. That's how Megan did it, too, back in Chapter 4. As you've read, it didn't stop the crack. It got him to the door with a pie, and it meant she had her line ready. (Someone who scares you doesn't get a call.)
 
-## One Week Out: If-Then Plans
+## One Week Out: One Note
 
-Good intentions ("This year I'll stay calm") last until roughly the appetizers. A plan with a trigger works better:
+"This year I'll stay calm" lasts until somebody takes your coat. A plan with a trigger works better: **If** Uncle Pete starts in on politics, **then** I'll ask him about his truck. **If** my voice gets louder, **then** I'll step outside for ten minutes. This format is well studied and clearly beats good intentions alone.[^ifthen] Two or three will fit on a note, and the note will fit in your pocket.
 
-- **If** Uncle Pete starts in on politics, **then** I'll ask him about his truck.
-- **If** my mother comments on what I'm eating, **then** I'll say, "I don't discuss that."
-- **If** I notice my voice getting louder, **then** I'll step outside for ten minutes.
-
-This format is well studied and clearly beats good intentions alone.[^ifthen] Three at most, on a note in your pocket.
-
-## If You're Flying In
-
-Fish and visitors stink in three days, said Benjamin Franklin, and he never shared an air mattress. A few rules from people who've done it:
-
-- **Rent the car.** Yes, your dad offered to pick you up. A person without a car is a hostage with a carry-on.
-- **Day one is for hugging, day two is for the holiday, day three is for leaving.** By day four, somebody will bring up your haircut.
-- **Schedule an errand a day.** Costco, a run, "I promised I'd see a friend." You'll come back nicer. So will they.
-- **Book the flight home before you book the flight there.** "Our flight's at eleven" ends every goodbye discussion.
+And if you're flying in, **rent the car.** Yes, your dad offered to pick you up. A person without a car is a hostage with a carry-on. Day one is for hugging, day two is for the holiday, and day three is for leaving. By day four, somebody will bring up your haircut.
 
 ## The Seating Chart: A Kitchen Drama
 

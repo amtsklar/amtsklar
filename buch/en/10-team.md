@@ -38,13 +38,31 @@ That's forty quiet miles.
 
 A year later, the second week of December, Mark is out in the garage with the door shut, so the kids won't hear, on the phone. "Dad, no part-time jokes this year." Pause. "Yeah, it does. It bothers *me*." Long pause. "No, she didn't put me up to it."
 
-Christmas dinner. His father raises his glass. He looks at Kim. He looks at Mark. "Good potatoes," he says.
+On Christmas they sit in the car outside his parents' house for a minute. The kids are already leaning on the doorbell.
 
-Around eight, something slips out anyway, about daycare. This time Mark puts down his fork.
+"What are you dreading most?" says Mark.
+
+"You studying the potatoes."
+
+He nods. "How will I know you need me?"
+
+"I'll pass you the green beans."
+
+"What if I just want green beans?"
+
+"Nobody just wants green beans, Mark."
+
+At dinner, his father raises his glass. He looks at Kim. He looks at Mark. "Good potatoes," he says.
+
+Around eight, something slips out anyway, about daycare. Kim doesn't say a word. She passes Mark the green beans.
+
+Mark puts down his fork.
 
 "Dad."
 
 His father reaches for the potatoes.
+
+**You can borrow that minute in the car,** with or without a vegetable: What are you dreading? How will I know you need help? What should I do then: step in, distract, or go outside with you? And when are we leaving? On the drive home, a lot of couples aren't fighting about the mother-in-law. They're fighting because one of them said nothing, or the wrong thing.
 
 ## "Honey, Just Let It Go"
 
@@ -55,17 +73,6 @@ He stormed out, and you're the one who's supposed to be quieter. There's a reaso
 Tell her: "Mom, I didn't start it. If you want peace, talk to him." And if she looks sad: "I know you're stuck in the middle. I'd like to get you out of there."
 
 Maybe she never talks to him. That still doesn't make it your job.
-
-## The Five-Minute Briefing
-
-Before you leave, in the car or, better, the night before, go over this:
-
-1. What are you dreading most today?
-2. How will I know you need help?
-3. What should I do then? Step in, distract, or go outside with you?
-4. When are we leaving? And who says it?
-
-If you only get through one, make it number 3. On the drive home, a lot of couples aren't fighting about the mother-in-law. They're fighting because one of them said nothing, or the wrong thing.
 
 ## Whose House This Year?
 

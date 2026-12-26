@@ -6,7 +6,7 @@ Bei Freunden meldet man sich irgendwann einfach nicht mehr. Familie ist ein unbe
 
 Warum also tun sie, was sie tun? Meistens steckt keine Bosheit dahinter, sondern etwas, das sie beschützen.
 
-**Zwei Warnungen, bevor du weiterliest:** Du kannst niemandem in den Kopf schauen. Was hier steht, sind Möglichkeiten und keine Diagnosen. Und: Verstehen heißt nicht entschuldigen. Du verstehst auch, warum eine Wespe sticht.
+**Zwei Warnungen, bevor du weiterliest:** Du kannst niemandem in den Kopf schauen. Was hier steht, sind Möglichkeiten und keine Diagnosen. Und: Verstehen heißt nicht entschuldigen.
 
 ## Das Ego: groß und dünnhäutig
 

@@ -41,7 +41,7 @@ Don't fake the flu. Somebody will show up with soup, and now you're having Thank
 
 Feeling guilty is normal. It shows up even when you're doing everything right.
 
-**If you're working the holiday:** Nurses, cooks, cops, and gas station clerks know this one. "I'm working" is all the explanation anyone needs, and you don't owe them guilt on top of it. Pick your own date: Thanksgiving on Saturday tastes exactly the same. And if you secretly volunteered for that shift, this book won't tell.
+**If you're working the holiday:** Nurses, cooks, cops, and gas station clerks know this one. "I'm working" is all the explanation anyone needs, and you don't owe them guilt on top of it. Pick your own date: Thanksgiving on Saturday tastes exactly the same. And if you secretly volunteered for that shift, look at the sign-up sheet. You weren't the first.
 
 ## When Contact Ends Completely
 
@@ -59,17 +59,13 @@ You grieve, even when the decision was right. Often you're grieving the mother o
 
 And there will be messengers. Your brother, your aunt, your dad: "She doesn't mean it. Just call her." The line for this: "I know you mean well. This is between her and me. I don't want to put you in the middle."
 
-## When Words Are Abuse
-
-There's something between "a little tactless" and being hit. If someone puts you down for years, shames you, humiliates you in front of others, or convinces you that you imagined it all, that's emotional abuse. It doesn't leave bruises, which is why so many people spend years wondering if they're overreacting.
-
-You don't have to find the right line for that. You didn't cause it by reacting the wrong way. You're allowed to protect yourself. The hotlines in the back of this book are there for this, too, not only once somebody gets hit.
-
-Distance can sound like this: "I'll be in touch when I'm ready. Until then, please don't call." You don't have to give reasons, and you don't have to prove it was bad enough.
-
 ## When It's Not About Manners Anymore
 
-With violence, threats, assault, or fear, the tips in this book do **not** apply. No taming line, no acknowledging, no "for Grandma's sake." Then leaving and getting help is right, even on Christmas Eve, even in the middle of dinner. If you're afraid of what happens when you leave, call a hotline first if you can. They'll help you plan a safe way out. In immediate danger, call 911. The numbers are in the back.
+With violence, threats, assault, or fear, the tips in this book do **not** apply. Then leaving and getting help is right, even on Christmas Eve, even in the middle of dinner. If you're afraid of what happens when you leave, call a hotline first if you can. They'll help you plan a safe way out. In immediate danger, call 911.
+
+**Words count, too.** If someone puts you down for years, shames you, or convinces you that you imagined it all, that's emotional abuse. It doesn't leave bruises, which is why so many people spend years wondering if they're overreacting. You didn't cause it by reacting the wrong way, and you don't have to prove it was bad enough. "I'll be in touch when I'm ready. Until then, please don't call" will do.
+
+The numbers are in the back. They're there for both.
 
 ## Nicole Stays Home
 

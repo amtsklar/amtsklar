@@ -38,7 +38,7 @@ People with shirts do the same thing. Corner a man in front of an audience, and 
 
 **The next-year test:** Imagine your line being retold at next year's dinner. Do you want to be the one who said it? If yes, let it fly. If no: mashed potatoes.
 
-## What If You're the One Who Gets Loud?
+## What If You're the One Who Loses It?
 
 Then find your **early sign.** Almost everyone has one: the jaw, the hot ears, the voice that slides up a notch. At that point you still have a choice, and ten seconds later you barely do. So say it: "I can tell I'm getting loud. I'm going to step out for a minute, and I'll be back." The second part matters. If you just leave, everybody else is still sitting there in your headlights.
 
@@ -67,7 +67,7 @@ It sounds unfair. *They* were mean, and *you're* supposed to go easy on them? No
 
 ![Two brothers stand on either side of a red car.](bilder/{L}/brueder.png)
 
-Josh, Megan's husband, has a new car. His older brother, Greg, walks around it in the driveway like a TSA agent.
+Easter Sunday. Josh, Megan's husband, has a new car. His older brother, Greg, walks around it in the driveway like a TSA agent.
 
 **Greg** *(later, at the table, loudly)*: "Joshy's gotta have something to show off. The guy couldn't even fix a bike."
 

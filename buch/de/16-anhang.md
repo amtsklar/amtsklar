@@ -1,58 +1,16 @@
-# 33 Sätze für alle Fälle
+# Zwölf Sätze für alle Fälle
 
-**Wenn jemand stichelt**
+**Wenn jemand stichelt:** „Wie meinst du das?“ Oder: „Sag das bitte noch einmal, so, wie du es meinst.“
 
-1. „Wie meinst du das?“
-2. „Das war jetzt nicht nett.“
-3. „Ich find's nicht lustig.“
-4. „Sag das bitte noch einmal, so, wie du es meinst.“
-5. „Den Satz lass ich bei dir.“
+**Wenn jemand bohrt:** „Das behalt ich für mich. Wie war dein Urlaub?“ Oder: „Warum interessiert dich das?“
 
-**Wenn jemand bohrt**
+**Wenn jemand alles besser weiß:** „Bei uns machen wir das so.“ Oder: „Erzähl mir das nachher in Ruhe. Jetzt will ich essen.“
 
-6. „Wenn es etwas zu erzählen gibt, erzähl ich es.“
-7. „Das behalt ich für mich.“
-8. „Warum interessiert dich das?“
-9. „Nächste Frage, bitte.“
-10. „Darüber rede ich nicht. Wie war dein Urlaub?“
+**Wenn es laut wird:** „Ich hör dir zu, wenn du leiser redest.“ Oder: „So reden wir hier nicht über Menschen.“
 
-**Wenn es um Job und Geld geht**
+**Wenn du gehen willst:** „Wir fahren jetzt. Schön, dass wir euch gesehen haben.“ Oder: „Den Rest vom Kuchen nehm ich gern mit.“
 
-11. „Reicht für die Würstchen.“
-12. „Heute hab ich frei. Themenwechsel.“
-13. „Fragen darfst du. Ich sag nur nichts dazu.“
-
-**Wenn jemand alles besser weiß**
-
-14. „Danke, ich denk drüber nach.“
-15. „Bei uns machen wir das so.“
-16. „Da bin ich anderer Meinung, und das ist in Ordnung.“
-17. „Erzähl mir das nachher in Ruhe. Jetzt will ich essen.“
-18. „Möchtest du recht haben oder Nachtisch?“ *(Nur bei Leuten mit Humor.)*
-
-**Wenn es laut wird**
-
-19. „Ich will heute nicht streiten.“
-20. „Das ist wichtig. Reden wir am Donnerstag in Ruhe.“
-21. „Ich hör dir zu, wenn du leiser redest.“
-22. „Machen wir zehn Minuten Pause.“
-23. „So reden wir hier nicht über Menschen.“
-
-**Wenn du gehen willst**
-
-24. „Wir fahren jetzt. Schön, dass wir euch gesehen haben.“
-25. „Ich bin müde und fahr jetzt.“
-26. „Nein, wirklich nicht. Aber danke.“
-27. „Den Rest vom Kuchen nehm ich gern mit.“
-28. „Wir telefonieren.“ *(Nur sagen, wenn es stimmt.)*
-
-**Wenn du es warst**
-
-29. „Das war unfair von mir.“
-30. „Du hast recht.“ *(Der seltenste Satz jedes Familienfestes.)*
-31. „Kann ich noch einmal von vorn anfangen?“
-32. „Das hab ich nicht gewusst. Danke, dass du es mir sagst.“
-33. „Es tut mir leid.“ *(Punkt. Kein „aber“.)*
+**Wenn du es warst:** „Kann ich noch einmal von vorn anfangen?“ Oder: „Du hast recht.“ *(Der seltenste Satz jedes Familienfestes.)*
 
 # Familienfest-Bingo
 
@@ -81,45 +39,7 @@
 
 *Die letzte Spalte ist Pflicht. Notfalls schreibst du „Heimfahrt“.*
 
-# Checkliste zum Abhaken
-
-**Vier Wochen vorher**
-
-- ☐ Will ich hin? Wie viele Stunden?
-- ☐ Mein Ziel in einem Satz
-- ☐ Heikles Thema auf eigenen Termin gelegt
-
-**Drei Wochen vorher**
-
-- ☐ Nachricht mit Ankunft, Abfahrt, Mitbringsel und Geschenkeregel verschickt
-- ☐ Schlafplatz geklärt
-
-**Zwei Wochen vorher**
-
-- ☐ Verbündete angerufen, Codewort vereinbart
-- ☐ Den schwierigen Menschen selbst angerufen (nur Nervensägen, niemanden, der dir Angst macht oder dich kleinmacht)
-
-**Eine Woche vorher**
-
-- ☐ Wenn-dann-Sätze aufgeschrieben (höchstens drei)
-
-**Am Vorabend**
-
-- ☐ Fünf-Minuten-Briefing mit dem Partner
-
-**Am Tag**
-
-- ☐ Gegessen
-- ☐ Fluchtfähig geparkt
-- ☐ Zettel eingesteckt
-- ☐ Ein gutes Gespräch mit einem Menschen
-
-**Danach**
-
-- ☐ Donnerstagsanruf
-- ☐ Drei Zeilen in die Kiste mit dem Weihnachtsschmuck, eine ins Logbuch
-
-## Wer ist hier wer?
+# Wer ist hier wer?
 
 - **Oma:** Mutter von Gerda, Peter und Lenas Vater. Hört alles, außer man will was von ihr.
 - **Tante Gerda:** Gastgeberin seit 1994.

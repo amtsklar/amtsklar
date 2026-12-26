@@ -19,7 +19,7 @@ In einer Umfrage von 2023 sagten 27 Prozent: „In meiner Familie können wir ü
 - *Das Video im Familienchat:* Stumm schalten. Kein Kommentar, kein Daumen nach unten.
 - *„Und, wen hast du gewählt?“:* „Das ist geheim. Steht im Grundgesetz.“
 
-**Wenn die Formel nicht reicht.** Peter versteht irgendwann einen Wink. Dafür brauchen wir einen Onkel, der keinen versteht, sagen wir Dieter:
+**Wenn die Formel nicht reicht.** Peter versteht irgendwann einen Wink. Es gibt aber auch Onkel, die keinen verstehen. Nennen wir ihn Dieter:
 
 > **Dieter:** „Leute wie du machen dieses Land kaputt.“
 >
@@ -71,7 +71,7 @@ Diese zwei kommen gern vom selben Menschen, nämlich von dem, der gerade nachsch
 >
 > **Du:** „Bei dem Thema schon. Ich hol noch Brot.“
 
-Vier Antworten, null Auskünfte. Und nächstes Jahr ruft ihn vorher jemand an, am besten sein eigenes Kind. Wie das geht, steht in Kapitel 10.
+Fünf Antworten, null Auskünfte. Und nächstes Jahr ruft ihn vorher jemand an, am besten sein eigenes Kind. Wie das geht, steht in Kapitel 10.
 
 **Für alle anderen am Tisch:** Wird jemand bedrängt, schieb das Wasser rüber und wechsle das Thema. Und wenn du weißt, was jemand isst, dann stell es ihm hin und lass es dort stehen. Ich schreibe das aus gegebenem Anlass.
 
@@ -89,7 +89,7 @@ Fünfzehn Leute haben gelacht. Ich habe nach einer Antwort gesucht. Ich suche no
 
 Man muss dazu wissen: Meine Frau ist die Ruhigere von uns beiden. Sie sagt lange nichts. Sie lädt.
 
-Gefallen hat es mir trotzdem, sogar sehr. Wir sind seit sechzehn Jahren zusammen. Nachmachen bitte nur bei Leuten, die dich gernhaben. Bei Onkel Peter fällt dafür ein Stuhl um.
+Gefallen hat es mir trotzdem, sogar sehr. Wir sind seit sechzehn Jahren zusammen. Nachmachen bitte nur bei Leuten, die dich gernhaben.
 
 ## 4 bis 6. Kinderwunsch, Erziehung, Geld: Protokoll eines Hauptgangs
 
@@ -127,17 +127,33 @@ Diese drei kommen im Rudel. Ein Hauptgang dauert zweiundzwanzig Minuten, das rei
 
 **Zu 12.48 Uhr:** Geld ist in Familien selten nur Geld. Meistens rechnet da jemand nach, wer lieber gemocht wurde. Darum gibt es fürs Erbe einen eigenen Termin, eine Tagesordnung und bei Bedarf einen Notar oder Mediator, niemals einen Dessertlöffel. Und bei Geschenken reicht „Danke, dass du an mich gedacht hast“. Das stimmt sogar beim dritten Raclettegerät.
 
-## 7. „Weißt du noch, damals?“
+## 7 und 8. „Weißt du noch?“ und der Streit um nichts
 
-In jeder Familie bleibt man das, was man mit zwölf war: der Faule, die Brave, das Sensibelchen. Du bist bis heute der, der in den Gartenteich gefallen ist. Keine Firma der Welt würde dich nach dem Zeugnis der sechsten Klasse beurteilen. In der Familie ist es das einzige, das vorliegt.
+In Nordrhein-Westfalen ist die Spülmaschine laut einer Umfrage der häufigste Haushaltsstreit unter Paaren.[^spuel] Mit Geschwistern geht es auch.
 
-**Satz:** „Die Geschichte ist alt. Willst du eine neue hören?“ Und dann hab eine parat.
+> **Du:** *(stellst einen Teller hinein)*
+>
+> **Deine Schwester:** *(nimmt ihn wieder heraus)* „Der gehört nach hinten.“
+>
+> **Du:** „Bei mir zu Hause steht er vorn.“
+>
+> **Deine Schwester:** „Du bist auch mal in den Gartenteich gefallen.“
+>
+> **Du:** „Da war ich sechs.“
+>
+> **Deine Schwester:** „Eben.“
 
-## 8. Der Klassiker ohne Thema
+In der Familie bleibt man, was man als Kind war: der Faule, die Brave, der aus dem Teich. Keine Firma würde dich nach dem Zeugnis der ersten Klasse beurteilen. Hier ist es das einzige, das vorliegt.
 
-Manchmal geht es um gar nichts. Zum Beispiel darum, wie man die Spülmaschine richtig einräumt. In Nordrhein-Westfalen ist das laut einer Umfrage der häufigste Haushaltsstreit unter Paaren.[^spuel] Es gibt genau eine richtige Art, und in jedem Haushalt wohnen zwei Leute, die sie kennen. Um Teller geht es dabei selten. Meistens ist jemand müde, hungrig oder hat das Gefühl, dass ihm sowieso keiner zuhört.
+> **Du:** „Die Geschichte ist alt. Willst du eine neue hören?“
+>
+> **Deine Schwester:** „Hat sie mit Tellern zu tun?“
+>
+> **Du:** „Nein.“
+>
+> **Deine Schwester:** *(setzt sich auf die Arbeitsplatte)* „Dann erzähl.“
 
-**Satz:** „Ich glaub, wir sind beide fertig. Machen wir zehn Minuten Pause?“
+Der Teller steht jetzt hinten.
 
 ## Bonus: „Wir schenken uns dieses Jahr nichts“
 
@@ -151,7 +167,7 @@ Du bist nicht die Feuerwehr. Du darfst helfen, du musst nicht. Drei Dinge, die g
 
 - **Trennen:** „Papa, hilfst du mir kurz mit dem Auto?“
 - **Benennen:** „Das wird grad ziemlich laut. Die Kinder sind nebenan.“
-- **Beenden:** Aufstehen, abräumen, Fenster auf. Wer „Ich lüfte mal kurz durch“ sagt, bekommt in Deutschland keinen Widerspruch.
+- **Beenden:** Aufstehen, abräumen, Fenster auf.
 
 Wird jemand handgreiflich, geh nicht dazwischen. Bring die Kinder hinaus und ruf die Polizei.
 

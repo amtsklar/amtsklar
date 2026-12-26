@@ -84,7 +84,7 @@ Let him think. Nobody's asked him in years.
 
 ![A woman with a halo balances a towering stack of plates.](bilder/{L}/maertyrerin.png)
 
-In my line of work, the first thing you'd ask her for is her time sheet:
+Here's her time sheet:
 
 | Time sheet | Thanksgiving |
 |---|---|

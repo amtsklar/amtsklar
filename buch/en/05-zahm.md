@@ -101,7 +101,7 @@ It would be nice if everyone gave up after two sentences. It could also have gon
 
 **Pete:** "Oh great, now she's offended."
 
-**Megan:** "Maybe. I'm not discussing my job today."
+**Megan:** "I'm not discussing my job today."
 
 **Pete** *(to the whole table)*: "Kids today can't take a joke!"
 

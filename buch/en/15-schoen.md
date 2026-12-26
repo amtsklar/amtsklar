@@ -8,26 +8,13 @@ For every get-together, plan on **one** good conversation with **one** person. T
 
 If that one conversation happened, the holiday was a success. No matter what Pete said.
 
-## Questions That Open Doors
+## If the Conversation Won't Start
 
-Write them on slips of paper, put them in a bowl, everybody draws one:
+Then ask something nobody here has ever asked. What did you do with your first paycheck? What did you get away with as a kid that nobody knows about? Who do you wish the kids could have met? That last one may make people cry, usually the good kind of crying.
 
-- What was your first job, and what did you do with your first paycheck?
-- What food takes you straight back to being a kid?
-- When did you laugh the hardest this year?
-- What did you get away with as a kid that nobody knows about? (Grandma may answer. Brace yourself.)
-- Who do you wish the kids could have met?
+If Grandma gets going, ask her if you can record it. In twenty years you'll be fighting over who gets it.
 
-The last one may make people cry, usually the good kind of crying.
-
-## New Traditions That Cost Next to Nothing
-
-- **The kitchen swap:** The people who never cook, cook. It will be mediocre and unforgettable.
-- **The three o'clock walk:** Anyone who wants to can come. It's easier to talk side by side.
-- **The family recording:** One person asks, the phone records, Grandma tells the story. Get permission first. In twenty years you'll be fighting over who gets it.
-- **Leftovers day:** Sweatpants, no decorations, no expectations. In a lot of families, secretly the best day of all.
-
-If you only meet on holidays, the whole year has to fit on one table, and there's already a turkey on it. The phone works in the off-season, too.
+And see each other when it's not a holiday. If you only meet on holidays, the whole year has to fit on one table, and there's already a turkey on it.
 
 ## What If He Never Changes?
 
@@ -35,7 +22,7 @@ He won't be around forever. That's no reason to put up with everything, and none
 
 Maybe he'll be a man who talks too loud right to the end. But maybe he's also the only one left who knows how your grandfather laughed. Ask him about it.
 
-And maybe nothing happens at all. The two from the quiche story have yet to pleasantly surprise me even once. Some people you don't change. I'd settle for quiche.
+And maybe nothing happens at all. The two from the quiche story have never once pleasantly surprised me. Some people don't change. I'd settle for quiche.
 
 On the drive home, I think: Man, those two have a lot to learn. It's a wonderful feeling, being above it all. You can check it on the speedometer. People who are truly above it all don't do ninety-five.
 

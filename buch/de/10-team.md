@@ -38,13 +38,31 @@ Das sind vierzig stille Kilometer.
 
 Am dritten Advent des nächsten Jahres steht Markus im Keller, zwischen den Fahrrädern, damit die Kinder es nicht hören, und telefoniert. „Papa, die Teilzeitwitze lässt du dieses Jahr.“ Pause. „Doch. Mich stört's.“ Lange Pause. „Nein, *sie* hat mich nicht geschickt.“
 
-Heiligabend hebt der Schwiegervater das Glas. Er schaut zu Sandra. Er schaut zu Markus. „Schmeckt gut, die Suppe“, sagt er.
+Heiligabend sitzen sie noch im Auto vor der Haustür. Die Kinder drücken schon die Klingel.
 
-Gegen neun rutscht ihm dann doch etwas raus, über Kitas. Aber diesmal legt Markus den Löffel hin.
+„Wovor graut dir am meisten?“, fragt Markus.
+
+„Dass du wieder in die Suppe schaust.“
+
+Er nickt. „Und woran merk ich, dass du mich brauchst?“
+
+„Ich geb dir den Brotkorb.“
+
+„Und wenn ich einfach Brot will?“
+
+„Dann nimm es dir vorher.“
+
+Drinnen hebt der Schwiegervater das Glas. Er schaut zu Sandra. Er schaut zu Markus. „Schmeckt gut, die Suppe“, sagt er.
+
+Gegen neun rutscht ihm dann doch etwas raus, über Kitas. Sandra sagt nichts. Sie reicht Markus den Brotkorb.
+
+Markus legt den Löffel hin.
 
 „Papa.“
 
 Mehr sagt er nicht. Der Schwiegervater schaut in seine Suppe.
+
+**Die fünf Minuten im Auto könnt ihr übernehmen,** auch ohne Brotkorb: Wovor graut dir? Woran merke ich, dass du Hilfe brauchst? Was soll ich dann tun, eingreifen, ablenken oder mit dir rausgehen? Und wann fahren wir? Viele Paare streiten auf der Heimfahrt nicht über die Schwiegermutter, sondern darüber, dass der andere nichts gesagt hat oder das Falsche.
 
 ## „Lass doch gut sein“
 
@@ -54,22 +72,11 @@ Er hat den Stuhl umgeworfen, und du sollst leiser sitzen. Das ist kein Zufall. D
 
 Sag ihr: „Mama, ich hab nicht angefangen. Wenn du Ruhe willst, red mit ihm.“ Und wenn sie traurig schaut: „Ich weiß, du sitzt dazwischen. Ich will dich da raushaben.“
 
-Vielleicht redet sie nie mit ihm, und auch dann wird es nicht deine Aufgabe.
-
-## Das Fünf-Minuten-Briefing
-
-Klärt am Vorabend, notfalls noch im Auto vor der Haustür:
-
-1. Was macht dir heute am meisten Bauchweh?
-2. Woran merke ich, dass du Hilfe brauchst?
-3. Was soll ich dann tun? Eingreifen, ablenken oder mit dir rausgehen?
-4. Wann fahren wir? Und wer sagt es?
-
-Punkt 3 rettet die Heimfahrt. Viele Paare streiten auf der Heimfahrt nicht über die Schwiegermutter, sondern darüber, dass der andere nichts gesagt hat oder das Falsche.
+Vielleicht redet sie nie mit ihm. Deine Aufgabe wird es trotzdem nicht.
 
 ## Zu wem fahren wir?
 
-Gerecht wird es nie, aber klar kann es sein. Gerade Jahre dort, ungerade Jahre hier, dann müsst ihr nie wieder verhandeln. Heiligabend hier und am zweiten Feiertag dort geht nur, wenn die Strecke kurz ist. Sonst habt ihr am Ende das Kamener Kreuz länger gesehen als beide Mütter.
+Gerecht wird es nie, aber klar kann es sein. Gerade Jahre dort, ungerade Jahre hier, dann müsst ihr nie wieder verhandeln. Heiligabend hier und am zweiten Feiertag dort geht nur, wenn die Strecke kurz ist. Sonst habt ihr am Ende die Raststätte länger gesehen als beide Mütter.
 
 Entscheidet zuerst zu zweit, dann teilt es mit. „Wir haben entschieden“ ist ein kompletter Satz. „Stefan will nicht“ ist Verrat.
 

@@ -6,7 +6,7 @@ Dieses Kapitel gilt für Streit auf Augenhöhe. Wenn jemand geschlagen oder bedr
 
 ## Die erste halbe Stunde
 
-Rede jetzt nicht. Du bist randvoll mit Adrenalin und hast in diesem Zustand noch nie etwas Kluges gesagt. Geh raus, geh um den Block, spül Gläser.
+Rede jetzt nicht. Du bist randvoll mit Adrenalin, und die Professorin sitzt noch in der Besenkammer. Geh raus, geh um den Block, spül Gläser.
 
 Sag aber dazu, **dass du wiederkommst:** „Ich brauch eine Pause. In einer halben Stunde bin ich wieder da.“ Die Uhrzeit macht den Unterschied zwischen einer Pause und dem Davonlaufen.
 
@@ -38,22 +38,11 @@ In einer Studie mit 120 Ehepaaren schrieb die Hälfte im zweiten Jahr dreimal si
 
 ## Eine Entschuldigung, die funktioniert
 
-Eine gute Entschuldigung hat vier Teile und dauert fünfzehn Sekunden:
+Schau dir noch einmal an, was Katrin in Socken gesagt hat. Was sie getan hat, vor wem, dass es falsch war und was sie nächstes Mal anders macht. Vier Teile, zehn Sekunden, kein „aber“.
 
-1. **Was ich getan habe:** „Ich hab dich vor allen angeschrien.“
-2. **Was es angerichtet hat:** „Das war demütigend, und die Kinder haben es gehört.“
-3. **Ohne Ausrede:** „Das war falsch.“
-4. **Was jetzt anders wird:** „Nächstes Mal geh ich raus, bevor ich laut werde.“
+Bei „Tut mir leid, **wenn** du dich verletzt fühlst“ entschuldigst du dich für die Gefühle des anderen. Bei „Tut mir leid, **aber** du hast angefangen“ gar nicht.
 
-Katrin hat das meiste davon in Socken geschafft.
-
-Diese hier funktionieren **nicht:**
-
-- „Tut mir leid, **wenn** du dich verletzt fühlst.“ (Du entschuldigst dich für die Gefühle des anderen.)
-- „Tut mir leid, **aber** du hast angefangen.“ (Alles vor dem „aber“ ist gestrichen.)
-- „Ich hab mich doch schon entschuldigt!“
-
-Und dann musst du aushalten, dass der andere nicht sofort sagt: „Schon gut.“ Eine Entschuldigung ist kein Pfandautomat. Manchmal blinkt nur das Lämpchen, und du stehst da mit deiner leeren Flasche.
+Und dann musst du aushalten, dass vielleicht keiner Hausschuhe holt. Eine Entschuldigung ist kein Pfandautomat. Manchmal blinkt nur das Lämpchen, und du stehst da mit deiner leeren Flasche.
 
 ## Wenn du auf eine Entschuldigung wartest
 
@@ -63,23 +52,25 @@ Du kannst einmal klar sagen, was du brauchst: „Was du am Tisch gesagt hast, ha
 
 ## Der Donnerstagsanruf
 
-Such dir ein paar Tage danach einen ruhigen Moment und ruf an. Nicht schreiben, anrufen. Drei Fragen genügen:
+Ein paar Tage später ruft Katrin an. Vor ihr liegt ein Zettel mit drei Fragen.
 
-1. „Wie war's für dich?“
-2. „Was war für dich das Schlimmste?“
-3. „Was machen wir nächstes Mal anders?“
+„Wie war's für dich?“
 
-Eine einzige Vereinbarung reicht. Dreißig Jahre arbeitet man nicht in einem Telefonat auf.
+„Es hat gezogen.“
 
-## Die Nachbesprechung mit dir selbst
+„Nein, im Ernst.“
 
-Bevor du es vergisst, schreib drei Zeilen auf:
+Ihre Schwester sagt eine Weile nichts. „Die Kinder haben gefragt, ob ihr nächstes Jahr noch kommt.“
 
-- Das hat funktioniert:
-- Das war der Moment, in dem es gekippt ist:
-- Nächstes Jahr mache ich genau eine Sache anders:
+Die zweite Frage wäre gewesen, was das Schlimmste war. Katrin streicht sie durch.
 
-Leg den Zettel in die Kiste mit dem Weihnachtsschmuck. Du findest ihn genau dann wieder, wenn du ihn brauchst.
+„Und was machen wir nächstes Mal anders?“
+
+„Wir bauen eine normale Tür ein.“
+
+Am Ende einigen sie sich auf ein Wort. Wer merkt, dass er laut wird, sagt „Hausschuhe“ und geht raus. Sonst vereinbaren sie nichts. Dreißig Jahre arbeitet man nicht in einem Telefonat auf.
+
+Such dir auch so einen ruhigen Tag, und ruf an, statt zu schreiben. Danach trag das Fest hinten ins Logbuch ein, solange du noch weißt, an welcher Stelle es gekippt ist.
 
 ## Das Arbeitszeugnis
 

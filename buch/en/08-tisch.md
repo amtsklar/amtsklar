@@ -20,7 +20,7 @@ When researchers looked at phone location data from Thanksgiving 2016, right aft
 - *The meme in the family chat:* Mute. Not a comment, not a thumbs-down. Mute.
 - *"So who did you vote for?":* "Secret ballot. Greatest thing about this country."
 
-**When the formula fails.** Pete, for all his faults, will eventually take a hint. For this we need an uncle who won't. Let's call him Ray:
+**When the formula fails.** Pete, for all his faults, will eventually take a hint. Some uncles won't. Let's call this one Ray:
 
 > **Uncle Ray:** "Say what you want, your side is ruining this country."
 >
@@ -74,7 +74,7 @@ These two usually come from the same person, the one doing the pouring. Let's sa
 >
 > **You:** "Extremely. I'm getting more rolls."
 
-Four answers, zero information. And next year, somebody calls him beforehand, ideally his own kid. Chapter 10 covers how.
+Five answers, zero information. And next year, somebody calls him beforehand, ideally his own kid. Chapter 10 covers how.
 
 **For everybody else at the table:** If you see someone being pushed, slide the water over and change the subject. And if you know what somebody eats, put it in front of them, and leave it there. I have my reasons for bringing this up.
 
@@ -128,19 +128,35 @@ These three travel in a pack. A main course takes twenty-two minutes, which is p
 
 **Re: 5:39.** If somebody scolds your child, get down on their level and talk to your child first. Then, to the adult: "If there's a problem, tell me. I'll handle it."
 
-**Re: 5:48.** In families, money is rarely just money. Usually somebody's working out who was loved more. So the inheritance gets its own date, its own agenda, and, if needed, a lawyer or a mediator. As for gifts, "Thank you for thinking of me" is enough. It's true even when it's your third air fryer.
+**Re: 5:48.** In families, money is rarely just money. Usually somebody's working out who was loved more. So the inheritance gets its own date, its own agenda, and, if needed, a lawyer or a mediator. As for gifts, "Thank you for thinking of me" is enough.
 
-## 7. "Remember When You…?"
+## 7 and 8. "Remember When You…?" and the Fight About Nothing
 
-In every family you stay who you were at twelve: the lazy one, the good one, the sensitive one. To this day, you're the kid who fell in the pond. No employer on earth would judge you by your second-grade report card. In your family, it's the only one on file.
+Sometimes it's about nothing at all. Say, a plate.
 
-**Line:** "That's an old one. Want to hear a new one?" And then have one ready.
+> **You:** *(put it in the dishwasher)*
+>
+> **Your sister:** *(takes it back out)* "That goes in the back."
+>
+> **You:** "At my house it goes in the front."
+>
+> **Your sister:** "You also fell in the pond."
+>
+> **You:** "I was six."
+>
+> **Your sister:** "I'm just saying there's a pattern."
 
-## 8. The Classic Fight About Nothing
+In your family, you stay who you were as a kid: the lazy one, the good one, the one from the pond. No employer on earth would judge you by your first-grade report card. Here, it's the only one on file.
 
-Sometimes it's about nothing at all. Whose Tupperware that is. Whether the game goes off for grace. Whether it's dressing or stuffing. Usually somebody's tired, cramped, or still hearing an old "You never listen to me."
+> **You:** "That's an old one. Want to hear a new one?"
+>
+> **Your sister:** "Is it about plates?"
+>
+> **You:** "No."
+>
+> **Your sister:** *(hops up on the counter)* "Go."
 
-**Line:** "I think we're both fried. Want to take ten minutes?"
+The plate's in the back now.
 
 ## Bonus: "Let's Go Around and Say What We're Thankful For"
 

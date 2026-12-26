@@ -62,7 +62,7 @@ Weihnachten 2026 ist vorbei. Sinnvoll: jetzt hochladen und mit echten Lesern tes
 > - Die ZAHM-Formel: vier Schritte in zwanzig Sekunden
 > - Wie du dein Gesicht wahrst, auch wenn dir die Ohren glühen
 > - Acht Minenfelder von Politik bis Erbe, mit fertigen Antworten
-> - 33 Sätze für alle Fälle, Checkliste, Notfallkarte fürs Klo
+> - Zwölf Sätze für alle Fälle, ein Logbuch und eine Notfallkarte fürs Klo
 > - Und der peinliche Test: Bist vielleicht du das Arschloch?
 >
 > Mit einer Geschichte, die sich durch das ganze Buch zieht: Lena, Onkel Peter, ein umgefallener Stuhl und die Frage, ob in den Kartoffelsalat Brühe gehört. Mit 17 Karikaturen. Rechtzeitig vor dem nächsten Fest.
@@ -79,7 +79,7 @@ Weihnachten 2026 ist vorbei. Sinnvoll: jetzt hochladen und mit echten Lesern tes
 > - The TAME formula: four steps, twenty seconds
 > - How to save face even when your ears are burning
 > - Eight minefields, from politics to inheritance, with ready-made answers
-> - 33 lines for every occasion, a checklist, and an emergency card for the bathroom
+> - Twelve lines for every occasion, a logbook, and an emergency card for the bathroom
 > - And the awkward test: Are you the asshole?
 >
 > With a story that runs through the whole book: Uncle Pete, a slammed storm door, and a pickup that's blocked in by three cars. With 17 cartoons. Just in time for the next holiday.
