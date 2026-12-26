@@ -26,15 +26,11 @@ Ich führe solche Gespräche seit vielen Jahren, und es war das schrägste von a
 
 Wer vor Publikum gefragt wird, was das für eine Art ist, zieht sich nicht um. Er geht. Das gilt auch für Leute mit Hemd.
 
-## Dein Gesicht: vier Dinge, die auch mit Hemd gehen
+## Dein Gesicht: Sag weniger
 
-**Sag weniger.** Wer eine Pause aushält, wirkt sicher, und nach dem dritten Satz verteidigst du dich. Bei der Quiche hätte ich nach „Ich glaub, die ist für mich“ den Mund halten können. Dann wäre das Fest ruhiger gewesen und dieses Buch dünner.
+Bei der Quiche hätte ich nach „Ich glaub, die ist für mich“ den Mund halten können. Dann wäre das Fest ruhiger gewesen und dieses Buch dünner. Wer eine Pause aushält, wirkt sicher. Ab dem dritten Satz verteidigst du dich.
 
-**Gib den wahren Teil zu.** „Stimmt, ich komm immer zu spät.“ Damit ist die Luft raus. Über etwas, das du selbst schon gesagt hast, kann dich keiner mehr stolpern lassen.
-
-**Benenn es, wenn man es dir ansieht.** Rot geworden? Tränen? „Das hat mich jetzt erwischt. Ich hol mir ein Wasser.“ Danach reden die anderen leiser, und du hast ein Wasser.
-
-**Geh, bevor du musst.** Wer erst nach dem Brüllen geht, vergisst den Mantel.
+Und wenn man es dir ansieht, weil du rot wirst oder dir die Tränen kommen, dann sag es dazu: „Das hat mich jetzt erwischt. Ich hol mir ein Wasser.“ Danach reden die anderen leiser. Geh, bevor du musst. Wer erst nach dem Brüllen geht, vergisst den Mantel.
 
 **Der Nächstes-Jahr-Test:** Stell dir vor, dein Satz wird beim nächsten Fest nacherzählt. Willst du dann der sein, der ihn gesagt hat? Falls ja: raus damit. Falls nein: Kartoffelsalat.
 
@@ -58,10 +54,7 @@ Eine Entschuldigung für den Ton ist kein Rückzug in der Sache. Wer zurückkomm
 
 Das klingt ungerecht. *Er* war gemein, und *du* sollst ihn schonen? Nicht ihm zuliebe. Dir zuliebe. Ein Mensch, der aus einer Sache noch halbwegs elegant herauskommt, geht heraus. Einer in der Ecke beißt.
 
-- **Lass ihm einen Ausgang.** „Vielleicht hast du es anders gemeint.“ Schau, wie schnell er zugreift: „Nein, nein, ich mein ja nur die *Farbe*.“ Du musst es nicht glauben. Du lässt ihm nur die Tür offen. Kommt derselbe Spruch wieder, ist die Tür zu.
-- **Triff den Satz, nicht den Menschen.** „Der Spruch war daneben“ kann man schlucken. „Du bist unmöglich“ nicht.
-- **Unter vier Augen.** Dieselbe Kritik ist im Flur ein Hinweis und am Tisch eine Hinrichtung.
-- **Kein Triumph.** Wenn er einlenkt, sag „Danke“ und reich ihm den Salat. Nicht: „Na also!“
+Wie so eine Brücke aussieht, zeigen zwei, die es selbst nicht so nennen würden.
 
 ## Zwei Brüder und ein Auto
 
@@ -82,6 +75,10 @@ Stille. Jürgen hat mit einem Gegenschlag gerechnet und steht jetzt mit erhobene
 **Jürgen:** „… Hat der Sitzheizung?“
 
 Hat er. Eine halbe Stunde später sitzen zwei erwachsene Männer in der Einfahrt im Auto, fahren nirgendwohin und vergleichen Stufe zwei mit Stufe drei.
+
+Tom hat zuerst den wahren Teil zugegeben. Damit war die Luft raus. Dann hat er den Spruch getroffen und nicht den Bruder: „Lass das“ statt „Du bist unmöglich“. Und dann hat er ihm einen Ausgang gebaut, mit vier Rädern. Eine Sache hat er sich verkniffen, und zwar „Na also!“.
+
+Hast du gerade kein Auto da, geht auch: „Vielleicht hast du es anders gemeint.“ Schau, wie schnell er zugreift: „Nein, nein, ich mein ja nur die *Farbe*.“ Du musst es nicht glauben. Kommt derselbe Spruch wieder, ist die Tür zu.
 
 ## Gesicht wahren heißt nicht, alles zu schlucken
 

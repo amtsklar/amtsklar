@@ -22,7 +22,7 @@ This book is for that exact moment, and for the four weeks before it. It can't f
 
 **One to three:** You have a family.
 
-**None:** Next time, notice who keeps volunteering to walk the cat. It could be because of you.
+**None:** Next time, notice who keeps volunteering to walk the cat. It could be you they're getting away from.
 
 ## So What's an Asshole, Exactly?
 
@@ -38,7 +38,7 @@ Otherwise, there are three shortcuts:
 
 - **It's tomorrow?** Chapter 5, plus your suspect from Chapter 4.
 - **Somebody gave you this book, and you're not sure how they meant it?** Chapter 12, "If Somebody Gave You This Book."
-- **You're hiding in your in-laws' bathroom right now?** The emergency card, right after this introduction. Breathe. Flush for cover.
+- **You're hiding in your in-laws' bathroom right now?** The emergency card, right after Chapter 15. Breathe. Flush for cover.
 
 ## When This Is the Wrong Book
 

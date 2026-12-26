@@ -51,7 +51,7 @@ Rede dabei wie du und nicht wie eine Fortbildung.
 
 Das fühlt sich falsch an, weil du gerade recht hast. Mach es trotzdem. Wer sich nicht gehört fühlt, wird lauter.
 
-Wer erkennbar auf die andere Seite eingeht, gilt als angenehmerer Gesprächspartner und wirkt sogar überzeugender.[^offen]
+Und es lohnt sich: Wer zeigt, dass er zugehört hat, gilt als angenehmer und überzeugt sogar eher.[^offen]
 
 Zwei Dinge gehören hier nicht hin: Sarkasmus („Ja, du Armer“) und das Wort „aber“. „Ich versteh dich, aber“ heißt übersetzt: Ich versteh dich nicht. Mach einen Punkt.
 
@@ -87,7 +87,7 @@ Heiligabend, wieder bei Gerda. Abgemacht war drei. Um Viertel vor fünf klingelt
 
 „Geht“, sagt Peter. „Ich hab ja einen Mantel.“ Es ist ein neuer.
 
-Mehr reden die zwei erst einmal nicht. Dann ist es 19.40 Uhr, und er sagt quer über den Tisch zu Lena: „Vom Schreiben kann man doch nicht leben. Such dir was Richtiges.“
+Mehr reden die zwei erst einmal nicht. Es geht gut bis 19.40 Uhr. Da sagt er quer über den Tisch zu Lena: „Vom Schreiben kann man doch nicht leben. Such dir was Richtiges.“
 
 **Z:** *Wasser. Füße. Genau darum hatte ich ihn am Telefon gebeten. Knapp drei Stunden hat er durchgehalten. Okay, Lena, du bist sauer.*
 

@@ -70,9 +70,9 @@ These two usually come from the same person, the one doing the pouring. Let's sa
 >
 > **You:** "Enough to bring the pie."
 >
-> **Him:** "Touchy, too!"
+> **Him:** "That's not a number!"
 >
-> **You:** "Extremely. I'm getting more rolls."
+> **You:** "Nope. I'm getting more rolls."
 
 Five answers, zero information. And next year, somebody calls him beforehand, ideally his own kid. Chapter 10 covers how.
 
@@ -96,11 +96,11 @@ The thing is, I loved it. We've been together sixteen years. So only try this wi
 
 ## 4 to 6. Babies, Parenting, Money: Minutes of a Main Course
 
-These three travel in a pack. A main course takes twenty-two minutes, which is plenty.
+These three travel in a pack. Thanksgiving dinner takes two days to cook and twenty-two minutes to eat, which is plenty.
 
 > **5:31.** "So when's baby number two?"
 >
-> **You:** "If there's an announcement, you're on the list."
+> **You:** "We're not done with the first one."
 >
 > **5:34.** "Well, you're not getting any younger."
 >
@@ -118,7 +118,7 @@ These three travel in a pack. A main course takes twenty-two minutes, which is p
 >
 > **5:48.** "Speaking of houses, who's getting Grandma's?" *(Grandma is sitting right there. Grandma hears just fine.)*
 >
-> **You:** "Let's set a separate date for that, with everyone it affects."
+> **You:** "Let's pick another day for that and get everybody together who needs to be there."
 >
 > **Grandma:** "I'd like to be at that one."
 >

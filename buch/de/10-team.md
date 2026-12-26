@@ -68,7 +68,7 @@ Mehr sagt er nicht. Der Schwiegervater schaut in seine Suppe.
 
 Der Spruch vom Onkel tut weh. Schlimmer ist, wenn deine Mutter danach zu **dir** kommt: „Du weißt doch, wie er ist. Musstest du das jetzt sagen?“
 
-Er hat den Stuhl umgeworfen, und du sollst leiser sitzen. Das ist kein Zufall. Du bist die Vernünftige, und bei dir ist die Chance größer, dass es klappt.
+Bei ihm ist der Stuhl umgefallen, und du sollst leiser sitzen. Das ist kein Zufall. Du bist die Vernünftige, und bei dir ist die Chance größer, dass es klappt.
 
 Sag ihr: „Mama, ich hab nicht angefangen. Wenn du Ruhe willst, red mit ihm.“ Und wenn sie traurig schaut: „Ich weiß, du sitzt dazwischen. Ich will dich da raushaben.“
 

@@ -23,7 +23,7 @@ For everybody else: Count how often you think, "Well, yeah, actually." This isn'
 
 **3 to 6:** Welcome to normal people. Pick one item and drop it this year.
 
-**7 to 10:** That was unpleasant, and you still counted honestly. Very few people can do that, so start with one single item.
+**7 to 10:** You counted honestly, and most people with your score can't. Pick one item and start there.
 
 I didn't think of myself on number 10, either, by the way. I thought of two people.
 

@@ -36,7 +36,7 @@ Ganz unten liegt **Scham.** Wer sich bloßgestellt fühlt, will verschwinden. Un
 
 **Wenn die Reaktion größer ist als der Anlass, geht es selten um den Anlass.**
 
-Den Chef schreit er übrigens nicht an. Wer sich beim Chef beherrschen kann, **kann** sich beherrschen. Merk dir das für den Moment, in dem jemand sagt: „Ich bin halt so.“
+Seinen Chef hat er übrigens nie angeschrien. Wer sich beim Chef beherrschen kann, **kann** sich beherrschen. Merk dir das für den Moment, in dem jemand sagt: „Ich bin halt so.“
 
 ## In dir: Dein Alarm geht mit los
 

@@ -26,15 +26,11 @@ I've done this job for a lot of years, and that's still the strangest interview 
 
 People with shirts do the same thing. Corner a man in front of an audience, and he won't go home and change. He'll just go.
 
-## Your Face: Four Things That Also Work with a Shirt On
+## Your Face: Say Less
 
-**Say less.** If you can sit through a pause, you look confident. By the third sentence, you're defending yourself. With the quiche, I could have stopped after "I think that one's for me." Six words, and I was winning.
+With the quiche, I could have stopped after "I think that one's for me." Six words, and I was winning. If you can sit through a pause, you look confident. By the third sentence, you're defending yourself.
 
-**Admit the true part.** "It's true, I'm always late." That takes the air right out of it. It's hard to trip you with something you already said yourself.
-
-**If it shows, say so.** Turned red? Tears? "Wow, that one got me. I'm going to get some water." Now the table's a little quieter, and you have water.
-
-**Leave before you have to.** Before the yelling, and before anybody parks behind you.
+And if it shows, because you turned red or you're tearing up, say so: "Wow, that one got me. I'm going to get some water." People lower their voices after that. Leave before you have to, too. Before the yelling, and before anybody parks behind you.
 
 **The next-year test:** Imagine your line being retold at next year's dinner. Do you want to be the one who said it? If yes, let it fly. If no: mashed potatoes.
 
@@ -58,10 +54,7 @@ Apologizing for your tone isn't backing down on the substance. Someone who can c
 
 It sounds unfair. *They* were mean, and *you're* supposed to go easy on them? Not for their sake. For yours. A person who can still get out of something semi-gracefully will get out. A person in a corner bites.
 
-- **Leave them an exit.** "Maybe you didn't mean it that way." Watch how fast he takes it. "No, no, I just meant the *color*." You don't have to believe it. You're just leaving the door open. If the same crack comes back, the door's closed.
-- **Go after the remark, not the person.** People can swallow "That comment was out of line." They can't swallow "You're impossible."
-- **In private.** The same criticism is a heads-up in the hallway and a public execution at the table. At work, you praise in public and criticize behind a closed door. Families tend to do it the other way around.
-- **No victory lap.** If they back off, say "Thanks" and pass the salad. Not: "There, was that so hard?"
+Here's what a bridge like that looks like, built by two guys who'd never call it that.
 
 ## Two Brothers and a Car
 
@@ -82,6 +75,10 @@ Silence. Greg was braced for a counterpunch, and now he's sitting there with his
 **Greg:** "…Does it have heated seats?"
 
 It does. Half an hour later, two grown men are sitting in a parked car in the driveway, going nowhere, comparing level two to level three.
+
+Josh admitted the true part first, and that took the air right out of it. Then he went after the remark, not the brother: "Lay off the car," not "You're impossible." And then he built him an exit, on four wheels. There's one thing he kept to himself, and that's "There, was that so hard?"
+
+If you don't have a car handy, try "Maybe you didn't mean it that way." Watch how fast he takes it. "No, no, I just meant the *color*." You don't have to believe it. If the same crack comes back, the door's closed.
 
 ## Saving Face Doesn't Mean Swallowing Everything
 

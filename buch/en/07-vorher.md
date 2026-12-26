@@ -24,7 +24,35 @@ Fuzzy expectations are the best fuel for a fight. So send a short message while 
 
 Notice what's missing: an apology and an explanation. The gifts are a question, because they're everybody's business. When you leave is not.
 
-**Sleep somewhere else if you can.** A hotel room costs money. Lying on an air mattress next to the furnace at midnight, winning the dinner argument in your head, costs more. The line for this: "We got a hotel, so everyone has more room."
+## "We Got a Hotel"
+
+A hotel room costs money. Lying on an air mattress next to the furnace at midnight, winning the dinner argument in your head, costs more. You just have to tell somebody beforehand.
+
+> **You:** "Mom, we got a hotel this year, so everybody has more room."
+>
+> **Mom:** "Oh."
+>
+> *(You don't say anything. That's correct. It's very hard.)*
+>
+> **Mom:** "Well, I already made up the beds."
+>
+> **You:** "Mom, it's the fourth of November."
+>
+> **Mom:** "Your father patched the air mattress."
+>
+> **Dad** *(in the background)*: "Who is it?"
+>
+> **Mom:** "They're staying at a *hotel!*"
+>
+> **Dad:** "Which one?"
+>
+> **You:** "The one by the interstate."
+>
+> *(Long pause.)*
+>
+> **Dad:** "Is that the one with the waffle maker?"
+
+You didn't apologize, you didn't explain, and you didn't tell anybody what the air mattress smells like. On Friday morning at eight thirty, your father waves to you from the waffle maker.
 
 ## Meanwhile, in the Group Text
 

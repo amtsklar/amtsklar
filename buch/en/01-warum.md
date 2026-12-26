@@ -12,21 +12,39 @@ Then again, when pollsters asked in November 2026, only 10 percent of the people
 
 Which leaves the fights the pollsters don't ask about. Who's hosting. Who hosted last time. What "I'll bring something" means. Whether two o'clock means two o'clock.
 
-## The Six Ingredients of a Holiday Explosion
+## The Thermostat
 
-**1. Expectation.** No other time of year comes with its own genre of music telling us how to feel. On a Tuesday in February, a grumpy father is a grumpy father. Next to a Christmas tree, he's a scandal.
+Dan is 43, he runs a team of twelve, and he has a mortgage. On Christmas Day he walks through his parents' front door, and nine seconds later he hears himself yell, "I *did* wipe my feet!"
 
-**2. Close quarters.** Ten people, one bathroom, and a thermostat set to seventy-eight by the only person wearing a cardigan. Somebody turns it down to seventy. Ten minutes later it's at seventy-nine, with interest. By four o'clock, three different people have gone to "look at the family photos" in that hallway, your brother-in-law is eating his pie on the back steps in a T-shirt, and the cardigan announces that there's a draft. An entire war has been fought without a word. The words come later, about something else.
+There are ten people in the house and one bathroom. There's also a thermostat, in the hallway, next to the family photos. It's set to seventy-eight by the only person wearing a cardigan.
 
-**3. Exhaustion.** You flew in on the busiest travel day of the year with a toddler and a connection in Charlotte. Now you're supposed to glow.
+**1:10.** Dan goes to look at the family photos. Seventy.
 
-**4. Alcohol.** It doesn't make everyone aggressive. But it does loosen the brakes, specifically the ones that were holding back the sentence "You know what I've always wanted to say to you?"
+**1:20.** His mother goes to look at the family photos. Seventy-nine. She charges interest.
 
-**5. Old roles.** You're 43, you run a team, you have a mortgage. Then you walk through your parents' front door, and within nine seconds you're fourteen.
+**1:45.** "Is somebody touching that thermostat?" his father calls from the den. "No!" says Dan, in a voice he hasn't used since ninth grade.
 
-**6. Rarity.** If you see each other two or three times a year, you only know an outdated version of each other. Aunt Linda is talking to the person you were in 2014.
+**2:30.** Aunt Judy asks how school's going. He tells her he graduated in 2005. "Good for you, honey," she says. "So what's next?"
 
-None of these is terrible by itself, but nobody ever serves just one.
+**3:00.** Dan has been up since four, with a toddler and a connection in Charlotte. On the stereo, somebody's chestnuts are roasting. So is Dan.
+
+**3:30.** His brother-in-law is eating pie on the back steps in a T-shirt. It's twenty-six degrees out. Dan joins him. They have a beer. They don't discuss it.
+
+**4:05.** Back to the photos. Seventy. Somebody clears her throat behind him.
+
+"Looking at the pictures?" says his mother.
+
+"That's a good one," says Dan, and points.
+
+They both look at it. It's the smoke detector.
+
+**4:15.** "Does anybody else feel a draft?" the cardigan asks the entire living room.
+
+And now Dan says something. For one sentence, it's about the draft. Then it's about 1994, and who forgot to feed the hamster. He gets pretty far. He gets pretty loud.
+
+"Where did *that* come from?" asks his mother.
+
+It came from the hallway. It had help: a day that's supposed to be magical, ten people in a small house, four hours of sleep, two beers, the kid he used to be, and an aunt who missed the last twenty years of updates. On a Tuesday in February, Dan can handle any one of those. On December 25, they all show up together, and none of them brought a side.
 
 ## The Vicious Cycle, with Gravy
 

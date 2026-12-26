@@ -38,7 +38,7 @@ Sonst gibt es drei Abkürzungen:
 
 - **Es ist morgen?** Kapitel 5 und der passende Kandidat aus Kapitel 4.
 - **Dir hat jemand dieses Buch geschenkt, und du bist nicht sicher, wie das gemeint war?** Kapitel 12, „Falls dir jemand dieses Buch geschenkt hat“.
-- **Du sitzt gerade auf dem Klo der Schwiegereltern?** Die Notfallkarte, gleich nach dieser Gebrauchsanweisung. Atme. Spül zur Tarnung.
+- **Du sitzt gerade auf dem Klo der Schwiegereltern?** Die Notfallkarte, gleich nach Kapitel 15. Atme. Spül zur Tarnung.
 
 ## Wann dieses Buch das falsche ist
 

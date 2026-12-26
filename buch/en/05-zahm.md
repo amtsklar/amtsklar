@@ -4,7 +4,7 @@
 
 Wednesday, almost dark. Linda is on her knees in the driveway with a bucket of sidewalk chalk.
 
-She's thought it through. KIA goes up by the garage, with STRAIGHT underlined twice. Then the minivan. Then GREG, with a line around the lawn and an X through the lawn. And down at the end, right by the street, where nobody can get behind him, she writes PETE. She makes that one bigger than the others. She draws an arrow next to it, pointing out.
+She's thought it through. KIA goes up by the garage, with STRAIGHT underlined twice. Then the minivan. Then GREG, and next to it a little drawing of the lawn with an X through it. And down at the end, right by the street, where nobody can get behind him, she writes PETE. She makes that one bigger than the others. She draws an arrow next to it, pointing out.
 
 "Is he coming?" the neighbor calls over the hedge.
 
@@ -79,7 +79,15 @@ Your line leaves a hole in the conversation. Don't leave it open, or someone wil
 
 ## The Driveway: This Year, 4:40 p.m.
 
-Thanksgiving, back at Linda's. At a quarter to two, a pickup rolled past the house, slowly. Then it rolled past again. Five minutes later, Pete came up the sidewalk on foot, carrying a homemade pecan pie and no explanation. The pie had seen better days. Megan opened the door. "You're early," she said. "It's pie," said Pete, and handed it to her. That's all they've said to each other so far. Now it's 4:40, the food has finally hit the table, late again, and he says across it to Megan: "Nobody makes a living from writing. Get a real job."
+Thanksgiving, back at Linda's. At a quarter to two, a pickup rolls past the house, slowly. Then it rolls past again.
+
+Five minutes later, Pete comes up the sidewalk on foot, carrying a homemade pecan pie and no explanation. The pie has seen better days.
+
+Megan opens the door. "You're early."
+
+"It's pie," says Pete, and hands it to her.
+
+That's it for almost three hours. At 4:40 the food finally hits the table, late again, and he says across it to Megan: "Nobody makes a living writing. Get a real job."
 
 **T:** *Water. Feet. The one thing I asked him on the phone. He made it almost three hours. Okay, Megan, you're mad.*
 

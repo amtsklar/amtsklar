@@ -84,9 +84,9 @@ In a study of 708 adult children from 274 American families, siblings were less 
 
 So the fight about the gravy boat may really be about 1983. You can hear it in the words: "always," "never," and "you got to."
 
-Don't audit who got more. Say what you see: "I think you got the short end of the stick a lot." Or: "You're right, I had it easier sometimes." Somebody may have been waiting forty years to hear it. Only say it if you mean it. And if you were the kid who got shortchanged, it's not your job to comfort anyone here.
+Don't audit who got more. Say what you see: "I think you got the short end of the stick a lot." Somebody may have been waiting forty years to hear it. Only say it if you mean it. And if you were the kid who got shortchanged, it's not your job to comfort anyone here.
 
-**If you're the parent:** Don't compare your kids, not even the grown ones, not even as a compliment. "Your sister calls every Sunday" won't get you a second caller, just two rivals.
+**If you've got kids yourself:** "Your sister calls every Sunday" won't get you a second caller, just two rivals.
 
 ## The Pecking Order, and "Oh Yeah? Watch Me"
 
@@ -96,7 +96,7 @@ For forty years, Dad has run the grill. This year his son-in-law brought a meat 
 
 Dad does not sit down. Dad is now going to stand next to that grill until Labor Day.
 
-Two things just happened at once. First, everybody needs to belong somewhere,[^belong] and families rearrange themselves. Kids become bosses, parents get old, new people show up with their own equipment. Under all of it is the same quiet question: *Do I still matter here?*
+Two things just happened at once. First, everybody needs to belong somewhere,[^belong] and families rearrange themselves. Kids become bosses, parents get old, new people show up with their own equipment. And somebody's left standing there, wondering if he's still needed.
 
 Second, somebody told him what to do. Psychologists call it reactance: we push back when we feel somebody's taking away our freedom.[^reactance] It's also why "Would you shut up about politics!" gets you forty more minutes of politics.
 
@@ -109,10 +109,8 @@ No guarantees, but often worth a try:
 | What they say | What they may mean | What you can say |
 |---|---|---|
 | "Must be nice." | I'm falling behind right now. | "We saved for a long time. How are you guys doing?" |
-| "Nobody used to mind that." | I don't know the rules anymore. | "What was it like back then?" |
 | "Nobody asks me." | Please ask me. | "I'm asking you. What do you think?" |
 | "No, no, sit. I'll do it." | Do you see what I do? | "I see everything you're doing. Scoot over." |
-| "You've changed." | I'm afraid of losing you. | "I have. I'm still going to call you on Sundays, though." |
 
 And sometimes there's nothing behind it, and somebody just behaved badly. Then you don't need a translation, you need a boundary, and that's in Chapter 5.
 

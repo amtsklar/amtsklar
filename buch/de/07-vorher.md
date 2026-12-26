@@ -24,7 +24,35 @@ Unklare Erwartungen sind das beste Futter für Streit. Schreib deshalb eine kurz
 
 Beachte, was fehlt: eine Entschuldigung und eine Begründung. Die Geschenke sind eine Frage, denn die gehen alle an. Wann du fährst, nicht.
 
-**Schlaf nach Möglichkeit woanders.** Ein Hotelzimmer kostet Geld. Um Mitternacht auf der Luftmatratze neben dem Heizungskeller zu liegen und innerlich die Diskussion vom Abendessen zu gewinnen, kostet mehr. Der Satz dazu: „Wir schlafen im Hotel, dann haben alle mehr Platz.“
+## „Wir schlafen im Hotel“
+
+Ein Hotelzimmer kostet Geld. Um Mitternacht auf der Luftmatratze neben dem Heizungskeller zu liegen und innerlich die Diskussion vom Abendessen zu gewinnen, kostet mehr. Man muss es nur vorher jemandem sagen.
+
+> **Du:** „Mama, wir schlafen dieses Jahr im Hotel. Dann haben alle mehr Platz.“
+>
+> **Mama:** „Aha.“
+>
+> *(Du sagst nichts. Das ist richtig. Es ist sehr schwer.)*
+>
+> **Mama:** „Ich hab die Betten schon bezogen.“
+>
+> **Du:** „Es ist der vierte Dezember.“
+>
+> **Mama:** „Papa hat extra die Luftmatratze geflickt.“
+>
+> **Papa** *(von hinten)*: „Wer ist dran?“
+>
+> **Mama:** „Die wollen ins *Hotel!*“
+>
+> **Papa:** „Haben die Frühstück?“
+>
+> **Du:** „Buffet.“
+>
+> *(Lange Pause.)*
+>
+> **Papa:** „Was kostet da das Doppelzimmer?“
+
+Du hast dich nicht entschuldigt, du hast nichts begründet, und du hast niemandem erzählt, wie die Luftmatratze riecht. Am zweiten Feiertag um halb neun winkt dir dein Vater vom Rührei aus zu.
 
 ## Währenddessen im Familienchat
 

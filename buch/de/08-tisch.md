@@ -6,7 +6,7 @@ Die Themen wechseln erstaunlich wenig. Hier sind die acht Klassiker, jeweils mit
 
 Du wirst heute niemanden überzeugen. Ihr habt schon beim letzten Mal niemanden überzeugt. Trotzdem steigen jedes Jahr zwei Leute in denselben Ring, und alle anderen halten sich an der Soße fest.
 
-In einer Umfrage von 2023 sagten 27 Prozent: „In meiner Familie können wir über alles reden.“[^chrismon] Man würde gern die anderen am Tisch dazu hören.
+In einer Umfrage von 2023 sagten 27 Prozent: „In meiner Familie können wir über alles reden.“[^chrismon] Vermutlich hat man in jeder Familie den gefragt, der redet.
 
 **Vorher:** „Bei uns ist der Tisch heute politikfreie Zone. Wer diskutieren will: Der Balkon hat drei Grad und Nieselregen und ist frei.“
 
@@ -67,9 +67,9 @@ Diese zwei kommen gern vom selben Menschen, nämlich von dem, der gerade nachsch
 >
 > **Du:** „Reicht für die Würstchen.“
 >
-> **Er:** „Empfindlich auch noch!“
+> **Er:** „Das ist doch keine Zahl!“
 >
-> **Du:** „Bei dem Thema schon. Ich hol noch Brot.“
+> **Du:** „Stimmt. Ich hol noch Brot.“
 
 Fünf Antworten, null Auskünfte. Und nächstes Jahr ruft ihn vorher jemand an, am besten sein eigenes Kind. Wie das geht, steht in Kapitel 10.
 
@@ -97,7 +97,7 @@ Diese drei kommen im Rudel. Ein Hauptgang dauert zweiundzwanzig Minuten, das rei
 
 > **12.31 Uhr.** „Und, wann kommt das zweite?“
 >
-> **Du:** „Wenn es was zu verkünden gibt, stehst du auf dem Verteiler.“
+> **Du:** „Das erste ist noch nicht fertig.“
 >
 > **12.34 Uhr.** „Ihr werdet ja auch nicht jünger.“
 >
@@ -125,7 +125,7 @@ Diese drei kommen im Rudel. Ein Hauptgang dauert zweiundzwanzig Minuten, das rei
 
 **Zu 12.39 Uhr:** Schimpft jemand mit deinem Kind, geh in die Knie und sprich zuerst mit dem Kind. Danach zum Erwachsenen: „Wenn was ist, sag es mir. Ich regle das.“
 
-**Zu 12.48 Uhr:** Geld ist in Familien selten nur Geld. Meistens rechnet da jemand nach, wer lieber gemocht wurde. Darum gibt es fürs Erbe einen eigenen Termin, eine Tagesordnung und bei Bedarf einen Notar oder Mediator, niemals einen Dessertlöffel. Und bei Geschenken reicht „Danke, dass du an mich gedacht hast“. Das stimmt sogar beim dritten Raclettegerät.
+**Zu 12.48 Uhr:** Geld ist in Familien selten nur Geld. Meistens rechnet da jemand nach, wer lieber gemocht wurde. Darum gibt es fürs Erbe einen eigenen Termin, eine Tagesordnung und bei Bedarf einen Notar oder Mediator, niemals einen Dessertlöffel. Und bei Geschenken reicht „Danke, dass du an mich gedacht hast“.
 
 ## 7 und 8. „Weißt du noch?“ und der Streit um nichts
 
@@ -171,7 +171,7 @@ Du bist nicht die Feuerwehr. Du darfst helfen, du musst nicht. Drei Dinge, die g
 
 Wird jemand handgreiflich, geh nicht dazwischen. Bring die Kinder hinaus und ruf die Polizei.
 
-Und eines geht selten gut: in einem alten Streit Partei ergreifen, dessen Vorgeschichte du nur von einer Seite kennst, also praktisch immer. (Bei einem gemeinen Spruch brauchst du keine Vorgeschichte. Da darfst du sofort.)
+Und eines geht selten gut: in einem alten Streit Partei ergreifen. Die Vorgeschichte kennst du fast immer nur von einer Seite. (Bei einem gemeinen Spruch brauchst du keine Vorgeschichte. Da darfst du sofort.)
 
 ## Rauskommen: Das deutsche „So“
 

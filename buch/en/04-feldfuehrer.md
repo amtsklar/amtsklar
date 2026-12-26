@@ -12,7 +12,7 @@ Every species comes with two things: its **food** (what makes the behavior bigge
 
 **Habitat:** the head of the table, the grill, the comments section.
 
-He watched a video, and now he has a lecture. He knows how to fix the climate, the traffic, and your furnace.
+He watched a video, and now he has a lecture. He can fix the climate, the traffic, and your furnace. Do not let him near the furnace.
 
 **What may be behind it:** Maybe people used to line up at his desk for advice. Then he retired, and the phone went quiet. Being right is the replacement. So he doesn't hear disagreement as another opinion. He hears, "We don't need you anymore."
 
@@ -102,7 +102,7 @@ Meanwhile you're sitting there with your coffee, feeling like a thief. Guilt tur
 
 **Food:** "Would you just sit down for once!" From people who are sitting down.
 
-**Taming line:** Not "Can I help?" because a question can be turned down. Say "I'm doing the dishes, you're getting a coffee," and have the water running before you finish the sentence. She has no form for a person with wet hands.
+**Taming line:** Not "Can I help?" because a question can be turned down. Say "I'm doing the dishes, you're having some coffee," and have the water running before you finish the sentence. She has no form for a person with wet hands.
 
 ## 5. The Arsonist
 

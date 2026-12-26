@@ -8,23 +8,39 @@ Das liegt selten am Kartoffelsalat.
 
 In einer YouGov-Umfrage von 2019 sagte rund ein Viertel der Deutschen, dass es zu Weihnachten immer oder gelegentlich Streit gibt.[^yougov] Am häufigsten kracht es mit dem Partner, knapp dahinter mit den Eltern. Und worüber? An erster Stelle steht **die Organisation der Feiertage.** Wer holt wen, wer kocht was, wer fährt wann wohin.
 
-Man kann das auch umgekehrt lesen: Die Mehrheit meldet keinen Streit. Vielleicht hat man den nicht erreicht, der gerade den Müll rausbringt.
+Man kann das auch umgekehrt lesen: Die Mehrheit meldet keinen Streit.
 
-## Die sechs Zutaten der Feiertagsexplosion
+## Die Eckbank
 
-**1. Erwartung.** Kein anderer Tag im Jahr hat eine eigene Musikrichtung, die uns erklärt, wie wir uns fühlen sollen. An einem Dienstag im Februar ist ein mürrischer Vater ein mürrischer Vater. Unterm Weihnachtsbaum ist er ein Skandal.
+Thomas ist 43, führt ein Team und zahlt einen Kredit ab. Am ersten Feiertag geht er durch die Haustür seiner Eltern, und neun Sekunden später hört er sich rufen: „Ich *hab* die Schuhe doch ausgezogen!“
 
-**2. Enge.** Elf Leute, ein Badezimmer, eine Eckbank. Wer auf der Eckbank in der Mitte sitzt, der sitzt da. Will er aufs Klo, müssen vier andere aufstehen, und eine davon ist Oma. Also trinkt er lieber nichts. Vom Nichtstrinken bekommt er Kopfweh, vom Kopfweh wird er gereizt, und wenn er um neun endlich etwas sagt, wundern sich alle, wo das auf einmal herkommt. Es kommt von der Eckbank.
+Er bekommt den Platz in der Mitte der Eckbank. Den hatte er schon mit vierzehn. Links von ihm sitzen zwei, rechts sitzen zwei, hinten ist Wand. Will er aufs Klo, müssen vier Leute aufstehen, und eine davon ist Oma.
 
-**3. Müdigkeit.** Jahresabschluss, drei Weihnachtsfeiern, Stau am Kamener Kreuz. Und dann sollst du strahlen.
+**12.40 Uhr.** Thomas beschließt, nichts zu trinken.
 
-**4. Alkohol.** Er macht nicht jeden aggressiv. Aber er löst die Bremse, und zwar genau die, die den Satz „Weißt du, was ich dir schon immer sagen wollte?“ bisher aufgehalten hat.
+**13.15 Uhr.** Im Radio singt jemand von der stillen Nacht. Elf Leute, ein Badezimmer.
 
-**5. Alte Rollen.** Du bist 43, führst ein Team und zahlst einen Kredit ab. Dann gehst du durch die Haustür deiner Eltern und bist innerhalb von neun Sekunden vierzehn.
+**13.50 Uhr.** Tante Gisela fragt, wie es in der Schule läuft. Er sagt, er hat vor vierundzwanzig Jahren Abitur gemacht. „Ach“, sagt sie. „Und jetzt?“
 
-**6. Seltenheit.** Wer sich nur zwei-, dreimal im Jahr sieht, kennt den anderen in einer veralteten Version. Tante Gerda redet mit der Person, die du 2014 warst.
+**14.30 Uhr.** Kopfweh. Er ist seit fünf auf den Beinen und stand zwei Stunden am Kamener Kreuz. Sein Schwager zeigt ihm auf dem Handy, wie man das Kamener Kreuz umfährt.
 
-Jede dieser Zutaten ist für sich harmlos, aber einzeln werden sie nie serviert.
+**15.10 Uhr.** Jemand schiebt ihm einen Schnaps hin. Der ist ja klein, denkt Thomas, den muss man nicht aufs Klo tragen.
+
+**15.40 Uhr.** „Du bist so still“, sagt seine Mutter. „Ist was?“
+
+„Nein.“
+
+„Der ist eingeschnappt“, sagt sein Vater. „Das war er schon immer schnell.“
+
+**15.41 Uhr.** Jetzt sagt Thomas etwas. Einen Satz lang geht es um das Kamener Kreuz. Dann geht es um 1994 und darum, wer damals vergessen hat, den Hamster zu füttern. Er kommt sehr weit. Er wird sehr laut. Dann will er hinausstürmen.
+
+„Darf ich mal?“, sagt er.
+
+Oma steht auf. Das dauert. Tante Gisela steht auf und sucht ihren zweiten Schuh. Die anderen zwei rutschen nach. Thomas sagt viermal danke und einmal „Geht schon“. Dann stürmt er hinaus.
+
+„Wo kam *das* denn jetzt her?“, fragt seine Mutter.
+
+Von der Eckbank. Da saß nämlich nicht nur Thomas. Da saßen auch die Erwartung, dass es schön zu werden hat, die Enge, die Müdigkeit und der Schnaps. Dazu eine Rolle, die er seit fast dreißig Jahren nicht mehr spielt, und eine Tante, die seine letzte Aktualisierung verpasst hat. An einem Dienstag im Februar wird er mit jedem davon fertig. Am 25. Dezember rutschen sie alle auf dieselbe Bank.
 
 ## Der Teufelskreis mit Soße
 

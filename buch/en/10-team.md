@@ -24,7 +24,7 @@ Christmas at the in-laws'. Kim works twenty-five hours a week. The rest is two k
 
 Two people laugh. Mark, her husband, studies his mashed potatoes like there's going to be a test.
 
-"Which time off?" says Kim.
+"What time off?" says Kim.
 
 "Half days!" says her father-in-law, to the room. "My wife never would've gotten away with it."
 

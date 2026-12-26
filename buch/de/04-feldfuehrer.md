@@ -114,7 +114,7 @@ Du sitzt inzwischen mit deinem Kaffee da und fühlst dich wie ein Dieb. Aus der 
 
 **Ruf:** „Ich sag ja nur.“
 
-Sie wirft ein Thema in die Runde wie andere Leute ein Streichholz, lehnt sich zurück und nimmt sich Popcorn. Impfen, Gendern, wer den Schmuck von Oma bekommt: völlig egal. Ihr war langweilig, und wenn alle brennen, ist sie die Einzige, die ruhig bleibt.
+Sie wirft ein Thema in die Runde wie ein Streichholz ins Heu, lehnt sich zurück und nimmt sich Popcorn. Impfen, Gendern, wer den Schmuck von Oma bekommt: völlig egal. Ihr war langweilig, und wenn alle brennen, ist sie die Einzige, die ruhig bleibt.
 
 **Futter:** Dein roter Kopf.
 

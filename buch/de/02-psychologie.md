@@ -12,7 +12,7 @@ Warum also tun sie, was sie tun? Meistens steckt keine Bosheit dahinter, sondern
 
 Wer dauernd prahlt, belehrt und recht haben muss, wirkt, als hätte er zu viel Selbstbewusstsein. Oft ist es eher eines, das wackelt.
 
-Forscher haben schon in den Neunzigern die Studien zu Aggression durchgesehen und kamen zu einem überraschenden Schluss: Heikel ist weniger ein kleines Selbstwertgefühl als ein **aufgeblasenes, an dem jemand kratzt**.[^ego] Dort ging es um echte Gewalt und nicht um Tischgespräche. Aber das Muster kommt einem bekannt vor. Er lacht über alles, nur nicht über sich.
+Forscher haben schon in den Neunzigern die Studien zu Aggression durchgesehen und kamen zu einem überraschenden Schluss: Heikel ist weniger ein kleines Selbstwertgefühl als ein **aufgeblasenes, an dem jemand kratzt**.[^ego] Dort ging es um echte Gewalt und nicht um Tischgespräche. Aber das Muster kommt einem bekannt vor. Es sitzt am Kopfende und lacht über alles, nur nicht über sich.
 
 Du musst ihn deshalb nicht loben. Du musst nur aufhören, ihn vor allen zu widerlegen.
 
@@ -86,9 +86,9 @@ In einer amerikanischen Studie mit 708 erwachsenen Kindern aus 274 Familien ware
 
 Der Streit um die Uhr handelt also vielleicht von 1983. Man hört es an den Wörtern: „immer“, „nie“ und „du durftest ja“.
 
-Rechne nicht nach, wer mehr bekommen hat. Sag, was du siehst: „Ich glaub, du bist da oft zu kurz gekommen.“ Oder: „Stimmt, bei manchem hab ich's leichter gehabt.“ Vielleicht wartet jemand seit vierzig Jahren darauf. Sag es nur, wenn du es ehrlich meinst. Und warst du selbst das Kind, das zu kurz kam, musst du hier niemanden trösten.
+Rechne nicht nach, wer mehr bekommen hat. Sag, was du siehst: „Ich glaub, du bist da oft zu kurz gekommen.“ Vielleicht wartet jemand seit vierzig Jahren darauf. Sag es nur, wenn du es ehrlich meinst. Und warst du selbst das Kind, das zu kurz kam, musst du hier niemanden trösten.
 
-**Falls du selbst Mutter oder Vater bist:** Vergleiche deine Kinder nicht, auch nicht die erwachsenen, auch nicht lobend. „Deine Schwester ruft jeden Sonntag an“ bringt dir keinen zweiten Anruf, sondern zwei Rivalinnen.
+**Falls du selbst Kinder hast:** „Deine Schwester ruft jeden Sonntag an“ bringt dir keinen zweiten Anruf, sondern zwei Rivalinnen.
 
 ## Die Rangordnung und der Trotz: ein Braten, zwei Messer
 
@@ -98,7 +98,7 @@ Vierzig Jahre lang hat Vater den Braten angeschnitten. Jetzt steht der Schwieger
 
 Vater setzt sich nicht hin. Vater wird sich heute überhaupt nicht mehr hinsetzen.
 
-Da sind zwei Dinge auf einmal passiert. Das erste: Jeder Mensch muss irgendwo dazugehören,[^dazu] und Familien sortieren sich um. Kinder werden Chefs, Eltern werden alt, neue Leute bringen ihr eigenes Messer mit. Dahinter steckt oft dieselbe leise Frage: *Bin ich hier noch wichtig?*
+Da sind zwei Dinge auf einmal passiert. Das erste: Jeder Mensch muss irgendwo dazugehören,[^dazu] und Familien sortieren sich um. Kinder werden Chefs, Eltern werden alt, neue Leute bringen ihr eigenes Messer mit. Und einer steht da und fragt sich, ob man ihn hier noch braucht.
 
 Das zweite ist der Trotz. Psychologen nennen ihn Reaktanz: Wir wehren uns, wenn wir das Gefühl haben, jemand nimmt uns die Freiheit.[^trotz] Darum macht auch „Hör endlich auf mit der Politik!“ oft alles schlimmer.
 
@@ -111,10 +111,8 @@ Keine Garantie, aber oft einen Versuch wert:
 | Gesagt | Vielleicht gemeint | Deine Antwort |
 |---|---|---|
 | „Na, ihr habt's ja.“ | Ich komme gerade nicht mit. | „Wir haben lang gespart. Und wie geht's euch?“ |
-| „Früher hat das keinen gestört.“ | Ich kenne mich nicht mehr aus. | „Wie war das bei euch damals?“ |
 | „Mich fragt ja keiner.“ | Fragt mich bitte. | „Ich frag dich jetzt. Was meinst du?“ |
 | „Lass nur, ich mach das schon.“ | Seht ihr, was ich tue? | „Ich seh, was du alles machst. Rutsch rüber.“ |
-| „Du hast dich verändert.“ | Ich habe Angst, dich zu verlieren. | „Stimmt. Und am Sonntag ruf ich dich trotzdem an.“ |
 
 Manchmal steckt auch nichts dahinter, und jemand hat sich einfach nur schlecht benommen. Dann brauchst du keine Übersetzung, sondern eine Grenze, und die kommt in Kapitel 5.
 

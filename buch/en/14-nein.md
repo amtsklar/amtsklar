@@ -105,7 +105,7 @@ For a while there's nothing. Then a chair scrapes.
 
 "Twelve."
 
-"Three and a half hours. Get a thermometer in the thigh, I don't care what the little plastic thing says." She can hear him getting a pen. "What's it doing now?"
+"Three hours, give or take. Get a thermometer in the thigh, I don't care what the little plastic thing says." She can hear him getting a pen. "What's it doing now?"
 
 "I'll look."
 

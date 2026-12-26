@@ -87,7 +87,7 @@ Wenn du allein feierst, plan es wie einen Besuch bei jemandem, den du magst: ein
 
 ## Der Stuhl: Im März
 
-Am 9. März, einem Dienstag, klingelt bei Peter das Telefon. Er hat heute noch mit niemandem gesprochen.
+Am 9. März, einem Dienstag, klingelt bei Peter das Telefon. Er hat heute noch mit niemandem gesprochen. Vor ihm auf dem Küchentisch liegt ein Autoatlas, falsch herum.
 
 „Ich steh in der Küche“, sagt Lena. „Die Kartoffeln sind durch. Wie heiß muss die Brühe sein?“
 

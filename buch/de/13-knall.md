@@ -74,7 +74,7 @@ Such dir auch so einen ruhigen Tag, und ruf an, statt zu schreiben. Danach trag 
 
 ## Das Arbeitszeugnis
 
-In meinem Beruf darf man über niemanden schreiben, dass er unerträglich war. Man schreibt: „Er war stets bemüht.“ Jeder weiß Bescheid, und keiner kann klagen. Ich finde, das gehört in jede Familie. Stell es nach dem Fest aus, für dich allein, und leg es in die Schublade. Dieses hier stammt aus dem Jahr mit dem Stuhl.
+In meinem Beruf darf man über niemanden schreiben, dass er unerträglich war. Man schreibt: „Er war stets bemüht.“ Jeder weiß Bescheid, und keiner kann klagen. Ich finde, das gehört in jede Familie. Stell es nach dem Fest aus, für dich allein, und leg es in die Schublade. Wer mutig ist, stellt sich selbst auch eines aus. Dieses hier stammt aus dem Jahr mit dem Stuhl.
 
 > **Zeugnis**
 >
@@ -93,5 +93,3 @@ In meinem Beruf darf man über niemanden schreiben, dass er unerträglich war. M
 > Wir wünschen ihm für die Zukunft alles Gute und vor allem Gesundheit.
 
 Das Zeugnis vom Jahr darauf hat nur einen Satz: „Hat abgetrocknet.“
-
-Und falls du mutig bist, stell dir selbst eines aus.
