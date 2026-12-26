@@ -1,0 +1,45 @@
+# Und jetzt das Schöne: Ein Fest, auf das man sich freut
+
+Bis hierher ging es darum, das Schlimmste zu verhindern. Das ist nötig, aber es ist keine Vision. „Niemand hat geweint“ ist eine Untergrenze, kein Fest.
+
+## Die Eins-Regel
+
+Nimm dir für jedes Treffen **ein** gutes Gespräch mit **einem** Menschen vor. Mehr nicht. Mit der Cousine, die du immer nur beim Verabschieden sprichst. Mit dem Opa, bevor es zu spät ist.
+
+Wenn dieses eine Gespräch gelungen ist, war das Fest ein Erfolg. Egal, was Peter gesagt hat.
+
+## Fragen, die Türen öffnen
+
+Schreib sie auf Zettel, leg sie in eine Schüssel, jeder zieht eine:
+
+- Was war dein erster Job, und was hast du mit dem ersten Geld gemacht?
+- Welches Essen schmeckt für dich nach Kindheit?
+- Wann hast du dieses Jahr am meisten gelacht?
+- Was hast du als Kind angestellt, das niemand weiß? (Verjährung garantiert.)
+- Welche Entscheidung würdest du wieder genauso treffen?
+- Was kannst du richtig gut, und keiner weiß es?
+- Welche Person, die heute nicht mehr da ist, sollten die Jungen gekannt haben?
+
+Die letzte Frage kann Tränen bringen. Es sind meistens die guten.
+
+## Neue Traditionen, die wenig kosten
+
+- **Der Kochtausch:** Die, die nie kochen, kochen. Es wird mittelmäßig und unvergesslich.
+- **Der Spaziergang um drei:** Wer will, geht mit. Zu zweit nebeneinander redet es sich leichter.
+- **Die Familienaufnahme:** Einer fragt, das Handy nimmt auf, Oma erzählt. Vorher um Erlaubnis bitten. In zwanzig Jahren ist das euer größter Schatz.
+- **Das Resteessen am 27.:** Jogginghose, keine Deko, keine Erwartungen. In vielen Familien heimlich der schönste Tag.
+- **Das Fest im Juli:** Gleiche Leute, Grillwürstchen, null Bedeutung. Wer sich nicht nur an den aufgeladensten Tagen des Jahres sieht, muss dort auch nicht alles unterbringen.
+
+Der letzte Punkt ist vielleicht der wichtigste in diesem Buch. Wer sich nur an Feiertagen trifft, legt das ganze Jahr auf einen einzigen Tisch: die Sehnsucht, den Ärger, die Neuigkeiten, die alten Rechnungen. Kein Tisch hält das aus. Ein Anruf im März kann den Dezember retten.
+
+## Ein letztes Wort über Onkel Peter
+
+Irgendwann wird sein Platz leer sein. Das ist kein Grund, sich alles gefallen zu lassen, und wer dir wirklich geschadet hat, ist hier nicht gemeint. Aber warum erst dann genauer hinsehen?
+
+Vielleicht bleibt er bis zum Schluss ein Mann, der zu laut redet. Vielleicht ist er auch der Einzige, der noch weiß, wie dein Großvater gelacht hat. Beides kann stimmen, am selben Tisch, am selben Abend.
+
+Zähmen heißt nicht, dass er nicht mehr knurrt. Es heißt, dass du dich hinsetzen kannst, ohne dass dein linkes Augenlid zuckt. Und dass du aufstehen kannst, wann immer du willst.
+
+Frohes Fest.
+
+Und park so, dass du rauskommst.

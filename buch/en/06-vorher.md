@@ -1,0 +1,79 @@
+# Before: The Holiday Is Won Before the Doorbell Rings
+
+Most holiday disasters aren't surprises. They're reruns. That's the good news: if it repeats, you can plan for it.
+
+## Four Weeks Out: Three Honest Questions
+
+1. **Do I want to go?** Not: Do I have to? "Partly" is an acceptable answer.
+2. **What would make this a good holiday for me?** One sentence. "Take a walk with Dad and not fight with Greg" is a good goal. "Everybody finally loves each other" is a Hallmark movie.
+3. **How many hours can I do before I become unbearable?** That number is the length of your visit.
+
+About question 3: shorter is often better. Four good hours beat three grim days. Nobody has ever said, "That was lovely, but I wish we'd had one more day of not speaking to each other."
+
+## Three Weeks Out: Send the Facts
+
+Fuzzy expectations are the best fuel for a fight. So send a short message while everyone is still sober:
+
+> Looking forward to Thanksgiving! We'll get there at noon and head out at five. We're bringing dessert and drinks. For Christmas, let's do gifts for the kids only, one per kid.
+
+Notice what's missing: an apology, an explanation, and the question of whether that works for everyone. The message is friendly, and it's information.
+
+**Sleep somewhere else if you can.** A hotel room costs money. Lying on an air mattress next to the furnace at midnight, winning the dinner argument in your head, costs more. The line for this: "We got a hotel, so everyone has more room."
+
+## Two Weeks Out: Find Your Allies
+
+Every family has at least one person who rolls their eyes at the same moment you do. Call them.
+
+Agree on three things:
+
+- **A code phrase** for "rescue me." Subtle but unmistakable. "Have you seen my keys?" is good. "Mayday" is not.
+- **Who steps in** when you're the target? It's much easier to defend someone else than yourself.
+- **Which bait do you both ignore,** no matter what?
+
+Important: this is a rescue squad, not a war council. If you spend two hours trashing Aunt Linda, you'll arrive angrier than you started.
+
+## And the Difficult One? Call Him.
+
+Almost everybody forgets this: the whole family talks **about** Uncle Pete, and nobody talks **to** him. Yet a phone call beforehand is so much easier than a line in front of an audience:
+
+> "Pete, I'm looking forward to seeing you. One favor: I can't do politics this year. Would you tell the kids the story about the burning turkey instead?"
+
+One nice thing, one request, one job. He doesn't lose face in front of anyone. And he knows somebody's waiting for him. (This is for people who get on your nerves. Someone who scares you doesn't get a call.)
+
+## One Week Out: If-Then Plans
+
+Good intentions ("This year I'll stay calm") last until roughly the appetizers. A plan with a trigger works better:
+
+- **If** Greg starts in on politics, **then** I'll ask him about his truck.
+- **If** my mother comments on what I'm eating, **then** I'll say, "I don't discuss that."
+- **If** I notice my voice getting louder, **then** I'll step outside for ten minutes.
+
+This format is well studied and clearly beats good intentions alone.[^ifthen] You're making the decision before your head is overloaded.
+
+Three at most. Write them down and put the note in your pocket.
+
+## The Conversation That Has to Happen First
+
+Some things belong neither on the table nor under the rug. The inheritance. Caring for Mom and Dad. The loan. The thing from 2009.
+
+If you know something like that is in the room, take it out of the holiday:
+
+> "I want to talk with you about the house, just not on Christmas. Does January 10 work?"
+
+A date takes a weight off the holiday. And it shows you're not dodging.
+
+## Set the Stage: Five Things You Can Change
+
+If you're hosting, or you have some pull with whoever is, don't rearrange the people. Rearrange the room.
+
+1. **The time.** Lunch instead of dinner. Daylight makes people more reasonable, and there's a natural end.
+2. **The seating.** Don't put the fighters across from each other. Same side, a few seats apart. It's hard work to snap at someone when you have to lean over three people to do it. Place cards made by the kids are final.
+3. **The alcohol.** Don't ban it, slow it down: food from the start, good nonalcoholic drinks right on the table, hard liquor nowhere in sight. That alcohol can fuel aggression has been shown in experiments, not just in your living room.[^alc]
+4. **The activity.** Just sitting around is dangerous. Decorate cookies, play cards, sort old photos, walk around the block. People with full hands have less time to solve immigration.
+5. **The end.** It goes on the invitation. "Noon to five" isn't rude. For many guests it's a relief.
+
+## The Day Of
+
+- Eat something before you leave. On an empty stomach, everybody is a difficult relative.
+- Park where nobody can block you in. This is the most important practical advice in this book.
+- Sit in the car for two minutes. Read your note. Then go in and hug the people you like first.

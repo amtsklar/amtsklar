@@ -1,0 +1,79 @@
+# Vorher: Das Fest wird gewonnen, bevor es klingelt
+
+Die meisten Feiertagskatastrophen sind keine Überraschungen. Es sind Wiederholungen. Und was sich wiederholt, kann man planen.
+
+## Vier Wochen vorher: drei ehrliche Fragen
+
+1. **Will ich da hin?** Nicht: Muss ich? Die Antwort darf „teilweise“ lauten.
+2. **Was wäre für mich ein gutes Fest?** Ein Satz. „Mit Papa spazieren gehen und keinen Streit mit Jürgen“ ist ein gutes Ziel. „Alle haben sich endlich lieb“ ist ein Weihnachtsfilm.
+3. **Wie viele Stunden schaffe ich, ohne unausstehlich zu werden?** Diese Zahl ist deine Aufenthaltsdauer.
+
+Zu Frage 3: Kürzer ist oft besser. Vier gute Stunden schlagen drei zähe Tage. Niemand hat je gesagt: „Schön war's, aber wir hätten uns ruhig noch einen Tag länger anschweigen können.“
+
+## Drei Wochen vorher: Fakten verschicken
+
+Unklare Erwartungen sind das beste Futter für Streit. Schreib deshalb eine kurze Nachricht, solange noch alle nüchtern sind:
+
+> Wir freuen uns auf den 25.! Wir kommen um 12 und fahren um 17 Uhr. Wir bringen Nachtisch und Getränke mit. Geschenke bitte nur für die Kinder, eins pro Kind.
+
+Beachte, was fehlt: eine Entschuldigung, eine Begründung und die Frage, ob das für alle passt. Die Nachricht ist freundlich, und sie ist eine Information.
+
+**Schlaf nach Möglichkeit woanders.** Ein Pensionszimmer kostet Geld. Um Mitternacht auf der Luftmatratze neben dem Heizungskeller zu liegen und innerlich die Diskussion vom Abendessen zu gewinnen, kostet mehr. Der Satz dazu: „Wir schlafen im Gasthof, dann haben alle mehr Platz.“
+
+## Zwei Wochen vorher: Verbündete suchen
+
+Es gibt in jeder Familie mindestens eine Person, die an derselben Stelle die Augen verdreht wie du. Ruf sie an.
+
+Vereinbart drei Dinge:
+
+- **Ein Codewort** für „Rette mich“. Unauffällig, aber eindeutig. „Hast du den Schlüssel gesehen?“ ist gut. „Mayday“ ist weniger gut.
+- **Wer springt ein,** wenn es dich trifft? Es ist viel leichter, jemand anderen zu verteidigen als sich selbst.
+- **Wo steigt ihr beide nicht ein,** egal was kommt?
+
+Wichtig: Das ist ein Rettungsdienst und kein Kriegsrat. Wenn ihr zwei Stunden über Tante Gerda herzieht, kommt ihr geladener an als vorher.
+
+## Und der Schwierige selbst? Ruf ihn an.
+
+Das vergessen fast alle: Die ganze Familie redet **über** Onkel Peter, und keiner redet **mit** ihm. Dabei ist ein Anruf vorher viel leichter als ein Satz vor Publikum:
+
+> „Peter, ich freu mich auf dich. Eine Bitte: Politik halt ich dieses Jahr nicht aus. Erzählst du dafür den Kindern die Geschichte vom brennenden Christbaum?“
+
+Eine Freude, eine Bitte, eine Aufgabe. Er verliert vor niemandem das Gesicht. Und er weiß, dass jemand auf ihn wartet. (Das gilt für Nervensägen. Wer dir Angst macht, bekommt keinen Anruf.)
+
+## Eine Woche vorher: Wenn-dann-Sätze
+
+Gute Vorsätze („Dieses Jahr bleib ich ruhig“) halten ungefähr bis zur Vorspeise. Besser ist ein Plan mit Auslöser:
+
+- **Wenn** Jürgen von der Politik anfängt, **dann** frag ich ihn nach dem Garten.
+- **Wenn** meine Mutter meinen Teller kommentiert, **dann** sag ich: „Darüber rede ich nicht.“
+- **Wenn** ich merke, dass meine Stimme lauter wird, **dann** geh ich zehn Minuten raus.
+
+Diese Bauart ist gut untersucht und schlägt den bloßen Vorsatz deutlich.[^wenndann] Du nimmst dem Kopf die Entscheidung ab, bevor er überfordert ist.
+
+Nimm höchstens drei. Schreib sie auf und steck den Zettel ein.
+
+## Das Gespräch, das vorher stattfinden muss
+
+Manche Dinge gehören weder an den Tisch noch unter den Teppich. Das Erbe. Die Pflege der Eltern. Der Kredit. Die Sache von 2009.
+
+Wenn du weißt, dass so etwas im Raum steht, zieh es aus dem Fest heraus:
+
+> „Ich möchte mit dir über das Haus reden, aber nicht zu Weihnachten. Passt dir der 10. Januar?“
+
+Ein Termin nimmt dem Fest eine Last ab, die es nicht tragen kann. Und er zeigt, dass du nicht ausweichst.
+
+## Regie: Fünf Schrauben, an denen man drehen kann
+
+Wenn du Gastgeber bist oder auf die Gastgeber Einfluss hast, stell nicht die Menschen um, sondern den Raum.
+
+1. **Die Uhrzeit.** Mittagessen statt Abendessen. Tageslicht macht vernünftiger, und es gibt ein natürliches Ende.
+2. **Die Sitzordnung.** Streithähne nicht gegenüber, sondern auf dieselbe Seite mit Abstand. Sich anzufauchen ist mühsam, wenn man sich dafür über drei Leute beugen muss. Von Kindern gemalte Namenskärtchen sind unangreifbar.
+3. **Der Alkohol.** Nicht verbieten, sondern verlangsamen: Essen von Anfang an, gutes Alkoholfreies sichtbar auf dem Tisch, Schnaps nicht. Dass Alkohol Aggression fördern kann, ist in Experimenten belegt, nicht nur in deinem Wohnzimmer.[^alk]
+4. **Die Beschäftigung.** Reines Sitzen ist gefährlich. Kekse verzieren, Karten spielen, alte Fotos sortieren, eine Runde um den Block. Wer die Hände voll hat, hat weniger Zeit für Grundsätzliches.
+5. **Das Ende.** Steht auf der Einladung. „Von 12 bis 17 Uhr“ ist nicht unhöflich, sondern für viele eine Erlösung.
+
+## Am Tag selbst
+
+- Iss etwas, bevor du losfährst. Hungrig ist jeder Mensch ein schwieriger Verwandter.
+- Park so, dass du nicht zugeparkt wirst. Das ist der wichtigste praktische Rat in diesem Buch.
+- Bleib zwei Minuten im Auto sitzen. Lies deinen Zettel. Dann geh rein und umarm die, die du magst, zuerst.

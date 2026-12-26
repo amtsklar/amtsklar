@@ -1,0 +1,81 @@
+# For Hosts: You Are Not a Hotel
+
+It's 11 p.m. The kitchen looks like a battlefield, and you're the losing side, holding a dish towel. From the living room somebody says, "Well, that was nice."
+
+If you know this scene, this chapter is for you. If you're the one in the living room, it's especially for you.
+
+## The Invisible List
+
+A holiday is more than cooking. Somebody remembered that Emma can't have nuts, that the tree stand is at the neighbor's, that Grandma needs a ride from the airport, and that there are batteries in the house. That remembering is work, and one person usually does it.
+
+Write the list down once, completely. Everything, including "remember that." Then hang it where everyone can see it. It's not an accusation. It's an inventory.
+
+## Handing Out Jobs Without Begging
+
+"Could somebody maybe help out a little at some point?" is aimed at nobody, so nobody moves.
+
+Better: **one name, one job, one time.**
+
+- "Greg, you're on drinks. Here by eleven, please."
+- "Lena and Tom, you're on dishes after dinner."
+- "Mom, you're in charge of the stuffing. Nobody makes it like you."
+
+And now the hard part: **let them do it their way.** If you follow Greg around because he bought the wrong napkins, you've got the job back and you'll never get Greg back. Handing over a job means handing over the napkins.
+
+## Less Holiday
+
+Ask everyone: "If we only did three things this year, which ones matter to you?" Maybe nobody is attached to the seven side dishes. Maybe everyone is attached to a different one. In that case, everyone can bring their own.
+
+You officially have permission for:
+
+- soup and bread
+- store-bought pie on a nice plate
+- a holiday at a restaurant, where nobody does the dishes
+- somewhere else every other year
+- celebrating the Saturday after, when everyone's calmer
+
+## If You're the Martyr
+
+(Women don't have a monopoly on this.)
+
+You've been saying what you need for years. Nobody hears it. So you do it yourself, because otherwise it doesn't happen, and because it always happens, everyone thinks it happens by itself.
+
+The cycle only breaks in one place: **just once, something has to actually not get done.**
+
+Pick something people will survive. Greg's bringing the drinks? Remind him once, and don't buy a backup. If he shows up empty-handed, there's tap water, and you say pleasantly, "Greg's got the drinks." No sigh, no speech. The tap water does the talking.
+
+It's hard. You'll barely be able to stand it. But one screwup everybody notices explains more than thirty years of asking.
+
+**With the person you live with,** have a different talk. Not on the day itself but weeks ahead, sitting down: "I want us to do this holiday together. You take the shopping and the dishes, all of it, including the remembering. If that's too much, we'll have a smaller holiday. I'm not doing it alone anymore."
+
+And one question only you can answer: What if nobody needed you anymore and they all came anyway? Some people never hand anything over because they're afraid of exactly that answer. Most of them would come anyway. For you.
+
+## How to Retire as Host
+
+You're allowed to stop after ten, twenty, or thirty years. Say so in the summer, and don't offer a solution, or you'll be in charge again:
+
+> "I'm not hosting Thanksgiving this year. I'd love to come as a guest. You all figure out who's taking over, or we'll go to a restaurant."
+
+Then the family chat will go quiet. Let it be quiet. Eventually somebody will write. And if nobody does: a calm evening with the people you really want to see is a holiday, too.
+
+## House Rules for Grown-Ups
+
+If you do the inviting, you get to set the frame. Say it ahead of time, kindly, and the same for everyone:
+
+> "We're so glad you're coming. Two requests: politics stays outside, and smoking's on the patio. We'll wrap up at five, before the kids collapse."
+
+If someone ignores that, go step by step:
+
+1. **Remind them in private.** "Hey, we agreed on this."
+2. **Say clearly what happens next.** "If this keeps going, we're calling it a night."
+3. **Do it.** "I'm getting you a ride." Calmly, no speech.
+
+You'll rarely need step 3. But everyone can tell whether you have it in you.
+
+## The Host's Contract with Yourself
+
+- I sit down for the meal. All of it. Dessert included.
+- I say what I need. With a name, a job, and a time.
+- I don't catch what other people drop.
+- I don't apologize for my own food.
+- If I don't want to host next year, I say so in the summer, not on December 20.

@@ -1,0 +1,154 @@
+# 30 Sätze für alle Fälle
+
+**Wenn jemand stichelt**
+
+1. „Wie meinst du das?“
+2. „Das war jetzt nicht nett.“
+3. „Ich find's nicht lustig.“
+4. „Sag das bitte noch einmal, so, wie du es meinst.“
+5. „Das lass ich so stehen.“
+
+**Wenn jemand bohrt**
+
+6. „Wenn es etwas zu erzählen gibt, erzähl ich es.“
+7. „Das behalt ich für mich.“
+8. „Warum interessiert dich das?“
+9. „Nächste Frage, bitte.“
+10. „Darüber rede ich nicht. Wie war dein Urlaub?“
+
+**Wenn jemand alles besser weiß**
+
+11. „Danke, ich denk drüber nach.“
+12. „Bei uns machen wir das so.“
+13. „Da bin ich anderer Meinung, und das ist in Ordnung.“
+14. „Du hast dich da eingelesen, das merkt man.“
+15. „Möchtest du recht haben oder Nachtisch?“ *(Nur bei Leuten mit Humor.)*
+
+**Wenn es laut wird**
+
+16. „Ich will heute nicht streiten.“
+17. „Das ist wichtig. Reden wir am Donnerstag in Ruhe.“
+18. „Ich hör dir zu, wenn du leiser redest.“
+19. „Machen wir zehn Minuten Pause.“
+20. „So reden wir hier nicht über Menschen.“
+
+**Wenn du gehen willst**
+
+21. „Wir fahren jetzt. Schön, dass wir euch gesehen haben.“
+22. „Ich bin müde und fahr jetzt.“
+23. „Nein, wirklich nicht. Aber danke.“
+24. „Den Rest vom Kuchen nehm ich gern mit.“
+25. „Wir telefonieren.“ *(Nur sagen, wenn es stimmt.)*
+
+**Wenn du es warst**
+
+26. „Das war unfair von mir.“
+27. „Du hast recht.“ *(Der seltenste Satz jedes Familienfestes.)*
+28. „Kann ich noch einmal von vorn anfangen?“
+29. „Das hab ich nicht gewusst. Danke, dass du es mir sagst.“
+30. „Es tut mir leid.“ *(Punkt. Kein „aber“.)*
+
+# Familienfest-Bingo
+
+*Heimlich mit dem Partner oder der Lieblingscousine spielen. Wer eine Reihe voll hat, bekommt das letzte Vanillekipferl. Nie laut „Bingo“ rufen.*
+
+| | | |
+|---|---|---|
+| „Früher war mehr Schnee.“ | Jemand sagt „Ich sag ja nur.“ | Das Fleisch ist „ein bisschen trocken“ |
+| Eine alte Kränkung mit Jahreszahl | „Wann ist es bei euch so weit?“ | Jemand schläft im Sitzen |
+| Streit um den Geschirrspüler | „Esst doch noch was!“ | Alle lachen gleichzeitig |
+
+*Das letzte Feld zählt doppelt.*
+
+# Checkliste zum Abhaken
+
+**Vier Wochen vorher**
+
+- ☐ Will ich hin? Wie viele Stunden?
+- ☐ Mein Ziel in einem Satz
+- ☐ Heikles Thema auf eigenen Termin gelegt
+
+**Drei Wochen vorher**
+
+- ☐ Nachricht mit Ankunft, Abfahrt, Mitbringsel und Geschenkeregel verschickt
+- ☐ Schlafplatz geklärt
+
+**Zwei Wochen vorher**
+
+- ☐ Verbündete angerufen, Codewort vereinbart
+- ☐ Den schwierigen Menschen selbst angerufen
+
+**Eine Woche vorher**
+
+- ☐ Drei Wenn-dann-Sätze aufgeschrieben
+
+**Am Vorabend**
+
+- ☐ Fünf-Minuten-Briefing mit dem Partner
+
+**Am Tag**
+
+- ☐ Gegessen
+- ☐ Fluchtfähig geparkt
+- ☐ Zettel eingesteckt
+- ☐ Ein gutes Gespräch mit einem Menschen
+
+**Danach**
+
+- ☐ Donnerstagsanruf
+- ☐ Drei Zeilen in die Schachtel mit dem Christbaumschmuck
+
+# Hier bekommst du Hilfe
+
+*Stand: Dezember 2026. Bei akuter Gefahr immer zuerst den Notruf wählen.*
+
+**Österreich**
+
+- Polizei: **133**, Euronotruf: **112**
+- Frauenhelpline gegen Gewalt: **0800 222 555** (rund um die Uhr, kostenlos)
+- Männerinfo: **0800 400 777** (rund um die Uhr, kostenlos)
+- Telefonseelsorge: **142** (rund um die Uhr, kostenlos)
+
+**Deutschland**
+
+- Polizei: **110**, Euronotruf: **112**
+- Hilfetelefon „Gewalt gegen Frauen“: **116 016** (rund um die Uhr, kostenlos)
+- Hilfetelefon „Gewalt an Männern“: **0800 1239900** (kostenlos, nicht rund um die Uhr)
+- Telefonseelsorge: **0800 111 0 111**, **0800 111 0 222** oder **116 123** (rund um die Uhr, kostenlos)
+
+**Schweiz**
+
+- Polizei: **117**, Euronotruf: **112**
+- Opferhilfe: **142** (rund um die Uhr, kostenlos)
+- Die Dargebotene Hand: **143** (rund um die Uhr)
+
+**Für Angehörige von Menschen, die trinken:** Al-Anon Familiengruppen, al-anon.at, al-anon.de und al-anon.ch
+
+*Achtung: Die 142 ist in Österreich die Telefonseelsorge und in der Schweiz die Opferhilfe.*
+
+# Zum Schluss: Woher das alles kommt
+
+Dieses Buch ist ein humorvoller Ratgeber und ersetzt keine Therapie, Rechtsberatung oder Beratung in einer Krise. Wo eine Studie genannt wird, steht sie in den Anmerkungen. Alles andere, auch die ZAHM-Formel, ist praktische Empfehlung und kein wissenschaftlich geprüftes Verfahren.
+
+Eine beliebte Behauptung fehlt absichtlich, weil sie sich nicht belegen ließ: dass jedes Gefühl nach neunzig Sekunden vorbei ist.
+
+[^yougov]: YouGov Deutschland, Umfrage vom 4. bis 6. Dezember 2019, 2.021 Befragte: 24 Prozent streiten zu Weihnachten immer oder gelegentlich. Unter ihnen nannten 36 Prozent den Partner und 35 Prozent die Eltern; häufigster Anlass war mit 34 Prozent die Organisation der Tage.
+[^marketagent]: Marketagent, Umfrage in Österreich, 29. Oktober bis 4. November 2025, 1.060 Befragte; diese Frage ging an die 1.006, die Weihnachten feiern (Mehrfachnennung). Gefragt wurde nach No-Gos, nicht danach, wie oft es tatsächlich Streit gibt.
+[^dampf]: Kjærvik, S. L. & Bushman, B. J. (2024): Metaanalyse über 154 Studien mit gut 10.000 Menschen. *Clinical Psychology Review* 109, 102414. doi.org/10.1016/j.cpr.2024.102414
+[^label]: Lieberman, M. D. u. a. (2007): Putting Feelings Into Words. *Psychological Science* 18(5), 421–428.
+[^name]: Kross, E. u. a. (2014): Self-Talk as a Regulatory Mechanism. *Journal of Personality and Social Psychology* 106(2), 304–324.
+[^offen]: Yeomans, M., Minson, J., Collins, H., Chen, F. & Gino, F. (2020): Conversational Receptiveness. *Organizational Behavior and Human Decision Processes* 160, 131–148.
+[^wenndann]: Gollwitzer, P. M. & Sheeran, P. (2006): Implementation Intentions and Goal Achievement. *Advances in Experimental Social Psychology* 38, 69–119. Auswertung von 94 Tests.
+[^alk]: Bushman, B. J. & Cooper, H. M. (1990): Effects of Alcohol on Human Aggression. *Psychological Bulletin* 107(3), 341–354. Die Hauptauswertung umfasst nur Männer, die in Gesellschaft trinken.
+[^politik]: American Psychological Association / Harris Poll, 25. bis 27. November 2024, 2.083 Befragte.
+[^truthahn]: Chen, M. K. & Rohla, R. (2018): The Effect of Partisanship and Political Advertising on Close Family Ties. *Science* 360, 1020–1024. Die politische Haltung wurde aus dem Wohngebiet abgeleitet, nicht abgefragt.
+[^kamera]: Finkel, E. J. u. a. (2013): A Brief Intervention to Promote Conflict Reappraisal Preserves Marital Quality Over Time. *Psychological Science* 24(8), 1595–1601.
+[^entfremdung]: Arránz Becker, O. & Hank, K. (2022): Adult Children's Estrangement From Parents in Germany. *Journal of Marriage and Family* 84(1), 347–360; Wiederannäherung laut Mitteilung der Universität zu Köln.
+[^ego]: Baumeister, R. F., Smart, L. & Boden, J. M. (1996): Relation of Threatened Egotism to Violence and Aggression. *Psychological Review* 103(1), 5–33.
+[^naehe]: Tesser, A. (1988): Toward a Self-Evaluation Maintenance Model of Social Behavior. *Advances in Experimental Social Psychology* 21, 181–227.
+[^neid]: van de Ven, N., Zeelenberg, M. & Pieters, R. (2009): Leveling Up and Down: The Experiences of Benign and Malicious Envy. *Emotion* 9(3), 419–429.
+[^liebling]: Suitor, J. J. u. a. (2009): The Role of Perceived Maternal Favoritism in Sibling Relations in Midlife. *Journal of Marriage and Family* 71(4), 1026–1038.
+[^dazu]: Baumeister, R. F. & Leary, M. R. (1995): The Need to Belong. *Psychological Bulletin* 117(3), 497–529.
+[^trotz]: Steindl, C. u. a. (2015): Understanding Psychological Reactance. *Zeitschrift für Psychologie* 223(4), 205–214.
+[^gesicht]: Goffman, E. (1955): On Face-Work. *Psychiatry* 18(3), 213–231.
+[^absicht]: Kruger, J. & Gilovich, T. (2004): Actions, Intentions, and Self-Assessment. *Personality and Social Psychology Bulletin* 30(3), 328–339.

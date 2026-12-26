@@ -1,0 +1,66 @@
+# Nicht hingehen: Der Satz mit vier Buchstaben
+
+Nein.
+
+Du darfst. Es steht in keinem Gesetz, dass erwachsene Menschen Feiertage mit Leuten verbringen müssen, nach denen sie drei Tage Kopfweh haben.
+
+## Der Test vor dem Absagen
+
+Frag dich:
+
+- Geht es mir **nach** diesen Treffen regelmäßig tagelang schlecht?
+- Habe ich schon einmal klar gesagt, was mich stört, und hat sich etwas geändert?
+- Gäbe es eine kleinere Dosis, die ich gut aushalte? Kaffee statt Wochenende, Spaziergang statt Festessen, Videoanruf statt Anreise?
+- Was würde ich einer Freundin raten, die mir genau das erzählt?
+
+Oft ist die Antwort nicht „nie mehr“, sondern „kürzer“ oder „anders“.
+
+## Wie man absagt
+
+Früh, kurz, freundlich, ohne Roman:
+
+> „Wir feiern dieses Jahr zu Hause. Wir wünschen euch ein schönes Fest und melden uns am ersten Feiertag.“
+
+Erfinde keine Grippe. Erstens musst du dann husten. Zweitens brauchst du nächstes Jahr eine neue Krankheit.
+
+**Wenn Druck kommt:**
+
+- „Aber die Oma ist sehr traurig!“ → „Das verstehe ich. Ich ruf sie an.“
+- „Du zerstörst die Familie.“ → „Ich komme dieses Jahr nicht. Das ist alles.“
+- „Was sollen die Leute denken?“ → „Dass wir zu Hause feiern.“
+
+Schuldgefühle sind dabei normal. Sie beweisen nicht, dass du etwas falsch machst. Sie beweisen nur, dass es neu ist.
+
+**Wenn du an Feiertagen arbeitest:** In der Pflege, in der Küche, bei der Polizei und an der Tankstelle kennt man das. „Ich hab Dienst“ reicht als Erklärung, und ein schlechtes Gewissen schuldest du niemandem obendrauf. Such dir ein eigenes Datum: Weihnachten am 28. schmeckt genauso. Und falls du dich heimlich freiwillig für den Dienst gemeldet hast: Dieses Buch verrät nichts.
+
+## Wenn der Kontakt ganz abbricht
+
+Das ist häufiger, als an Festtagen zugegeben wird. In einer deutschen Langzeitstudie hatte jedes fünfte erwachsene Kind im Lauf der Zeit eine Phase der Entfremdung vom Vater, etwa jedes elfte von der Mutter. Gemeint ist dabei nicht nur völlige Funkstille, sondern auch große innere Distanz. Viele näherten sich später wieder an: 62 Prozent an die Mutter, 44 Prozent an den Vater.[^entfremdung] Du bist damit also nicht allein, und es muss nicht für immer sein. Es darf aber.
+
+Ein Kontaktabbruch ist manchmal der gesündeste Weg und manchmal eine Tür, die man lieber angelehnt hätte. Beides weiß man oft erst später. Wenn du darüber nachdenkst, sprich vorher mit jemandem, der nicht zur Familie gehört: einer Freundin, einer Beratungsstelle, einer Therapeutin.
+
+Falls du den Kontakt irgendwann wieder aufnehmen willst, fang klein an. Eine Karte. Ein Kaffee an einem neutralen Ort, eine Stunde lang. Nicht gleich Heiligabend mit dreizehn Leuten.
+
+Und falls du die Person bist, zu der jemand den Kontakt abgebrochen hat: Eine kurze Nachricht ohne Vorwurf ist besser als zehn mit. „Ich denke an dich. Du musst nicht antworten. Wenn du reden magst, höre ich zu.“ Und dann hältst du dich daran. Hat die Person dich gebeten, gar nicht zu schreiben, dann ist auch diese Nachricht eine zu viel.
+
+**Zwei Dinge, die kaum jemand vorher sagt:**
+
+Man trauert, auch wenn die Entscheidung richtig war. Oft trauert man um die Mutter oder den Vater, den man gern gehabt hätte. Dass du an Weihnachten weinst, heißt nicht, dass du zurückmusst.
+
+Und es kommen Boten. Der Bruder, die Tante, der Vater: „Sie meint es doch nicht so. Ruf sie halt an.“ Der Satz dafür: „Ich weiß, dass du es gut meinst. Das ist eine Sache zwischen ihr und mir, und ich will dich da nicht hineinziehen.“
+
+## Wenn Worte Gewalt sind
+
+Es gibt etwas zwischen „ein bisschen taktlos“ und einem Schlag. Wenn dich jemand über Jahre abwertet, beschämt, vor anderen kleinmacht oder dir einredet, du hättest dir alles nur eingebildet, dann ist das seelische Gewalt. Sie hinterlässt keine blauen Flecken, und deshalb fragen sich viele jahrelang, ob sie übertreiben.
+
+Du musst dafür keinen passenden Satz finden. Du hast es nicht ausgelöst, indem du falsch reagiert hast. Abstand ist dann keine Strafe, sondern Schutz. Die Beratungsstellen am Ende des Buches sind auch dafür da, nicht erst, wenn jemand zuschlägt.
+
+## Wenn es nicht mehr um Benehmen geht
+
+Bei Gewalt, Drohungen, Übergriffen oder Angst gelten die Tipps in diesem Buch **nicht**. Kein Zähmsatz, kein Anerkennen, kein „für die Oma“. Dann ist es richtig, wegzugehen und Hilfe zu holen, auch am 24. Dezember, auch mitten im Essen. Wenn du Angst hast, was beim Weggehen passiert, plan es nach Möglichkeit vorher mit einer Beratungsstelle. Bei akuter Gefahr ruf die Polizei. Die Nummern stehen am Ende.
+
+## Allein feiern
+
+Allein zu sein ist etwas anderes, als einsam zu sein. Man kann auch zwischen zwölf Verwandten sehr einsam sitzen.
+
+Wenn du allein feierst, plan es wie einen Besuch bei jemandem, den du magst: ein gutes Essen, etwas Schönes zum Anschauen, einmal hinaus an die Luft, ein fest verabredeter Anruf. Viele Gemeinden, Pfarreien und Vereine machen offene Feste oder suchen Helfer. Und wenn der Abend schwer wird: Die Telefonseelsorge ist auch dann da, wenn „nichts Schlimmes“ ist.

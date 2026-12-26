@@ -1,0 +1,63 @@
+# Der peinliche Teil: Bist vielleicht du das Arschloch?
+
+Du hast bis hierher bei jeder Seite an jemand Bestimmten gedacht. Jetzt eine kurze, unangenehme Überlegung: Vielleicht liest gerade jemand anders aus deiner Familie dieses Buch. An wen denkt der?
+
+Keine Panik. Wer sich diese Frage ehrlich stellt, hat schon den ersten Schritt getan, denn aufhören kann man nur mit dem, was man bemerkt.
+
+## Der ehrliche Selbsttest
+
+**Vorweg:** Wenn in deiner Familie ohnehin immer du an allem schuld bist, überspring diesen Test. Grenzen setzen, Abstand halten und verletzt sein macht niemanden zum Arschloch.
+
+Für alle anderen: Zähl, wie oft du „Ja, eigentlich schon“ denkst. Das ist kein wissenschaftlicher Test, nur ein Spiegel mit schlechtem Licht.
+
+1. Ich habe schon „War doch nur Spaß“ gesagt, während der andere nicht gelacht hat.
+2. Ich weiß bei mindestens zwei Verwandten genau, was sie falsch machen, und sage es ihnen auch.
+3. Ich kann mich nicht erinnern, wann ich bei einem Fest zuletzt den Abwasch gemacht habe.
+4. Ich halte Vorträge, und die anderen schauen auf ihre Teller.
+5. Ich sage „Lass nur, ich mach das schon“ und bin dann beleidigt, dass keiner hilft.
+6. Ich sage oft: „So bin ich halt.“
+7. Nach zwei Gläsern werde ich „ehrlich“.
+8. Ich korrigiere, wie andere den Tisch decken, einparken oder ihre Kinder anziehen.
+9. Ich erzähle eine Geschichte über jemanden, obwohl er mich gebeten hat, es zu lassen.
+10. Beim Lesen dieser Liste habe ich dreimal an jemand anderen gedacht.
+
+**0 bis 2:** Entweder bist du sehr angenehm oder nicht ganz ehrlich. Frag jemanden, der dich liebt und nichts von dir erbt.
+
+**3 bis 6:** Willkommen bei den normalen Menschen. Such dir einen Punkt aus und lass ihn dieses Jahr sein.
+
+**7 bis 10:** Das war jetzt unangenehm, und du hast trotzdem ehrlich gezählt. Das können die wenigsten. Fang mit einem einzigen Punkt an.
+
+## Warum wir uns selbst nicht sehen
+
+Bei anderen sehen wir das Verhalten. Bei uns sehen wir die Absicht. Wenn Jürgen zu spät kommt, ist er rücksichtslos. Wenn du zu spät kommst, war Stau. Das ist sogar untersucht: Wir rechnen uns gute Absichten eher an als anderen und halten uns deshalb für ein bisschen besser, als wir sind.[^absicht]
+
+Dreh es einmal um. Gib Jürgen einen Stau. Und frag dich bei dir selbst nicht, wie es gemeint war, sondern wie es angekommen ist.
+
+## Erste Hilfe für Selbsterkenntnis
+
+- **Frag eine Person, der du vertraust:** „Was mache ich bei Familienfesten, das dich nervt?“ Dann sag nur: „Danke.“ Nicht: „Aber.“ Schreib es auf und schweig bis zum nächsten Tag.
+- **Rede die Hälfte.** Wenn du gerade etwas erzählt hast, stell danach zwei Fragen.
+- **Spar dir den Ratschlag.** Frag vorher: „Willst du einen Tipp oder soll ich nur zuhören?“ Diese eine Frage kann Beziehungen retten.
+- **Mach den Abwasch.** Unaufgefordert, ohne Ansage, ohne Fotobeweis.
+
+## „So bin ich halt“
+
+Nein. So **machst** du halt. Eine Schuhgröße ist man. Unterbrechen tut man.
+
+Das ist eine gute Nachricht. An einer Schuhgröße kann man nichts ändern. Am Unterbrechen schon.
+
+## Falls dir jemand dieses Buch geschenkt hat
+
+Das war vermutlich als Witz gemeint. Und es hat vermutlich ein bisschen wehgetan. Beides darf sein.
+
+Vielleicht bist du der Peter in deiner Familie. Der, bei dem alle die Augen verdrehen, sich vorher absprechen und hinterher aufatmen. Das ist kein schönes Gefühl, und in den meisten Ratgebern steht dazu nichts, weil sie nur für die anderen geschrieben sind.
+
+Vielleicht hat es sich so eingeschlichen. Früher hat man dich gefragt. Jetzt fragt keiner mehr, also sagst du es ungefragt. Vielleicht hörst du am großen Tisch nicht mehr alles und redest deshalb lieber selbst. Vielleicht ist es daheim die meiste Zeit sehr still, und an drei Tagen im Jahr muss alles heraus.
+
+Das erklärt es. Es entschuldigt nicht, wenn du jemandem wehtust. Aber man kann etwas daraus machen:
+
+1. **Frag die Person, die dir das Buch geschenkt hat:** „Welche Seite hast du gemeint?“ Dann hör zu, ohne dich zu verteidigen. Danach darfst auch du eine Seite aussuchen.
+2. **Erzähl statt zu erklären.** Deine Meinung zur Weltlage kennen alle. Wie dein erster Arbeitstag war, weiß vermutlich keiner.
+3. **Sag, was du brauchst.** „Ruft mich öfter an“ ist ein Satz, auf den vielleicht jemand wartet.
+
+Und noch etwas: Man verschenkt so ein Buch selten an Leute, die einem egal sind.

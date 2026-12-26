@@ -1,0 +1,90 @@
+# Why They're Like That: Ego, Envy, and the Old Pecking Order
+
+You can pick your friends, but you can't pick your family. Everybody knows that line, and it already explains half of it.
+
+You chose your friends because you fit together. And when you stop fitting, you just stop calling. Family is a table full of people who never would have picked each other but know way too much about each other. They know where your buttons are because they were there when the buttons got installed.
+
+So why do they do what they do? Usually it isn't malice. Usually they're protecting something.
+
+**Two warnings before you read on:** You can't see inside anyone's head. These are possibilities, not diagnoses. And: understanding isn't excusing. You understand why a wasp stings. You still don't hold out your arm.
+
+## 1. Ego: Big and Thin-Skinned
+
+Someone who constantly brags, lectures, and has to be right looks like a person with too much confidence. Often it's the wobbly kind.
+
+Back in the nineties, researchers went through the studies on aggression and came to a surprising conclusion: the touchy case isn't so much low self-esteem as **inflated self-esteem that somebody just poked**.[^ego] They were looking at real violence, not dinner conversation. But the pattern sounds familiar: the loudest person in the room is often the one a small correction hurts the most.
+
+**How to spot it:** He can laugh about anything except himself.
+
+**What helps:** Don't poke it in front of an audience. You don't have to flatter him. You just have to stop proving him wrong in front of everyone.
+
+## 2. Envy: It Likes to Sit Close By
+
+Hardly anyone is truly envious of the billionaire on TV. The brother with the new kitchen is another story.
+
+The psychologist Abraham Tesser explained this well: somebody else's success stings most when that person is **close to us** and happens to be good at exactly the thing **that matters to us.**[^closeness] And who's closer than your sister? If she's a better cook and you don't care about cooking, you're proud of her. If cooking was always *your* thing, it gets quiet around the stove.
+
+Envy also comes in two varieties.[^envy] One says, *I want to get there, too.* The other says, *They shouldn't have that.* The first one buys a cookbook. The second one says at dinner, "Well, must be nice to have that kind of money."
+
+**How to spot it:** Good news isn't met with "Congratulations" but with "but." "Beautiful house. But so much to clean."
+
+**What helps:**
+
+- **Don't shrink.** You don't have to apologize for things going well.
+- **Don't rub it in.** Three sentences about the new kitchen will do. Nobody needs to know where the marble came from.
+- **Show the price, too.** "I'm happy about the promotion. I don't see my kids enough, though." But only if it's true.
+- **Ask about what they're good at.** For real, not as a consolation prize.
+
+**And what you should never say:** "You're just jealous." Even if it's true. Especially if it's true.
+
+## 3. The Favorite: "They Always Liked You Better"
+
+Two siblings, both over fifty, are fighting over a cuckoo clock. Neither of them likes cuckoo clocks.
+
+In a study of 708 adult children from 274 American families, siblings were less close when they felt their mother played favorites. And that was true **no matter who the favorite was.** When it came to tension, memories of childhood mattered even more than what was going on now.[^favorite]
+
+So the fight about the clock may really be about 1983.
+
+**How to spot it:** the words "always," "never," and "you got to."
+
+**What helps:** Don't audit who got more. Say what you see: "I think you got the short end of the stick a lot." It costs you nothing, and somebody may have been waiting forty years to hear it.
+
+**If you're the parent:** Don't compare your kids, not even the grown ones, not even as a compliment. "Your sister calls every Sunday" has never made anyone pick up a phone.
+
+## 4. The Pecking Order: Who's in Charge Here?
+
+For forty years, Dad carved the turkey. Now his son-in-law is standing there with an electric knife, trying to be nice.
+
+It isn't about the turkey. Families rearrange themselves: kids become bosses, parents get old, new people join. Every change asks the same quiet question: *Do I still matter here?*
+
+Psychologists consider the need to belong one of the strongest human motives there is.[^belong] People who are afraid of losing their place defend it. Some do it by fussing over everyone, some by giving orders, and some with a lecture on the correct carving angle.
+
+**What helps:** Give him a place before he takes one. "Would you carve? Nobody does it like you."
+
+## 5. Defiance: "Oh Yeah? Watch Me."
+
+Tell people they can't, and they want to. Psychologists call it reactance: we push back when we feel somebody's taking away our freedom.[^reactance] In three-year-olds it's called a phase. In uncles it's called character.
+
+That's why "Would you shut up about politics!" so often makes everything worse.
+
+**What helps:** Leave them a choice. "Do you want to talk about it after coffee, just us, or skip it today?" You're fine with either one. He made the call.
+
+## The Little Translation Bureau
+
+No guarantees, but often worth a try:
+
+| What they say | What they may mean | What you can say |
+|---|---|---|
+| "Must be nice." | I'm falling behind right now. | "We saved for a long time. How are you guys doing?" |
+| "Nobody used to mind that." | I don't know the rules anymore. | "What was it like back then?" |
+| "Nobody asks me." | Please ask me. | "I'm asking you. What do you think?" |
+| "No, no, sit. I'll do it." | Do you see what I do? | "I see everything you're doing. Scoot over." |
+| "You've changed." | I'm afraid of losing you. | "I have. I'm still going to call you on Sundays, though." |
+
+And sometimes there's nothing behind it, and somebody just behaved badly. Then you don't need a translation, you need a boundary. That's in Chapter 4.
+
+## What About Your Own Envy?
+
+Caught you. Maybe what bugs you about your sister isn't *how* she talks about her vacation. Maybe it's that you haven't had one in three years.
+
+Envy isn't a character flaw. It's a signpost, and it points pretty precisely at what you're missing. So ask it: *What does she have that I want, too?* And then go take care of that. Of your life. Not hers.

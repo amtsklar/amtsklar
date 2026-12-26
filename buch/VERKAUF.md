@@ -1,0 +1,84 @@
+# Verkaufsplan (Stand 26.12.2026)
+
+Gebühren und Regeln stammen aus einer Recherche auf den offiziellen Seiten am 26.12.2026. Vor dem Hochladen kurz gegenprüfen. Keine Rechts- oder Steuerberatung.
+
+## Empfehlung: überall 3,99 € / 3,99 $
+
+| Reihenfolge | Plattform | Was hochladen | Was dir bleibt | Wichtig |
+|---|---|---|---|---|
+| 1 | **Amazon KDP** (kdp.amazon.com) | EPUB, Deutsch + Englisch | 70 %, ca. 2,50 € bzw. 2,70 $ pro Stück (Schätzung) | KDP Select **nicht** ankreuzen, sonst darfst du das eBook nirgends sonst verkaufen |
+| 2 | **tolino media** (tolino-media.de) | EPUB Deutsch | ca. 2,44 € pro Verkauf bei Thalia | Gratis-ISBN; Google/Apple dort abwählen, falls du sie direkt belieferst |
+| 3 | **Google Play Books** (play.google.com/books/publish) | EPUB, Deutsch + Englisch | 70 % | führt die EU-Umsatzsteuer ab |
+| 4 | **Payhip** (payhip.com) | **PDF + EPUB** im Paket | Preis minus 5 % und Zahlungsgebühr | für Verkauf über deine eigenen Kanäle; wickelt EU-Umsatzsteuer ab |
+
+Später möglich: **Apple Books** direkt (70 %, KI-Kennzeichnung nötig).
+
+**Unter 3,99 € lohnt es sich kaum:** Bei tolino fällt dein Anteil bei 2,99 € auf rund 1,40 €.
+
+**Auslassen:**
+
+- **Kobo direkt:** nennt „ganz oder teilweise KI-generiert“ als Ablehnungsgrund
+- **BoD:** schließt überwiegend mit KI erstellte Bücher aus (laut bod.ch)
+- **Draft2Digital:** lehnt KI-Sachbücher ohne intensive Überarbeitung ab, dazu 20 $ Startgebühr
+- **Gumroad, Digistore24:** Fixgebühr pro Verkauf frisst bei 3,99 € zu viel weg
+- **Lemon Squeezy:** nimmt keine neuen Verkäufer mehr
+
+## Drei Dinge, die du wissen musst
+
+1. **KI angeben.** Amazon verlangt bei Text, Übersetzung und Cover die Angabe „AI-generated“, auch wenn du danach noch viel änderst. Bei tolino gehört der Hinweis ins Impressum (steht schon drin).
+2. **Schimpfwort im Titel.** Ein ausdrückliches Verbot bei KDP haben wir nicht gefunden, Amazon darf aber Inhalte ablehnen, die es für anstößig hält. **Amazon-Werbeanzeigen** werden mit dem Titel wahrscheinlich abgelehnt, auch mit Sternchen. Apple zensiert manche Wörter im Titel automatisch. Saubere Ausweichtitel ohne Treffer in der Recherche: „Stille Nacht, streitige Nacht“ und „Pass the Gravy, Not the Drama“.
+3. **Buchpreisbindung.** Das deutsche eBook muss in Deutschland und Österreich **überall gleich viel kosten**. Keine Rabattaktion nur auf einem Kanal. In Österreich muss der Preis vor dem ersten Verkauf gemeldet werden (VLB oder WKO-Fachverband).
+
+## Checkliste vor dem Hochladen
+
+- [ ] Beide Texte selbst ganz lesen und freigeben
+- [ ] `config.sh` ausfüllen (Autorname, Name, Adresse, E-Mail) und `./build.sh` starten, oder mir die Daten geben
+- [ ] Impressum: echter Name und zustellbare Adresse, kein Postfach
+- [ ] ISBN: für KDP nicht nötig, bei tolino gratis. Eigene österreichische ISBN: 83 € für eine, 170 € für zehn (zzgl. USt), Agentur bis 7.1.2027 geschlossen. EPUB und PDF brauchen getrennte Nummern
+- [ ] Titel auf Amazon.de und Amazon.com suchen, dazu Marken bei DPMA, Österreichischem Patentamt und USPTO. Geprüft wurden nur Websuche, Deutsche Nationalbibliothek und Open Library, das ist keine Rechtsfreigabe
+- [ ] US-Steuerformular W-8BEN im KDP-Konto: mit Wohnsitz Österreich 0 % statt 30 % Quellensteuer auf Autorenhonorare
+- [ ] Mit Steuerberatung klären: Einkommensteuer, SVS, Umsatzsteuer auf Plattformhonorare
+- [ ] Ablieferung an die Österreichische Nationalbibliothek klären
+- [ ] Notrufnummern am Tag der Veröffentlichung noch einmal prüfen
+
+**Nicht geklärt:** Auszahlungsdetails auf ein österreichisches Konto bei KDP und Payhip, ob tolino englische Bücher nimmt, ob Payhip den ermäßigten eBook-Steuersatz anwendet.
+
+## Wann starten?
+
+Weihnachten 2026 ist vorbei. Sinnvoll: jetzt hochladen und mit echten Lesern testen, **Ostern 2027** (28. März) als Probelauf, dann groß ab **Oktober 2027** für Thanksgiving (25. November) und Weihnachten.
+
+## Verkaufstexte
+
+**Deutsch**
+
+> Elf Leute, acht Stühle, ein trockener Braten. Und Onkel Peter holt gerade Luft.
+>
+> Du siehst deine Familie nur an den Feiertagen, und genau dann kracht es? Dieses Buch hilft dir, ruhiger hinzufahren, klarer zu antworten und früher heimzukommen. Ohne Psychogeschwafel, dafür mit Sätzen, die du wörtlich benutzen kannst.
+>
+> - Der Feldführer: zehn Arten schwieriger Verwandter und wie man sie nicht füttert
+> - Warum sie so ticken: Ego, Neid, Lieblingskinder und die alte Rangordnung
+> - Die ZAHM-Formel: vier Schritte in zwanzig Sekunden
+> - Wie du dein Gesicht wahrst, auch wenn dir die Ohren glühen
+> - Acht Minenfelder von Politik bis Erbe, mit fertigen Antworten
+> - 30 Sätze für alle Fälle, Checkliste, Notfallkarte fürs Klo
+> - Und der peinliche Test: Bist vielleicht du das Arschloch?
+>
+> In gut einer Stunde gelesen. Rechtzeitig vor dem nächsten Fest.
+
+**English**
+
+> Eleven people, eight chairs, one dry turkey. And Uncle Pete is just taking a breath.
+>
+> You only see your family on the holidays, and that's exactly when it blows up? This book helps you show up calmer, answer more clearly, and get home earlier. No psychobabble, just lines you can use word for word.
+>
+> - The field guide: ten species of difficult relatives and how not to feed them
+> - Why they're like that: ego, envy, favorites, and the old pecking order
+> - The TAME formula: four steps, twenty seconds
+> - How to save face even when your ears are burning
+> - Eight minefields, from politics to inheritance, with ready-made answers
+> - 30 lines for every occasion, a checklist, and an emergency card for the bathroom
+> - And the awkward test: Are you the asshole?
+>
+> Reads in about an hour. Just in time for the next holiday.
+
+**Kategorien:** Ratgeber/Familie & Beziehungen, Humor · **Suchbegriffe:** Familienstreit, Weihnachten Stress, Schwiegereltern, Grenzen setzen, schwierige Verwandte, Geschenk Weihnachten lustig · family holidays, difficult relatives, setting boundaries, in-laws, Thanksgiving survival, funny gift

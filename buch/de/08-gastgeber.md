@@ -1,0 +1,81 @@
+# Für Gastgeber: Du bist nicht das Hotel
+
+Es ist 23 Uhr. Die Küche sieht aus, als hätte dort eine Schlacht stattgefunden, und auf der Seite der Verlierer stehst du mit einem Geschirrtuch. Im Wohnzimmer sagt jemand: „Schön war's wieder.“
+
+Falls du das kennst: Dieses Kapitel ist für dich. Falls du derjenige im Wohnzimmer bist: für dich erst recht.
+
+## Die unsichtbare Liste
+
+Ein Fest besteht nicht nur aus Kochen. Jemand hat daran gedacht, dass Emil keine Nüsse verträgt, dass der Christbaumständer beim Nachbarn ist, dass Oma im Zug einen Sitzplatz braucht und dass Batterien im Haus sind. Dieses Drandenken ist Arbeit, und meistens macht sie eine Person.
+
+Schreib die Liste einmal vollständig auf. Alles, auch „daran denken, dass“. Dann häng sie dorthin, wo alle sie sehen. Das ist keine Anklage. Es ist eine Inventur.
+
+## Aufgaben verteilen, ohne zu betteln
+
+„Könnte vielleicht irgendwer irgendwann ein bisschen helfen?“ ist an niemanden gerichtet, und so fühlt sich dann auch niemand gemeint.
+
+Besser: **ein Name, eine Aufgabe, eine Uhrzeit.**
+
+- „Jürgen, du bringst die Getränke, bitte bis 11.“
+- „Lena und Tom, ihr macht den Abwasch nach dem Hauptgang.“
+- „Mama, du bist für die Suppe zuständig. Niemand macht sie wie du.“
+
+Und jetzt der schwere Teil: **Lass sie es auf ihre Art machen.** Wenn du hinter Jürgen herräumst, weil er die falschen Servietten gekauft hat, hast du die Aufgabe zurück und ihn nie wieder. Eine Aufgabe abgeben heißt, auch die Servietten abgeben.
+
+## Weniger Fest
+
+Frag jeden: „Wenn wir dieses Jahr nur drei Dinge machen, welche sind dir wichtig?“ Vielleicht hängt niemand an den sieben Beilagen. Vielleicht hängt jeder an einer anderen. Dann bringt sie eben jeder selbst mit.
+
+Erlaubt sind ausdrücklich:
+
+- Suppe und Brot
+- gekaufte Kekse, die man auf einen schönen Teller legt
+- ein Fest im Gasthaus, bei dem niemand abwäscht
+- jedes zweite Jahr woanders
+- ein Fest am 28., wenn alle entspannter sind
+
+## Falls du die Märtyrerin bist
+
+(Oder der Märtyrer. Es gibt mehr von euch, als man denkt.)
+
+Du sagst seit Jahren, was du brauchst. Keiner hört es. Also machst du es selbst, weil es sonst nicht passiert, und weil es passiert, glaubt jeder, es geht von allein.
+
+Der Kreis reißt nur an einer Stelle: **Es muss einmal etwas wirklich nicht passieren.**
+
+Such dir dafür etwas, das man überlebt. Jürgen bringt die Getränke? Dann erinnerst du ihn einmal, und du kaufst keine Reserve. Kommt er ohne, dann gibt es Leitungswasser, und du sagst freundlich: „Die Getränke hat Jürgen.“ Kein Seufzen, kein Vortrag. Das Leitungswasser redet.
+
+Das ist schwer. Du wirst es kaum aushalten. Aber eine Panne, die alle spüren, erklärt mehr als dreißig Jahre Bitten.
+
+**Mit dem Menschen, der mit dir wohnt,** redest du anders. Nicht am 24., sondern Anfang Dezember, im Sitzen: „Ich will, dass wir das Fest gemeinsam machen. Du übernimmst Einkauf und Abwasch, komplett, auch das Drandenken. Wenn dir das zu viel ist, machen wir ein kleineres Fest. Allein mach ich es nicht mehr.“
+
+Und eine Frage, die nur du beantworten kannst: Was wäre, wenn dich keiner mehr bräuchte und trotzdem alle kämen? Manche geben nichts ab, weil sie Angst vor genau dieser Antwort haben. Die meisten kämen trotzdem. Und zwar deinetwegen.
+
+## So hört man als Gastgeber auf
+
+Du darfst nach zehn, zwanzig oder dreißig Jahren aufhören. Sag es im Sommer und biete keine Lösung an, denn sonst bist du schon wieder zuständig:
+
+> „Dieses Jahr richte ich Weihnachten nicht aus. Ich komme gern als Gast. Macht euch aus, wer übernimmt, oder wir gehen ins Gasthaus.“
+
+Dann wird es still im Familienchat. Halt die Stille aus. Irgendwann schreibt jemand. Und falls nicht: Ein ruhiger Abend mit den Menschen, die du wirklich sehen willst, ist auch ein Fest.
+
+## Hausordnung für Erwachsene
+
+Wer einlädt, darf den Rahmen setzen. Sag ihn vorher, freundlich und für alle gleich:
+
+> „Wir freuen uns auf euch. Zwei Bitten: Politik bleibt draußen, und geraucht wird auf der Terrasse. Um fünf machen wir Schluss, dann fallen die Kinder um.“
+
+Wenn sich jemand nicht daran hält, gehst du in Stufen vor:
+
+1. **Unter vier Augen erinnern.** „Du, das war ausgemacht.“
+2. **Klar ansagen, was passiert.** „Wenn das weitergeht, ist der Abend für heute vorbei.“
+3. **Tun.** „Ich ruf dir ein Taxi.“ Ruhig, ohne Rede.
+
+Stufe 3 brauchst du selten. Aber alle merken, ob du sie im Schrank hast.
+
+## Der Gastgeber-Vertrag mit dir selbst
+
+- Ich sitze beim Essen. Ganz. Auch beim Nachtisch.
+- Ich sage, was ich brauche. Mit Name, Aufgabe und Uhrzeit.
+- Ich fange nicht auf, was andere fallen lassen.
+- Ich entschuldige mich nicht für mein eigenes Essen.
+- Wenn ich im nächsten Jahr nicht will, sage ich es im Sommer und nicht am 20. Dezember.
