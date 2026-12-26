@@ -57,3 +57,17 @@ Die linke Spalte ist die, über die wir auf der ganzen Anreise reden. Die rechte
 „Das muss einmal raus!“ klingt gesund. Die Forschung sieht es anders: Was den Körper **herunterfährt**, etwa Atmen und Entspannen, senkt die Wut. Was ihn aufdreht, hilft im Schnitt nicht.[^dampf]
 
 Wut ist also kein Dampfkessel. Eher ein Lagerfeuer. Es geht aus, wenn man nichts nachlegt.
+
+## Der Stuhl: Elf Monate später
+
+Im November schreibt Gerda in den Familienchat: *Heiligabend wie immer bei mir?* Dahinter ein kleiner Tannenbaum.
+
+Vier Stunden lang antwortet niemand. Man sieht nur, wer es gelesen hat. Alle haben es gelesen.
+
+Peters Mantel hängt noch immer in Gerdas Garderobe. Er hat sich im Januar lieber einen neuen gekauft. Der Stuhl steht in der Ecke des Esszimmers, weil er seit damals wackelt, und Gerda stapelt Zeitungen darauf, damit sich keiner hinsetzt. Lena und Peter haben seither nicht miteinander gesprochen. Zu seinem Geburtstag hat sie ihm geschrieben. Er hat einen Daumen geschickt.
+
+Um 17.40 Uhr schreibt Jürgen, der Bruder von Lenas Mann Tom, der seit seiner Scheidung immer mitkommt: *Passt.*
+
+Um 17.41 Uhr schreibt Peter: *Mal sehen.*
+
+Lena liest die zwei Wörter öfter, als zwei Wörter es verdienen. Dann tut sie, was sie seit Jahren tut: Sie spielt im Kopf durch, was er sagen wird und was sie darauf sagt. Sie gewinnt jedes Mal. Besser schläft sie davon nicht.

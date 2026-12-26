@@ -21,7 +21,7 @@ If you'd rather have peace, remember the 72 percent from Chapter 1: most people 
 - *"So who did you vote for?":* "Secret ballot. Greatest thing about this country."
 - *"You just can't handle the truth":* "Probably. I can handle pie, though."
 
-**When the formula fails.** Sometimes it goes like this:
+**When the formula fails.** Picture yourself across from Pete on a bad night:
 
 > **Pete:** "Say what you want, your side is ruining this country."
 >
@@ -33,13 +33,15 @@ If you'd rather have peace, remember the 72 percent from Chapter 1: most people 
 >
 > **Pete:** "Because you've got nothing!"
 >
-> **Pete:** "People like your friend Dana are what's wrong with this country."
+> **You:** *(help yourself to salad)*
+>
+> **Pete** *(turning to the rest of the table)*: "People like your friend Dana are what's wrong with this country."
 >
 > **You:** "Dana's my friend. We don't talk about people that way here."
 >
 > **Greg:** "Well, actually, Pete…"
 
-And now Greg's in the ring, Linda is crying, and somebody says "Constitution." You did nothing wrong. No sentence can stop two people who both want to fight. So stop trying. Take the kids, the dog, and the pie, and move the party one room over. You'd be amazed how fast a debate dies when dessert leaves the room.
+And now Greg's in the ring, somebody's crying, and somebody else says "Constitution." You did nothing wrong. Nothing you say can stop two people who both want to fight. So stop trying. Take the kids, the dog, and the pie, and move the party one room over. You'd be amazed how fast a debate dies when dessert leaves the room.
 
 **If you really want to talk:** Ask a question you don't know the answer to. "When did this get so important to you?" gets you further than any fact-check. One-on-one, not in front of an audience. Nobody backs down in front of an audience.
 
@@ -51,7 +53,7 @@ And now Greg's in the ring, Linda is crying, and somebody says "Constitution." Y
 
 "Well, somebody's hungry!" "You're nothing but skin and bones." "Oh, come on, one more helping!"
 
-**Line:** "We're not discussing my body. Could you pass the salt?"
+**Line:** "My body's not on the menu. Could you pass the salt?"
 
 **When they push food:** "It was delicious, and I'm full." Repeat until the bowl moves along. The "delicious" matters. Often it's not about your appetite at all, but about whether anyone noticed the work.
 
@@ -80,10 +82,7 @@ Sometimes there's a worry behind the crack: Is my daughter going to be okay? And
 - "It's my day off. New topic."
 - "Next time your power's out, you know who to call."
 
-**Serious:**
-
-- "I like my job and I'm good at it. That's all I'm going to say."
-- "You make that joke every year. It hasn't been funny yet."
+**Serious:** "You make that joke every year. It hasn't been funny yet."
 
 And if he keeps going?
 
@@ -127,7 +126,7 @@ In every family you stay who you were at twelve: the lazy one, the good one, the
 
 ## 8. The Classic Fight About Nothing
 
-Sometimes it's about nothing at all. The dishwasher. The correct way to load glasses. When a fight doesn't match the size of its cause, it's almost never about the cause. It's about being tired, being cramped, or an old "You never listen to me."
+Sometimes it's about nothing at all. The dishwasher. The correct way to load glasses. Usually somebody's tired, cramped, or still hearing an old "You never listen to me."
 
 **Line:** "I think we're both fried. Want to take ten minutes?"
 
@@ -139,4 +138,42 @@ You're not the fire department. You can help, but you don't have to. Three thing
 - **Name it:** "This is getting pretty loud. The kids are in the next room."
 - **End it:** Stand up, clear the table, open a window. Cold air has saved more families than some self-help books.
 
-One thing doesn't work: taking sides when you've only heard one side of the backstory. Which is to say, practically always.
+If it gets physical, don't step in between. Get the kids out and call 911.
+
+And one thing never works: taking sides when you've only heard one side of the backstory. Which is to say, practically always.
+
+## The Chair: This Year, 7:52 p.m.
+
+"So Grandpa," says Pete, "grabs the pitcher and puts it out. With bourbon!"
+
+Eli shrieks with laughter. Grandma says it was cider. She was there. Pete wasn't born yet.
+
+It's been twelve minutes since Pete made the crack about writing, phone call or no phone call. Twelve minutes since Lena said her line, twice, and then asked about the turkey. Her heart is still pounding.
+
+Then Eli points to the corner. "Is that the chair you knocked over?"
+
+Nobody's chewing anymore. Linda takes a breath, probably for stuffing. Greg studies the ceiling. Lena feels her mouth opening to cover it up with something nice, quick. She closes it again. *Feet. Breathe out.*
+
+Pete's ears are red. He looks at the chair with the newspapers on it, and you can tell his first answer is a different one.
+
+"Yeah," he says. "That's the one."
+
+For a while he doesn't say anything. And then: "Linda, you got any wood glue?"
+
+By eight thirty, Pete and Eli are lying under the chair, and Pete is explaining that you put wood glue on thin. Thin! It's not peanut butter! He explains it four times, and for the first time in years, somebody wants to know.
+
+"Nobody sits on that for twenty-four hours," he tells the whole table.
+
+When he leaves, Linda holds out the old coat. He puts it on over the new one. In the doorway, he turns around to Lena.
+
+"Turkey was good."
+
+"Thanks."
+
+"At 325, though, it would've been…"
+
+"Pete."
+
+"It was good."
+
+It isn't until she's in the car that Lena realizes she spent the whole evening waiting to hear something else.

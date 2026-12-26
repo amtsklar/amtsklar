@@ -14,7 +14,7 @@ Meine wichtigste Regel für dieses Kapitel: **Wer sein Gesicht zu verlieren droh
 
 **3. Gib den wahren Teil zu.** „Stimmt, ich komm immer zu spät.“ Damit ist die Luft draußen. Über etwas, das du selbst schon gesagt hast, kann dich keiner mehr stolpern lassen.
 
-**4. Lach über dich, nicht über ihn.** „Kochen kann ich wirklich nicht. Darum hab ich Tom geheiratet.“ Aber nur bei Dingen, die dir nicht wehtun. Du musst nicht der Hofnarr sein.
+**4. Lach über dich, nicht über ihn.** „Kochen kann ich wirklich nicht. Frag die Feuerwehr.“ Aber nur bei Dingen, die dir nicht wehtun. Du musst nicht der Hofnarr sein.
 
 **5. Benenn es, wenn man es dir ansieht.** Rot geworden? Tränen? „Das hat mich jetzt erwischt. Ich hol mir ein Wasser.“ Du verlierst dein Gesicht nicht, weil du etwas fühlst.
 
@@ -26,7 +26,7 @@ Meine wichtigste Regel für dieses Kapitel: **Wer sein Gesicht zu verlieren droh
 
 ## Und wenn du schon explodiert bist?
 
-Dann hast du nicht dein Gesicht verloren, sondern kurz deine Nerven. Der Unterschied liegt in den nächsten zehn Minuten.
+Dann hast du nicht dein Gesicht verloren, sondern kurz deine Nerven. Es kommt darauf an, was du danach tust.
 
 > „Das war zu laut. Der Ton tut mir leid. In der Sache bleib ich dabei.“
 
@@ -49,7 +49,7 @@ Tom hat ein neues Auto. Jürgen, sein älterer Bruder, umrundet es in der Einfah
 
 **Jürgen** *(später, bei Tisch, laut)*: „Unser Tom braucht halt was zum Angeben. Früher hat er nicht einmal ein Fahrrad reparieren können.“
 
-Toms erster Gedanke: *Du bist ja nur neidisch.* Sein zweiter: *Wenigstens hab ich eins.* Beide sind gut. Beide kosten ihn den Abend.
+Toms erster Gedanke: *Du bist ja nur neidisch.* Sein zweiter: *Meins springt wenigstens an.* Beide sind gut. Beide kosten ihn den Abend.
 
 **Tom** *(Pause, Schluck Wasser)*: „Stimmt, das Fahrrad hast damals du repariert.“
 
@@ -59,7 +59,7 @@ Stille. Jürgen hat mit einem Gegenschlag gerechnet und steht jetzt mit erhobene
 
 **Jürgen:** „… Hat der Sitzheizung?“
 
-Schau, was passiert ist. Tom hat den wahren Teil zugegeben, seine Grenze gesagt und Jürgen eine Tür aufgemacht. Keiner hat gewonnen. Beide haben ihr Gesicht behalten. Und Jürgen hat wieder eine Rolle: der große Bruder, der Fahrräder repariert.
+Schau, was passiert ist. Tom hat den wahren Teil zugegeben, seine Grenze gesagt und Jürgen eine Tür aufgemacht.
 
 ## Gesicht wahren heißt nicht, alles zu schlucken
 

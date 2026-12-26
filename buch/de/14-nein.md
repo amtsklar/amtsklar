@@ -29,7 +29,7 @@ Erfinde keine Grippe. Erstens musst du dann husten. Zweitens brauchst du nächst
 - „Du zerstörst die Familie.“ → „Ich komme dieses Jahr nicht. Das ist alles.“
 - „Was sollen die Leute denken?“ → „Dass wir zu Hause feiern.“
 
-Schuldgefühle sind dabei normal. Sie beweisen nicht, dass du etwas falsch machst. Sie beweisen nur, dass es neu ist.
+Schuldgefühle sind dabei normal. Sie kommen auch, wenn du alles richtig machst.
 
 **Wenn du an Feiertagen arbeitest:** In der Pflege, in der Küche, bei der Polizei und an der Tankstelle kennt man das. „Ich hab Dienst“ reicht als Erklärung, und ein schlechtes Gewissen schuldest du niemandem obendrauf. Such dir ein eigenes Datum: Weihnachten am 28. schmeckt genauso. Und falls du dich heimlich freiwillig für den Dienst gemeldet hast: Dieses Buch verrät nichts.
 
@@ -73,10 +73,8 @@ Danach weint sie zehn Minuten. Ein bisschen wegen der Zwiebeln.
 
 Um sechs klingelt ihre Nachbarin, die auch allein ist, mit einem Kuchen, der in der Mitte eingefallen ist. Sie essen ihn trotzdem. Niemand sagt etwas über Noras Pullover. Um neun fällt Nora auf, dass ihre Schultern unten sind. Sie hatte gar nicht gewusst, dass sie sonst oben sind.
 
-Es war kein perfekter Abend. Es war ihrer.
-
 ## Allein feiern
 
-Allein zu sein ist etwas anderes, als einsam zu sein. Man kann auch zwischen zwölf Verwandten sehr einsam sitzen.
+Einsam sein kann man auch zwischen zwölf Verwandten.
 
 Wenn du allein feierst, plan es wie einen Besuch bei jemandem, den du magst: ein gutes Essen, etwas Schönes zum Anschauen, einmal hinaus an die Luft, ein fest verabredeter Anruf. Viele Gemeinden, Pfarreien und Vereine machen offene Feste oder suchen Helfer. Und wenn der Abend schwer wird: Die Telefonseelsorge ist auch dann da, wenn „nichts Schlimmes“ ist.

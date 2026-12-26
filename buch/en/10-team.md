@@ -33,7 +33,7 @@ You can't be perfectly fair, but you can be clear. Three models that work:
 
 - **Alternate:** Thanksgiving there, Christmas here, and swap next year. The upside: you never have to negotiate again.
 - **Split the day:** Only if it's a short drive. Christmas on the interstate isn't a tradition, it's a traffic report.
-- **Host it yourself:** Whoever wants to come, comes. Whoever doesn't, doesn't.
+- **Host it yourself:** Everyone's invited. Nobody's subpoenaed.
 
 Decide as a couple first, then announce it. "We've decided" is a complete sentence. "Tom doesn't want to" is throwing Tom under the bus.
 
@@ -44,7 +44,7 @@ The holiday belongs to the kid, not to the score between the two of you. (This i
 - Settle handoff times and places **in writing** and early. People are more generous when December is far away.
 - Keep handoffs short and friendly. "Hi, here's the backpack, happy holidays" will do.
 - Don't debrief the child. "Did you have fun?" is plenty. "So, was he on his phone all day again?" turns a kid into a witness.
-- Tell your child it's okay to look forward to seeing the other parent. They won't forget that sentence.
+- Tell your child it's okay to look forward to seeing the other parent. They'll remember you said it.
 
 ## New to the Pack
 

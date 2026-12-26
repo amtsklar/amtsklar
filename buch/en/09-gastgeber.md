@@ -1,6 +1,6 @@
 # For Hosts: You Are Not a Hotel
 
-It's 11 p.m. The kitchen looks like a battlefield, and you're the losing side, holding a dish towel. From the living room somebody says, "Well, that was nice."
+It's 11 p.m. The kitchen looks like it's been raided, and you're standing in the middle of it with a dish towel. From the living room somebody says, "Well, that was nice."
 
 If you know this scene, this chapter is for you. If you're the one in the living room, it's especially for you.
 
@@ -8,7 +8,7 @@ If you know this scene, this chapter is for you. If you're the one in the living
 
 A holiday is more than cooking. Somebody remembered that Emma can't have nuts, that the tree stand is at the neighbor's, that Grandma needs a ride from the airport, and that there are batteries in the house. That remembering is work, and one person usually does it.
 
-Write the list down once, completely. Everything, including "remember that." Then hang it where everyone can see it. It's not an accusation. It's an inventory.
+Write the list down once, completely. Everything, including "remember that." Then hang it where everyone can see it. Call it an inventory.
 
 ## Handing Out Jobs Without Begging
 
@@ -48,7 +48,7 @@ It's hard. You'll barely be able to stand it. But one screwup everybody notices 
 
 **With the person you live with,** have a different talk. Not on the day itself but weeks ahead, sitting down: "I want us to do this holiday together. You take the shopping and the dishes, all of it, including the remembering. If that's too much, we'll have a smaller holiday. I'm not doing it alone anymore."
 
-And if all you get is "Yeah, yeah," and nothing happens? Then that last sentence counts. A week ahead, you text everyone: "It's soup and bread this year." Not as a punishment. As an announcement you meant.
+And if all you get is "Yeah, yeah," and nothing happens? Then that last sentence counts. A week ahead, you text everyone: "It's soup and bread this year." It's not a punishment. You just meant what you said.
 
 And one question only you can answer: What if nobody needed you anymore and they all came anyway? Some people never hand anything over because they're afraid of exactly that answer. I don't know how it would turn out at your house. You'll only find out if you stay in your chair for once.
 

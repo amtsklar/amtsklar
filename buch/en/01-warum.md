@@ -57,3 +57,17 @@ The left column is what we talk about for the entire drive there. The right colu
 "I just need to let it out!" sounds healthy. The research says otherwise: things that **calm** the body, like breathing and relaxation, bring anger down. Things that rev it up, on average, don't.[^steam]
 
 So anger isn't a pressure cooker. It's more like a campfire. It goes out if you stop feeding it.
+
+## The Chair: Eleven Months Later
+
+In early November, Linda writes in the family chat: *Thanksgiving at my place, same as always?* With a little turkey after it.
+
+For four hours, nobody answers. You can only see who's read it. Everybody's read it.
+
+Pete's coat is still hanging in Linda's hallway. In January, he went and bought a new one instead. The chair is standing in the corner of the dining room, because it's been wobbly ever since, and Linda keeps a stack of newspapers on it so nobody sits down. Lena and Pete haven't spoken. She texted him on his birthday. He sent back a thumbs-up.
+
+At 5:40, Greg writes. He's the brother of Lena's husband, Tom, and he's come along every year since his divorce. *Works for me.*
+
+At 5:41, Pete writes: *We'll see.*
+
+Lena reads those two words more often than two words deserve. Then she does what she's done for years: she runs through what he's going to say and what she'll say back. She wins every time. She doesn't sleep any better for it.

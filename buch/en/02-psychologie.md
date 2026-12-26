@@ -31,7 +31,7 @@ Envy also comes in two varieties.[^envy] One says, *I want to get there, too.* T
 **What helps:**
 
 - **Don't shrink.** You don't have to apologize for things going well.
-- **Don't rub it in.** Three sentences about the new kitchen will do. Nobody needs to know where the marble came from.
+- **Don't rub it in.** Three sentences about the new kitchen will do. The range hood doesn't need its own tour.
 - **Show the price, too.** "I'm happy about the promotion. I don't see my kids enough, though." But only if it's true.
 - **Ask about what they're good at.** For real, not as a consolation prize.
 
@@ -49,13 +49,13 @@ So the fight about the gravy boat may really be about 1983.
 
 **What helps:** Don't audit who got more. Say what you see: "I think you got the short end of the stick a lot." Or: "You're right, I had it easier sometimes." Somebody may have been waiting forty years to hear it. Only say it if you mean it. And if you were the kid who got shortchanged, it's not your job to comfort anyone here.
 
-**If you're the parent:** Don't compare your kids, not even the grown ones, not even as a compliment. "Your sister calls every Sunday" has never made anyone pick up a phone.
+**If you're the parent:** Don't compare your kids, not even the grown ones, not even as a compliment. "Your sister calls every Sunday" won't get you a second caller. It'll get you two rivals.
 
 ## 4. The Pecking Order: Who's in Charge Here?
 
 For forty years, Dad carved the turkey. Now his son-in-law is standing there with an electric knife, trying to be nice.
 
-It isn't about the turkey. Families rearrange themselves: kids become bosses, parents get old, new people join. Every change asks the same quiet question: *Do I still matter here?*
+Families rearrange themselves: kids become bosses, parents get old, new people join. Every change asks the same quiet question: *Do I still matter here?*
 
 Everybody needs to belong somewhere.[^belong] People who are afraid of losing their place defend it. Some do it by fussing over everyone, some by giving orders, and some with a lecture on the correct carving angle.
 

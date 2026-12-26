@@ -29,7 +29,7 @@ Don't invent a flu. For one thing, you'll have to fake the cough. For another, y
 - "You're tearing this family apart." → "I'm not coming this year. That's all."
 - "What will people think?" → "That we're staying home."
 
-Feeling guilty is normal. It doesn't prove you're doing something wrong. It only proves that it's new.
+Feeling guilty is normal. It shows up even when you're doing everything right.
 
 **If you're working the holiday:** Nurses, cooks, cops, and gas station clerks know this one. "I'm working" is all the explanation anyone needs, and you don't owe them guilt on top of it. Pick your own date: Thanksgiving on Saturday tastes exactly the same. And if you secretly volunteered for that shift, this book won't tell.
 
@@ -73,10 +73,8 @@ After that, she cries for ten minutes. Some of it's the onions.
 
 At six, her neighbor rings the bell. She's alone tonight, too, and she's holding a cake that has collapsed in the middle. They eat it anyway. Nobody says a word about Nora's sweater. Around nine, Nora notices that her shoulders are down. She'd never realized they were usually up.
 
-It wasn't a perfect evening. It was hers.
-
 ## Celebrating Alone
 
-Being alone isn't the same as being lonely. You can be very lonely sitting between twelve relatives.
+You can be plenty lonely sitting between twelve relatives.
 
 If you're celebrating alone, plan it like a visit with someone you like: a good meal, something great to watch, some time outside, one phone call that's already on the calendar. Many churches, community centers, and food banks host free holiday dinners or need volunteers. And if the evening gets heavy, you can call or text 988 even if "nothing terrible" happened.

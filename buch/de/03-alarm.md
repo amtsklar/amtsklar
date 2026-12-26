@@ -1,22 +1,18 @@
 # Wenn einer ausflippt: Was in ihm passiert und was in dir
 
-19.52 Uhr. Eben ging es noch um die Frage, ob man den Braten bei 160 oder bei 180 Grad macht. Jetzt steht Peter, sein Stuhl liegt am Boden, und er sagt: „Dann macht euren Mist doch allein!“
+Zurück in Gerdas Esszimmer, letztes Jahr, 19.52 Uhr. Eben ging es noch um die Frage, ob man einen Braten bei 160 oder bei 180 Grad macht. Jetzt liegt ein Stuhl am Boden.
 
-Alle schauen auf den Stuhl.
-
-Was ist da gerade passiert? Es waren zwei Alarmanlagen, die losgegangen sind. Eine in ihm. Und eine in dir.
+Wegen zwanzig Grad steht niemand so auf. Da sind zwei Alarmanlagen losgegangen: eine in Peter und eine in Lena. Vermutlich kennst du beide.
 
 ## In ihm: Der Wachmann sperrt die Professorin ein
 
-Stell dir vor, in deinem Kopf arbeiten zwei Leute. Eine **Professorin**: klug, geduldig, etwas langsam. Sie kennt Folgen, Zusammenhänge und den Satz „Lass gut sein“. Und ein **Wachmann**: schnell, laut, nicht besonders gebildet. Er kennt nur eine Frage: *Gefahr oder nicht?*
+Stell dir vor, in deinem Kopf arbeiten zwei Leute. Eine **Professorin**: klug, geduldig, etwas langsam. Sie kennt Folgen, Zusammenhänge und den Satz „Lass gut sein“. Und ein **Wachmann**: schnell, laut und immer im Dienst. Er kennt nur eine Frage: *Gefahr oder nicht?*
 
 Normalerweise hat die Professorin das Sagen. Unter Stress ändert sich das. Schon milder Stress, den man nicht im Griff hat, kann genau jenen Teil des Gehirns rasch ausbremsen, der für Überlegung und Selbstkontrolle zuständig ist.[^stirn] Der Wachmann schubst die Professorin vom Stuhl und greift zum Mikrofon.
 
 ![Im Kopf übernimmt der Alarmwächter das Steuer, die Vernunft sitzt gefesselt daneben.](bilder/{L}/zentrale.png)
 
 Und was der Wachmann für Gefahr hält, muss keine Zähne haben. Der Körper reagiert in Versuchen dann besonders stark, wenn zwei Dinge zusammenkommen: Man wird **von anderen beurteilt** und man hat es **nicht unter Kontrolle.**[^bewertung] Lies das noch einmal und denk dabei an einen Esstisch mit elf Verwandten.
-
-Der Braten war also nicht der Grund. Der Braten war der Tropfen.
 
 ## Was vorher schon im Fass war
 
@@ -36,7 +32,7 @@ Den Chef schreit er nicht an. Die Kassiererin auch nicht. Nur euch. Das ist unfa
 
 Der Chef kann kündigen. Eine Familie, so hofft er, kann das nicht. Dazu kommt: Bei einem Fremden ist ein dummer Satz ein dummer Satz. Beim eigenen Bruder ist er ein Urteil. Wer uns wichtig ist, kann uns auch richtig treffen.
 
-Das ist keine Ehre, auf die man stolz sein muss. Und es ist keine Erlaubnis. Wer sich beim Chef beherrschen kann, **kann** sich beherrschen. Merk dir den Satz für den Fall, dass jemand sagt: „Ich kann nichts dafür, ich bin halt so.“
+Fühl dich nicht geehrt. Und eine Erlaubnis ist das auch nicht. Wer sich beim Chef beherrschen kann, **kann** sich beherrschen. Merk dir den Satz für den Fall, dass jemand sagt: „Ich kann nichts dafür, ich bin halt so.“
 
 ## In dir: Dein Alarm geht mit los
 
@@ -57,19 +53,19 @@ Meistens springt eines von vier Programmen an:
 
 Keines davon ist feige oder dumm. Den ersten Impuls suchst du dir nicht aus. Was du daraus machst, schon eher. Gerade das **Erstarren** nehmen sich viele übel: „Warum hab ich nichts gesagt?“ Weil dein Körper auf der Bremse stand. Forscher beschreiben das nicht als Schwäche, sondern als Zustand, in dem der Körper stillhält und sich auf den nächsten Schritt vorbereitet.[^starre]
 
-Der gute Satz fällt dir deshalb erst unter der Dusche ein. Da ist die Professorin wieder im Dienst.
+Der gute Satz fällt dir deshalb erst unter der Dusche ein. Da hat die Professorin den Schlüssel gefunden.
 
 ## Dieselben vierzig Sekunden, zweimal erzählt
 
-Lena bringt den Braten. Peter sagt: „Bei 160 wär er saftig. Aber zwischen deinen Gedichten schaut man halt nicht in den Ofen.“ Lena stellt die Platte ab, etwas zu fest, und sagt: „Du hast doch überhaupt keine Ahnung.“ Peter steht auf. Der Stuhl fällt um. „Dann macht euren Mist doch allein!“
+So ging es letztes Jahr zu, kurz bevor der Stuhl fiel. Lena bringt den Braten. Peter sagt: „Bei 160 wär er saftig. Aber zwischen deinen Gedichten schaut man halt nicht in den Ofen.“ Lena stellt die Platte ab, etwas zu fest, und sagt: „Du hast doch überhaupt keine Ahnung.“ Peter steht auf. Der Stuhl fällt um. „Dann macht euren Mist doch allein!“
 
-**In Lena:** *Schon wieder. Vor allen. Ich bin vierunddreißig und muss mich rechtfertigen wie mit vierzehn. Mama schaut weg. Natürlich schaut sie weg. Meine Hände zittern, hoffentlich sieht das keiner. Sag was. Sag irgendwas. „Du hast doch überhaupt keine Ahnung.“ Jetzt steht er auf. Jetzt bin ich wieder schuld.*
+**In Lena:** *Schon wieder. Vor allen. Ich bin vierunddreißig und muss mich rechtfertigen wie mit vierzehn. Gerda schaut weg. Natürlich schaut sie weg. Meine Hände zittern, hoffentlich sieht das keiner. Sag was. Sag irgendwas. „Du hast doch überhaupt keine Ahnung.“ Jetzt steht er auf. Jetzt bin ich wieder schuld.*
 
 **In Peter:** *Das war doch lustig. Warum lacht keiner? Früher haben sie gelacht. „Überhaupt keine Ahnung.“ Vor den Kindern sagt sie das. Vierzig Jahre hab ich gearbeitet, und dann keine Ahnung. Alle schauen mich an. Ich muss hier raus. Warum ist der verdammte Stuhl so laut?*
 
 Zwei Leute, die sich beide klein fühlen. Und beide sind sicher, dass der andere gerade der Große ist.
 
-Damit ist nicht alles gleich verteilt. Peter hat angefangen, und sein Spruch war gemein. Aber wenn du weißt, dass in dem lauten Menschen vielleicht ein beschämter sitzt, bekommst du etwas Kostbares: eine halbe Sekunde, in der du nicht mitspielst.
+Damit ist nicht alles gleich verteilt. Peter hat angefangen, und sein Spruch war gemein. Aber wenn du weißt, dass in dem lauten Menschen vielleicht ein beschämter sitzt, hast du eine halbe Sekunde Vorsprung. Mehr braucht es oft nicht.
 
 ## Was du tust, solange der Alarm läuft
 
@@ -88,7 +84,7 @@ Damit ist nicht alles gleich verteilt. Peter hat angefangen, und sein Spruch war
 1. **Füße.** Spür beide auf dem Boden.
 2. **Ausatmen,** länger als einatmen. Dreimal.
 3. **Benennen:** *Das ist mein Alarm. Brennt es wirklich, oder ist er nur laut?*
-4. **Raus, wenn du merkst, dass der böse Satz schon auf der Zunge liegt.** Das Klo ist die am meisten unterschätzte Friedenskonferenz der Welt.
+4. **Raus, wenn du merkst, dass der böse Satz schon auf der Zunge liegt.** Das Klo ist der einzige Raum, in den dir keiner nachkommt. Außer Kindern.
 
 Und wenn es doch brennt, wenn also jemand droht, wirft, schlägt, dir den Weg versperrt oder du Angst vor ihm hast: Dann gilt dein Alarm. Bring dich und die Kinder in Sicherheit und hol Hilfe. Kapitel 14 und die Nummern am Ende sind dafür da.
 
@@ -119,4 +115,4 @@ Such dir dein **Frühzeichen.** Fast jeder hat eines. Der Kiefer. Die heißen Oh
 
 Sag dann laut: „Ich merk, ich werd gerade laut. Ich geh kurz raus und komm wieder.“ Der zweite Teil ist wichtig. Wer nur geht, lässt die anderen mit dem umgefallenen Stuhl allein.
 
-Und wenn es öfter passiert, wenn andere Angst vor dir haben oder du dich selbst erschreckst: Hol dir Hilfe. Das ist keine Schande. Mit Wut umgehen kann man lernen wie Klavierspielen, und Beratungsstellen geben Unterricht.
+Und wenn es öfter passiert, wenn andere Angst vor dir haben oder du dich selbst erschreckst: Hol dir Hilfe. Mit Wut umgehen kann man lernen wie Klavierspielen, und Beratungsstellen geben Unterricht.

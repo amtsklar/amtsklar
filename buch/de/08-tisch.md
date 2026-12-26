@@ -20,7 +20,7 @@ Du bist mit dem Wunsch nach Ruhe in guter Gesellschaft: In den USA hofften 2024 
 - *„Und, wen hast du gewählt?“:* „Wahlgeheimnis. Eine der besten Erfindungen überhaupt.“
 - *„Die Wahrheit hältst du halt nicht aus“:* „Wahrscheinlich. Nachtisch halt ich aus.“
 
-**Wenn die Formel nicht reicht.** Manchmal läuft es so:
+**Wenn die Formel nicht reicht.** Stell dir vor, du sitzt Peter gegenüber, und es ist kein guter Abend:
 
 > **Peter:** „Leute wie du machen dieses Land kaputt.“
 >
@@ -32,13 +32,15 @@ Du bist mit dem Wunsch nach Ruhe in guter Gesellschaft: In den USA hofften 2024 
 >
 > **Peter:** „Weil dir nichts einfällt!“
 >
-> **Peter:** „Leute wie deine Freundin Dana sind doch das Problem.“
+> **Du:** *(nimmst dir Salat)*
+>
+> **Peter** *(dreht sich zum Rest des Tisches)*: „Leute wie deine Freundin Dana sind doch das Problem.“
 >
 > **Du:** „Dana ist meine Freundin. So reden wir hier nicht über Menschen.“
 >
 > **Jürgen:** „Also, Peter, da muss ich jetzt schon sagen …“
 
-Und schon steht Jürgen im Ring, Tante Gerda weint, und jemand sagt „Grundgesetz“. Du hast nichts falsch gemacht. Kein Satz der Welt hält zwei Leute auf, die beide streiten wollen. Also versuch es nicht. Nimm die Kinder, den Hund und den Nachtisch und verleg das Fest ins Nebenzimmer. Du wirst staunen, wie schnell eine Debatte stirbt, wenn der Kuchen den Raum verlässt.
+Und schon steht Jürgen im Ring, jemand weint, und jemand anders sagt „Verfassung“. Du hast nichts falsch gemacht. Kein Satz der Welt hält zwei Leute auf, die beide streiten wollen. Also versuch es nicht. Nimm die Kinder, den Hund und den Nachtisch und verleg das Fest ins Nebenzimmer. Du wirst staunen, wie schnell eine Debatte stirbt, wenn der Kuchen den Raum verlässt.
 
 **Wenn du wirklich reden willst:** Stell eine Frage, deren Antwort du nicht kennst. „Wann ist dir das so wichtig geworden?“ bringt dich weiter als jeder Faktencheck. Und zwar zu zweit, nicht vor Publikum. Vor Publikum gibt niemand nach.
 
@@ -77,10 +79,7 @@ Hinter dem Spruch steckt manchmal eine Sorge: Ist meine Tochter versorgt? Und ma
 - „Heute hab ich frei. Themenwechsel.“
 - „Wenn bei dir wieder der Strom weg ist, weißt du ja, wen du anrufst.“
 
-**Ernst:**
-
-- „Ich mach meine Arbeit gern und gut. Mehr sag ich dazu nicht.“
-- „Den Spruch bringst du jedes Jahr. Er ist jedes Jahr daneben.“
+**Ernst:** „Den Spruch bringst du jedes Jahr. Er ist jedes Jahr daneben.“
 
 Und wenn er nachlegt?
 
@@ -124,7 +123,7 @@ In jeder Familie bleibt man das, was man mit zwölf war: der Faule, die Brave, d
 
 ## 8. Der Klassiker ohne Thema
 
-Manchmal geht es um gar nichts. Um den Geschirrspüler. Darum, wie man Gläser einräumt. Wenn ein Streit nicht zur Größe des Anlasses passt, geht es fast nie um den Anlass, sondern um Müdigkeit, Enge oder ein altes „Du hörst mir nie zu“.
+Manchmal geht es um gar nichts. Um den Geschirrspüler. Darum, wie man Gläser einräumt. Meistens ist da jemand müde, eingeklemmt oder hört noch immer ein altes „Du hörst mir nie zu“.
 
 **Satz:** „Ich glaub, wir sind beide fertig. Machen wir zehn Minuten Pause?“
 
@@ -136,4 +135,42 @@ Du bist nicht die Feuerwehr. Du darfst helfen, du musst nicht. Drei Dinge, die g
 - **Benennen:** „Das wird grad ziemlich laut. Die Kinder sind nebenan.“
 - **Beenden:** Aufstehen, abräumen, lüften. Kalte Luft hat schon mehr Familien gerettet als mancher Ratgeber.
 
-Eines geht nicht: Partei ergreifen, wenn du die Vorgeschichte nur von einer Seite kennst. Also praktisch immer.
+Wird jemand handgreiflich, geh nicht dazwischen. Bring die Kinder hinaus und ruf die Polizei.
+
+Und eines geht nie: Partei ergreifen, wenn du die Vorgeschichte nur von einer Seite kennst. Also praktisch immer.
+
+## Der Stuhl: Dieses Jahr, 19.52 Uhr
+
+„Und der Opa“, sagt Peter, „nimmt die Karaffe und löscht. Mit Schnaps!“
+
+Emil kreischt vor Lachen. Oma sagt, es war Wein. Sie war dabei. Peter war noch nicht geboren.
+
+Zwölf Minuten ist es her, dass Peter das mit dem Schreiben gesagt hat, trotz Anruf. Zwölf Minuten, dass Lena ihren Satz gesagt hat, zweimal, und dann nach dem Baum gefragt hat. Ihr Herz klopft immer noch.
+
+Da zeigt Emil in die Ecke. „Ist das der Stuhl, den du umgeworfen hast?“
+
+Keiner kaut mehr. Gerda holt Luft, vermutlich für Knödel. Jürgen studiert die Zimmerdecke. Lena merkt, wie ihr Mund schon aufgeht, um schnell etwas Nettes darüberzulegen. Sie macht ihn wieder zu. *Füße. Ausatmen.*
+
+Peters Ohren sind rot. Er schaut auf den Stuhl mit den Zeitungen, und man sieht ihm an, dass ihm zuerst etwas anderes einfällt.
+
+„Ja“, sagt er. „Das ist der.“
+
+Dann sagt er eine Weile nichts. Und dann: „Gerda, hast du Leim?“
+
+Um halb neun liegen Peter und Emil unter dem Stuhl, und Peter erklärt, dass man Leim dünn aufträgt. Dünn! Nicht wie Marmelade! Er erklärt es viermal, und zum ersten Mal seit Jahren will es jemand wissen.
+
+„Da setzt sich vierundzwanzig Stunden keiner drauf“, sagt er zum ganzen Tisch.
+
+Als er geht, hält Gerda ihm den alten Mantel hin. Er zieht ihn über den neuen. In der Tür dreht er sich zu Lena um.
+
+„Der Braten war gut.“
+
+„Danke.“
+
+„Bei 160 wär er halt …“
+
+„Peter.“
+
+„Gut war er.“
+
+Erst im Auto merkt Lena, dass sie den ganzen Abend auf einen anderen Satz gewartet hat.

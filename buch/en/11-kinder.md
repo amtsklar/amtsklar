@@ -17,17 +17,17 @@ A child gets to decide who they hug. That isn't rude. It's something they're goi
 - **Food when they're hungry.** A sandwich at five saves the dinner at seven.
 - **A place to retreat.** A room, a blanket, an audiobook. Also suitable for introverted adults.
 - **Outside.** Half an hour, whatever the weather.
-- **An end.** Anyone who uses tired kids as an excuse to leave is absolutely right.
+- **An end.** "The kids are exhausted" is the best exit line there is. Use it while they're small.
 
 ## Gifts Without the Meltdown
 
-One at a time, with breaks. Talk beforehand about what to say if you don't like something: "Thank you for thinking of me." And if you still get the honest "I already have that," laugh. It's the truest sentence of the whole evening.
+One at a time, with breaks. Talk beforehand about what to say if you don't like something: "Thank you for thinking of me." And if you still get the honest "I already have that," laugh. It's the most honest thing anyone's said all evening.
 
 ## When the Grown-Ups Fight
 
 Kids notice a fight long before it gets loud. Not every disagreement is bad for them. What's hard is when nobody explains what's going on, and when it never ends.
 
-Three sentences for afterward:
+Three things to say afterward:
 
 > "Uncle Pete and I had a fight."
 >
@@ -35,7 +35,7 @@ Three sentences for afterward:
 >
 > "We'll work it out, and you don't have to do anything."
 
-And if you make up with Pete later, let your child see it. Kids figure out fighting on their own. Making up, they have to see.
+And if you make up with Pete later, let your child see it. They already know how to fight. Somebody has to show them how to make up.
 
 ## Teenagers
 

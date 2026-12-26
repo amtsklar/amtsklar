@@ -12,15 +12,15 @@ Zu jeder Art findest du, was dahinterstecken kann, was sie in dir auslöst, das 
 
 **Lebensraum:** Kopfende des Tisches, Grillstation, WhatsApp.
 
-Er hat ein Video gesehen, und jetzt hat er einen Vortrag. Bevor du ihn abschreibst: Vielleicht haben ihn vierzig Jahre lang Leute um Rat gefragt. Dann kam der Ruhestand, und das Telefon blieb still. Oft sucht er keinen Streit. Er sucht jemanden, der noch etwas von ihm wissen will.
+Er hat ein Video gesehen, und jetzt hat er einen Vortrag. Er kennt die Lösung für das Klima, den Verkehr und deine Heizung. Es ist dreimal dieselbe.
 
-**Was dahinterstecken kann:** Gebraucht zu werden war sein halbes Leben. Recht zu haben ist der Ersatz dafür. Widerspruch hört er deshalb nicht als andere Meinung, sondern als „Dich brauchen wir nicht mehr“.
+**Was dahinterstecken kann:** Vielleicht haben ihn vierzig Jahre lang Leute um Rat gefragt. Dann kam der Ruhestand, und das Telefon blieb still. Recht zu haben ist der Ersatz dafür. Widerspruch hört er deshalb nicht als andere Meinung, sondern als „Dich brauchen wir nicht mehr“.
 
 **Was es in dir macht:** Du wirst klein und trotzig, wie damals bei den Hausaufgaben. Dein Puls steigt bei jedem „Pass auf“. Und plötzlich verteidigst du eine Zahl, die dir vor zehn Minuten noch egal war.
 
 **Futter:** Gegenbeweise. Jede Zahl, die du nennst, verlängert den Abend um zwanzig Minuten.
 
-**Zähmsatz:** „Heute keine Politik. Aber sag, wie hättest du das mit unserem Dach gemacht?“
+**Zähmsatz:** „Heute keine Politik. Sag lieber: Wie hättest du das mit unserem Dach gemacht?“
 
 **Warum das wirkt:** Er bekommt Beachtung für etwas, das er wirklich kann. Stell die Frage nur, wenn du die Antwort hören willst. Gespieltes Interesse merkt er.
 
@@ -42,7 +42,17 @@ Ihre Spezialität ist das vergiftete Kompliment. Wehrst du dich, bist du empfind
 
 **Zähmsatz:** „Wie meinst du das?“ Freundlich, neugierig, und dann still sein. Wirklich still.
 
-**Warum das wirkt:** Eine Stichelei lebt davon, dass sie nicht ausgesprochen wird. Wer sie erklären muss, muss entweder dazu stehen oder zurückrudern.
+**Warum das wirkt:** Eine Stichelei lebt davon, dass sie nicht ausgesprochen wird. Wer sie erklären muss, muss entweder dazu stehen oder zurückrudern. Das klingt dann ungefähr so:
+
+> **Sie:** „Mutig, dass du das anziehst.“
+>
+> **Du:** „Wie meinst du das?“
+>
+> **Sie:** „Na ja. Nur so.“
+>
+> **Du:** *(schaust sie freundlich an und wartest)*
+>
+> **Sie:** „… Die Farbe steht dir.“
 
 **Und wenn „Sei doch nicht so empfindlich!“ kommt?** „Doch, bei dem Thema schon. Lass es bitte.“ Fertig. Verletzt zu sein ist kein Fehler, den du begründen musst.
 
@@ -63,8 +73,6 @@ Kinder, Hochzeit, Gehalt, Gewicht, Hausbau. Manchmal ist es Neugier, manchmal Un
 **Futter:** Auskunft. Jede Antwort bringt drei Folgefragen.
 
 **Zähmsatz:** „Wenn es etwas zu erzählen gibt, erzähl ich es. Und bei dir? Was war dein bestes Wochenende in diesem Jahr?“
-
-**Warum das wirkt:** Du schließt eine Tür und machst sofort eine andere auf. Wer nur unbeholfen war, geht dankbar durch.
 
 ## 4. Die Märtyrerin
 
@@ -118,7 +126,7 @@ Er führt Buch über Geschenke, Besuche und Kränkungen, auf den Cent genau und 
 
 **Was dahinterstecken kann:** Hinter der Liste steht meistens ein einziger Posten, der nie bezahlt wurde: „Damals wart ihr nicht da.“ Weil er den nicht ausspricht, rechnet er dir Weinflaschen vor.
 
-**Was es in dir macht:** Du beginnst im Kopf sofort deine eigene Liste. Das Herz klopft, das Gedächtnis läuft auf Hochtouren, und auf einmal weißt du wieder, wer 2011 die Getränke bezahlt hat.
+**Was es in dir macht:** Du beginnst im Kopf sofort deine eigene Liste. Posten eins: wer 2011 die Getränke bezahlt hat.
 
 **Futter:** Die Gegenrechnung. Du hast vermutlich recht mit 2011. Es hilft nichts.
 
@@ -144,7 +152,7 @@ Bis 18 Uhr charmant, ab 20 Uhr laut, ab 22 Uhr entweder sentimental oder gemein.
 
 **Zähmsatz:** Früh, nicht spät: „Wir essen heute um eins und fahren um fünf.“ Und später nur noch: „Das besprechen wir ein andermal.“
 
-**Warum das wirkt:** Du planst um den Umschlagpunkt herum, statt auf ein Wunder zu hoffen. Wenn das Trinken jedes Jahr alles bestimmt, ist das übrigens kein Benimmproblem mehr. Suchtberatungsstellen beraten auch Angehörige.
+**Warum das wirkt:** Du planst um den Umschlagpunkt herum, statt auf ein Wunder zu hoffen. Wenn das Trinken jedes Jahr alles bestimmt, ist das übrigens kein Benimmproblem mehr. Suchtberatungsstellen beraten auch Angehörige. Und wenn er betrunken bedrohlich wird, gilt kein Zähmsatz mehr, sondern Kapitel 14.
 
 ## 8. Die Regisseurin
 
@@ -158,9 +166,9 @@ Sie hat ein perfektes Fest im Kopf, und ihr seid alle falsch besetzt. Den Onkel 
 
 **Was dahinterstecken kann:** Wenn alles nach Plan läuft, kann nichts wehtun. Oft versucht sie, ein Fest von früher zurückzuholen, mit Menschen, die nicht mehr am Tisch sitzen. Und das geht mit keiner Checkliste der Welt.
 
-**Was es in dir macht:** Du fühlst dich wie eine Schachfigur und willst aus reinem Trotz die Serviette falsch falten. Dein Trotz ist verständlich. Die Serviette kann nichts dafür.
+**Was es in dir macht:** Du fühlst dich wie eine Schachfigur und willst aus reinem Trotz die Serviette falsch falten.
 
-**Futter:** Sabotage. Und der Satz „Entspann dich“, der in der Geschichte der Menschheit noch niemanden entspannt hat.
+**Futter:** Sabotage. Und der Satz „Jetzt entspann dich doch einmal“.
 
 **Zähmsatz:** „Was ist dir heute das Allerwichtigste? Das machen wir. Beim Rest lassen wir's laufen.“
 
@@ -178,7 +186,7 @@ Kommt spät, hilft nicht, sagt nichts, geht früh. Kein Arschloch durch Tat, son
 
 **Was dahinterstecken kann:** Manche machen zu, wenn es zu viel wird: zu laut, zu eng, zu viele Fragen. Was wie Gleichgültigkeit aussieht, ist oft Selbstschutz. Und manchmal, ganz ehrlich, ist es Bequemlichkeit.
 
-**Was es in dir macht:** Du fühlst dich nicht gesehen. Schweigen ist wie eine leere Wand, und auf leere Wände malt man das Schlimmste: „Wir sind ihm egal.“ Frag, bevor du malst.
+**Was es in dir macht:** Du liest sein Schweigen als „Wir sind ihm egal“. Frag ihn, bevor du es glaubst.
 
 **Futter:** Öffentliche Kommentare. „Schau, der Herr Sohn ist auch noch da!“
 
@@ -206,7 +214,7 @@ Sein Witz hat immer eine Zielscheibe, und die ist nie er selbst.
 
 Der Satz ist so kurz, dass man nichts daran aufhängen kann.
 
-**Und wenn alle weiterlachen?** Dann lach nicht mit. Ein einziges ernstes Gesicht am Tisch verdirbt eine Pointe gründlicher als jede Rede. Und wer verteidigt wird, vergisst das nie.
+**Und wenn alle weiterlachen?** Dann lach nicht mit. Ein einziges ernstes Gesicht am Tisch verdirbt eine Pointe gründlicher als jede Rede.
 
 ## Feldnotiz
 
@@ -218,3 +226,59 @@ Such dir jetzt **eine** Person aus. Nicht vier. Schreib auf:
 4. Welchen Zähmsatz probiere ich?
 
 Wichtig bei Punkt 3: **Futter ist nicht Schuld.** Verantwortlich für eine Gemeinheit ist, wer sie sagt. Du suchst nur den Hebel, der dir gehört.
+
+## Der Stuhl: Lenas Feldnotiz
+
+Lena schreibt *Peter* oben auf das Blatt und füllt die vier Zeilen aus.
+
+*Er macht meine Arbeit klein.*
+
+*Nach dem zweiten Glas. Immer wenn alle zuhören. Nie, wenn wir allein sind.*
+
+Beim letzten Satz bleibt sie hängen. Wann waren sie eigentlich zuletzt allein?
+
+Da war sie elf, und es war in seiner Werkstatt. Er hat ihr einen Schreibtisch gebaut, aus einer alten Tür. „Weil du so viel schreibst“, hat er gesagt. Damals klang das wie etwas Gutes.
+
+Lena schaut auf das Holz unter ihrem Zettel. Links ist noch das Loch von der Türklinke. Sie stellt immer ihre Stifte hinein.
+
+Den Spruch macht das nicht besser.
+
+*Was macht es größer? Dass ich vorrechne, was ich verdiene.*
+
+*Zähmsatz: Meine Arbeit ist heute kein Thema.*
+
+## Der Stuhl: Zwei Minuten achtunddreißig
+
+Am nächsten Abend ruft sie ihn an. Sie braucht drei Anläufe. Beim dritten hebt er ab.
+
+„Ja?“
+
+„Ich bin's, Lena.“
+
+Im Hintergrund läuft ein Fernseher. Dann läuft er nicht mehr.
+
+„Ist was mit der Oma?“
+
+„Nein. Ich wollte dich anrufen.“
+
+„Aha.“
+
+Sie hat einen Zettel vor sich, auf dem steht: Freude, Bitte, Aufgabe. „Ich würd mich freuen, wenn du kommst“, sagt sie. Es stimmt ungefähr zu siebzig Prozent. „Und eine Bitte hab ich. Meine Arbeit lassen wir an dem Abend aus.“
+
+Nichts. Sie hört ihn atmen.
+
+„Und Emil will die Geschichte vom brennenden Baum hören.“
+
+„Die kennt er doch.“
+
+„Von Oma.“
+
+„Die Oma erzählt sie falsch“, sagt Peter. Ein Ja ist das nicht. Aber es ist schon mehr als „Mal sehen“.
+
+Sie will gerade auflegen, da sagt er: „Der Stuhl. Wackelt der?“
+
+„Ziemlich.“
+
+„Hm“, sagt Peter, und dann hat er plötzlich etwas auf dem Herd.
+
+Zwei Minuten achtunddreißig. Lena isst danach im Stehen eine halbe Tafel Schokolade. Entschuldigt hat sich keiner. Zugesagt auch nicht. Gerda deckt trotzdem für ihn mit.

@@ -17,7 +17,7 @@ Ein Kind darf entscheiden, wen es umarmt. Das ist nicht unhöflich, sondern etwa
 - **Essen, wenn sie Hunger haben.** Ein Butterbrot um fünf rettet das Festmahl um sieben.
 - **Ein Rückzugsort.** Ein Zimmer, eine Decke, ein Hörspiel. Auch für introvertierte Erwachsene geeignet.
 - **Raus.** Eine halbe Stunde draußen, bei jedem Wetter.
-- **Ein Ende.** Wer müde Kinder als Ausrede benutzt, um zu gehen, hat völlig recht.
+- **Ein Ende.** „Die Kinder sind müde“ ist der beste Abschiedssatz, den es gibt. Nutz ihn, solange sie klein sind.
 
 ## Geschenke ohne Kernschmelze
 

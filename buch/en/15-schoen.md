@@ -1,6 +1,6 @@
 # And Now the Good Part: A Holiday You Look Forward To
 
-So far we've been preventing the worst. That's necessary, but it's not a vision. "Nobody cried" is the bare minimum, not a celebration.
+So far we've been preventing the worst. That's necessary. But nobody irons a shirt for "Nobody cried."
 
 ## The Rule of One
 
@@ -26,7 +26,7 @@ The last one may make people cry. Usually the good kind of crying.
 
 - **The kitchen swap:** The people who never cook, cook. It will be mediocre and unforgettable.
 - **The three o'clock walk:** Whoever wants to, comes along. It's easier to talk side by side.
-- **The family recording:** One person asks, the phone records, Grandma tells the story. Get permission first. In twenty years it'll be your greatest treasure.
+- **The family recording:** One person asks, the phone records, Grandma tells the story. Get permission first. In twenty years you'll be fighting over who gets it.
 - **Leftovers day:** Sweatpants, no decorations, no expectations. In a lot of families, secretly the best day of all.
 - **The July party:** Same people, hot dogs, zero pressure. Once you've seen each other in July, December doesn't have to carry everything.
 
@@ -34,11 +34,33 @@ That last one may be the most important in this book. If you only meet on holida
 
 ## One Last Word About Uncle Pete
 
-One day his chair will be empty. That's no reason to put up with everything, and this isn't about anyone who truly harmed you. But why wait until then to look a little closer?
+He won't be around forever. That's no reason to put up with everything, and none of this applies to anyone who truly harmed you.
 
-Maybe he'll be a man who talks too loud right to the end. But maybe he's also the only one left who knows how your grandfather laughed. Both can be true, at the same table, on the same night.
+Maybe he'll be a man who talks too loud right to the end. But maybe he's also the only one left who knows how your grandfather laughed. Ask him before dessert. He gets loud after.
 
-Taming doesn't mean he stops growling. It means you can sit down without your left eyelid twitching. And that you can get up whenever you want.
+## The Chair: In July
+
+Linda's backyard, eighty-five degrees. Same people, hot dogs. Greg brought the drinks, and he was here by eleven. Linda is sitting down. Everyone acts like that's normal.
+
+There aren't enough lawn chairs, so somebody's brought out the ones from the dining room. Eli sits down and rocks.
+
+"It still wobbles!"
+
+"That's the lawn," says Pete.
+
+"No, it's the chair."
+
+"Let me see." Pete sits down on it, shifts left, shifts right. It really does wobble. Pete stays put anyway.
+
+Then he looks over at the grill. "Way too hot," he says.
+
+Nine people study their plates.
+
+Lena gets up and hands him the tongs.
+
+## Now It's Your Turn
+
+He's going to growl again. But you can sit down without your left eyelid twitching, and you can get up whenever you want.
 
 ![The cactus from the cover is smiling and wearing a flower.](bilder/{L}/kaktus.png)
 

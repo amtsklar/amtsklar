@@ -12,15 +12,15 @@ For each species you'll find what may be behind it, what it sets off in you, its
 
 **Habitat:** head of the table, the grill, the family group chat.
 
-He watched a video, and now he has a lecture. Before you write him off: maybe people came to him for advice for forty years. Then he retired, and the phone went quiet. Often he isn't looking for a fight. He's looking for someone who still wants to know something from him.
+He watched a video, and now he has a lecture. He knows how to fix the climate, the traffic, and your furnace. It's the same solution all three times.
 
-**What may be behind it:** Being needed was half his life. Being right is the replacement. So he doesn't hear disagreement as another opinion. He hears, "We don't need you anymore."
+**What may be behind it:** Maybe people came to him for advice for forty years. Then he retired, and the phone went quiet. Being right is the replacement. So he doesn't hear disagreement as another opinion. He hears, "We don't need you anymore."
 
 **What it does to you:** You get small and stubborn, like you're twelve and it's about homework. Your pulse goes up with every "Now listen." And suddenly you're defending a number you couldn't have cared less about ten minutes ago.
 
 **Food:** counterevidence. Every statistic you cite adds twenty minutes to the evening.
 
-**Taming line:** "No politics today. But tell me, how would you fix our roof?"
+**Taming line:** "No politics today. Tell me instead: How would you fix our roof?"
 
 **Why it works:** He gets attention for something he's really good at. Only ask if you want to hear the answer. He can smell fake interest.
 
@@ -42,7 +42,17 @@ Her specialty is the poisoned compliment. Push back, and you're too sensitive. D
 
 **Taming line:** "What do you mean by that?" Friendly, curious, and then silent. Really silent.
 
-**Why it works:** A dig survives by never being said out loud. If she has to explain it, she has to either own it or back off.
+**Why it works:** A dig survives by never being said out loud. If she has to explain it, she has to either own it or back off. Which goes something like this:
+
+> **Her:** "Wow, brave of you to wear that."
+>
+> **You:** "What do you mean by that?"
+>
+> **Her:** "Oh, nothing. Just saying."
+>
+> **You:** *(look at her pleasantly and wait)*
+>
+> **Her:** "…The color's nice on you."
 
 **And if you get "Oh, don't be so sensitive"?** "About this, I am. Please drop it." Done. Being hurt is not a mistake you have to justify.
 
@@ -63,8 +73,6 @@ Kids, marriage, salary, weight, the house. Sometimes it's curiosity. Sometimes i
 **Food:** information. Every answer comes with three follow-ups.
 
 **Taming line:** "If there's news, you'll hear it. What about you? What was your best weekend this year?"
-
-**Why it works:** You close one door and open another right away. If they were just being awkward, they'll walk through it gratefully.
 
 ## 4. The Martyr
 
@@ -118,7 +126,7 @@ He keeps a running tab of gifts, visits, and slights, accurate to the penny and 
 
 **What may be behind it:** Behind the list there's usually one single item that never got paid: "You weren't there for me back then." He doesn't say that one out loud, so he bills you for bottles of wine.
 
-**What it does to you:** You immediately start your own list in your head. Your heart's pounding, your memory's running at full speed, and suddenly you remember exactly who paid for the drinks in 2011.
+**What it does to you:** You immediately start your own list in your head. Item one: who paid for the drinks in 2011.
 
 **Food:** your own list. You're probably right about 2011. It won't help.
 
@@ -142,15 +150,15 @@ Charming until six, loud by eight, and by ten either sentimental or mean. He's b
 
 **Food:** arguments after the tipping point. You can't have a conversation with the alcohol.
 
-**Taming line:** Early, not late: "We're eating at one and heading out at five." After that, just: "Let's talk about that another day."
+**Taming line:** Early, not late: "We're eating at one and heading out at five." After that, just: "Let's talk about that another day." And line up his ride before dinner, not in the driveway.
 
-**Why it works:** You plan around the tipping point instead of hoping for a miracle. And if the drinking runs the show every single year, that's no longer a manners problem. There are support services for families, too, not only for the person drinking.
+**Why it works:** You plan around the tipping point instead of hoping for a miracle. And if the drinking runs the show every single year, that's no longer a manners problem. There are support services for families, too, not only for the person drinking. And if he gets threatening when he drinks, skip the taming line and go to Chapter 14.
 
 ## 8. The Director
 
 ![A woman shouts through a megaphone and holds a checklist several feet long.](bilder/{L}/regisseurin.png)
 
-**Call:** "In this house we sing at six o'clock sharp."
+**Call:** "Matching pajamas by six, everybody. It's for the photo."
 
 **Habitat:** a checklist.
 
@@ -158,9 +166,9 @@ She has a perfect holiday in her head, and none of you got the script. There's a
 
 **What may be behind it:** If everything goes according to plan, nothing can hurt. Often she's trying to bring back a holiday from long ago, with people who aren't at the table anymore. And no checklist in the world can do that.
 
-**What it does to you:** You feel like a chess piece, and out of pure spite you want to fold the napkin wrong. The spite is understandable. The napkin is innocent.
+**What it does to you:** You feel like a chess piece, and out of pure spite you want to fold the napkin wrong.
 
-**Food:** sabotage. Also the word "Relax," which has not relaxed one single person in human history.
+**Food:** sabotage. Also the sentence "Would you just relax?"
 
 **Taming line:** "What matters most to you today? Let's make that happen. The rest we'll play by ear."
 
@@ -178,7 +186,7 @@ Shows up late, doesn't help, doesn't talk, leaves early. An asshole not by actio
 
 **What may be behind it:** Some people shut down when it gets to be too much: too loud, too crowded, too many questions. What looks like not caring is often self-protection. And sometimes, let's be honest, it's laziness.
 
-**What it does to you:** You feel invisible. Silence is like a blank wall, and on blank walls we paint the worst: "He doesn't care about us." Ask before you paint.
+**What it does to you:** You read his silence as "He doesn't care about us." Ask before you believe it.
 
 **Food:** public commentary. "Well, look who decided to join us!"
 
@@ -218,3 +226,59 @@ Now pick **one** person. Not four. Write down:
 4. Which taming line will I try?
 
 About number 3: **food is not fault.** The person responsible for a mean remark is the person who makes it. You're only looking for the part you control.
+
+## The Chair: Lena's Field Notes
+
+Lena writes *Pete* at the top of the page and fills in the four lines.
+
+*He runs down my work.*
+
+*After the second drink. Always when everyone's listening. Never when it's just us.*
+
+She gets stuck on that last part. When was it last just them?
+
+She was eleven, and it was in his workshop. He built her a desk out of an old door. "Because you're always writing," he said. Back then, it sounded like a good thing.
+
+Lena looks at the wood under her piece of paper. The hole from the doorknob is still there, on the left. It's where she keeps her pens.
+
+It doesn't make the crack any better.
+
+*What makes it bigger? Me explaining how much I earn.*
+
+*Taming line: I'm not discussing my job today.*
+
+## The Chair: Two Minutes and Thirty-Eight Seconds
+
+The next evening, she calls him. It takes three tries. On the third one, he picks up.
+
+"Yeah?"
+
+"It's me. Lena."
+
+There's a TV on in the background. Then there isn't.
+
+"Is it Grandma?"
+
+"No, she's fine. I just wanted to call you."
+
+"Huh."
+
+She has a note in front of her that says: nice thing, request, job. "I'd be happy if you came," she says. It's about seventy percent true. "And I have one favor to ask. Let's leave my work out of it that night."
+
+Nothing. She can hear him breathing.
+
+"And Eli wants to hear the story about the burning turkey."
+
+"He knows that one."
+
+"From Grandma."
+
+"Grandma tells it wrong," says Pete. That's not a yes. But it beats "We'll see."
+
+She's about to hang up when he says, "That chair. Does it wobble?"
+
+"Pretty bad."
+
+"Hm," says Pete, and suddenly he has something on the stove.
+
+Two minutes and thirty-eight seconds. Afterward, Lena eats half a chocolate bar standing up. Nobody apologized. Nobody said yes, either. Linda sets a place for him anyway.

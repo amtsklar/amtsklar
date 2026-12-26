@@ -1,22 +1,18 @@
 # When Somebody Blows Up: What Happens in Them, and What Happens in You
 
-7:52 p.m. A minute ago the question was whether you roast a turkey at 325 or 350. Now Pete's on his feet, his chair is on the floor, and he's saying, "Then do the whole damn thing without me!"
+Back to Linda's dining room, last year, 7:52 p.m. A minute ago the question was whether you roast a turkey at 325 or 350. Now there's a chair on the floor.
 
-Everybody looks at the chair.
-
-What just happened? Two alarm systems went off. One in him. And one in you.
+Nobody gets up like that over twenty-five degrees. Two alarm systems went off: one in Pete and one in Lena. You probably know them both.
 
 ## In Him: The Guard Locks Up the Professor
 
-Imagine two people working inside your head. There's a **professor**: smart, patient, a little slow. She knows about consequences, context, and the phrase "let it go." And there's a **security guard**: fast, loud, not much of a reader. He only has one question: *Danger, or no danger?*
+Imagine two people working inside your head. There's a **professor**: smart, patient, a little slow. She knows about consequences, context, and the phrase "let it go." And there's a **security guard**: fast, loud, and always on duty. He only has one question: *Danger, or no danger?*
 
 Normally the professor runs the place. Under stress, that changes. Even mild stress that you can't control can quickly slow down the very part of the brain that handles thinking things through and self-control.[^prefrontal] The guard shoves the professor off her chair and grabs the microphone.
 
 ![Inside the head, the security guard has taken the controls while reason sits tied up next to him.](bilder/{L}/zentrale.png)
 
 And what the guard considers danger doesn't have to have teeth. In experiments, the body reacts especially strongly when two things come together: you're being **judged by other people**, and it's **out of your control.**[^judged] Read that again and picture a dining table with eleven relatives.
-
-So the turkey wasn't the reason. The turkey was the last straw.
 
 ## What Was Already Piled Up
 
@@ -36,7 +32,7 @@ He doesn't yell at his boss. He doesn't yell at the cashier. Just at you people.
 
 A boss can fire you. A family, he hopes, can't. And there's this: from a stranger, a dumb remark is a dumb remark. From your own brother, it's a verdict. The people who matter to us are the ones who can really hurt us.
 
-That's no honor to be proud of. And it's no permission slip. Anyone who can control himself around his boss **can** control himself. Keep that sentence handy for when somebody says, "I can't help it, that's just how I am."
+Don't be flattered. And it's not a permission slip. Anyone who can control himself around his boss **can** control himself. Keep that sentence handy for when somebody says, "I can't help it, that's just how I am."
 
 ## In You: Your Alarm Goes Off, Too
 
@@ -61,15 +57,15 @@ That's why the good line comes to you in the shower. The professor's back on dut
 
 ## The Same Forty Seconds, Told Twice
 
-Lena brings out the turkey. Pete says, "At 325 it'd still be juicy. But I guess nobody checks the oven between poems." Lena puts the platter down a little too hard and says, "You have no idea what you're talking about." Pete stands up. The chair goes over. "Then do the whole damn thing without me!"
+Here's last year again, right before the chair went over. Lena brings out the turkey. Pete says, "At 325 it'd still be juicy. But I guess nobody checks the oven between poems." Lena puts the platter down a little too hard and says, "You have no idea what you're talking about." Pete stands up. The chair goes over. "Then do the whole damn thing without me!"
 
-**Inside Lena:** *Again. In front of everybody. I'm thirty-four, and I'm explaining myself like I'm fourteen. Mom's looking away. Of course she's looking away. My hands are shaking, please don't let anyone see. Say something. Say anything. "You have no idea what you're talking about." Now he's getting up. Now it's my fault again.*
+**Inside Lena:** *Again. In front of everybody. I'm thirty-four, and I'm explaining myself like I'm fourteen. Linda's looking away. Of course she's looking away. My hands are shaking, please don't let anyone see. Say something. Say anything. "You have no idea what you're talking about." Now he's getting up. Now it's my fault again.*
 
 **Inside Pete:** *That was funny. Why is nobody laughing? They used to laugh. "No idea." She says that in front of the kids. Forty years I worked, and I have no idea. They're all staring at me. I need to get out of here. Why is that damn chair so loud?*
 
 Two people who both feel small. And each one is sure the other one's the big one right now.
 
-That doesn't make it fifty-fifty. Pete started it, and his crack was mean. But if you know there may be an embarrassed person inside the loud one, you get something precious: half a second in which you don't play along.
+That doesn't make it fifty-fifty. Pete started it, and his crack was mean. But if you know there may be an embarrassed person inside the loud one, you've got a half-second head start. Often that's all it takes.
 
 ## What to Do While the Alarm Is On
 
@@ -102,14 +98,14 @@ That's why making up after five minutes goes wrong so often. You're both talking
 
 You're in bed, running the scene again. This time you deliver the perfect line. Pete is speechless. Everybody claps. Encore.
 
-It feels like processing. It's closer to throwing another log on the fire: in experiments, people who brooded after an insult were nastier about some small annoyance afterward than people who'd been distracted.[^brooding] And the small annoyance is your partner the next morning, with the wrong jam.
+It feels like processing. It's closer to throwing another log on the fire: in experiments, people who brooded after an insult were nastier about some small annoyance afterward than people who'd been distracted.[^brooding] And the small annoyance is your partner the next morning, who bought the wrong coffee creamer.
 
 **What works better:**
 
 - **Write it down once.** What happened, what hurt, what I'll do next time. Then put the paper away.
 - **Tell one person.** Not seven, or it's just brooding with company. (Not if there were threats or violence. Then keep telling people until somebody helps.)
 - **Give your head something else.** A book, a podcast, a show. Distraction isn't running away here.
-- **And in the morning:** jam first, then your verdict on humanity.
+- **And in the morning:** coffee first, then your verdict on humanity.
 
 ## What If You're the One Who Blows Up?
 
@@ -119,4 +115,4 @@ Find your **early sign.** Almost everyone has one. The jaw. The hot ears. The vo
 
 So say it out loud: "I can tell I'm getting loud. I'm going to step out for a minute, and I'll be back." The second part matters. If you just leave, you leave everyone else alone with the chair on the floor.
 
-And if it happens a lot, if people are afraid of you, or if you scare yourself: get help. There's no shame in it. Handling anger can be learned, like piano, and counselors give lessons.
+And if it happens a lot, if people are afraid of you, or if you scare yourself: get help now, not after the next holiday. A counselor can teach you to handle anger.

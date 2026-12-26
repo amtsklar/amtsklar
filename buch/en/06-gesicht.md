@@ -14,7 +14,7 @@ My most important rule for this chapter: **People who are about to lose face rar
 
 **3. Admit the true part.** "It's true, I'm always late." That lets the air right out. Nobody can trip you with something you already said yourself.
 
-**4. Laugh at yourself, not at them.** "I really can't cook. That's why I married Tom." But only about things that don't hurt. You don't have to be the court jester.
+**4. Laugh at yourself, not at them.** "I really can't cook. The smoke alarm is my timer." But only about things that don't hurt. You don't have to be the court jester.
 
 **5. If it shows, say so.** Turned red? Tears? "Wow, that one got me. I'm going to get some water." You don't lose face by having feelings.
 
@@ -26,7 +26,7 @@ My most important rule for this chapter: **People who are about to lose face rar
 
 ## What If You Already Blew Up?
 
-Then you didn't lose face. You lost your temper for a minute. The difference is what you do in the next ten.
+Then you didn't lose face. You lost your temper for a minute. What counts is what you do next.
 
 > "That was too loud. I'm sorry about my tone. I stand by what I said."
 
@@ -37,7 +37,7 @@ Apologizing for your tone isn't backing down on the substance. Someone who can c
 It sounds unfair. *They* were mean, and *you're* supposed to go easy on them? Not for their sake. For yours. A person who can still get out of something semi-gracefully will get out. A person in a corner bites.
 
 - **Leave them an exit.** "Maybe you didn't mean it that way." At this point, nine out of ten mean remarks turn out to have been meant differently. *(That number is a wild guess. You know what I mean.)* You don't have to believe it. You're just leaving the door open. If the same crack comes back, the door's closed.
-- **Go after the sentence, not the person.** "That comment was out of line" can be swallowed. "You're impossible" can't.
+- **Go after the remark, not the person.** "That comment was out of line" can be swallowed. "You're impossible" can't.
 - **In private.** The same criticism is a heads-up in the hallway and a public execution at the table.
 - **No victory lap.** If they back off, say "Thanks" and pass the salad. Not: "There, was that so hard?"
 
@@ -49,7 +49,7 @@ Tom has a new car. His older brother, Greg, walks around it in the driveway like
 
 **Greg** *(later, at the table, loudly)*: "Tommy needs something to show off with. The guy couldn't even fix a bike."
 
-Tom's first thought: *You're just jealous.* His second: *At least I have one.* Both are good. Both will cost him the evening.
+Tom's first thought: *You're just jealous.* His second: *At least mine starts.* Both are good. Both will cost him the evening.
 
 **Tom** *(pause, sip of water)*: "That's true. You're the one who fixed my bike."
 
@@ -59,7 +59,7 @@ Silence. Greg was braced for a counterpunch, and now he's sitting there with his
 
 **Greg:** "…Does it have heated seats?"
 
-Look at what happened. Tom admitted the true part, named his boundary, and opened a door for Greg. Nobody won. Both saved face. And Greg gets his old job back: the big brother who fixes bikes.
+Look at what happened. Tom admitted the true part, named his boundary, and opened a door for Greg.
 
 ## Saving Face Doesn't Mean Swallowing Everything
 

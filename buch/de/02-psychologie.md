@@ -31,7 +31,7 @@ Neid gibt es außerdem in zwei Sorten.[^neid] Die eine sagt: *Das will ich auch 
 **Was hilft:**
 
 - **Mach dich nicht klein.** Du musst dich für dein Glück nicht entschuldigen.
-- **Reib es niemandem unter die Nase.** Drei Sätze über die neue Küche reichen. Der Marmor muss nicht aus Carrara kommen.
+- **Reib es niemandem unter die Nase.** Drei Sätze über die neue Küche reichen. Die Dunstabzugshaube braucht keine eigene Führung.
 - **Zeig auch den Preis.** „Die Beförderung freut mich. Meine Kinder seh ich dafür zu selten.“ Aber nur, wenn es stimmt.
 - **Frag nach dem, was der andere kann.** Ehrlich, nicht als Trostpreis.
 
@@ -49,13 +49,13 @@ Der Streit um die Uhr handelt also vielleicht von 1983.
 
 **Was hilft:** Rechne nicht nach, wer mehr bekommen hat. Sag, was du siehst: „Ich glaub, du bist da oft zu kurz gekommen.“ Oder: „Stimmt, bei manchem hab ich's leichter gehabt.“ Vielleicht wartet jemand seit vierzig Jahren darauf. Sag es nur, wenn du es ehrlich meinst. Und warst du selbst das Kind, das zu kurz kam, musst du hier niemanden trösten.
 
-**Falls du selbst Mutter oder Vater bist:** Vergleiche deine Kinder nicht, auch nicht die erwachsenen, auch nicht lobend. „Deine Schwester ruft jeden Sonntag an“ hat noch niemanden zum Telefon gebracht.
+**Falls du selbst Mutter oder Vater bist:** Vergleiche deine Kinder nicht, auch nicht die erwachsenen, auch nicht lobend. „Deine Schwester ruft jeden Sonntag an“ bringt dir keinen zweiten Anruf. Nur zwei Rivalinnen.
 
 ## 4. Die Rangordnung: Wer ist hier der Chef?
 
 Vierzig Jahre lang hat Vater den Braten angeschnitten. Jetzt steht der Schwiegersohn mit dem elektrischen Messer da und meint es gut.
 
-Es geht nicht um den Braten. Familien sortieren sich um: Kinder werden Chefs, Eltern werden alt, neue Leute kommen dazu. Jede Veränderung stellt dieselbe leise Frage: *Bin ich hier noch wichtig?*
+Familien sortieren sich um: Kinder werden Chefs, Eltern werden alt, neue Leute kommen dazu. Jede Veränderung stellt dieselbe leise Frage: *Bin ich hier noch wichtig?*
 
 Jeder Mensch muss irgendwo dazugehören.[^dazu] Wer fürchtet, seinen Platz zu verlieren, verteidigt ihn. Manche mit Fürsorge, manche mit Kommandos und manche mit einem Vortrag über den richtigen Winkel beim Tranchieren.
 
@@ -85,6 +85,4 @@ Manchmal steckt auch nichts dahinter, und jemand hat sich einfach nur schlecht b
 
 ## Und dein eigener Neid?
 
-Erwischt. Vielleicht ärgert dich an deiner Schwester gar nicht, *wie* sie von ihrem Urlaub erzählt. Vielleicht ärgert dich, dass du seit drei Jahren keinen hattest.
-
-Dann schimpf nicht über ihren Urlaub. Buch deinen.
+Erwischt. Vielleicht erzählt deine Schwester gar nicht zu viel von ihrem Urlaub. Vielleicht hattest du nur seit drei Jahren keinen. Buch einen.

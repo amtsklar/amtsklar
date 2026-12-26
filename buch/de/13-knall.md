@@ -1,12 +1,12 @@
 # Es hat geknallt: Reparieren statt nachladen
 
-Es ist passiert. Jemand hat gebrüllt, jemand hat geweint, jemand hat eine Tür zugeschlagen, die dafür gar nicht gebaut war. Vielleicht warst du es.
+Es ist passiert. Jemand hat gebrüllt, jemand hat geweint, jemand hat versucht, eine Schiebetür zuzuknallen. Vielleicht warst du es.
 
 Streit ist kein Beweis, dass eine Familie kaputt ist. Interessant ist, was danach kommt.
 
 Dieses Kapitel gilt für Streit auf Augenhöhe. Wenn jemand geschlagen oder bedroht wurde, wenn du vor dem anderen Angst hast oder nach jedem Knall du allein die Schuld bekommst, musst du hier nichts reparieren. Dann lies Kapitel 14.
 
-## Die ersten zwanzig Minuten
+## Die erste halbe Stunde
 
 Rede jetzt nicht. Du bist randvoll mit Adrenalin und hast in diesem Zustand noch nie etwas Kluges gesagt. Geh raus, geh um den Block, spül Gläser.
 

@@ -49,7 +49,7 @@
 **When it was you**
 
 29. "That was unfair of me."
-30. "You're right." *(The rarest sentence at any family holiday.)*
+30. "You're right." *(The rarest words at any family holiday.)*
 31. "Can I start over?"
 32. "I didn't know that. Thank you for telling me."
 33. "I'm sorry." *(Period. No "but.")*
@@ -60,7 +60,7 @@
 
 | | | |
 |---|---|---|
-| "We used to get real winters." | Somebody says, "I'm just saying." | The turkey is "a little dry" |
+| "You know what that costs now?" | Somebody says, "I'm just saying." | The turkey is "a little dry" |
 | An old grudge, including the year | "So when are you two…?" | Someone is asleep sitting up |
 | A fight about the dishwasher | "You've hardly eaten anything!" | Everyone laughs at the same time |
 

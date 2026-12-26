@@ -2,7 +2,7 @@
 
 Somewhere in your family there is a person whose name on your phone screen makes your left eyelid twitch.
 
-Maybe it's the uncle who has the whole world figured out by his second beer. Maybe it's the mother-in-law who runs a finger along your shelf and then looks at the finger. Maybe it's the brother who has been offended since 1998 and still hasn't told anyone why.
+Maybe it's the uncle who has the whole world figured out by his second beer. Maybe it's the mother-in-law who runs a finger along your shelf and then looks at the finger. Maybe it's the brother who's been mad since 1998 and still won't say about what.
 
 The rest of the year, it's fine. You don't see each other. Then a holiday comes along, and suddenly there are eleven of you around a table built for eight, the turkey is dry, the room is boiling, and somebody says, "What? I'm just asking."
 
@@ -23,16 +23,16 @@ That definition has two advantages. First, a behavior can stop. A personality, n
 ## Where to Start
 
 - **You still have weeks?** Start at the beginning.
-- **Somebody gave you this book, and you're not sure how they meant it?** Read the end of Chapter 12 first. There's something in there just for you.
+- **Somebody gave you this book, and you're not sure how they meant it?** Start with "If Somebody Gave You This Book" in Chapter 12.
 - **You want to know why they're like that?** Chapter 2: ego, envy, and the old pecking order.
 - **Somebody just knocked over a chair?** Chapter 3: what's going on in them, what's going on in you, and what helps right now.
 - **It's tomorrow?** Read Chapter 5 (the TAME formula) and find your suspect in Chapter 4.
 - **You're hiding in your in-laws' bathroom right now?** Go straight to the emergency card, right after this introduction. Breathe. Flush for cover.
+
+And what about Pete, Lena, and the chair? Their story continues between the chapters. Look for the heading "The Chair."
 
 ## When This Is the Wrong Book
 
 This book is about digs, know-it-alls, old grudges, and bad manners. It is not about violence. If you're afraid of someone in your family, if someone hits, threatens, controls, or sexually harasses you, you don't need a clever comeback. You need safety and people who know how to help. The numbers are in the back of the book. You don't have to prove anything to be allowed to call.
 
 **Words can be abuse, too.** If someone has been belittling or shaming you for years, or keeps telling you it's all in your head, that's not bad manners anymore. In that case, you don't have to tame anything. Read Chapter 14 first.
-
-Every scene and person in this book is made up. If you recognize your brother-in-law: there are a lot of brothers-in-law.

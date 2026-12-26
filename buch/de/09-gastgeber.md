@@ -1,6 +1,6 @@
 # Für Gastgeber: Du bist nicht das Hotel
 
-Es ist 23 Uhr. Die Küche sieht aus, als hätte dort eine Schlacht stattgefunden, und auf der Seite der Verlierer stehst du mit einem Geschirrtuch. Im Wohnzimmer sagt jemand: „Schön war's wieder.“
+Es ist 23 Uhr. Die Küche sieht aus wie nach einer Hausdurchsuchung, und mittendrin stehst du mit einem Geschirrtuch. Im Wohnzimmer sagt jemand: „Schön war's wieder.“
 
 Falls du das kennst: Dieses Kapitel ist für dich. Falls du derjenige im Wohnzimmer bist: für dich erst recht.
 
@@ -8,7 +8,7 @@ Falls du das kennst: Dieses Kapitel ist für dich. Falls du derjenige im Wohnzim
 
 Ein Fest besteht nicht nur aus Kochen. Jemand hat daran gedacht, dass Emil keine Nüsse verträgt, dass der Christbaumständer beim Nachbarn ist, dass Oma im Zug einen Sitzplatz braucht und dass Batterien im Haus sind. Dieses Drandenken ist Arbeit, und meistens macht sie eine Person.
 
-Schreib die Liste einmal vollständig auf. Alles, auch „daran denken, dass“. Dann häng sie dorthin, wo alle sie sehen. Das ist keine Anklage. Es ist eine Inventur.
+Schreib die Liste einmal vollständig auf. Alles, auch „daran denken, dass“. Dann häng sie dorthin, wo alle sie sehen. Nenn es Inventur.
 
 ## Aufgaben verteilen, ohne zu betteln
 
@@ -48,7 +48,7 @@ Das ist schwer. Du wirst es kaum aushalten. Aber eine Panne, die alle spüren, e
 
 **Mit dem Menschen, der mit dir wohnt,** redest du anders. Nicht am 24., sondern Anfang Dezember, im Sitzen: „Ich will, dass wir das Fest gemeinsam machen. Du übernimmst Einkauf und Abwasch, komplett, auch das Drandenken. Wenn dir das zu viel ist, machen wir ein kleineres Fest. Allein mach ich es nicht mehr.“
 
-Und wenn als Antwort nur „Ja, ja“ kommt und nichts passiert? Dann gilt der letzte Satz. Eine Woche vorher schreibst du allen: „Dieses Jahr gibt es Suppe und Brot.“ Nicht als Strafe. Als Ansage, die du ernst gemeint hast.
+Und wenn als Antwort nur „Ja, ja“ kommt und nichts passiert? Dann gilt der letzte Satz. Eine Woche vorher schreibst du allen: „Dieses Jahr gibt es Suppe und Brot.“ Das ist keine Strafe. Du hast es nur ernst gemeint.
 
 Und eine Frage, die nur du beantworten kannst: Was wäre, wenn dich keiner mehr bräuchte und trotzdem alle kämen? Manche geben nichts ab, weil sie Angst vor genau dieser Antwort haben. Ich weiß nicht, wie sie bei dir ausfällt. Du erfährst es nur, wenn du einmal sitzen bleibst.
 

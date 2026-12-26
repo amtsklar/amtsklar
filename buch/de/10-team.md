@@ -33,18 +33,18 @@ Man kann nicht gerecht sein, aber man kann klar sein. Drei Modelle, die funktion
 
 - **Abwechseln:** gerade Jahre dort, ungerade Jahre da. Der Vorteil: Man muss nie wieder verhandeln.
 - **Aufteilen:** Heiligabend hier, am zweiten Feiertag dort. Nur wenn die Strecke kurz ist. Weihnachten auf der Autobahn ist keine Tradition, sondern eine Verkehrsmeldung.
-- **Selbst einladen:** Wer kommen will, kommt. Wer nicht, nicht.
+- **Selbst einladen:** Eingeladen sind alle. Vorgeladen ist keiner.
 
 Entscheidet zuerst zu zweit, dann teilt es mit. „Wir haben entschieden“ ist ein kompletter Satz. „Der Thomas will nicht“ ist Verrat.
 
 ## Mit dem Ex-Partner
 
-Der Feiertag gehört dem Kind, nicht der Rechnung zwischen euch. (Das gilt für Ex-Partner, die nur anstrengend sind. Wenn du oder dein Kind Angst habt, dann mach keine Übergabe allein. Beratungsstellen und Jugendamt wissen, wie es sicher geht.)
+Der Feiertag gehört dem Kind, nicht der Rechnung zwischen euch. (Das gilt für Ex-Partner, die nur anstrengend sind. Wenn du oder dein Kind Angst habt, dann mach keine Übergabe allein. Beratungsstellen wissen, wie es sicher geht.)
 
 - Regelt Übergabezeit und Ort **schriftlich** und früh. Weit weg vom Dezember ist man großzügiger.
 - Haltet Übergaben kurz und freundlich. „Hallo, hier ist der Rucksack, schöne Feiertage“ reicht.
 - Frag das Kind nicht aus. „War's schön?“ genügt. „Und, hat er wieder den ganzen Tag telefoniert?“ macht aus einem Kind einen Zeugen.
-- Sag deinem Kind, dass es sich auf den anderen Elternteil freuen darf. Den Satz vergisst es nicht.
+- Sag deinem Kind, dass es sich auf den anderen Elternteil freuen darf. Den merkt es sich.
 
 ## Neue im Rudel
 

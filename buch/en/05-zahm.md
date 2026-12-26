@@ -32,7 +32,7 @@ Acknowledging does **not** mean agreeing. It means showing that you heard.
 
 This feels wrong, because you happen to be right. Do it anyway. People who don't feel heard get louder. People who feel heard don't have to shout.
 
-People who visibly engage with the other side come across as better conversation partners, and are even more persuasive.[^open] So acknowledging isn't weakness. It's the better trick.
+People who visibly engage with the other side come across as better conversation partners, and are even more persuasive.[^open] You're not giving in. You're using the better trick.
 
 Two things don't belong here: sarcasm ("Oh, poor you") and the word "but." "I hear you, but" translates to: I don't hear you. Stop at the period.
 
@@ -40,7 +40,7 @@ And if there's nothing to acknowledge, because the comment was plain mean? Skip 
 
 ## M: Make Your Line Clear
 
-Now comes your sentence. One. It's about you, contains no diagnosis of the other person, and fits on a cocktail napkin.
+Now comes your line. One. It's about you, contains no diagnosis of the other person, and fits on a cocktail napkin.
 
 - "I don't discuss my weight."
 - "I don't want you talking to the kids like that."
@@ -48,13 +48,13 @@ Now comes your sentence. One. It's about you, contains no diagnosis of the other
 
 Don't give reasons. Every reason is something to argue with. "Because I'm on a diet right now" leads to forty minutes of diet advice. "I don't discuss that" leads to silence.
 
-If they keep digging, say **the same sentence again.** Same words, same volume. After the third time it gets boring for everyone, and boredom is your ally.
+If they keep digging, say **the same line again.** Same words, same volume. After the third time it gets boring for everyone, and boredom is your ally.
 
 **A boundary is not a demand.** "Stop it!" is a demand, and whether it's met is up to the other person. "If this topic keeps going, I'm taking a walk" is a boundary, because it describes what **you** will do. Only announce what you'll really do. Then do it.
 
 ## E: Exit the Topic (or the Room)
 
-After your sentence there's a hole in the conversation. Don't leave it open, or someone will fall in. You have three options:
+Your line leaves a hole in the conversation. Don't leave it open, or someone will fall in. You have three options:
 
 1. **Change the subject.** With a real question to a different person: "Mom, how did you guys celebrate when you were little?"
 2. **Do something.** Clear plates, walk the dog, get more ice. Moving is the most elegant way to change the subject.
@@ -62,7 +62,7 @@ After your sentence there's a hole in the conversation. Don't leave it open, or 
 
 ## The Whole Thing in Action
 
-Thanksgiving, 5:40 p.m. Uncle Pete: "Nobody makes a living from writing. Get a real job."
+Let's fast-forward. This year, Thanksgiving, back at Linda's. At a quarter to five, a car door slammed outside, and there was Pete, no speech, holding a pecan pie. Now it's 7:40 p.m., dinner is late again, and he says across the table to Lena: "Nobody makes a living from writing. Get a real job."
 
 **T:** *Water. Feet. Okay, Lena, you're mad.*
 
@@ -76,11 +76,11 @@ Thanksgiving, 5:40 p.m. Uncle Pete: "Nobody makes a living from writing. Get a r
 
 **E:** "Grandma, is it true that Grandpa set the turkey on fire your first Thanksgiving?"
 
-It's true. It's a very good story. Uncle Pete tells it better than Grandma, and he knows it.
+It's true. It's a very good story. Uncle Pete tells it better than Grandma, and he knows it. He holds out for about two sentences, then he takes over.
 
 ## What If Pete Won't Quit?
 
-It would be nice if everyone gave up after two sentences. Some people are just warming up:
+It would be nice if everyone gave up after two sentences. It could also have gone like this:
 
 **Pete:** "Oh great, now she's offended."
 
@@ -94,6 +94,6 @@ Three times is enough. After that you don't talk anymore, you **move**. If he ke
 
 ## What If It Doesn't Work?
 
-Then the formula still did something: you didn't say anything you'll have to take back tomorrow. Lena didn't change Pete. She just got her evening back.
+Then the formula still did something: you didn't say anything you'll have to take back tomorrow. It won't change the other person. But the evening is yours again.
 
-Practice your sentence out loud beforehand. In the car, in the shower, to the cat. A sentence your mouth already knows will come out even when your head is on fire.
+Practice your line out loud beforehand. In the car, in the shower, to the cat. A line your mouth already knows will come out even when your head is on fire.

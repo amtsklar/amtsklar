@@ -16,7 +16,7 @@ Unklare Erwartungen sind das beste Futter für Streit. Schreib deshalb eine kurz
 
 > Wir freuen uns auf den 25.! Wir kommen um 12 und fahren um 17 Uhr. Wir bringen Nachtisch und Getränke mit. Geschenke bitte nur für die Kinder, eins pro Kind.
 
-Beachte, was fehlt: eine Entschuldigung, eine Begründung und die Frage, ob das für alle passt. Die Nachricht ist freundlich, und sie ist eine Information.
+Beachte, was fehlt: eine Entschuldigung, eine Begründung und die Frage, ob das für alle passt. Freundlich ist sie trotzdem.
 
 **Schlaf nach Möglichkeit woanders.** Ein Pensionszimmer kostet Geld. Um Mitternacht auf der Luftmatratze neben dem Heizungskeller zu liegen und innerlich die Diskussion vom Abendessen zu gewinnen, kostet mehr. Der Satz dazu: „Wir schlafen im Gasthof, dann haben alle mehr Platz.“
 
@@ -36,9 +36,9 @@ Wichtig: Das ist ein Rettungsdienst und kein Kriegsrat. Wenn ihr zwei Stunden ü
 
 Das vergessen fast alle: Die ganze Familie redet **über** Onkel Peter, und keiner redet **mit** ihm. Dabei ist ein Anruf vorher viel leichter als ein Satz vor Publikum:
 
-> „Peter, ich freu mich auf dich. Eine Bitte: Politik halt ich dieses Jahr nicht aus. Erzählst du dafür den Kindern die Geschichte vom brennenden Christbaum?“
+> „Peter, ich freu mich auf dich. Eine Bitte: Politik halt ich dieses Jahr nicht aus. Bringst du dafür den Kindern Pokern bei?“
 
-Eine Freude, eine Bitte, eine Aufgabe. Er verliert vor niemandem das Gesicht. Und er weiß, dass jemand auf ihn wartet. (Das gilt für Nervensägen. Wer dir Angst macht, bekommt keinen Anruf.)
+Eine Freude, eine Bitte, eine Aufgabe. So hat es auch Lena in Kapitel 4 gemacht. Er verliert vor niemandem das Gesicht. Und er weiß, dass jemand auf ihn wartet. (Das gilt für Nervensägen. Wer dir Angst macht, bekommt keinen Anruf.)
 
 ## Eine Woche vorher: Wenn-dann-Sätze
 

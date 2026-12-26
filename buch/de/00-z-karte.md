@@ -12,4 +12,6 @@
 
 **Wenn gar nichts mehr geht:** „Ich brauch frische Luft. Ich bin in zehn Minuten wieder da.“
 
+**Wenn du Angst hast:** Keine Formel. Geh raus, bring dich in Sicherheit, ruf 112.
+
 **Wenn es wirklich reicht:** „Für mich ist es für heute genug. Danke fürs Essen. Ich melde mich.“

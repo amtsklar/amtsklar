@@ -32,7 +32,7 @@ Anerkennen heißt **nicht** zustimmen. Es heißt: zeigen, dass du gehört hast.
 
 Das fühlt sich falsch an, weil du gerade recht hast. Mach es trotzdem. Wer sich nicht gehört fühlt, wird lauter. Wer sich gehört fühlt, muss nicht mehr schreien.
 
-Wer erkennbar auf die andere Seite eingeht, gilt als angenehmerer Gesprächspartner und wirkt sogar überzeugender.[^offen] Anerkennen ist also keine Schwäche. Es ist der bessere Trick.
+Wer erkennbar auf die andere Seite eingeht, gilt als angenehmerer Gesprächspartner und wirkt sogar überzeugender.[^offen] Nachgeben ist das nicht. Eher der bessere Trick.
 
 Zwei Dinge gehören hier nicht hin: Sarkasmus („Ja, du Armer“) und das Wort „aber“. „Ich versteh dich, aber“ heißt übersetzt: Ich versteh dich nicht. Mach einen Punkt.
 
@@ -62,7 +62,7 @@ Nach deinem Satz entsteht ein Loch. Lass es nicht offen, sonst fällt jemand hin
 
 ## Einmal im Ganzen
 
-Heiligabend, 19.40 Uhr. Onkel Peter: „Vom Schreiben kann man doch nicht leben. Such dir was Gescheites.“
+Spulen wir vor. Dieses Jahr, Heiligabend, wieder bei Gerda. Um Viertel vor fünf hat es geklingelt, und da stand Peter, ohne ein Wort, mit einem Christstollen. Jetzt ist es 19.40 Uhr, und er sagt quer über den Tisch zu Lena: „Vom Schreiben kann man doch nicht leben. Such dir was Gescheites.“
 
 **Z:** *Wasser. Füße. Okay, Lena, du bist sauer.*
 
@@ -76,11 +76,11 @@ Heiligabend, 19.40 Uhr. Onkel Peter: „Vom Schreiben kann man doch nicht leben.
 
 **M:** „Oma, stimmt es, dass Opa an eurem ersten gemeinsamen Weihnachten den Baum angezündet hat?“
 
-Es stimmt. Es ist eine sehr gute Geschichte. Onkel Peter erzählt sie besser als Oma, und das weiß er auch.
+Es stimmt. Es ist eine sehr gute Geschichte. Onkel Peter erzählt sie besser als Oma, und das weiß er auch. Er hält es ungefähr zwei Sätze lang aus, dann übernimmt er.
 
 ## Und wenn Peter nicht aufhört?
 
-Schön wär's, wenn alle nach zwei Sätzen Ruhe gäben. Manche legen erst richtig los:
+Schön wär's, wenn alle nach zwei Sätzen Ruhe gäben. Es hätte auch so weitergehen können:
 
 **Peter:** „Na bitte, jetzt ist sie auch noch beleidigt.“
 
@@ -94,6 +94,6 @@ Dreimal reicht. Danach redest du nicht mehr, du **bewegst** dich. Wer weitermach
 
 ## Und wenn es nicht klappt?
 
-Dann hat die Formel trotzdem etwas gebracht: Du hast nichts gesagt, was du am 27. Dezember zurücknehmen musst. Lena hat Peter nicht verändert. Sie hat nur ihren Abend zurückbekommen.
+Dann hat die Formel trotzdem etwas gebracht: Du hast nichts gesagt, was du am 27. Dezember zurücknehmen musst. Den anderen verändert sie nicht. Aber der Abend gehört wieder dir.
 
 Üb den Satz vorher laut. Im Auto, unter der Dusche, vor der Katze. Ein Satz, den dein Mund schon kennt, kommt auch heraus, wenn der Kopf gerade brennt.

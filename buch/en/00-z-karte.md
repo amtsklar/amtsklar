@@ -12,4 +12,6 @@
 
 **When nothing works anymore:** "I need some air. I'll be back in ten minutes."
 
+**When you're scared:** No formula. Get out, get safe, call 911.
+
 **When it's really enough:** "I'm done for today. Thank you for dinner. I'll be in touch."

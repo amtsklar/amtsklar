@@ -44,8 +44,6 @@ Flip it around for once. Assume Greg hit traffic, too. And with yourself, don't 
 
 No. That's just what you **do**. A shoe size is something you are. Interrupting is something you do.
 
-That's good news. There's nothing you can do about a shoe size. Interrupting, you can work on.
-
 ## If Somebody Gave You This Book
 
 It was probably meant as a joke. And it probably stung a little. Both are allowed.
@@ -58,10 +56,32 @@ That explains it. It doesn't excuse hurting someone. But you can do something wi
 
 1. **Ask the person who gave you the book:** "Which page did you mean?" Then listen without defending yourself. After that, you get to pick a page, too.
 2. **Tell stories instead of explaining.** Everyone knows your opinion on the state of the world. Probably no one knows what your first day at work was like.
-3. **Say what you need.** "Call me more often" is a sentence somebody may be waiting to hear.
-
-Here's how that can look: In January, Lena's phone rings. "That thing I said about your writing was dumb," says Pete. "What do you write, anyway?" Lena tells him. Pete only interrupts twice. For Pete, that's a record.
+3. **Say what you need.** "Call me more often." Somebody may be waiting to hear it.
 
 And one more thing: people rarely give a book like this to someone they don't care about.
 
 There's one exception: if it comes from someone who's been cutting you down for years, it's not a hint. It's the next jab. Put it away, or read Chapter 14.
+
+## The Chair: In January
+
+*(In case you started here: two years in a row, Pete ran down his niece Lena's work in front of the whole family. One of those times, a chair went over.)*
+
+In January, Lena's phone rings. No TV in the background.
+
+"That thing I said about your writing was dumb," says Pete. "The one the year before, too."
+
+Lena doesn't say anything. She's afraid he'll stop.
+
+"What do you write, anyway?"
+
+She tells him. He only interrupts twice. For Pete, that's a record.
+
+"And I'm sorry I said you had no idea," she says then. "About turkey, you do."
+
+"And the desk?" he asks at the end. "You still have it?"
+
+"I'm sitting at it."
+
+"Well, then," says Pete.
+
+That's all he says. But he doesn't hang up, either.

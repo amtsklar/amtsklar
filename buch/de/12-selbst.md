@@ -44,8 +44,6 @@ Dreh es einmal um. Gib Jürgen einen Stau. Und frag dich bei dir selbst nicht, w
 
 Nein. So **machst** du halt. Eine Schuhgröße hat man. Unterbrechen tut man.
 
-Das ist eine gute Nachricht. An einer Schuhgröße kann man nichts ändern. Am Unterbrechen schon.
-
 ## Falls dir jemand dieses Buch geschenkt hat
 
 Das war vermutlich als Witz gemeint. Und es hat vermutlich ein bisschen wehgetan. Beides darf sein.
@@ -60,8 +58,30 @@ Das erklärt es. Es entschuldigt nicht, wenn du jemandem wehtust. Aber man kann 
 2. **Erzähl statt zu erklären.** Deine Meinung zur Weltlage kennen alle. Wie dein erster Arbeitstag war, weiß vermutlich keiner.
 3. **Sag, was du brauchst.** „Ruft mich öfter an“ ist ein Satz, auf den vielleicht jemand wartet.
 
-So kann das aussehen: Im Januar klingelt bei Lena das Telefon. „Das mit dem Schreiben war blöd von mir“, sagt Peter. „Was schreibst du eigentlich?“ Lena erzählt. Peter unterbricht sie nur zweimal. Für Peter ist das Rekord.
-
 Und noch etwas: Man verschenkt so ein Buch selten an Leute, die einem egal sind.
 
 Eine Ausnahme gibt es: Kommt es von jemandem, der dich seit Jahren kleinmacht, dann ist es kein Wink, sondern der nächste Stich. Leg es weg oder lies Kapitel 14.
+
+## Der Stuhl: Im Januar
+
+*(Falls du hier angefangen hast: Peter hat seiner Nichte Lena zwei Jahre hintereinander vor der ganzen Familie den Beruf schlechtgeredet. Einmal ist dabei ein Stuhl umgefallen.)*
+
+Im Januar klingelt bei Lena das Telefon. Kein Fernseher im Hintergrund.
+
+„Das mit dem Schreiben war blöd von mir“, sagt Peter. „Und das vom Jahr davor auch.“
+
+Lena sagt nichts. Sie hat Angst, dass er sonst aufhört.
+
+„Was schreibst du da eigentlich?“
+
+Sie erzählt es ihm. Er unterbricht sie nur zweimal. Für Peter ist das Rekord.
+
+„Und das mit der Ahnung tut mir leid“, sagt sie dann. „Von Braten hast du eine.“
+
+„Und der Schreibtisch?“, fragt er am Ende. „Steht der noch?“
+
+„Ich sitz gerade dran.“
+
+„Na dann“, sagt Peter.
+
+Mehr kommt nicht. Aber er legt auch nicht auf.

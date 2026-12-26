@@ -16,7 +16,7 @@ Fuzzy expectations are the best fuel for a fight. So send a short message while 
 
 > Looking forward to Thanksgiving! We'll get there at noon and head out at five. We're bringing dessert and drinks. For Christmas, let's do gifts for the kids only, one per kid.
 
-Notice what's missing: an apology, an explanation, and the question of whether that works for everyone. The message is friendly, and it's information.
+Notice what's missing: an apology, an explanation, and the question of whether that works for everyone. It's still friendly.
 
 **Sleep somewhere else if you can.** A hotel room costs money. Lying on an air mattress next to the furnace at midnight, winning the dinner argument in your head, costs more. The line for this: "We got a hotel, so everyone has more room."
 
@@ -36,9 +36,9 @@ Important: this is a rescue squad, not a war council. If you spend two hours tra
 
 Almost everybody forgets this: the whole family talks **about** Uncle Pete, and nobody talks **to** him. Yet a phone call beforehand is so much easier than a line in front of an audience:
 
-> "Pete, I'm looking forward to seeing you. One favor: I can't do politics this year. Would you tell the kids the story about the burning turkey instead?"
+> "Pete, I'm looking forward to seeing you. One favor: I can't do politics this year. Would you teach the kids poker instead?"
 
-One nice thing, one request, one job. He doesn't lose face in front of anyone. And he knows somebody's waiting for him. (This is for people who get on your nerves. Someone who scares you doesn't get a call.)
+One nice thing, one request, one job. That's how Lena did it, too, back in Chapter 4. He doesn't lose face in front of anyone. And he knows somebody's waiting for him. (This is for people who get on your nerves. Someone who scares you doesn't get a call.)
 
 ## One Week Out: If-Then Plans
 

@@ -1,12 +1,12 @@
 # It Blew Up: Repair, Don't Reload
 
-It happened. Someone yelled, someone cried, someone slammed a door that was never built for it. Maybe it was you.
+It happened. Someone yelled, someone cried, someone tried to slam a sliding door. Maybe it was you.
 
 A fight doesn't prove a family is broken. The interesting part is what comes next.
 
 This chapter is for fights between equals. If someone got hit or threatened, if you're afraid of the other person, or if you're the one who gets all the blame every time, there's nothing here for you to repair. Go to Chapter 14 instead.
 
-## The First Twenty Minutes
+## The First Half Hour
 
 Don't talk now. You're running on pure adrenaline, and you've never said anything wise in that condition. Go outside, walk around the block, wash some glasses.
 
