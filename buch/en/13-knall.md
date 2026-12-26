@@ -2,7 +2,7 @@
 
 It happened. Someone yelled, someone cried, someone left and took the pie. Maybe it was you.
 
-This chapter is for fights between equals. If someone got hit or threatened, if you're afraid of the other person, or if you're the one who gets all the blame every time, there's nothing here for you to repair, and Chapter 14 is the one you want.
+This chapter is for fights between equals. If you're afraid of the other person, or you get all the blame every single time, there's nothing here for you to repair. Go to Chapter 14.
 
 ## The First Half Hour
 

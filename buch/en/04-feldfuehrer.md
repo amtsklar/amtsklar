@@ -160,7 +160,7 @@ And you? You're counting glasses and listening for the change in tone while you 
 
 **Taming line:** You say it before he's had any: "We're eating at one and heading out at five." By 7:15 you're on your own couch. And line up his ride before dinner, not in the driveway. If he's been drinking and reaches for his keys anyway, forget the taming line. Offer the ride, offer the couch, lose the keys in a casserole dish. If he drives off, call 911. He can be mad at you tomorrow. That's the point.
 
-If the drinking runs the show every single year, no line will fix it. There's support for families, too, not only for the person drinking. And if he gets threatening when he drinks, go to Chapter 14.
+If the drinking runs the show every single year, no line will fix it. There's support for families, too, not only for the person drinking.
 
 ## 8. The Director
 

@@ -1,6 +1,6 @@
 # Why They're Like That: Ego, Envy, and the Old Pecking Order
 
-You chose your friends because you fit together. And when you stop fitting, you just stop calling. Family is a table full of lifetime hires nobody interviewed, and every one of them has read your file. They know where your buttons are because they were there when the buttons got installed.
+You chose your friends because you clicked. And when you stop clicking, you just stop calling. Family is a table full of lifetime hires nobody interviewed, and every one of them has read your file. They know where your buttons are because they were there when the buttons got installed.
 
 So why do they do what they do? Usually it isn't malice so much as something they're protecting.
 
@@ -8,9 +8,9 @@ So why do they do what they do? Usually it isn't malice so much as something the
 
 ## Ego: Big and Thin-Skinned
 
-Someone who constantly brags, lectures, and has to be right looks like a person with too much confidence. Often it's the wobbly kind.
+Someone who constantly brags, lectures, and has to be right looks like a person with too much confidence. Often that confidence is wobbly.
 
-Back in the nineties, researchers went through the studies on aggression and came to a surprising conclusion: the touchy case isn't so much low self-esteem as **inflated self-esteem that somebody just poked**.[^ego] They were looking at real violence, not dinner conversation. But the pattern sounds familiar. He can laugh at anything except himself.
+Back in the nineties, researchers went through the studies on aggression and came to a surprising conclusion: the problem isn't so much low self-esteem as **inflated self-esteem that somebody just poked**.[^ego] They were looking at real violence, not dinner conversation. But the pattern sounds familiar. He can laugh at anything except himself.
 
 You don't have to flatter him. You just have to stop proving him wrong in front of everyone.
 
@@ -36,7 +36,7 @@ Hardly anyone is truly envious of the billionaire on TV, and he has a boat that 
 
 Envy also comes in two varieties.[^envy] One says, *I want to get there, too.* The other says, *They shouldn't have that.* The first one starts saving. The second one says at dinner, "Well, must be nice to have that kind of money."
 
-What if it's your boat? Then don't shrink. You don't have to apologize for things going well. But three sentences about it will do, and after that, ask him about something he's good at, because you want to know.
+What if it's your boat? Then don't shrink. You don't have to apologize for things going well. But three sentences about it will do, and after that, ask your brother about something he's good at, because you want to know.
 
 Just never say, "You're just jealous." Especially if it's true.
 
@@ -78,15 +78,41 @@ Any recruiter will tell you: the reference is in the pause.
 
 ## The Favorite: "They Always Liked You Better"
 
-Two siblings, both over fifty, are fighting over Grandma's gravy boat. Neither of them makes gravy.
+Mom's moving to a condo in Florida. Her two kids, both over fifty, are packing up the kitchen, and between them sits a gravy boat. Neither of them makes gravy.
 
-In a study of 708 adult children from 274 American families, siblings were less close when they felt their mother played favorites. And that was true **no matter who the favorite was.** When it came to tension, memories of childhood mattered even more than what was going on now.[^favorite]
+> **Him:** "You take it."
+>
+> **Her:** "No, you take it. You always got the good stuff."
+>
+> **Him:** "What good stuff?"
+>
+> **Her:** "The ten-speed."
+>
+> **Him:** "That was for my birthday!"
+>
+> **Her:** "I got a dictionary for mine."
+>
+> **Him:** "You *liked* the dictionary."
+>
+> **Her:** "I looked up 'ten-speed.'"
 
-So the fight about the gravy boat may really be about 1983. You can hear it in the words: "always," "never," and "you got to."
+Welcome to 1983. You can tell by the words: "always," "never," and "you got."
 
-Don't audit who got more. Say what you see: "I think you got the short end of the stick a lot." Or: "You're right, I had it easier sometimes." Somebody may have been waiting forty years to hear it. Only say it if you mean it. And if you were the kid who got shortchanged, it's not your job to comfort anyone here.
+In a study of 708 adult children from 274 American families, siblings were less close when they felt their mother played favorites. And that was true **no matter who the favorite was.** When it came to tension, memories of childhood mattered even more than what was going on now.[^favorite] So the ten-speed didn't bring him any closer to his sister, either.
 
-**If you're the parent:** Don't compare your kids, not even the grown ones, not even as a compliment. "Your sister calls every Sunday" won't get you a second caller, just two rivals.
+> **Him:** "You got the short end of the stick a lot. I should've said something."
+>
+> *(She's been waiting over forty years for that. She picks up the gravy boat so she has something to look at.)*
+>
+> **Her:** "There's tape on the bottom."
+
+Mom has labeled everything, so there won't be any fighting later. The masking tape on the gravy boat has his name on it. Under it is a strip with her name. Under that, his again. It goes down six layers.
+
+> **Mom,** from the next room: "That depended on who called."
+
+(Only say what he said if you mean it. And if you're the one who got the dictionary, it's not your job to comfort anyone here.)
+
+**If you're the parent:** Put down the tape. Don't compare your kids, not even the grown ones, not even as a compliment. "Your sister calls every Sunday" won't get you a second caller, just two rivals.
 
 ## The Pecking Order, and "Oh Yeah? Watch Me"
 
@@ -100,7 +126,7 @@ Two things just happened at once. First, everybody needs to belong somewhere,[^b
 
 Second, somebody told him what to do. Psychologists call it reactance: we push back when we feel somebody's taking away our freedom.[^reactance] It's also why "Would you shut up about politics!" gets you forty more minutes of politics.
 
-Two lines would have saved the burgers. Beforehand: "Dad, would you show Kevin how you do it?" And if he's already dug in, a real choice: "You want the grill or the cooler?" You're fine with either one, and it was his call.
+Two lines would have saved the afternoon. Beforehand: "Dad, would you show Kevin how you do it?" And if he's already dug in, a real choice: "You want the grill or the cooler?" You're fine with either one, and it was his call.
 
 ## The Family Phrasebook
 

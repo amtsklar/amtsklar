@@ -53,7 +53,7 @@ Usually one of four programs starts running:
 
 You don't get to pick. **Freezing** is the one people hold against themselves: "Why didn't I say anything?" Because your body was standing on the brake.[^freeze]
 
-That's why the good line comes to you in the shower. The professor's back on duty. Unfortunately, she doesn't clock out. At three in the morning you're giving the perfect speech, Pete is speechless, and even Grandma nods. It feels like processing, but people who brood get mad faster at the next little thing.[^brooding] The next little thing is your spouse, at breakfast, who bought the wrong coffee creamer. Better to tell one person once than the ceiling seven times. (Unless there were threats or violence. Then keep telling people until somebody helps.)
+That's why the good line comes to you in the shower. The professor's back on duty. Unfortunately, she doesn't clock out. At three in the morning you're giving the perfect speech, Pete is speechless, and even Grandma nods. It feels like processing, but people who brood get mad faster at the next little thing.[^brooding] The next little thing is your spouse, at breakfast, who bought the wrong coffee creamer. Better to tell one person once than the ceiling seven times.
 
 ## The Same Forty Seconds, Take Three
 
@@ -85,8 +85,6 @@ Maybe Pete still leaves. But he leaves slower, he takes his glasses, and he gets
 
 And you? For yourself, three things are enough: both feet on the floor, three breaths that are longer going out than coming in, and the question of whether something's really on fire or just loud. If the mean line's already on the tip of your tongue, go to the garage fridge. No trip to the garage fridge has ever been questioned.
 
-And if something is on fire, because somebody threatens, hits, or scares you, then your alarm is right. Get yourself and the kids to safety and get help. The numbers are in the back.
-
 ## The Family Storm Scale
 
 Hurricanes get a number, so people know when to board up the windows. They even get a name. At Linda's, it's "the Turkey Thing."
@@ -110,6 +108,6 @@ And don't wait till everybody agrees it's a storm. By then you're the guy on the
 
 It works for couples, too. One of you mumbles "two," and the other one gets the coats.
 
-(Threatening, hitting, and throwing things aren't on the scale. That's not weather. That's somebody doing it.)
+(Threatening, hitting, and throwing things aren't on the scale. That's not weather. That's somebody doing it. Get yourself and the kids out and get help.)
 
 And when is the storm over? Later than anybody thinks. Ten minutes of fresh air will get you back in your chair. It won't get you through a heart-to-heart. Until then, the most anybody has to do is move a car.

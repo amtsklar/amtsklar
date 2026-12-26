@@ -66,8 +66,6 @@ Vielleicht geht er trotzdem. Aber vielleicht nimmt er diesmal den Mantel mit.
 
 Und du? Frag dich, ob es wirklich brennt oder nur laut ist. Liegt der böse Satz schon auf der Zunge, geh aufs Klo.
 
-Und wenn es doch brennt, weil jemand droht, schlägt oder dir Angst macht, gilt dein Alarm. Bring dich und die Kinder in Sicherheit und hol Hilfe. Die Nummern stehen am Ende.
-
 ## Windstärke am Tisch
 
 Auf See misst man den Wind in Beaufort, von 0 bis 12. Denn „ganz schön windig“ ist keine Auskunft. Und an Bord gilt: Segel kleiner machen, sobald du zum ersten Mal daran denkst. Wer wartet, bis alle dafür sind, macht es im Sturm.
@@ -87,7 +85,7 @@ Bis 4 isst du weiter. Ab 5 wechselst du das Thema. Ab 7 keine Witze mehr, nur ku
 
 Das geht auch zu zweit. Einer murmelt „neun“, der andere holt die Mäntel.
 
-(Peters Stuhl ist umgekippt. Wer einen wirft, droht oder schlägt, steht nicht auf der Skala. Das ist kein Wetter. Das macht jemand.)
+(Peters Stuhl ist umgekippt. Wer einen wirft, droht oder schlägt, steht nicht auf der Skala. Das ist kein Wetter, das macht jemand. Dann bring dich und die Kinder in Sicherheit und hol Hilfe.)
 
 ![Eine Wutkurve steigt steil an und fällt langsam ab.](bilder/{L}/kurve.png)
 

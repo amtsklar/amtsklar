@@ -150,7 +150,7 @@ Nach 20 Uhr wird nicht mehr diskutiert. Dein Satz kommt vorher, solange er noch 
 
 Will er noch selbst fahren: Taxi oder Sofa. Setzt er sich trotzdem ans Steuer, ruf die Polizei. Er darf morgen sauer auf dich sein.
 
-Eine neue Stelle habe ich für ihn nicht. Wenn das Trinken jedes Jahr den Abend bestimmt, hilft kein Satz und keine Aufgabe. Suchtberatungsstellen beraten auch Angehörige. Und wenn er betrunken bedrohlich wird, lies Kapitel 13.
+Eine neue Stelle habe ich für ihn nicht. Wenn das Trinken jedes Jahr den Abend bestimmt, hilft kein Satz und keine Aufgabe. Suchtberatungsstellen beraten auch Angehörige.
 
 ## 7. Das Handtuch
 
