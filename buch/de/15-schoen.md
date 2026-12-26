@@ -36,7 +36,7 @@ Und wem es bis Juli zu lang ist: Im März funktioniert das Telefon auch.
 
 Er wird nicht ewig da sein. Das ist kein Grund, sich alles gefallen zu lassen, und wer dir wirklich geschadet hat, ist hier nicht gemeint.
 
-Vielleicht bleibt er bis zum Schluss ein Mann, der zu laut redet. Vielleicht ist er auch der Einzige, der noch weiß, wie dein Großvater gelacht hat. Frag ihn aber vor dem Nachtisch, denn danach wird er laut.
+Vielleicht bleibt er bis zum Schluss ein Mann, der zu laut redet. Vielleicht ist er auch der Einzige, der noch weiß, wie dein Großvater gelacht hat. Frag ihn aber vor dem Nachtisch. Danach erzählt er dir, wie man richtig lacht.
 
 Und falls bei dir nichts davon passiert: Bei mir auch nicht. Die zwei von der Quiche haben mich bis heute kein einziges Mal positiv überrascht. Eine Quiche würde mir schon reichen. Aber manche Leute änderst du nicht.
 

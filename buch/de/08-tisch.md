@@ -20,25 +20,25 @@ Viele machen deshalb vorher einen Bogen: In einer Umfrage von 2023 wollten 30 Pr
 - *„Und, wen hast du gewählt?“:* „Wahlgeheimnis. Das haben sie extra für Weihnachten erfunden.“
 - *„Die Wahrheit hältst du halt nicht aus“:* „Wahrscheinlich. Nachtisch halt ich aus.“
 
-**Wenn die Formel nicht reicht.** Stell dir vor, du sitzt Peter gegenüber, und es ist kein guter Abend:
+**Wenn die Formel nicht reicht.** Dafür brauchen wir einen anderen Onkel, sagen wir Dieter. Neben Dieter ist Peter ein Kurkonzert:
 
-> **Peter:** „Leute wie du machen dieses Land kaputt.“
+> **Dieter:** „Leute wie du machen dieses Land kaputt.“
 >
 > **Du:** „Du machst dir Sorgen, wie es weitergeht.“
 >
-> **Peter:** „Red nicht mit mir wie in der Therapie.“
+> **Dieter:** „Red nicht mit mir wie in der Therapie.“
 >
 > **Du:** „Stimmt. Also kurz: keine Politik heute.“
 >
-> **Peter:** „Weil dir nichts einfällt!“
+> **Dieter:** „Weil dir nichts einfällt!“
 >
 > **Du:** *(nimmst dir Salat)*
 >
-> **Peter** *(dreht sich zum Rest des Tisches)*: „Leute wie deine Freundin Dana sind doch das Problem.“
+> **Dieter** *(dreht sich zum Rest des Tisches)*: „Leute wie deine Freundin Dana sind doch das Problem.“
 >
 > **Du:** „Dana ist meine Freundin. So reden wir hier nicht über Menschen.“
 >
-> **Jürgen:** „Also, Peter, da muss ich jetzt schon sagen …“
+> **Jürgen:** „Also, Dieter, da muss ich jetzt schon sagen …“
 
 Und schon steht Jürgen im Ring, jemand weint, und jemand anders sagt „Verfassung“. Du hast nichts falsch gemacht. Nimm die Kinder, den Hund und den Nachtisch und verleg das Fest ins Nebenzimmer. Du wirst staunen, wie schnell eine Debatte stirbt, wenn der Kuchen den Raum verlässt.
 
@@ -134,7 +134,7 @@ In jeder Familie bleibt man das, was man mit zwölf war: der Faule, die Brave, d
 
 ## 8. Der Klassiker ohne Thema
 
-Manchmal geht es um gar nichts. Zum Beispiel darum, wie man die Spülmaschine richtig einräumt. In einer Umfrage unter gut tausend Menschen in Nordrhein-Westfalen war das der häufigste Haushaltsstreit unter Paaren.[^spuel] Meistens ist da jemand müde, eingeklemmt oder hört noch immer ein altes „Du hörst mir nie zu“.
+Manchmal geht es um gar nichts. Zum Beispiel darum, wie man die Spülmaschine richtig einräumt. In einer Umfrage unter gut tausend Menschen in Nordrhein-Westfalen war das der häufigste Haushaltsstreit unter Paaren.[^spuel] Meistens ist da jemand müde, hungrig oder hört noch immer ein altes „Du hörst mir nie zu“.
 
 **Satz:** „Ich glaub, wir sind beide fertig. Machen wir zehn Minuten Pause?“
 
@@ -146,7 +146,7 @@ Das ist kein Beschluss. Das ist eine Falle, und sie schnappt jedes Jahr zu. Zwei
 
 Und falls du mit leeren Händen dastehst: „Wir hatten nichts gesagt, und ich hab's geglaubt. Danke, ich freu mich.“
 
-## Aus meiner Ehe: Zwei Zwanzigjährige
+## Aus meiner Ehe: Das Tauschgeschäft
 
 Der dumme Spruch am Tisch kommt nicht immer von Onkel Peter. Einmal kam er von mir.
 
@@ -160,9 +160,9 @@ Fünfzehn Leute haben gelacht. Ich habe nach einer Antwort gesucht. Ich suche no
 
 Man muss dazu wissen: Meine Frau ist die Ruhigere von uns beiden. Sie sagt lange nichts. Sie lädt.
 
-Und jetzt das Fachliche. Sie wurde nicht laut, sie war nicht beleidigt, sie hat nichts erklärt. Sie hat kurz nachgerechnet, und dann hat sie weitergegessen. Besser kann man es nicht machen, und sie hatte nicht einmal dieses Buch.
+Sie wurde nicht laut, und sie hat nichts erklärt. Sie hat kurz nachgerechnet, und dann hat sie weitergegessen.
 
-Gefallen hat es mir trotzdem, sogar sehr. Wir sind seit sechzehn Jahren zusammen. Das ist auch der Unterschied zu Onkel Peter: Wer austeilt, muss mitlachen können, wenn es zurückkommt. Kannst du das nicht, dann lass den Spruch stecken.
+Gefallen hat es mir trotzdem, sogar sehr. Wir sind seit sechzehn Jahren zusammen. Nachmachen bitte nur bei Leuten, die dich gernhaben. Bei Onkel Peter fliegt dafür ein Stuhl. Und wer selbst austeilt, muss mitlachen können, wenn es zurückkommt. Kannst du das nicht, dann lass den Spruch stecken.
 
 ## Wenn andere streiten
 

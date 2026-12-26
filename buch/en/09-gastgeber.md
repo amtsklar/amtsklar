@@ -4,11 +4,25 @@ It's 11 p.m. The kitchen looks like it's been raided, and you're standing in the
 
 If you know this scene, this chapter is for you. If you're the one in the living room, it's especially for you.
 
-## The Invisible List
+## The Job Posting
 
-A holiday is more than cooking. Somebody remembered that Emma can't have nuts, that the tree stand is at the neighbor's, that Grandma needs a ride from the airport, and that there are batteries in the house. That remembering is work, and one person usually does it.
+A holiday is more than cooking. Somebody remembered that Emma can't have nuts and that the tree stand is at the neighbor's. Write it all down once, including every "remember that," and then read it the way I would:
 
-Write the list down once, completely. Everything, including "remember that." Then read it like a job posting: seven days a week, no pay, no backup, must enjoy criticism. I couldn't fill that job. Hang it where everyone can see it.
+> **NOW HIRING: Holiday Host**
+>
+> **Duties:** shopping, cooking, logistics, grief counseling, batteries
+>
+> **Hours:** Tuesday through Sunday, continuous
+>
+> **You are:** able to cook for ten and to know which of the ten aren't speaking. You take feedback on the gravy in stride.
+>
+> **We offer:** a family atmosphere. Seven bottles of red wine and a poinsettia.
+>
+> **Compensation:** "Well, that was nice."
+>
+> **To apply:** No need. You've already been selected.
+
+I've been in this business a long time, and I couldn't fill that job. Hang it on the fridge where everyone can see it.
 
 ## Handing Out Jobs Without Begging
 
@@ -52,13 +66,23 @@ And if all you get is "Yeah, yeah," and nothing happens? Then that last sentence
 
 And one question only you can answer: What if nobody needed you anymore and they all came anyway? Some people never hand anything over because they're afraid of exactly that answer. I don't know how it would turn out at your house. You'll only find out if you stay in your chair for once.
 
-## How to Retire as Host
+## The Resignation Letter
 
-You're allowed to stop after ten, twenty, or thirty years. Say so in the summer, and don't offer a solution, or you'll be in charge again:
+You're allowed to stop after ten, twenty, or thirty years. Do it in writing, do it in the summer, and don't offer a solution, or you'll be in charge again:
 
-> "I'm not hosting Thanksgiving this year. I'd love to come as a guest. You all figure out who's taking over, or we'll go to a restaurant."
+> **Subject: My resignation as Thanksgiving host**
+>
+> Dear family,
+>
+> Please accept this as my notice, effective the fourth Thursday in November. I'd love to come as a guest. You all figure out who's taking over, or we'll go to a restaurant.
+>
+> I will be using my remaining vacation days on Friday, on the couch.
+>
+> I'm happy to train my replacement on the gravy.
 
-Then the family chat will go quiet. Eleven people have seen it. You know how this goes. Eventually somebody will write. And if nobody does: a calm evening with the people you really want to see is a holiday, too.
+Then the family chat will go quiet. Eleven people have seen it. After two hours the first reply comes in, and it says, "So who's making the stuffing?" Don't answer. You don't work there anymore.
+
+And if nobody steps up: a calm evening with the people you really want to see is a holiday, too.
 
 ## House Rules for Grown-Ups
 
@@ -66,19 +90,7 @@ If you do the inviting, you get to set the frame. Say it ahead of time, kindly, 
 
 > "We're so glad you're coming. Two requests: politics stays outside, and smoking's on the patio. We'll wrap up around five. At five fifteen, I start vacuuming."
 
-If someone ignores that, go step by step:
-
-1. **Remind them in private.** "Hey, we agreed on this."
-2. **Say clearly what happens next.** "If this keeps going, we're calling it a night."
-3. **Do it.** "I called you an Uber." Calmly, no speech.
-
-## The Host's Contract with Yourself
-
-- I sit down for the meal. All of it. Dessert included.
-- I say what I need. With a name, a job, and a time.
-- I don't catch what other people drop.
-- I don't apologize for my own food.
-- If I don't want to host next year, I say so in the summer, not on December 20.
+If someone ignores that, it works like any office. First the private talk ("Hey, we agreed on this"), then the written warning, minus the writing ("If this keeps going, we're calling it a night"), and then the Uber. You order it calmly, no speech. There's no severance package, but they can take some stuffing.
 
 ## The Driveway: The Morning After
 

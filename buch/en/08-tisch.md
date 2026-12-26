@@ -21,25 +21,25 @@ If you'd rather have peace, remember the 72 percent from Chapter 1: most people 
 - *"So who did you vote for?":* "Secret ballot. Greatest thing about this country."
 - *"You just can't handle the truth":* "Not on an empty stomach."
 
-**When the formula fails.** Picture yourself across from Pete on a bad night:
+**When the formula fails.** For this we need a different uncle. Let's call him Ray. Next to Ray, Pete is a spa day:
 
-> **Pete:** "Say what you want, your side is ruining this country."
+> **Uncle Ray:** "Say what you want, your side is ruining this country."
 >
 > **You:** "You're worried about where things are headed."
 >
-> **Pete:** "Don't give me that therapist voice."
+> **Uncle Ray:** "Don't give me that therapist voice."
 >
 > **You:** "Fair enough. I'm not doing politics today."
 >
-> **Pete:** "Because you've got nothing!"
+> **Uncle Ray:** "Because you've got nothing!"
 >
 > **You:** *(help yourself to salad)*
 >
-> **Pete** *(turning to the rest of the table)*: "People like your friend Dana are what's wrong with this country."
+> **Uncle Ray** *(turning to the rest of the table)*: "People like your friend Dana are what's wrong with this country."
 >
 > **You:** "Dana's my friend. We don't talk about people that way here."
 >
-> **Greg:** "Well, actually, Pete…"
+> **Greg:** "Well, actually, Ray…"
 
 And now Greg's in the ring, somebody's crying, and somebody else says "Constitution." You did nothing wrong. Take the kids, the dog, and the pie, and move the party one room over. You'd be amazed how fast a debate dies when dessert leaves the room.
 
@@ -125,7 +125,7 @@ These three travel in a pack. A main course takes twenty-two minutes, which is p
 
 **Re: 5:39.** If somebody scolds your child, get down on their level and talk to your child first. Then, to the adult: "If there's a problem, tell me. I'll handle it."
 
-**Re: 5:48.** In families, money is rarely just money. It's love, with receipts. So the inheritance gets its own date, its own agenda, and if needed a lawyer or a mediator. Never pie. As for gifts, "Thank you for thinking of me" is enough. It's true even when it's your third air fryer. And if somebody brings a chain saw to the White Elephant, steal the chain saw.
+**Re: 5:48.** In families, money is rarely just money. It's love, with receipts. So the inheritance gets its own date, its own agenda, and if needed a lawyer or a mediator. Never pie. As for gifts, "Thank you for thinking of me" is enough. It's true even when it's your third air fryer.
 
 ## 7. "Remember When You…?"
 
@@ -145,7 +145,7 @@ For half the table, this is the nicest part of the day. For the other half, it's
 
 "I'm thankful *some* of us made it on time" doesn't count.
 
-## From My Marriage: Two Twenty-Year-Olds
+## From My Marriage: The Trade-In
 
 The dumb joke at the table doesn't always come from Uncle Pete. Once, it came from me.
 
@@ -159,9 +159,9 @@ Fifteen people laughed. I looked for a comeback. I'm still looking.
 
 You should know that my wife is the quiet one. She can go a whole evening without saying much. She's not being shy. She's reloading.
 
-Now for the professional analysis. She didn't get loud, she didn't get hurt, and she didn't explain. She did the math out loud and went back to her plate. It can't be done any better, and she didn't even have this book.
+She didn't get loud, and she didn't explain. She did the math out loud and went back to her plate.
 
-The thing is, I loved it. We've been together sixteen years. And that's the difference between me and Uncle Pete, at least on a good day: If you dish it out, you have to laugh when it comes back. If you can't, keep the joke to yourself.
+The thing is, I loved it. We've been together sixteen years. So only try this with people who love you. With Uncle Pete, it costs you a dinner. And if you dish it out, you have to laugh when it comes back. If you can't, keep the joke to yourself.
 
 ## When Other People Fight
 

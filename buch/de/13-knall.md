@@ -16,7 +16,7 @@ Und bitte: keine Sprachnachricht. Kein Familienchat. Nichts, was man nachts um d
 
 Wenn du dich beruhigt hast, probier Folgendes: Stell dir den Streit so vor, wie ihn eine neutrale Person gesehen hätte, die allen Beteiligten das Beste wünscht. Was hätte sie gesehen? Was hätte sie an dir verstanden, was an deinem Gegenüber?
 
-Ich mache das auch. Ich gehe innerlich einen Schritt hinaus, schaue mir das Ganze von außen an und frage mich: Ist es das wert, dass ich da Energie hineinstecke? Meistens nicht. Dann lasse ich es bleiben, denn es ist schade um die Lebenszeit. (Bei der Quiche war ich leider noch drinnen.)
+Ich mache das auch. Ich gehe innerlich einen Schritt hinaus, schaue mir das Ganze von außen an und frage mich: Ist es das wert, dass ich da Energie hineinstecke? Meistens nicht. Dann lasse ich es bleiben, denn es ist schade um die Lebenszeit.
 
 In einer Studie mit 120 Ehepaaren schrieb die Hälfte im zweiten Jahr dreimal sieben Minuten lang über einen Streit aus genau dieser Sicht. Bei ihnen hörte die Zufriedenheit auf zu sinken, bei den anderen sank sie weiter.[^kamera] Das waren Paare, keine Cousins. Aber einundzwanzig Minuten sind ein kleiner Einsatz.
 
@@ -81,7 +81,7 @@ Leg den Zettel in die Kiste mit dem Weihnachtsschmuck. Du findest ihn genau dann
 
 ## Das Arbeitszeugnis
 
-In meinem Beruf darf man über niemanden schreiben, dass er unerträglich war. Man schreibt: „Er war stets bemüht.“ Jeder weiß Bescheid, und keiner kann klagen. Ich finde, das gehört in jede Familie. Stell es nach dem Fest aus, für dich allein, und leg es in die Schublade.
+In meinem Beruf darf man über niemanden schreiben, dass er unerträglich war. Man schreibt: „Er war stets bemüht.“ Jeder weiß Bescheid, und keiner kann klagen. Ich finde, das gehört in jede Familie. Stell es nach dem Fest aus, für dich allein, und leg es in die Schublade. Dieses hier stammt aus dem Jahr mit dem Stuhl.
 
 > **Zeugnis**
 >

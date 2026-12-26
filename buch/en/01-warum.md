@@ -16,7 +16,7 @@ Which leaves the fights nobody polls about. Who's hosting. Who hosted last time.
 
 **1. Expectation.** No other time of year comes with its own genre of music telling us how to feel. On a Tuesday in February, a grumpy father is a grumpy father. Next to a Christmas tree, he's a scandal.
 
-**2. Close quarters.** Eleven people, one bathroom, and a thermostat set to seventy-eight by the only person wearing a cardigan.
+**2. Close quarters.** Ten people, one bathroom, and a thermostat set to seventy-eight by the only person wearing a cardigan.
 
 **3. Exhaustion.** You flew in on the busiest travel day of the year with a toddler and a connection in Charlotte. Now you're supposed to glow.
 

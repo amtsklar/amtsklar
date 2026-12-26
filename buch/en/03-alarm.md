@@ -90,7 +90,7 @@ And if something is on fire, meaning somebody threatens, throws things, hits, bl
 
 ## How Long Does It Last?
 
-Longer than anybody thinks. That's why making up after five minutes goes wrong so often: you're both talking nicely again, and you're both still loaded. Give it a good half hour, or better yet, the whole evening. Nobody has to have a heart-to-heart at 5:05. At 5:05, the most anybody has to do is move a car.
+Longer than anybody thinks. That's why making up after five minutes goes wrong so often: you're both talking nicely again, and you're both still loaded. You can be back in your chair in ten minutes. Give the topic a good half hour, or better yet, the whole evening. Nobody has to have a heart-to-heart at 5:05. At 5:05, the most anybody has to do is move a car.
 
 ## Three in the Morning: The Replay
 

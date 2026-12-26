@@ -37,7 +37,7 @@ He won't be around forever. That's no reason to put up with everything, and none
 
 Maybe he'll be a man who talks too loud right to the end. But maybe he's also the only one left who knows how your grandfather laughed. Ask him before dessert, because he gets loud after.
 
-And if none of that ever happens at your house: it hasn't at mine, either. The two from the quiche story have yet to pleasantly surprise me even once. I'd settle for quiche. But some people you don't change.
+And if none of that ever happens at your house: it hasn't at mine, either. The two from the quiche story have yet to pleasantly surprise me even once. Some people you don't change. I'd settle for quiche.
 
 On the drive home, you think: Man. Those two still have a lot to learn in life. It's a wonderful feeling, being above it all. While you're up there, take a quick look at the speedometer. People who are truly above it all don't do ninety-five.
 

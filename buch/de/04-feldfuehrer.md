@@ -146,7 +146,7 @@ Schau auf die letzte Zeile. Um die geht es. Weil er sie nicht ausspricht, rechne
 
 **Ruf:** „Eins geht noch.“
 
-Diesen Fahrplan hält er seit Jahren ein. Als Einziger in Deutschland:
+Er fährt nach Plan, und jeder in der Familie kennt die Haltestellen:
 
 - **17.00** charmant
 - **18.30** sehr charmant

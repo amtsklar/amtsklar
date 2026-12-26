@@ -6,7 +6,7 @@ Onkel Peter stand. Er wirkte selbst überrascht, wie schnell das gegangen war.
 
 „Dann macht euren Mist doch allein!“, sagte er. Es ging um Kartoffelsalat. Genauer gesagt um die Frage, ob da Brühe hineingehört oder Mayonnaise. Er ging. Haustür, Stufen, Gartentor.
 
-Den Mantel ließ er hängen. Draußen waren es minus vier Grad, und nach Hause ging er zwanzig Minuten. Aber noch einmal hereinkommen und den Mantel holen, das ging jetzt nicht mehr. Alle am Tisch wussten das. Also schauten neun Leute durch die offene Tür in den Flur, auf einen Mantel.
+Den Mantel ließ er hängen. Draußen waren es minus vier Grad, und zu Fuß waren es zwanzig Minuten nach Hause. Aber noch einmal hereinkommen und den Mantel holen, das ging jetzt nicht mehr. Alle am Tisch wussten das. Also schauten neun Leute durch die offene Tür in den Flur, auf einen Mantel.
 
 ![Ein umgefallener Stuhl liegt im Zimmer, dahinter hängt ein einsamer Mantel an der Garderobe.](bilder/{L}/auftakt.png)
 

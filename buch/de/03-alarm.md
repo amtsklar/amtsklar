@@ -22,7 +22,7 @@ Der Spruch ist nur das, was oben herausschaut. Darunter liegt schon einiges: zu 
 
 Dazu kommt etwas, worüber keiner redet: **Scham.** Wer sich bloßgestellt fühlt, will verschwinden. Und wenn das nicht geht, sollen die anderen verschwinden. Wut kann sich da besser anfühlen, denn sie macht einen wenigstens groß.[^scham]
 
-Und ganz unten liegt etwas von früher. Du hörst einen Satz über Mayonnaise. Er hört einen Satz von 1983.
+Und ganz unten liegt etwas von früher. Du hörst einen Satz über Mayonnaise. Er hört etwas ganz anderes, und er sagt dir nicht, was.
 
 **Wenn die Reaktion größer ist als der Anlass, geht es selten um den Anlass.**
 
@@ -84,7 +84,7 @@ Damit ist nicht alles gleich verteilt. Peter hat angefangen, und sein Spruch war
 1. **Füße.** Spür beide auf dem Boden.
 2. **Ausatmen,** länger als einatmen. Dreimal.
 3. **Benennen:** *Das ist mein Alarm. Brennt es wirklich, oder ist er nur laut?*
-4. **Raus, wenn du merkst, dass der böse Satz schon auf der Zunge liegt.** Das Klo ist der einzige Raum, in den dir keiner nachkommt. Außer Kindern.
+4. **Raus, wenn du merkst, dass der böse Satz schon auf der Zunge liegt.** Das Klo ist der einzige Raum, in den dir keiner nachkommt. Außer Kindern, und die fragen wenigstens nicht nach deinem Gehalt.
 
 Und wenn es doch brennt, wenn also jemand droht, wirft, schlägt, dir den Weg versperrt oder du Angst vor ihm hast: Dann gilt dein Alarm. Bring dich und die Kinder in Sicherheit und hol Hilfe. Kapitel 14 und die Nummern am Ende sind dafür da.
 

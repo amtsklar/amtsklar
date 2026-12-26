@@ -37,7 +37,7 @@ These do **not** work:
 
 And then you have to live with the fact that the other person doesn't say "It's fine" right away. An apology is a delivery. You leave it at the door. You don't wait around for a signature.
 
-I'm a bad role model for this chapter. I don't regret a thing, as you know from Chapter 5. Go with Rachel instead.
+Don't learn this part from me. Learn it from Rachel.
 
 ## The Sliding Door
 

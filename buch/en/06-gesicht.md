@@ -40,7 +40,7 @@ The door opens, and there he is: barefoot, in swim trunks. That's it. No shirt. 
 
 "Hey," he says. "I've got a job interview."
 
-The man I worked with back then looks him up and down. It doesn't take long. "What kind of way is that to show up?"
+The man I worked with back then looks him up and down. It doesn't take long. "Is that any way to show up?"
 
 The candidate thinks it over.
 

@@ -5,7 +5,7 @@
 1. "What do you mean by that?"
 2. "That wasn't kind."
 3. "I don't think that's funny."
-4. "Say that again, the way you really mean it."
+4. "Want to try that one again?"
 5. "I'm just going to let that sit."
 
 **When someone pries**
@@ -34,7 +34,7 @@
 
 19. "I don't want to fight today."
 20. "That's important. Let's talk about it Sunday."
-21. "I'll listen when you lower your voice."
+21. "I want to hear this. Just not at this volume."
 22. "Let's take ten minutes."
 23. "We don't talk about people that way here."
 

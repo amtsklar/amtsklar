@@ -4,15 +4,29 @@ Es ist 23 Uhr. Die Küche sieht aus wie nach einer Hausdurchsuchung, und mittend
 
 Falls du das kennst: Dieses Kapitel ist für dich. Falls du derjenige im Wohnzimmer bist: für dich erst recht.
 
-## Die unsichtbare Liste
+## Die Stellenanzeige
 
-Ein Fest besteht nicht nur aus Kochen. Jemand hat daran gedacht, dass Emil Rosinen für tote Fliegen hält, dass der Baumständer beim Nachbarn steht, dass Oma im Zug einen Sitzplatz braucht und dass Batterien im Haus sind. Dieses Drandenken ist Arbeit, und meistens macht sie eine Person.
+Ein Fest besteht nicht nur aus Kochen. Jemand hat daran gedacht, dass Emil Rosinen für tote Fliegen hält und dass der Baumständer beim Nachbarn steht. Schreib einmal alles auf, auch jedes „daran denken, dass“, und lies es dann mit meinen Augen:
 
-Schreib die Liste einmal vollständig auf. Alles, auch „daran denken, dass“. Dann häng sie dorthin, wo alle sie sehen.
+> **Gastgeber (m/w/d) für Weihnachten gesucht**
+>
+> **Ihre Aufgaben:** Einkauf, Küche, Logistik, Seelsorge, Batterien
+>
+> **Arbeitszeit:** 23. bis 27. Dezember, durchgehend
+>
+> **Ihr Profil:** Sie kochen für zehn und wissen, wer von den zehn gerade nicht mit wem redet. Kritik an der Soße nehmen Sie sportlich.
+>
+> **Wir bieten:** ein familiäres Umfeld. Sieben Flaschen Rotwein und eine Amaryllis.
+>
+> **Gehalt:** „Schön war's wieder.“
+>
+> **Bewerbungen:** nicht nötig. Sie wurden bereits ausgewählt.
+
+Ich bin lange im Geschäft, und diese Stelle bekomme ich nicht besetzt. Häng sie an den Kühlschrank, wo alle sie sehen.
 
 ## Aufgaben verteilen, ohne zu betteln
 
-„Könnte vielleicht irgendwer irgendwann ein bisschen helfen?“ ist eine Stellenanzeige ohne Firma, ohne Ort und ohne Gehalt. Darauf meldet sich genau eine Person, und die steht schon in der Küche.
+„Könnte vielleicht irgendwer irgendwann ein bisschen helfen?“ Darauf meldet sich genau eine Person, und die steht schon in der Küche.
 
 Besser: **ein Name, eine Aufgabe, eine Uhrzeit.**
 
@@ -28,7 +42,7 @@ Falls du Gast bist und dir etwas aussuchen darfst: Nimm die Getränke. Ich mache
 
 Diesen Satz sagst du jedes Jahr, und jedes Jahr meinst du ihn ungefähr zur Hälfte. Deine Gäste wissen das auch, nur nicht, welche Hälfte.
 
-Sag stattdessen, was fehlt: „Bringt bitte Brot mit. Zwei Stück, vom Bäcker.“ Dann hast du zwei Brote statt sieben Flaschen Rotwein, und niemand steht mit schlechtem Gewissen und einer Amaryllis vor der Tür.
+Sag stattdessen, was fehlt: „Bringt bitte Brot mit. Zwei Stück, vom Bäcker.“ Dann hast du zwei Brote und keine Amaryllis.
 
 ## Weniger Fest
 
@@ -58,13 +72,23 @@ Und wenn als Antwort nur „Ja, ja“ kommt und nichts passiert? Dann gilt der l
 
 Und eine Frage, die nur du beantworten kannst: Was wäre, wenn dich keiner mehr bräuchte und trotzdem alle kämen? Manche geben nichts ab, weil sie Angst vor genau dieser Antwort haben. Ich weiß nicht, wie sie bei dir ausfällt. Du erfährst es nur, wenn du einmal sitzen bleibst.
 
-## So hört man als Gastgeber auf
+## Die Kündigung
 
-Du darfst nach zehn, zwanzig oder dreißig Jahren aufhören. Sag es im Sommer und biete keine Lösung an, denn sonst bist du schon wieder zuständig:
+Du darfst nach zehn, zwanzig oder dreißig Jahren aufhören. Mach es schriftlich, mach es im Sommer, und biete keine Lösung an, denn sonst bist du schon wieder zuständig:
 
-> „Dieses Jahr richte ich Weihnachten nicht aus. Ich komme gern als Gast. Klärt untereinander, wer übernimmt, oder wir gehen essen.“
+> **Betreff: Kündigung meiner Stelle als Gastgeberin**
+>
+> Liebe Familie,
+>
+> hiermit kündige ich fristgerecht zum 24. Dezember. Ich komme gern als Gast. Klärt bitte untereinander, wer übernimmt, oder wir gehen essen.
+>
+> Meinen Resturlaub nehme ich am ersten Feiertag, auf dem Sofa.
+>
+> Den Schlüssel zur Gans übergebe ich persönlich.
 
-Dann wird es still im Familienchat. Elf Leute haben das gelesen. Du kennst das. Irgendwann schreibt jemand. Und falls nicht: Ein ruhiger Abend mit den Menschen, die du wirklich sehen willst, ist auch ein Fest.
+Dann wird es still im Familienchat. Elf Leute haben das gelesen. Der Erste schreibt nach zwei Stunden, und zwar: „Und wer macht jetzt den Rotkohl?“ Antworte nicht. Du arbeitest dort nicht mehr.
+
+Und falls sich gar keiner findet: Ein ruhiger Abend mit den Menschen, die du wirklich sehen willst, ist auch ein Fest.
 
 ## Hausordnung für Erwachsene
 
@@ -72,19 +96,7 @@ Wer einlädt, darf den Rahmen setzen. Sag ihn vorher, freundlich und für alle g
 
 > „Wir freuen uns auf euch. Zwei Bitten: Politik bleibt draußen, und geraucht wird auf der Terrasse. Um fünf machen wir Schluss, dann fallen die Kinder um.“
 
-Wenn sich jemand nicht daran hält, gehst du in Stufen vor:
-
-1. **Unter vier Augen erinnern.** „Du, das war ausgemacht.“
-2. **Klar ansagen, was passiert.** „Wenn das weitergeht, ist der Abend für heute vorbei.“
-3. **Tun.** „Ich ruf dir ein Taxi.“ Ruhig, ohne Rede.
-
-## Der Gastgeber-Vertrag mit dir selbst
-
-- Ich sitze beim Essen. Ganz. Auch beim Nachtisch.
-- Ich sage, was ich brauche. Mit Name, Aufgabe und Uhrzeit.
-- Ich fange nicht auf, was andere fallen lassen.
-- Ich entschuldige mich nicht für mein eigenes Essen.
-- Wenn ich im nächsten Jahr nicht will, sage ich es im Sommer und nicht am 20. Dezember.
+Hält sich jemand nicht daran, geht es zu wie im Betrieb. Zuerst kommt das Gespräch unter vier Augen („Du, das war ausgemacht“), dann die Abmahnung („Wenn das weitergeht, ist der Abend für heute vorbei“) und dann das Taxi. Das rufst du ruhig und ohne Rede. Eine Abfindung gibt es nicht, höchstens Kartoffelsalat in der Tupperdose.
 
 ## Der Stuhl: Am Morgen danach
 
