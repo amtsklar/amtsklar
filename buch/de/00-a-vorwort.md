@@ -16,7 +16,7 @@ In der Freizeit segle ich gern. Auf einem Boot lernt man zwei Dinge, die auch un
 
 Aus dem Beruf und vom Wasser kommt meine Überzeugung, dass die meisten Menschen nicht böse sind. Sie sind müde, gekränkt, neidisch, unsicher oder hungrig. Das macht sie nicht angenehmer. Aber es macht sie berechenbarer.
 
-Dieses Buch ist kein Fachbuch und keine Therapie. Wo ich mich auf Forschung stütze, steht hinten, auf welche. Und die Geschichten von Peter, Lena, Jürgen und Tante Gerda sind erfunden. Die mit der Quiche in Kapitel 5 ist echt. Leider. Der Mann in der Badehose in Kapitel 6 auch. Zum Glück.
+Dieses Buch ist kein Fachbuch und keine Therapie. Wo ich mich auf Forschung stütze, steht hinten, auf welche. Und die Geschichten von Peter, Lena, Jürgen und Tante Gerda sind erfunden. Die mit der Quiche in Kapitel 5 ist echt. Leider. Der Mann in der Badehose in Kapitel 6 auch. Zum Glück. Und was meine Frau in Kapitel 8 zu mir sagt, hat sie wirklich gesagt. Vor Zeugen.
 
 Falls du trotzdem jemanden erkennst: Mir geht es genauso.
 

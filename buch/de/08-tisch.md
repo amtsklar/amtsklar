@@ -146,6 +146,24 @@ Das ist kein Beschluss. Das ist eine Falle, und sie schnappt jedes Jahr zu. Zwei
 
 Und falls du mit leeren Händen dastehst: „Wir hatten nichts gesagt, und ich hab's geglaubt. Danke, ich freu mich.“
 
+## Aus meiner Ehe: Zwei Zwanzigjährige
+
+Der dumme Spruch am Tisch kommt nicht immer von Onkel Peter. Einmal kam er von mir.
+
+Wir haben gefeiert, ein Geburtstag oder so, fünfzehn Leute am Tisch. Meine Frau ging damals auf die dreißig zu, und ich war in Form.
+
+> **Ich**, so laut, dass alle es hören: „Wenn sie älter wird, tausche ich sie gegen eine Jüngere aus.“
+>
+> **Meine Frau**, ganz ruhig: „Du wirst aber vor mir vierzig. Und dann tausche ich dich aus. Gegen zwei Zwanzigjährige.“
+
+Fünfzehn Leute haben gelacht. Ich habe nach einer Antwort gesucht. Ich suche noch.
+
+Man muss dazu wissen: Meine Frau ist die Ruhigere von uns beiden. Sie sagt lange nichts. Sie lädt.
+
+Und jetzt das Fachliche. Sie wurde nicht laut, sie war nicht beleidigt, sie hat nichts erklärt. Ein Satz, dann hat sie weitergegessen. Besser kann man es nicht machen, und sie hatte nicht einmal dieses Buch.
+
+Gefallen hat es mir trotzdem, sogar sehr. Wir sind seit sechzehn Jahren zusammen. Das ist auch der Unterschied zu Onkel Peter: Wer austeilt, muss mitlachen können, wenn es zurückkommt. Kannst du das nicht, dann lass den Spruch stecken.
+
 ## Wenn andere streiten
 
 Du bist nicht die Feuerwehr. Du darfst helfen, du musst nicht. Drei Dinge, die gehen:
