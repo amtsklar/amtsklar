@@ -74,7 +74,7 @@ Auf der Heimfahrt habe ich mir gedacht: Mensch. Die haben noch viel zu lernen im
 
 ## Deine Zielvereinbarung
 
-Gute Vorsätze halten bis Mitte Januar. Unterschriebene halten etwas länger. Dieses Formular ist kürzer. Bitte ausfüllen:
+Gute Vorsätze halten bis Mitte Januar. Aufgeschriebene auch, aber die kann dir jemand vorlesen. Bitte ausfüllen:
 
 > Beim nächsten Fest sage ich zu ______________ nicht mehr: „______________“
 >
@@ -126,7 +126,7 @@ Neun Leute schauen auf ihre Teller.
 
 Lena steht auf und drückt ihm die Grillzange in die Hand. „Deins“, sagt sie. „Alles.“
 
-Peter schaut die Zange an. Er wartet auf den Haken. Dann stellt er sich an den Grill, und eine halbe Stunde lang hört man von ihm nur einen einzigen Satz, und den sagt er zu Jürgen: „Da redet man nicht hinein.“
+Peter wartet auf den Haken. Es kommt keiner. Dann stellt er sich an den Grill, und eine halbe Stunde lang hört man von ihm nur einen einzigen Satz, und den sagt er zu Jürgen: „Da redet man nicht hinein.“
 
 Neben dem Grill stehen zwei Schüsseln Kartoffelsalat, links mit Brühe, rechts mit Mayonnaise. Beide hat Lena gemacht. Peter nimmt sich aus der linken. Dann schaut er, ob jemand schaut, und nimmt noch einen Löffel aus der rechten.
 

@@ -20,7 +20,7 @@ So why do they do what they do? Usually it isn't malice so much as something the
 
 A man who always has to be right looks like he's got too much confidence. Often he's one correction away from having none. He doesn't care about Canberra. But eleven people just saw that phone.
 
-Back in the nineties, researchers went through the studies on aggression, and the touchy case turned out to be not so much low self-esteem as **inflated self-esteem that somebody just poked**.[^ego] They were looking at real violence, not geography. But the pattern sounds familiar.
+Back in the nineties, researchers went through the studies on aggression, and the trouble seemed to come less from low self-esteem than from **inflated self-esteem that somebody had just poked**.[^ego] They were looking at real violence, not geography. But the pattern sounds familiar.
 
 You don't have to flatter him. You just have to stop proving him wrong in front of everyone. Canberra can wait.
 
@@ -148,4 +148,4 @@ So post a different one. A man who's carving the turkey is in no position to com
 - **He has to be better at it than you are.** Otherwise it's detention.
 - **You stay out of it.** Even if the slices come out like paperbacks.
 
-This isn't a reward for bad behavior. A mean remark still gets an answer, and that's Chapter 5. But an amazing number of annoying people are just in the wrong job.
+This isn't a reward for bad behavior. A mean remark still gets an answer, and that's Chapter 5. But a lot of annoying people are just in the wrong job.

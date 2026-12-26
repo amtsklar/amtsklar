@@ -100,8 +100,36 @@ Laura has follow-up questions. Whether he was on his phone all weekend, for one.
 
 ## New to the Pack
 
-When someone new joins, whether a new partner, a stepchild, or your daughter's girlfriend, give them three pieces of information up front (who's who, what's the touchy subject, where's the bathroom) and one job. Hand somebody a stack of plates, and they belong.
+Anybody new needs three pieces of information (who's who, what's the touchy subject, where's the bathroom) and a stack of plates to carry. Then they belong.
 
 A stepkid needs a little more than that: nobody they have to call Grandma, a present that isn't the small one, and a table that doesn't go quiet when they mention their other parent.
 
+## The Driveway: Leftovers
 
+Saturday. Megan and Josh are in their own kitchen, eating turkey over the sink. Eli's under the table with a box of markers.
+
+"You didn't say anything on Thursday," says Megan.
+
+"About what?"
+
+"To Pete. When he started in on the writing."
+
+"You had it handled."
+
+"I did."
+
+Josh keeps eating. Then he puts his sandwich down. "Should I have?"
+
+Not really, Megan thinks. Her uncle, her line. "You could've stopped chewing."
+
+"Technically, I stopped. Then I swallowed."
+
+"Josh."
+
+"Next time I'll stop so you can see it," he says.
+
+"Mom?" says the table. "How do you spell 'metal'?"
+
+"Just like it sounds."
+
+For a minute, all you can hear is the marker.

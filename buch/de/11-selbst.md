@@ -63,7 +63,7 @@ Im Feldführer fehlt noch jemand. Stell dir vor, Onkel Peter hätte diesen Eintr
 
 **Zähmsatz:** „Schön, dass du da bist.“
 
-Den letzten Satz würde Peter natürlich nie sagen, also müsstest du damit anfangen.
+Den letzten Satz würde Peter nie laut sagen. Einer muss anfangen.
 
 ## Warum wir uns selbst nicht sehen
 
@@ -158,7 +158,7 @@ Sie hört, wie er den Hörer weglegt und sich die Nase putzt. Dann ist er wieder
 
 „Die war gut“, sagt Peter.
 
-Lena schaut auf das Loch in ihrem Schreibtisch, mit den Stiften darin.
+Vor ihr ist das Loch in ihrem Schreibtisch, mit den Stiften darin.
 
 „Und das mit der Ahnung tut mir leid“, sagt sie. „Von Kartoffelsalat hast du welche.“
 

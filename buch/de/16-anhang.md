@@ -6,7 +6,7 @@
 >
 > **A – Anerkennen.** „Kann ich verstehen.“ (War es einfach nur gemein, lass das weg.)
 >
-> **H – Haltung zeigen.** „Darüber rede ich heute nicht.“ Notfalls dreimal, gleiche Worte.
+> **H – Haltung zeigen.** „Darüber rede ich heute nicht.“ Notfalls dreimal, gleiche Worte. Danach einmal: „Wenn das weitergeht, geh ich eine Runde raus.“ Und dann wirklich gehen.
 >
 > **M – Mach weiter.** Frage an jemand anderen. Teller abräumen. Oder gehen.
 

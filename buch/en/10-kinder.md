@@ -74,7 +74,7 @@ Don't demand enthusiasm from a teenager. Negotiate the hours.
 
 "And every time somebody asks where I'm applying, I get five minutes off."
 
-Her mother thinks about it. "Two."
+Her mother thinks about it. "Two minutes."
 
 They shake on it.
 
@@ -88,7 +88,7 @@ It only works if "free" means free. Not "right after you say goodbye to everybod
 
 ## The Driveway: Mail
 
-The week before Christmas, there's an envelope in Pete's mailbox. No letter, just a drawing in marker: a truck, a Subaru, and a very tall man with two pairs of glasses on his cap. Between the cars run a red line and a black line. The black one doesn't go to the battery. It goes to a gray spot, and next to the gray spot, with an arrow, it says *METUL*.
+The first week of December, there's an envelope in Pete's mailbox. No letter, just a drawing in marker: a truck, a Subaru, and a very tall man with two pairs of glasses on his cap. Between the cars run a red line and a black line. The black one doesn't go to the battery. It goes to a gray spot, and next to the gray spot, with an arrow, it says *METUL*.
 
 In the corner, in a grown-up's handwriting: *He wants you to check it. M.*
 

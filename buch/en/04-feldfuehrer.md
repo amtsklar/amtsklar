@@ -2,7 +2,7 @@
 
 Nobody is just one of these, and many of them are perfectly fine the rest of the year. The field guide helps with the part that matters most: spotting the pattern **before** you're in it.
 
-Three things matter: its **food** (what makes the behavior bigger), a **taming line** (what makes it smaller), and a **new job** (where the same trait would come in handy). The first four come with labels. For the rest, we're going out in the field. Say the taming line calmly, don't explain it, and help yourself to some mashed potatoes. As for why they do it, I'm guessing.
+Every species has a **food** (what makes the behavior bigger), a **taming line** (what makes it smaller), and a **new job** (where the same trait would come in handy). The first four come with labels. For the rest, we're going out in the field. Say the taming line calmly, don't explain it, and help yourself to some mashed potatoes. As for why they do it, I'm guessing.
 
 ## 1. The Explainer
 
@@ -16,7 +16,7 @@ He watched twelve minutes of a forty-minute video, and now you're getting the ot
 
 **What may be behind it:** Maybe people used to line up at his desk for advice. Then he retired, and the phone went quiet. Being right is the replacement. So he doesn't hear disagreement as another opinion. He hears, "We don't need you anymore."
 
-**Food:** counterevidence. He eats it by the handful.
+**Food:** counterevidence. Bring him a fact, and he'll be there till dessert.
 
 **Taming line:** "No politics today. But I've got a question about our roof."
 

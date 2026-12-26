@@ -29,7 +29,7 @@ I've taken the test myself. Have I said clearly what bothers me? You could say t
 
 If you feel awful every time and talking changed nothing, try the smaller dose first. If that's no good, either, stay home. And if you never said what bothers you, start there, once. Apparently it can be done without the word "asshole."
 
-**What if you can't get away,** because you share a house, or you're somebody's caregiver? Then look for distance in hours instead of miles: a door that closes, one afternoon a week that's yours, and somebody who covers for you that day. Ask your local Area Agency on Aging about respite care. That's the official word for it, and it's a good one.
+**What if you can't get away,** because you share a house, or you're somebody's caregiver? Then look for distance in hours instead of miles: a door that closes, one afternoon a week that's yours, and somebody who covers for you that day. If it's an older relative, ask your local Area Agency on Aging about respite care. That means somebody takes over for a while so you can get out of the house.
 
 ## How to Say No
 
@@ -59,7 +59,7 @@ With Mom, you'll have to do it by phone.
 >
 > **Mom:** "I could get half of it in here."
 
-No reasons, and no debate about the turkey. If it gets heavier, "You're tearing this family apart," it's the same move: "I'm not coming this year. That's all."
+If it gets heavier, "You're tearing this family apart," it's the same move: "I'm not coming this year. That's all."
 
 Feeling guilty is normal. It shows up even when you're doing everything right.
 
@@ -97,7 +97,7 @@ After an hour, the son stands up.
 
 "For today."
 
-For a Wednesday, that's a lot. At Christmas dinner, with thirteen people, they wouldn't have made it to the coffee.
+For a Wednesday, that's a lot.
 
 If you're thinking about cutting contact yourself, talk first with someone outside the family: a friend, a counselor, a therapist.
 

@@ -34,7 +34,7 @@ Pete, for all his faults, will eventually take a hint. Uncle Ray won't:
 
 And now your cousin's in the ring, and somebody's new boyfriend says his first word of the day. It's "Constitution."
 
-You did nothing wrong. Take the kids, the dog, and the pie, and move the party one room over. Fifteen minutes later, Ray and your cousin will turn up in the doorway, still red in the face. They've finally agreed on something: they'd like to know if there's any pie left.
+You did nothing wrong. Ray didn't want to be understood, he wanted to win. Acknowledging won't help with that. Another room will. Take the kids, the dog, and the pie, and move the party one room over. Fifteen minutes later, Ray and your cousin will turn up in the doorway, still red in the face. They've finally agreed on something: they'd like to know if there's any pie left.
 
 **But never skip the line about Dana.** When someone gets put down for where they come from, their religion, their gender, or who they love, it's no longer a difference of opinion. To the person it's aimed at, your silence is louder than the remark. And if it's your house and he says it again, he doesn't get pie. He gets his coat.
 
@@ -198,7 +198,7 @@ Grandma laughs first.
 
 At eight o'clock, Greg's Subaru won't start. Linda had vetoed the lawn, so he'd backed in at the very end of the driveway, pointed at the street for a quick getaway. Now everybody else is stuck, too. Eight people stand on the porch with foil-covered plates and look at it.
 
-One person can leave. Pete, who's been on ginger ale all day and has made sure everybody knows it, zips up his jacket and walks down to the street, and everybody hears the truck start on the first try. The headlights swing around. Then they turn in at the driveway, slowly, and stop nose to nose with the Subaru.
+One person can leave. Pete's been on ginger ale all day, and he's made sure everybody knows it. He zips up his jacket and walks down to the street. The truck starts on the first try. The headlights swing around. Then they turn in at the driveway, slowly, and stop nose to nose with the Subaru.
 
 Of course he has jumper cables.
 
@@ -216,4 +216,4 @@ When the Subaru's running, Linda comes down the steps with his old reading glass
 
 "It was good."
 
-They're on the interstate before Megan realizes he never apologized for the crack about her writing.
+They're on the interstate before Megan realizes he never apologized.

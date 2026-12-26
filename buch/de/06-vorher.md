@@ -66,7 +66,7 @@ Du hast dich nicht entschuldigt, du hast nichts begründet, und du hast niemande
 
 **Cousine Birgit:** Ich mach meinen Schichtsalat
 
-*(Elf blaue Haken. Niemand schreibt.)*
+*(Elf haben es gelesen. Niemand schreibt.)*
 
 **Tom:** Super 👍
 
@@ -84,6 +84,8 @@ Du hast dich nicht entschuldigt, du hast nichts begründet, und du hast niemande
 
 **Peter:** Nein
 
+**Renate:** Er sagt, wir bringen den Kartoffelsalat mit
+
 Einundvierzig Nachrichten, und keiner ist für die Getränke zuständig. Frag also nicht die Gruppe, wer was mitbringt. Schick eine Liste mit Namen, und lass Jürgen die Chips.
 
 ## Zwei Wochen vorher: zwei Anrufe
@@ -94,7 +96,7 @@ Einundvierzig Nachrichten, und keiner ist für die Getränke zuständig. Frag al
 
 > „Peter, ich freu mich auf dich. Eine Bitte: Politik halt ich dieses Jahr nicht aus. Bringst du dafür den Kindern Pokern bei?“
 
-Eine Freude, eine Bitte, eine Aufgabe. Die Aufgabe ist das Wichtigste, denn das ist die Versetzung, noch vor Dienstantritt. Bei Lena hat er trotzdem gestichelt. Aber da hatte sie ihren Satz schon fertig. Am Telefon verliert keiner das Gesicht, es schaut ja niemand zu. Kommt nur ein „Aha“, reicht das. Er hat es gehört. (Wer dir Angst macht, bekommt keinen Anruf.)
+Eine Freude, eine Bitte, eine Aufgabe. Die Aufgabe ist das Wichtigste, denn das ist die Versetzung, noch vor Dienstantritt. Am Telefon verliert keiner das Gesicht, es schaut ja niemand zu. Kommt nur ein „Aha“, reicht das. Er hat es gehört. Und wenn er trotzdem stichelt, wie bei Lena, hast du deinen Satz schon fertig. (Wer dir Angst macht, bekommt keinen Anruf.)
 
 ## Eine Woche vorher: ein Zettel
 
@@ -136,13 +138,13 @@ Noch einmal zurück. Warum es erst um Viertel vor fünf geklingelt hat, weiß am
 
 Unter dem Arm hat er den Stollen. Es ist sein dritter. Die ersten zwei liegen daheim auf dem Balkon, für die Vögel. Die Vögel waren noch nicht da.
 
-Hinter Gerdas Fenster trägt jemand eine Schüssel vorbei. Das ist Lena. Peter schaut sich den Stromkasten an.
+Hinter Gerdas Fenster trägt jemand eine Schüssel vorbei. Das ist Lena. Peter studiert den Stromkasten.
 
 „Suchen Sie jemanden?“, fragt eine Frau mit Dackel.
 
 „Ich bin zu früh“, sagt Peter.
 
-Er geht einmal um den Block. Dann geht er in die andere Richtung um den Block, der Abwechslung halber. Vor einem geparkten Opel bleibt er stehen. Auf der Rückbank liegt ein Autoatlas, verkehrt herum. Peter schaut ihn länger an, als man einen Autoatlas anschaut. „Frohe Weihnachten“, sagt er. Es klingt wie eine Beschwerde. Er probiert es noch einmal, etwas höher.
+Er geht einmal um den Block. Dann geht er in die andere Richtung um den Block, der Abwechslung halber. Vor einem geparkten Opel bleibt er stehen. Auf der Rückbank liegt ein Autoatlas, verkehrt herum. Peter bleibt länger davor stehen, als man vor einem Autoatlas stehen bleibt. „Frohe Weihnachten“, sagt er. Es klingt wie eine Beschwerde. Er probiert es noch einmal, etwas höher.
 
 Um vier kommt der Dackel wieder vorbei. Er begrüßt Peter wie einen alten Bekannten.
 
@@ -152,7 +154,7 @@ Um vier kommt der Dackel wieder vorbei. Er begrüßt Peter wie einen alten Bekan
 
 Es wird dunkel. Der neue Mantel geht vorne nicht zu. Darum hält er den Stollen davor. Drüben geht im Flur das Licht an, und durch die Scheibe sieht man die Garderobe. Da hängt etwas, das kennt er.
 
-Die Frau schaut hinüber. Dann schaut sie auf den Stollen.
+Die Frau folgt seinem Blick. Dann betrachtet sie den Stollen.
 
 „Wissen Sie“, sagt sie, „der wird nicht mehr besser.“
 

@@ -58,7 +58,7 @@ And now Dan says something. For one sentence, it's about the draft. Then it's ab
 
 "Where did *that* come from?" asks his mother.
 
-It came from the hallway. It had help: a day that's supposed to be magical, ten people in a small house, four hours of sleep, two beers, the kid he used to be, and an aunt who missed the last twenty years of updates. On a Tuesday in February, Dan can handle any one of those. On December 25, they all show up together.
+It came from the hallway. It had help: four hours of sleep, two beers, ten people, one bathroom, and an aunt who missed the last twenty years of updates. On a Tuesday in February, Dan can handle any one of those. On December 25, they all show up together.
 
 ## The Vicious Cycle, with Gravy
 
@@ -88,7 +88,7 @@ The left column is what we talk about for the entire drive there. The right colu
 
 "I just need to let it out!" sounds healthy. The research says otherwise: things that **calm** the body, like breathing and relaxation, bring anger down. Things that rev it up, on average, don't.[^steam]
 
-Punch a pillow for an hour, and you're still mad. The pillow has never looked better.
+Punch a pillow for an hour, and you haven't let anything out. You've been practicing.
 
 ## The Driveway: Eleven Months Later
 
@@ -96,7 +96,7 @@ In early November, Linda texts the family group chat: *Thanksgiving at my place,
 
 For four hours, silence. This is a group that once produced sixty-one messages about a lost Tupperware lid.
 
-Pete's reading glasses are still on Linda's windowsill, next to the African violets, where he left them that day. He went to Walgreens and bought another pair rather than ask. He hasn't spoken to his niece Megan since. She texted him on his birthday. He sent back a thumbs-up. Eli, the one who asked about the driveway, is her son. Megan's dad, Pete and Linda's brother, could step in, but he moved to Arizona and sends a fruit basket. Smart man.
+Pete's reading glasses are still on Linda's windowsill, next to the African violets, where he left them that day. He went to Walgreens and bought another pair rather than ask. He hasn't spoken to his niece Megan since. She texted him on his birthday. He sent back a thumbs-up. Eli, the one who asked about the driveway, is her son. Megan's dad, Pete and Linda's brother, could step in, but he moved to Arizona and sends a fruit basket.
 
 At 5:40, Greg answers. He's Megan's brother-in-law, and he's come along every year since his divorce. *I'm in. I'll park on the lawn.*
 

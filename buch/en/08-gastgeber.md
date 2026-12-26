@@ -4,26 +4,6 @@ It's 11 p.m. Every pot you own is dirty, plus one you've never seen before, and 
 
 If you know this scene, this chapter is for you. If you're the one in the living room, it's especially for you.
 
-## The Job Posting
-
-A holiday is more than cooking. Somebody remembered that Emma can't have nuts and that the tree stand is at the neighbor's. Write it all down once, including every "remember that," and then read it the way I would:
-
-> **NOW HIRING: Holiday Host**
->
-> **Duties:** shopping, cooking, logistics, grief counseling, batteries
->
-> **Hours:** Tuesday through Sunday, continuous
->
-> **You are:** able to cook for ten and to know which of the ten aren't speaking. You take feedback on the gravy in stride.
->
-> **We offer:** a family atmosphere. Seven bottles of red wine and a poinsettia.
->
-> **Compensation:** "Well, that was nice."
->
-> **To apply:** No need. You've already been selected.
-
-Hang it on the fridge where everyone can see it.
-
 ## Handing Out Jobs Without Begging
 
 "Could somebody maybe help out a little at some point?" is aimed at nobody, so nobody moves.
@@ -78,7 +58,7 @@ No sigh, no lecture. Next year, Greg shows up with four coolers.
 
 **With the person you live with,** have the talk weeks ahead, sitting down: "You take the shopping and the dishes, all of it, including the remembering. If that's too much, we'll have a smaller holiday. I'm not doing it alone anymore." And if all you get is "Yeah, yeah," it's frozen pizza this year. That's a holiday, too.
 
-And one question only you can answer: What if nobody needed you anymore and they all came anyway? Some people never hand anything over because they're afraid of exactly that answer. I can't tell you how it would turn out at your house. Stay in your chair for once and find out.
+And one question only you can answer: What if nobody needed you anymore and they all came anyway? Some people never hand anything over because they're afraid to find out. Stay in your chair for once and find out.
 
 ## The Resignation Letter
 

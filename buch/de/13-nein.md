@@ -59,7 +59,7 @@ Bei Mama geht das nur am Telefon.
 >
 > **Mama:** „Die Hälfte krieg ich rein.“
 
-Keine Begründung, kein Streit über die Gans. Kommt ein schwererer Satz, etwa „Du zerstörst die Familie“, dann genauso: „Ich komme dieses Jahr nicht. Das ist alles.“
+Kommt ein schwererer Satz, etwa „Du zerstörst die Familie“, dann genauso kurz: „Ich komme dieses Jahr nicht. Das ist alles.“
 
 Schuldgefühle sind normal. Sie kommen auch, wenn du alles richtig machst.
 
@@ -97,7 +97,7 @@ Nach einer Stunde steht der Sohn auf.
 
 „Für heute.“
 
-Für einen Mittwoch ist das viel. An Heiligabend, mit dreizehn Leuten, wären sie nicht einmal bis zum Kaffee gekommen.
+Für einen Mittwoch ist das viel.
 
 Denkst du selbst über einen Kontaktabbruch nach, dann sprich vorher mit jemandem, der nicht zur Familie gehört: einer Freundin, einer Beratungsstelle, einer Therapeutin.
 

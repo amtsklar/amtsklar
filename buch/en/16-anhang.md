@@ -6,7 +6,7 @@
 >
 > **A – Acknowledge.** "I get it." (If it was just plain mean, skip this one.)
 >
-> **M – Make your line clear.** "I'm not discussing that today." Three times if needed, same words.
+> **M – Make your line clear.** "I'm not discussing that today." Three times if needed, same words. Then once: "If we stay on this, I'm taking a walk." Then take the walk.
 >
 > **E – Exit the topic (or the room).** Ask someone else a question. Clear some plates. Or go.
 
@@ -28,7 +28,7 @@
 
 **When you want to leave:** "We're heading out. It was good to see you." Or: "I'd love to take some of that pie with me."
 
-**When it was you:** "Can I start over?" Or: "You're right." *(The rarest words at any family holiday.)*
+**When it was you:** "Can I start over?" Or: "You're right."
 
 # Family Holiday Bingo
 

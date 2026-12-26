@@ -36,7 +36,7 @@ Also kauf dir Zeit. Trink einen Schluck Wasser. Stell beide Füße auf den Boden
 
 Auf dem Boot heißt das Beidrehen. Man stellt das Vorsegel absichtlich falsch herum in den Wind, legt das Ruder dagegen, und das Boot steht fast still, mitten im Sturm. Man kann in Ruhe nachdenken oder ein Brot essen. Ich habe es auch schon falsch gemacht. Dann steht man nicht still. Dann hat man immer noch Sturm, und das Brot ist auch weg. Am Tisch ist es genauso: Üb es, solange die See ruhig ist. Sag deinen Satz vorher laut, im Auto, unter der Dusche, vor der Katze. Was dein Mund schon kennt, kommt auch heraus, wenn der Kopf brennt.
 
-Klingt albern, hört aber keiner: Sprich dich dabei im Kopf mit deinem Namen an. Nicht „Warum trifft mich das immer?“, sondern „Ruhig, Martin.“ Oder: „Okay, Sabine, was ist jetzt klug?“ Du redest dann mit dir wie mit einem Freund, und zu Freunden ist man meistens klüger.
+Das Nächste klingt albern, aber es hört ja keiner: Sprich dich im Kopf mit deinem Namen an. Nicht „Warum trifft mich das immer?“, sondern „Ruhig, Martin.“ Oder: „Okay, Sabine, was ist jetzt klug?“ Du redest dann mit dir wie mit einem Freund, und zu Freunden ist man meistens klüger.
 
 Das Gefühl benennen und sich selbst mit Namen anreden: Beides macht den Alarm leiser, zumindest im Labor.[^label]^,^[^name]
 
@@ -49,11 +49,29 @@ Anerkennen heißt **nicht** zustimmen. Es heißt: zeigen, dass du gehört hast.
 - „Du machst dir Sorgen, oder?“
 - „Früher war das einfacher, stimmt.“
 
+So klingt es ohne:
+
+> **Vater:** „Früher seid ihr öfter gekommen.“
+>
+> **Du:** „Wir waren im Oktober da!“
+>
+> **Vater:** „An einem Nachmittag.“
+
+Jetzt rechnet ihr. Ihr werdet bis zum Kaffee rechnen, und du wirst gewinnen. Und so klingt es mit:
+
+> **Vater:** „Früher seid ihr öfter gekommen.“
+>
+> **Du:** „Du hättest uns gern öfter da.“
+>
+> *(Er rührt in seinem Kaffee. Er trinkt ihn schwarz.)*
+>
+> **Vater:** „Deine Mutter auch.“
+
 Rede dabei wie du und nicht wie eine Fortbildung. Es fühlt sich falsch an, weil du gerade recht hast. Mach es trotzdem: Wer sich nicht gehört fühlt, wird lauter.
 
 Zwei Dinge gehören hier nicht hin: Sarkasmus („Ja, du Armer“) und das Wort „aber“. „Ich versteh dich, aber“ heißt übersetzt: Ich versteh dich nicht. Mach einen Punkt.
 
-Und wenn es nichts anzuerkennen gibt, weil der Satz schlicht gemein war? Dann überspring das A, denn eine Beleidigung musst du nicht würdigen.
+Und wenn es nichts anzuerkennen gibt, weil der Satz schlicht gemein war? Dann überspring das A, denn eine Beleidigung musst du nicht würdigen. Auch bei einem, der nur gewinnen will, ist es verschenkt. So einer sitzt in Kapitel 7.
 
 ## H: Haltung zeigen
 

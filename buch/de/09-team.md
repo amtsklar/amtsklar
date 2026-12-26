@@ -50,7 +50,7 @@ Er nickt. „Und woran merk ich, dass du mich brauchst?“
 
 „Dann nimm es dir vorher.“
 
-Drinnen hebt der Schwiegervater das Glas. Er schaut zu Sandra, dann zu Markus, der diesmal zurückschaut. „Schmeckt gut, die Suppe“, sagt er.
+Drinnen hebt der Schwiegervater das Glas in Sandras Richtung. Dann bemerkt er Markus, der diesmal nicht in den Teller schaut. „Schmeckt gut, die Suppe“, sagt er.
 
 Beim zweiten Teller rutscht ihm dann doch etwas raus, über Kitas. Sandra sagt nichts. Sie reicht Markus den Brotkorb.
 
@@ -100,6 +100,36 @@ Miriam hätte da noch ein paar Fragen. Zum Beispiel, ob er wieder den ganzen Tag
 
 ## Neue im Rudel
 
-Wenn jemand neu dazukommt, ob als neuer Partner, Stiefkind oder Freundin der Tochter: Gib ihm vorab drei Informationen (wer ist wer, was ist das heikle Thema, wo ist das Klo) und eine Aufgabe. Wer einen Stapel Teller in der Hand hat, gehört sofort dazu.
+Wer neu dazukommt, braucht drei Informationen (wer ist wer, was ist das heikle Thema, wo ist das Klo) und einen Stapel Teller in die Hand. Dann gehört er dazu.
 
 Ein Stiefkind braucht noch etwas mehr: Es muss niemanden Oma nennen, bekommt nicht das kleinere Geschenk und darf vom anderen Elternteil erzählen, ohne dass es am Tisch still wird.
+
+## Der Stuhl: Zweiter Feiertag
+
+Lena und Tom sitzen in ihrer Küche und essen Reste. Emil liegt unter dem Tisch, mit Filzstiften.
+
+„Du hast an Heiligabend gar nichts gesagt“, sagt Lena.
+
+„Wozu?“
+
+„Zu Peter. Als er wieder mit dem Schreiben angefangen hat.“
+
+„Du hattest das doch im Griff.“
+
+„Ja.“
+
+Tom isst weiter. Dann legt er die Gabel hin. „Hätte ich sollen?“
+
+Eigentlich nicht, findet Lena. Ihr Onkel, ihr Satz. „Du hättest aufhören können zu kauen.“
+
+„Rein sachlich hab ich aufgehört. Und dann geschluckt.“
+
+„Tom.“
+
+„Nächstes Mal hör ich so auf, dass du es siehst“, sagt er.
+
+„Mama?“, kommt es von unten. „Wie schreibt man ‚dünn‘?“
+
+„Wie man's spricht.“
+
+Eine Zeit lang hört man nur den Filzstift.

@@ -30,7 +30,7 @@ Take the slippers.
 
 ## The Camera Angle
 
-Once you've calmed down, try this: picture the fight the way a neutral person would have seen it, someone who wants the best for everyone involved. What would they have seen? What would they have understood about you, and about the other person?
+Once you've calmed down, try this: picture the fight the way a neutral person would have seen it, someone who wants the best for everyone involved. What would they have understood about you? And about the other person?
 
 I do this, too. (The night of the quiche, I was busy.) In my head, I step outside, look at the whole thing through the window, and ask: Is this worth my energy? Mostly it isn't. So I let it go. I only get so many Thursdays.
 
@@ -82,7 +82,7 @@ In a performance review, nobody ever writes that a person was unbearable. You wr
 >
 > **Expertise:** All subjects. Shares it proactively.
 >
-> **Communication:** Clear. Also clear next door.
+> **Communication:** Passionate. Also next door.
 >
 > **Teamwork:** Got three cars moved without lifting a finger.
 >

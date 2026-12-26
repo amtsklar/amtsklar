@@ -81,9 +81,7 @@ The name comes later. At Linda's, it's "the Turkey Thing."
 | **Category 4** | "Fine! Kids, get your shoes on!" |
 | **Category 5** | The driveway. |
 
-Up to a storm warning, keep eating. Category 1, change the subject. Category 2, short sentences, no jokes. Category 3, get some air. Category 4, let them go, and find out who's blocking the driveway.
-
-And don't wait till everybody agrees it's a storm.
+Up to a storm warning, keep eating. Category 1, change the subject. Category 2, short sentences, no jokes. Category 3, get some air. Category 4, let them go. Category 5, find out whose Subaru that is.
 
 It works for couples, too. One of you mumbles "three," and the other one gets the coats.
 

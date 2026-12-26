@@ -70,7 +70,7 @@ Maybe he'll talk too loud right to the end. But maybe he's also the only one lef
 
 And maybe nothing happens at all. The two from the quiche story have never once pleasantly surprised me.
 
-On the drive home, I thought: Man, those two have a lot to learn. It's a wonderful feeling, being above it all. People who are truly above it all don't write a book about it, of course.
+On the drive home, I thought: Man, those two have a lot to learn. It's a wonderful feeling, being above it all. I was so far above it, I wrote a whole book.
 
 ## Your Goals for Next Year
 

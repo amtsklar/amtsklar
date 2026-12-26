@@ -6,11 +6,11 @@ Das Essen ist jedes Jahr ein bisschen anders. Die Themen sind vom letzten Mal, a
 
 Du wirst heute niemanden überzeugen. Ihr habt schon beim letzten Mal niemanden überzeugt. Trotzdem steigen jedes Jahr zwei Leute in denselben Ring, und alle anderen halten sich an der Soße fest.
 
-In einer Umfrage von 2023 sagten 27 Prozent: „In meiner Familie können wir über alles reden.“[^chrismon] Vermutlich hat man in jeder Familie den gefragt, der redet.
+In einer Umfrage von 2023 sagten 27 Prozent: „In meiner Familie können wir über alles reden.“[^chrismon] Gefragt hat man vermutlich Dieter.
 
 Sag es deshalb vorher: „Bei uns ist der Tisch heute politikfreie Zone. Wer diskutieren will: Der Balkon hat drei Grad und Nieselregen und ist frei.“
 
-Peter versteht irgendwann einen Wink. Dieter nicht. Er sitzt in einer anderen Familie, vielleicht in deiner, und hält jeden Wink für ein Gegenargument:
+Bei den meisten reicht das. Bei Dieter nicht. Dieter hält jeden Wink für ein Gegenargument:
 
 > **Dieter:** „Leute wie du machen dieses Land kaputt.“
 >
@@ -32,7 +32,7 @@ Peter versteht irgendwann einen Wink. Dieter nicht. Er sitzt in einer anderen Fa
 
 Und schon steht Jürgen im Ring, und der neue Freund der Cousine sagt zum ersten Mal an diesem Tag etwas. Es ist das Wort „Verfassung“.
 
-Du hast nichts falsch gemacht. Nimm die Kinder, den Hund und den Nachtisch und verleg das Fest ins Nebenzimmer. Eine Viertelstunde später stehen Dieter und Jürgen in der Tür, noch rot im Gesicht, und wollen gemeinsam etwas wissen: ob vom Kuchen noch was da ist.
+Du hast nichts falsch gemacht. Dieter wollte nicht verstanden werden, er wollte gewinnen. Da hilft kein Anerkennen, da hilft ein anderes Zimmer. Nimm die Kinder, den Hund und den Nachtisch und verleg das Fest ins Nebenzimmer. Eine Viertelstunde später stehen Dieter und Jürgen in der Tür, noch rot im Gesicht, und wollen gemeinsam etwas wissen: ob vom Kuchen noch was da ist.
 
 **Den Satz über Dana lass aber nie aus.** Wird jemand wegen Herkunft, Religion, Geschlecht oder Liebe heruntergemacht, ist das keine Meinungsverschiedenheit mehr. Wer gemeint war, hört das Schweigen lauter als den Spruch. Und wenn es dein Fest ist und er sagt es noch einmal, dann holst du ihm nicht den Kuchen, sondern die Jacke.
 
@@ -86,7 +86,7 @@ Später, in der Küche, steht Tante Marianne neben ihr und trocknet einen Topfde
 
 Julia dreht das Wasser ab.
 
-„Mich haben sie auch immer gefragt. Ich hab dann einen Witz gemacht.“ Marianne schaut in den Topfdeckel. „Dein Satz ist besser.“
+„Mich haben sie auch immer gefragt. Ich hab dann einen Witz gemacht.“ Marianne trocknet einen Topfdeckel ab. „Dein Satz ist besser.“
 
 Als die beiden zurückkommen, steht auf Julias Platz ein zweites Eis. Es ist das von Heinz.
 
@@ -188,7 +188,7 @@ Da zeigt Emil in die Ecke. „Ist das der Stuhl, den du umgeworfen hast?“
 
 Keiner kaut mehr. Gerda holt Luft, vermutlich für Würstchen. Jürgen studiert die Zimmerdecke. Lena merkt, wie ihr Mund schon aufgeht, um schnell etwas Nettes darüberzulegen. Sie macht ihn wieder zu. *Füße. Ausatmen.*
 
-Peters Ohren sind rot. Er schaut auf den Stuhl mit den Zeitungen, und man sieht ihm an, dass ihm zuerst etwas anderes einfällt.
+Peters Ohren sind rot. Er mustert den Stuhl mit den Zeitungen, und man sieht ihm an, dass ihm zuerst etwas anderes einfällt.
 
 „Ja“, sagt er. „Das ist der.“
 

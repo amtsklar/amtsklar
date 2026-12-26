@@ -22,7 +22,7 @@ Das liegt selten am Kartoffelsalat.
 
 An Silvester setzen wir uns vor den Fernseher und schauen freiwillig zu, wie ein Abendessen jedes Jahr genau gleich schiefgeht. *Same procedure as every year.* Wir lachen Tränen. Es ist ja nicht unser Tisch.
 
-Damit bist du nicht allein. In einer YouGov-Umfrage von 2019 sagte rund ein Viertel der Deutschen, dass es zu Weihnachten immer oder gelegentlich Streit gibt.[^yougov] Und worüber? An erster Stelle steht **die Organisation der Feiertage.** Wer holt wen, wer kocht was, wer fährt wann wohin.
+Mit deinem Tisch bist du nicht allein. In einer YouGov-Umfrage von 2019 sagte rund ein Viertel der Deutschen, dass es zu Weihnachten immer oder gelegentlich Streit gibt.[^yougov] Und worüber? An erster Stelle steht **die Organisation der Feiertage.** Wer holt wen, wer kocht was, wer fährt wann wohin.
 
 ## Die Eckbank
 
@@ -84,7 +84,7 @@ Schuld bist du deshalb noch lange nicht. Aber du sitzt an einer der Stellen, an 
 
 „Das muss einmal raus!“ klingt gesund. Die Forschung sieht es anders: Was den Körper **herunterfährt**, etwa Atmen und Entspannen, senkt die Wut. Was ihn aufdreht, hilft im Schnitt nicht.[^dampf]
 
-Wer eine Stunde lang auf ein Kissen einschlägt, ist danach nicht ruhig. Er ist immer noch wütend. Nur das Kissen ist jetzt schön locker.
+Wer eine Stunde lang auf ein Kissen einschlägt, hat nichts herausgelassen. Er hat geübt.
 
 ## Der Stuhl: Elf Monate später
 

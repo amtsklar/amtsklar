@@ -47,11 +47,29 @@ Acknowledging does **not** mean agreeing. It means showing that you heard.
 - "You're worried, huh?"
 - "It was simpler back then, no question."
 
+Here's what it sounds like without:
+
+> **Your dad:** "You kids used to come by more."
+>
+> **You:** "We were here in October!"
+>
+> **Your dad:** "For lunch."
+
+Now you're both doing math. You'll be doing math until the coffee, and you'll win. Here it is with:
+
+> **Your dad:** "You kids used to come by more."
+>
+> **You:** "You'd like to see us more."
+>
+> *(He stirs his coffee. He takes it black.)*
+>
+> **Your dad:** "Your mother would, too."
+
 Talk like yourself. If you've never said "I hear you" in your life, don't start with Uncle Pete. This feels wrong, because you happen to be right. Do it anyway. People who don't feel heard get louder.
 
 Two things don't belong here: sarcasm ("Oh, poor you") and the word "but." "I hear you, but" translates to: I don't hear you. Stop at the period.
 
-And if there's nothing to acknowledge, because the comment was plain mean? Skip the A. You don't have to honor an insult. But if you can hear a worry underneath it, the way Megan does in a minute, answer the worry.
+And if there's nothing to acknowledge, because the comment was plain mean? Skip the A. You don't have to honor an insult. It's also wasted on somebody who only wants to win. You'll meet him in Chapter 7.
 
 ## M: Make Your Line Clear
 

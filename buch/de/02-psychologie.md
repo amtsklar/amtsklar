@@ -148,6 +148,6 @@ Also schreib etwas anderes aus. Wer den Braten schneidet, kann schlecht über de
 - **Er muss sie besser können als du.** Sonst ist es Nachsitzen.
 - **Du redest ihm nicht hinein.** Auch nicht, wenn die Scheiben zu dick werden.
 
-Das ist keine Belohnung für schlechtes Benehmen. Eine Gemeinheit bekommt eine Grenze, und die kommt in Kapitel 5. Aber bei erstaunlich vielen, die nerven, ist einfach die Stelle falsch.
+Das ist keine Belohnung für schlechtes Benehmen. Eine Gemeinheit bekommt eine Grenze, und die kommt in Kapitel 5. Aber bei vielen, die nerven, ist einfach die Stelle falsch.
 
 Die freien Stellen stehen im Feldführer.

@@ -70,7 +70,7 @@ Verlang von einem Teenager keine Begeisterung. Verhandle die Zeit.
 
 „Und für jedes ‚Was macht die Schule?‘ gehen fünf Minuten weg.“
 
-Ihre Mutter überlegt. „Zwei.“
+Ihre Mutter überlegt. „Zwei Minuten.“
 
 Sie geben sich die Hand darauf.
 
@@ -92,7 +92,7 @@ In der Ecke, in Erwachsenenschrift: *Er will wissen, ob es hält. L.*
 
 Peter sucht einen Stift. Da fehlt ein N.
 
-Er findet einen, schraubt die Kappe ab und schaut das Bild noch einmal an. Dann schraubt er die Kappe wieder zu.
+Er findet einen, schraubt die Kappe ab und liest noch einmal. Dann schraubt er die Kappe wieder zu.
 
 An seinem Kühlschrank ist genau ein Magnet. Unter dem hängt schon der Umschlag vom Finanzamt, den Gerda ihm am ersten Feiertag mitgegeben hat. *HEISS, Peter.*
 

@@ -63,7 +63,7 @@ Somebody's missing from the field guide. Imagine Uncle Pete had written it.
 
 **Taming line:** "I'm glad you're here."
 
-Pete would never say that last one, of course, so you'd have to go first.
+Pete would never say that last one out loud. Somebody has to go first.
 
 ## Why We Don't See Ourselves
 
@@ -174,4 +174,4 @@ The clock again.
 
 "Well, then," says Pete.
 
-That's all he says. But he doesn't hang up, either.
+He doesn't hang up, either.
