@@ -32,7 +32,7 @@ The first comeback that pops into your head is almost always the wrong one and, 
 
 So buy yourself some time. Take a sip of water. Put both feet on the floor. Breathe out slowly, longer than you breathe in. And tell yourself, silently, what's going on: *I'm angry.* Or: *That hurt.*
 
-Sailors call this heaving to. You set the jib, the little sail up front, on the wrong side, on purpose, and turn the rudder against it. The boat all but stops, right in the middle of the storm. You can think. You can have a sandwich. I've also done it wrong. Then you don't stop. You've still got the storm, and now you've got no sandwich. It's the same at the table: practice before the weather turns. Say your line out loud in the car, in the shower, to the cat. A line your mouth already knows will come out even when your head is on fire.
+Sailors call this heaving to. You set the jib, the little sail up front, on the wrong side, on purpose, and turn the rudder against it. The boat all but stops, right in the middle of the storm. You can think. You can have a sandwich. I've also done it wrong. Then you don't stop, you've still got the storm, and there's no sandwich. So practice before the weather turns. Say your line out loud in the car, in the shower, to the cat. A line your mouth already knows will come out even when your head is on fire.
 
 This next part sounds silly, but nobody can hear it: use your own name. Not "Why does this always get to me?" but "Easy, Dave." Or: "Okay, Sarah, what's the smart move here?" Now you're talking to yourself the way you'd talk to a friend, and most of us are wiser with our friends.
 
@@ -55,13 +55,13 @@ Here's what it sounds like without:
 >
 > **Your dad:** "For lunch."
 
-Now you're both doing math. You'll be doing math until the coffee, and you'll win. Here it is with:
+Now you're both doing math. You'll be doing math all afternoon, and you'll win. Here it is with:
 
 > **Your dad:** "You kids used to come by more."
 >
 > **You:** "You'd like to see us more."
 >
-> *(He stirs his coffee. He takes it black.)*
+> *(He straightens the salt shaker. It was straight.)*
 >
 > **Your dad:** "Your mother would, too."
 
@@ -129,7 +129,7 @@ The door opens, and there he is: barefoot, in swim trunks. That's it. No shirt. 
 
 "Hey," he says. "I've got a job interview."
 
-My colleague at the time looks him up and down. It doesn't take long. "Is that any way to show up?"
+My coworker looks him up and down. It doesn't take long. "Is that any way to show up?"
 
 The candidate thinks it over.
 

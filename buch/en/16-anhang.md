@@ -62,6 +62,7 @@
 - **Grandma:** mother of Linda, Pete, and Megan's dad. Hears everything, unless you need something.
 - **Aunt Linda:** has hosted since 1994.
 - **Uncle Pete:** her brother. Always early. Owns jumper cables.
+- **Carol:** Pete's wife. Keeps an eye on the turkey and on his phone.
 - **Megan:** Pete's niece. Her dad is the one who got away.
 - **Josh, Eli, Greg:** Megan's husband, their son, and Josh's divorced brother. Greg also turns up at tables in this book where he has no relatives. He heard there was food.
 - **Cousin Barb:** makes the marshmallow thing.
@@ -98,7 +99,6 @@ One popular claim is missing on purpose, because it didn't hold up: that every e
 [^reczek]: Reczek, R., Stacey, L., & Thomeer, M. B. (2023). Parent–adult child estrangement in the United States by gender, race/ethnicity, and sexuality. *Journal of Marriage and Family*, 85(2), 494–517.
 [^ego]: Baumeister, R. F., Smart, L., & Boden, J. M. (1996). Relation of Threatened Egotism to Violence and Aggression. *Psychological Review* 103(1), 5–33.
 [^closeness]: Tesser, A. (1988). Toward a Self-Evaluation Maintenance Model of Social Behavior. *Advances in Experimental Social Psychology* 21, 181–227.
-[^envy]: van de Ven, N., Zeelenberg, M., & Pieters, R. (2009). Leveling Up and Down: The Experiences of Benign and Malicious Envy. *Emotion* 9(3), 419–429.
 [^favorite]: Suitor, J. J., et al. (2009). The Role of Perceived Maternal Favoritism in Sibling Relations in Midlife. *Journal of Marriage and Family* 71(4), 1026–1038.
 [^belong]: Baumeister, R. F., & Leary, M. R. (1995). The Need to Belong. *Psychological Bulletin* 117(3), 497–529.
 [^reactance]: Steindl, C., et al. (2015). Understanding Psychological Reactance. *Zeitschrift für Psychologie* 223(4), 205–214.

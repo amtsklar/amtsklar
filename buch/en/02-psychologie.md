@@ -44,8 +44,6 @@ And there it is. You don't care about insurance. You have never once asked anybo
 
 Hardly anyone is truly envious of the billionaire on TV, and he has a boat that carries a smaller boat. The psychologist Abraham Tesser explained this well: somebody else's success stings most when that person is **close to us** and happens to be good at exactly the thing **that matters to us.**[^closeness] So it isn't really about his boat. It's about the picture of a boat that's been on your fridge since college.
 
-Envy also comes in two varieties.[^envy] One says, *I want to get there, too.* The other says, *They shouldn't have that.* The first one starts saving. The second one says at dinner, "Well, must be nice to have that kind of money."
-
 Just never say, "You're just jealous." Nobody has ever answered, "You know what? I am."
 
 **What about your own envy?**
@@ -118,7 +116,7 @@ In a study of 708 adult children from 274 American families, siblings were less 
 >
 > **Him:** "You got blamed for a lot."
 
-She'd been waiting almost forty years for that. (Only say it if you mean it. And if you were the kid who got shortchanged, it's not your job to comfort anyone here.)
+She'd been waiting almost forty years for that.
 
 The gravy boat went to Goodwill. They drove it over there together. She drove.
 
@@ -148,4 +146,4 @@ So post a different one. A man who's carving the turkey is in no position to com
 - **He has to be better at it than you are.** Otherwise it's detention.
 - **You stay out of it.** Even if the slices come out like paperbacks.
 
-This isn't a reward for bad behavior. A mean remark still gets an answer, and that's Chapter 5. But a lot of annoying people are just in the wrong job.
+This isn't a reward for bad behavior. A mean remark still gets an answer, and that's Chapter 5.

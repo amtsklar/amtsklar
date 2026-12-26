@@ -68,7 +68,7 @@ Die zweite Frage wäre gewesen, was das Schlimmste war. Katrin streicht sie durc
 
 „Wir bauen eine normale Tür ein.“
 
-Am Ende einigen sie sich auf ein Wort. Wer merkt, dass er laut wird, sagt „Hausschuhe“ und geht raus. Sonst vereinbaren sie nichts.
+Am Ende einigen sie sich auf ein Wort. Wer merkt, dass er laut wird, sagt „Hausschuhe“ und geht raus.
 
 Such dir auch so einen ruhigen Tag, und ruf an, statt zu schreiben. Danach trag das Fest hinten ins Logbuch ein, solange du noch weißt, an welcher Stelle es gekippt ist.
 

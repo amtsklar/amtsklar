@@ -62,6 +62,7 @@
 - **Oma:** Mutter von Gerda, Peter und Lenas Vater. Hört alles, außer man will was von ihr.
 - **Tante Gerda:** Gastgeberin seit 1994.
 - **Onkel Peter:** ihr Bruder. Zwanzig Minuten zu Fuß. Redet er in den Beispielen über Politik, ist es der Peter von anderen Leuten.
+- **Renate:** Peters Frau. Übersetzt im Familienchat seine Sprachnachrichten.
 - **Lena:** Peters Nichte. Ihr Vater ist auf Teneriffa.
 - **Tom, Emil, Jürgen:** Lenas Mann, ihr Sohn und Toms geschiedener Bruder. Jürgen sitzt in diesem Buch auch an Tischen, an die er nicht gehört. Er kommt halt immer mit.
 - **Cousine Birgit:** macht den Schichtsalat. Wessen Cousine sie ist, weiß keiner mehr genau.
@@ -117,7 +118,6 @@ Eine beliebte Behauptung fehlt absichtlich, weil sie sich nicht belegen ließ: d
 [^entfremdung]: Arránz Becker, O. & Hank, K. (2022): Adult Children's Estrangement From Parents in Germany. *Journal of Marriage and Family* 84(1), 347–360; Wiederannäherung laut Mitteilung der Universität zu Köln.
 [^ego]: Baumeister, R. F., Smart, L. & Boden, J. M. (1996): Relation of Threatened Egotism to Violence and Aggression. *Psychological Review* 103(1), 5–33.
 [^naehe]: Tesser, A. (1988): Toward a Self-Evaluation Maintenance Model of Social Behavior. *Advances in Experimental Social Psychology* 21, 181–227.
-[^neid]: van de Ven, N., Zeelenberg, M. & Pieters, R. (2009): Leveling Up and Down: The Experiences of Benign and Malicious Envy. *Emotion* 9(3), 419–429.
 [^liebling]: Suitor, J. J. u. a. (2009): The Role of Perceived Maternal Favoritism in Sibling Relations in Midlife. *Journal of Marriage and Family* 71(4), 1026–1038.
 [^dazu]: Baumeister, R. F. & Leary, M. R. (1995): The Need to Belong. *Psychological Bulletin* 117(3), 497–529.
 [^trotz]: Steindl, C. u. a. (2015): Understanding Psychological Reactance. *Zeitschrift für Psychologie* 223(4), 205–214.

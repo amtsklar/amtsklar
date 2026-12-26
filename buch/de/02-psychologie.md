@@ -24,7 +24,7 @@ Wer immer recht haben muss, wirkt, als hätte er zu viel Selbstbewusstsein. Oft 
 
 Forscher haben schon in den Neunzigern die Studien zu Aggression durchgesehen: Heikel ist weniger ein kleines Selbstwertgefühl als ein **aufgeblasenes, an dem jemand kratzt**.[^ego] Dort ging es um echte Gewalt und nicht um Hauptstädte. Aber das Muster kommt einem bekannt vor.
 
-Du musst ihn nicht loben. Du musst nur aufhören, ihn vor allen zu widerlegen. Ankara läuft nicht weg.
+Du musst ihn nicht loben. Du musst nur aufhören, ihn vor allen zu widerlegen.
 
 ## Der Neid: Führung durch die neue Küche
 
@@ -45,8 +45,6 @@ Samstag, 15 Uhr. Deine Schwester hat eine neue Küche. Du bist eingeladen, sie z
 > **Du:** „Viel zu putzen halt.“
 
 Da war er. Auf den Milliardär im Fernsehen ist kaum jemand richtig neidisch. Der Psychologe Abraham Tesser hat das gut erklärt: Der Erfolg eines anderen tut dann besonders weh, wenn der andere uns **nahesteht** und wenn er ausgerechnet in dem gut ist, **was uns selbst wichtig ist.**[^naehe] Ist dir Kochen egal, freust du dich für deine Schwester. War Kochen immer *deine* Sache, hasst du eine Schublade.
-
-Neid gibt es außerdem in zwei Sorten.[^neid] Die eine sagt: *Das will ich auch schaffen.* Die andere sagt: *Das soll er nicht haben.* Die erste kauft sich ein Kochbuch. Die zweite sagt bei Tisch: „Na ja, wenn man das Geld dafür hat.“
 
 Sag nur nie: „Du bist ja nur neidisch.“ Vor allem dann nicht, wenn es stimmt.
 

@@ -41,7 +41,7 @@ Fünfzehn Leute haben gelacht. Ich habe nach einer Antwort gesucht. Ich suche no
 
 Man muss dazu wissen: Meine Frau ist die Ruhigere von uns beiden. Sie sagt lange nichts. Sie lädt.
 
-Gefallen hat es mir trotzdem, sogar sehr. Wir sind seit sechzehn Jahren zusammen. Nachmachen bitte nur bei Leuten, die dich gernhaben.
+Gefallen hat es mir trotzdem, sogar sehr. Wir sind seit sechzehn Jahren zusammen.
 
 ## Art Nummer 9: Du
 

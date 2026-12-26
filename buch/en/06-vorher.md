@@ -100,7 +100,7 @@ Forty-one messages, and the potatoes are still an open position. So don't ask th
 
 > "Pete, I'm looking forward to seeing you. One favor: I can't do politics this year. Would you teach the kids poker instead?"
 
-One nice thing, one request, one job. The job matters most, because that's the transfer from Chapter 2, and it goes through before he's even clocked in. That's the call Megan made in Chapter 4. It didn't stop the crack. It did get him to the door with a pie. (Someone who scares you doesn't get a call.)
+One nice thing, one request, one job. The job matters most, because that's the transfer from Chapter 2, and it goes through before he's even clocked in. That's the call Megan made in Chapter 4. It didn't stop the crack. It did get you the pie. (Someone who scares you doesn't get a call.)
 
 ## One Week Out: One Note
 

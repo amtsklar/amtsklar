@@ -2,7 +2,7 @@
 
 So you know who's talking. This one really happened. All I've disguised is the food and the people.
 
-I married in. In our family, we take turns hosting the holidays. The Christmas in question, it's an aunt's turn, and we're at her house. Also invited: two people who think they're better than everybody else. That's not just me talking. The whole family says so. Minus two.
+I married in. In our family, we take turns hosting the holidays. This particular Christmas, it's an aunt's turn, so we're at her house. Also invited: two people who think they're better than everybody else. That's not just me talking. The whole family says so. Minus two.
 
 There are two quiches on the table, one with bacon, one with feta and olives. I don't eat bacon. People know that, so somebody puts the feta one right in front of me. That should have been the end of it.
 
@@ -24,7 +24,7 @@ Now her husband, the other half of the two, jumps in to defend her. All I do, he
 
 For the record: at Easter, at my in-laws', I volunteered to handle all the drinks. Wine, beer, clean glasses out, dirty glasses back, and I cleared the table, too. And tonight I've been helping out again, even though I'm a guest. He's also a guest. He's sitting. Right across from me, in fact.
 
-And grinning right at me. There's a kind of grin that makes you understand why boxing is a sport.
+And grinning right at me.
 
 "You two are downright primitive," I say. "I want nothing to do with assholes."
 

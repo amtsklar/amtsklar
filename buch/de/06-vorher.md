@@ -134,7 +134,7 @@ Feiert mittags statt abends, stellt früh Essen hin und den Schnaps in den Schra
 
 ## Der Stuhl: Dieses Jahr, halb drei
 
-Noch einmal zurück. Warum es erst um Viertel vor fünf geklingelt hat, weiß am Tisch bis heute keiner. Abgemacht war drei. Peter steht um halb drei in Gerdas Straße, wie immer. Nur auf der anderen Seite.
+Noch einmal zurück zum Nachmittag. Warum es erst um Viertel vor fünf geklingelt hat, weiß am Tisch bis heute keiner. Peter war nämlich pünktlich. Um halb drei steht er in Gerdas Straße, wie immer. Nur auf der anderen Seite.
 
 Unter dem Arm hat er den Stollen. Es ist sein dritter. Die ersten zwei liegen daheim auf dem Balkon, für die Vögel. Die Vögel waren noch nicht da.
 

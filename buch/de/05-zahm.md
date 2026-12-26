@@ -57,13 +57,13 @@ So klingt es ohne:
 >
 > **Vater:** „An einem Nachmittag.“
 
-Jetzt rechnet ihr. Ihr werdet bis zum Kaffee rechnen, und du wirst gewinnen. Und so klingt es mit:
+Jetzt rechnet ihr. Ihr werdet bis zum Abendbrot rechnen, und du wirst gewinnen. Und so klingt es mit:
 
 > **Vater:** „Früher seid ihr öfter gekommen.“
 >
 > **Du:** „Du hättest uns gern öfter da.“
 >
-> *(Er rührt in seinem Kaffee. Er trinkt ihn schwarz.)*
+> *(Er stellt den Salzstreuer gerade. Er stand schon gerade.)*
 >
 > **Vater:** „Deine Mutter auch.“
 
@@ -171,7 +171,7 @@ Versetzung um 19.41 Uhr. Er hat nichts gemerkt.
 
 ![Zwei Brüder stehen links und rechts von einem roten Auto.](bilder/{L}/brueder.png)
 
-Manchmal willst du mehr als deine Ruhe. Du willst den Abend retten, oder sogar den Menschen behalten. Dann hilft dir ein Soziologe: Erving Goffman hat schon 1955 beschrieben, dass am Tisch jeder auf sein „Gesicht“ aufpasst, auf das Bild, das die anderen von ihm haben sollen.[^gesicht] **Wer es zu verlieren droht, gibt selten nach. Meistens legt er nach.** Also lass ihm eine Tür offen. Nicht ihm zuliebe. Wer in der Ecke steht, beißt.
+Manchmal willst du mehr als deine Ruhe. Du willst den Abend retten, oder sogar den Menschen behalten. Dann hilft dir ein Soziologe: Erving Goffman hat schon 1955 beschrieben, dass unter Leuten jeder auf sein „Gesicht“ aufpasst, auf das Bild, das die anderen von ihm haben sollen.[^gesicht] **Wer es zu verlieren droht, gibt selten nach. Meistens legt er nach.** Also lass ihm eine Tür offen. Nicht ihm zuliebe. Wer in der Ecke steht, beißt.
 
 Ostern. Tom hat ein neues Auto. Jürgen, sein älterer Bruder, umrundet es in der Einfahrt zweimal und tritt gegen einen Reifen. Warum, weiß er selbst nicht.
 

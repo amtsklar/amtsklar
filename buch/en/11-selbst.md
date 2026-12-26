@@ -67,7 +67,7 @@ Pete would never say that last one out loud. Somebody has to go first.
 
 ## Why We Don't See Ourselves
 
-With other people, we see the behavior. With ourselves, we see the intention. When Greg is late, he's inconsiderate. When you're late, there was traffic. That's been studied, too: we tend to give ourselves credit for what we meant to do, and other people a lot less of it. Guess who comes out ahead.[^intent]
+With other people, we see the behavior. With ourselves, we see the intention. When Greg is late, he's inconsiderate. When you're late, there was traffic. That's been studied, too: we give ourselves credit for what we meant to do. Other people get a lot less of it. Guess who comes out ahead.[^intent]
 
 Try it the other way around. Assume Greg hit traffic, too. And with yourself, skip how you meant it and ask how it landed.
 

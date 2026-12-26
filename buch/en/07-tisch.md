@@ -34,7 +34,7 @@ Pete, for all his faults, will eventually take a hint. Uncle Ray won't:
 
 And now your cousin's in the ring, and somebody's new boyfriend says his first word of the day. It's "Constitution."
 
-You did nothing wrong. Ray didn't want to be understood, he wanted to win. Acknowledging won't help with that. Another room will. Take the kids, the dog, and the pie, and move the party one room over. Fifteen minutes later, Ray and your cousin will turn up in the doorway, still red in the face. They've finally agreed on something: they'd like to know if there's any pie left.
+You did nothing wrong. Ray didn't want to be understood, he wanted to win. Acknowledging won't help with that. Another room will. Take the kids, the dog, and the pie, and move the party one room over. Fifteen minutes later, your cousin will turn up in the doorway, still red in the face, asking if there's any pie left. Ray's still making his point. The turkey isn't buying it.
 
 **But never skip the line about Dana.** When someone gets put down for where they come from, their religion, their gender, or who they love, it's no longer a difference of opinion. To the person it's aimed at, your silence is louder than the remark. And if it's your house and he says it again, he doesn't get pie. He gets his coat.
 
@@ -42,11 +42,11 @@ You did nothing wrong. Ray didn't want to be understood, he wanted to win. Ackno
 
 ## 2 and 3. Your Plate and Your Paycheck
 
-Brian came prepared. He has a line, he practiced it in the car, and now he's sitting next to his father-in-law, who's doing the pouring.
+Easter at Linda's. Greg came prepared. He has a line, he practiced it in the car, and now Linda's standing over him with the ham.
 
-"Well, somebody's hungry!"
+"Greg, you've hardly touched your plate!"
 
-"I came for the food, not the review," says Brian. Calm. Friendly. It's perfect. He looks across the table to see if his wife caught it.
+"I came for the food, not the review," says Greg. Calm. Friendly. It's perfect. He looks across the table to see if his brother caught it.
 
 "What, are you on one of those shots?"
 
@@ -54,13 +54,13 @@ Brian came prepared. He has a line, he practiced it in the car, and now he's sit
 
 "What doctor?"
 
-Ten minutes later, the whole table knows Brian's cholesterol, both numbers. After fifteen, he's got a second plate, because at this point why not, and a bourbon he didn't want. After twenty, he's telling them what he makes. Nobody had asked.
+Ten minutes later, the whole table knows Greg's cholesterol, both numbers. After fifteen, he's got a second plate, because at this point why not, and a bourbon he didn't want. After twenty, he's telling them what he makes. Nobody had asked.
 
-"Before taxes?" says his father-in-law.
+"Before taxes?" says Grandma.
 
-On the drive home, his wife says, "That first line was really good."
+On the drive home, Josh says, "That first line was really good."
 
-It was. All Brian had to do after that was chew. A good line almost always gets one more question. Here are a few answers that leave nothing to grab:
+It was. All Greg had to do after that was chew. A good line almost always gets one more question. Here are a few answers that leave nothing to grab:
 
 - **Seconds:** "It was delicious, and I'm full." The "delicious" matters. Often somebody just wants to know if anyone noticed the work.
 - **A drink:** "No thanks, none for me." That's all you owe anyone. Pregnancy, medication, recovery, not in the mood: nobody's business.
@@ -96,33 +96,33 @@ When they get back to the table, there's a slice of pie at Erin's place. It's th
 
 **Parenting** is mostly about fingers.
 
-"We never let our kids eat with their hands," says Grandpa.
+"I never let my kids eat with their hands," says Grandma.
 
-"We do," says the kid's father.
+"We do," says Josh.
 
-And that's it. He had the pediatrician on his side, too. Bring her up, and it's the pediatrician until dessert.
+Technically, he had the pediatrician on his side, too. He leaves her out of it.
 
-The kid looks at Grandpa. Grandpa looks at the drumstick in his fist.
+Eli considers Grandma. Grandma considers the drumstick in her fist.
 
-"That's different," he says.
+"I'm past eighty," she says.
 
 If somebody scolds your child directly, get down on their level and talk to your child first. Then, to the adult: "If there's a problem, tell me. I'll handle it."
 
 **With money,** the trick is not to ask.
 
-"We just closed on a little place at the lake," says your cousin.
+"We just closed on a little place at the lake," says Cousin Barb.
 
-"Good for you."
+"Good for you," says Megan.
 
-He waits. "It's got a view."
+Barb waits. "It's got a view."
 
 "Nice."
 
-"From the bathroom," he says. And after a while: "If you stand on the tub."
+"From the bathroom," says Barb. And after a while: "If you stand on the tub."
 
-**And then there's Grandma's house.** "Speaking of houses, who's getting this one?" Grandma is sitting right there. Grandma hears just fine.
+**And then there's Grandma's house.** "Speaking of houses, who's getting Grandma's?" Grandma is sitting right there. Grandma hears just fine.
 
-"Let's pick another day for that," you say, "and get everybody together who needs to be there."
+"Let's pick another day for that," says Linda, "and get everybody together who needs to be there."
 
 "I'd like to be at that one," says Grandma.
 
@@ -160,7 +160,7 @@ You can help, but you don't have to. Three things that work:
 
 - **Separate:** "Dad, can you give me a hand with the car for a second?"
 - **Name it:** "This is getting pretty loud. The kids are in the next room."
-- **End it:** Stand up, clear the table, open a window. Within ten seconds somebody's dad will ask if you're trying to heat the whole neighborhood, and now everyone's fighting about that.
+- **End it:** Stand up, clear the table, open a window. It's hard to keep yelling at someone who's holding your plate.
 
 If it gets physical, don't step in between. Get the kids out and call 911.
 

@@ -2,7 +2,7 @@
 
 It happened. Someone yelled, someone cried, someone left and took the pie. Maybe it was you.
 
-This chapter is for fights between equals. If someone got hit or threatened, if you're afraid of the other person, or if you're the one who gets all the blame every time, there's nothing here for you to repair, and Chapter 13 is the one you want.
+This chapter is for fights between equals. If someone got hit or threatened, if you're afraid, or if you get all the blame every time, this isn't yours to repair. Go to Chapter 13.
 
 ## The First Half Hour
 
@@ -82,7 +82,7 @@ In a performance review, nobody ever writes that a person was unbearable. You wr
 >
 > **Expertise:** All subjects. Shares it proactively.
 >
-> **Communication:** Passionate. Also next door.
+> **Communication:** Passionate. The neighbors feel included.
 >
 > **Teamwork:** Got three cars moved without lifting a finger.
 >

@@ -24,7 +24,7 @@ Jetzt mischt sich der Zweite von den zweien ein, der Mann der Quiche-Verschieber
 
 Fürs Protokoll: Zu Ostern, bei meinen Schwiegereltern, habe ich freiwillig die kompletten Getränke gemacht. Wein, Bier, Gläser hin, Gläser weg, und abgeräumt habe ich auch. Und auch an diesem Abend helfe ich mit, obwohl ich eingeladen bin. Er ist auch eingeladen. Er sitzt. Und zwar mir genau gegenüber.
 
-Und grinst mir ins Gesicht. Es gibt ein Grinsen, bei dem man versteht, warum Boxen eine Sportart ist.
+Und grinst mir ins Gesicht.
 
 „Ihr seid so was von primitiv“, sage ich. „Mit Arschlöchern will ich nichts zu tun haben.“
 

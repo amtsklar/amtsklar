@@ -79,7 +79,7 @@ At six, the bell rings. It's her neighbor, also alone tonight, holding a cake th
 
 ## When Contact Ends Completely
 
-This is more common than anyone admits at the holidays. In a national survey of more than 1,300 adults, 27 percent said they had cut off contact with a relative.[^pillemer] It often isn't forever, either. In another large study, which also counted rifts short of total silence, 81 percent of adult children who had been estranged from their mothers later reconnected. With fathers, it was 69 percent.[^reczek] You can go back. You don't have to. If you do, start small.
+This is more common than anyone admits at the holidays. In a national survey of more than 1,300 adults, 27 percent said they had cut off contact with a relative.[^pillemer] It often isn't forever, either. Another large study counted milder rifts, too. Of the adult children who'd been estranged from their mothers, 81 percent later reconnected. With fathers, it was 69 percent.[^reczek] You can go back. You don't have to. If you do, start small.
 
 A diner off the interstate, a Wednesday in February. After four years, a father is sitting in a booth, and he's already ordered. For his son, coffee with cream and two sugars.
 

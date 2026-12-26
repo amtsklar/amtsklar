@@ -2,7 +2,7 @@
 
 Kein Mensch ist nur eine Art. Die meisten sind Mischformen, und viele sind den Rest des Jahres ganz in Ordnung. Der Feldführer hilft dir beim Wichtigsten: das Muster zu erkennen, **bevor** du drinsteckst.
 
-Auf drei Dinge kommt es an: das **Futter** (was das Verhalten größer macht), der **Zähmsatz** (was es kleiner macht) und die **neue Stelle** (wo dieselbe Eigenschaft nützlich wäre). Bei den ersten vier steht es dabei. Bei den anderen gehen wir hinaus ins Gelände. Was hinter dem Verhalten steckt, ist geraten. Den Zähmsatz sagst du ruhig, ohne Begründung, und dann nimmst du dir Kartoffelsalat.
+Auf drei Dinge kommt es an: das **Futter** (was das Verhalten größer macht), der **Zähmsatz** (was es kleiner macht) und die **neue Stelle** (wo dieselbe Eigenschaft nützlich wäre). Bei den ersten vier steht es dabei. Bei den anderen legen wir uns auf die Lauer. Was hinter dem Verhalten steckt, ist geraten. Den Zähmsatz sagst du ruhig, ohne Begründung, und dann nimmst du dir Kartoffelsalat.
 
 ## 1. Der Welterklärer
 

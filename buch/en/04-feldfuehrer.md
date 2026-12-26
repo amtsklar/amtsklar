@@ -1,6 +1,6 @@
 # The Field Guide: Eight Species and How Not to Feed Them
 
-Nobody is just one of these, and many of them are perfectly fine the rest of the year. The field guide helps with the part that matters most: spotting the pattern **before** you're in it.
+Nobody is just one of these, and most people are perfectly fine the rest of the year. The field guide helps with the part that matters most: spotting the pattern **before** you're in it.
 
 Every species has a **food** (what makes the behavior bigger), a **taming line** (what makes it smaller), and a **new job** (where the same trait would come in handy). The first four come with labels. For the rest, we're going out in the field. Say the taming line calmly, don't explain it, and help yourself to some mashed potatoes. As for why they do it, I'm guessing.
 
@@ -16,7 +16,7 @@ He watched twelve minutes of a forty-minute video, and now you're getting the ot
 
 **What may be behind it:** Maybe people used to line up at his desk for advice. Then he retired, and the phone went quiet. Being right is the replacement. So he doesn't hear disagreement as another opinion. He hears, "We don't need you anymore."
 
-**Food:** counterevidence. Bring him a fact, and he'll be there till dessert.
+**Food:** counterevidence. Bring him a fact, and he'll pull up a second chair for it.
 
 **Taming line:** "No politics today. But I've got a question about our roof."
 
@@ -50,7 +50,7 @@ She probably never learned to say straight out what bothers her, or it never got
 
 A dig only works as long as nobody asks what it means. Once somebody does, she has to either own it or back off.
 
-**And if she says "Oh, don't be so sensitive!":** "About this, I am. Please drop it."
+**And if she says "Oh, don't be so sensitive!":** "On this one, I am. Please drop it."
 
 **New job:** final inspection, before the guests get there. She can spot a smudge on a wineglass from the hallway. Let her find it while it's still on the glass and not on you.
 

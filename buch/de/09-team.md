@@ -100,7 +100,7 @@ Miriam hätte da noch ein paar Fragen. Zum Beispiel, ob er wieder den ganzen Tag
 
 ## Neue im Rudel
 
-Wer neu dazukommt, braucht drei Informationen (wer ist wer, was ist das heikle Thema, wo ist das Klo) und einen Stapel Teller in die Hand. Dann gehört er dazu.
+Im Betrieb bekommt ein Neuer am ersten Tag Schuhe, eine Einweisung und jemanden, der ihm alles zeigt. In der Familie bekommt er den Stuhl an der Tischecke und soll selber dahinterkommen. Dabei braucht er nur drei Informationen (wer ist wer, was ist das heikle Thema, wo ist das Klo) und einen Stapel Teller in die Hand. Dann gehört er dazu.
 
 Ein Stiefkind braucht noch etwas mehr: Es muss niemanden Oma nennen, bekommt nicht das kleinere Geschenk und darf vom anderen Elternteil erzählen, ohne dass es am Tisch still wird.
 
@@ -122,7 +122,7 @@ Tom isst weiter. Dann legt er die Gabel hin. „Hätte ich sollen?“
 
 Eigentlich nicht, findet Lena. Ihr Onkel, ihr Satz. „Du hättest aufhören können zu kauen.“
 
-„Rein sachlich hab ich aufgehört. Und dann geschluckt.“
+„Innerlich hab ich aufgehört.“
 
 „Tom.“
 

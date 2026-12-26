@@ -6,7 +6,7 @@ Twenty-five degrees doesn't do that. Two alarm systems went off: one in Pete and
 
 ## The Same Forty Seconds, Told Twice
 
-Here's last year again, right before the storm door. Megan brings out the turkey. Pete says, "At 325 it'd still be juicy. But I guess nobody checks the oven between poems." Megan puts the platter down a little too hard, picks up the carving knife, and says, "You have no idea what you're talking about." Pete stands up. "Then do the whole damn thing without me!"
+Here's last year again, right before the storm door. Megan brings out the turkey. Pete says, "At 325 it'd still be juicy. But I guess it's hard to read a dial between poems." Megan puts the platter down a little too hard, picks up the carving knife, and says, "You have no idea what you're talking about." Pete stands up. "Then do the whole damn thing without me!"
 
 **Inside Megan:** *Again. In front of everybody. I'm thirty-four, and I'm on trial for a turkey. Linda's looking away. Of course she's looking away. My hands are shaking, please don't let anyone see. Say something. Say anything. "You have no idea what you're talking about." Now he's getting up. Now it's my fault again.*
 

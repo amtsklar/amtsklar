@@ -145,6 +145,6 @@ Sie hält das Telefon über den Topf.
 
 „Gut“, sagt Peter. „Jetzt drüber. Alles. Und nicht so rühren, die zerfallen dir.“
 
-Er bleibt dran, bis die Schüssel voll ist. Es dauert vierzig Minuten, und über den Kartoffelsalat reden sie davon vielleicht zehn.
+Er bleibt dran, bis der Salat durchgezogen ist. Es dauert vierzig Minuten, und über den Kartoffelsalat reden sie davon vielleicht zehn.
 
 Er fragt nicht, warum heute. Sie sagt es auch nicht.

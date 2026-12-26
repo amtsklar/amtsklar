@@ -80,7 +80,7 @@ Um kurz nach sechs beugt sich ein Onkel über den Tisch. „Na, Lina? Was macht 
 
 Um sieben ist sie frei. Ihre Mutter tippt auf die Uhr. Lina winkt ab. Oma erzählt gerade, wie sie mit siebzehn aus dem Fenster gestiegen ist, und sie ist erst auf dem Garagendach.
 
-Das klappt nur, wenn „frei“ auch frei heißt. Und nicht: noch schnell der Oma den Drucker einrichten.
+Das klappt nur, wenn „frei“ auch frei heißt.
 
 ## Der Stuhl: Zwischen den Jahren
 

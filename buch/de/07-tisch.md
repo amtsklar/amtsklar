@@ -32,31 +32,31 @@ Bei den meisten reicht das. Bei Dieter nicht. Dieter hält jeden Wink für ein G
 
 Und schon steht Jürgen im Ring, und der neue Freund der Cousine sagt zum ersten Mal an diesem Tag etwas. Es ist das Wort „Verfassung“.
 
-Du hast nichts falsch gemacht. Dieter wollte nicht verstanden werden, er wollte gewinnen. Da hilft kein Anerkennen, da hilft ein anderes Zimmer. Nimm die Kinder, den Hund und den Nachtisch und verleg das Fest ins Nebenzimmer. Eine Viertelstunde später stehen Dieter und Jürgen in der Tür, noch rot im Gesicht, und wollen gemeinsam etwas wissen: ob vom Kuchen noch was da ist.
+Du hast nichts falsch gemacht. Dieter wollte nicht verstanden werden, er wollte gewinnen. Da hilft kein Anerkennen, da hilft ein anderes Zimmer. Nimm die Kinder, den Hund und den Nachtisch und verleg das Fest ins Nebenzimmer. Eine Viertelstunde später steht Jürgen in der Tür, noch rot im Gesicht, und will wissen, ob vom Kuchen noch was da ist. Dieter diskutiert weiter. Mit dem Balkon.
 
 **Den Satz über Dana lass aber nie aus.** Wird jemand wegen Herkunft, Religion, Geschlecht oder Liebe heruntergemacht, ist das keine Meinungsverschiedenheit mehr. Wer gemeint war, hört das Schweigen lauter als den Spruch. Und wenn es dein Fest ist und er sagt es noch einmal, dann holst du ihm nicht den Kuchen, sondern die Jacke.
 
 ## 2 und 3. Dein Teller und dein Gehalt
 
-Florian hat sich vorbereitet. Er hat einen Satz, er hat ihn im Auto geübt, und jetzt sitzt er neben seinem Schwiegervater, der gerade nachschenkt.
+Ostern bei Gerda. Jürgen hat sich vorbereitet. Er hat einen Satz, er hat ihn im Auto geübt, und jetzt steht Gerda mit der Bratenplatte neben ihm.
 
-„Na, dir schmeckt's aber.“
+„Jürgen, du isst ja gar nichts.“
 
-„Über meinen Teller rede ich nicht“, sagt Florian. Ruhig. Freundlich. Es ist perfekt. Er schaut zu seiner Frau hinüber, ob sie es auch gehört hat.
+„Über meinen Teller rede ich nicht“, sagt Jürgen. Ruhig. Freundlich. Es ist perfekt. Er sieht zu seinem Bruder hinüber, ob der es auch gehört hat.
 
-„Wieso, bist du auf Diät?“
+„Wieso, bist du krank?“
 
 „Nein, nein. Die Ärztin hat nur gesagt …“
 
 „Welche Ärztin?“
 
-Nach zehn Minuten kennt der ganze Tisch Florians Cholesterin, beide Werte. Nach fünfzehn hat er eine zweite Portion vor sich, weil es darauf jetzt auch nicht mehr ankommt, und einen Schnaps, den er nicht wollte. Nach zwanzig nennt er sein Gehalt. Gefragt hatte keiner.
+Nach zehn Minuten kennt der ganze Tisch Jürgens Cholesterin, beide Werte. Nach fünfzehn hat er eine zweite Portion vor sich, weil es darauf jetzt auch nicht mehr ankommt, und einen Schnaps, den er nicht wollte. Nach zwanzig nennt er sein Gehalt. Gefragt hatte keiner.
 
-„Brutto?“, sagt der Schwiegervater.
+„Brutto?“, sagt Oma.
 
-Auf der Heimfahrt sagt seine Frau: „Der Satz am Anfang war super.“
+Auf der Heimfahrt sagt Tom: „Der Satz am Anfang war super.“
 
-War er auch. Florian hätte danach nur kauen müssen. Nach einem guten Satz kommt fast immer noch eine Frage, und die ist die eigentliche Prüfung. Ein paar Antworten, an denen nichts mehr hängt:
+War er auch. Jürgen hätte danach nur kauen müssen. Nach einem guten Satz kommt fast immer noch eine Frage, und die ist die eigentliche Prüfung. Ein paar Antworten, an denen nichts mehr hängt:
 
 - **Nachschlag:** „Es war sehr gut, und ich bin satt.“ Das „sehr gut“ ist wichtig. Oft will jemand nur wissen, ob man die Arbeit gesehen hat.
 - **Schnaps:** „Nein danke, für mich nicht.“ Mehr nicht. Schwangerschaft, Medikamente, Entzug, keine Lust: geht niemanden etwas an.
@@ -66,7 +66,7 @@ Ich habe leicht reden. Mich hat am Tisch auch einmal jemand gefragt, warum ich n
 
 „Ich schau halt auf meine Ernährung und auf meinen Körper und hau mir nicht jeden Fraß rein, wo Gift drin ist.“
 
-Das war ehrlich. Es war nur keine Grenze. Es war eine Lebensmittelkontrolle.
+Das war ehrlich. Eine Grenze war es nicht, eher eine Lebensmittelkontrolle.
 
 **Für alle anderen am Tisch:** Wird jemand bedrängt, schieb das Wasser rüber und wechsle das Thema. Und wenn du weißt, was jemand isst, dann stell es ihm hin und lass es dort stehen. Ich schreibe das aus gegebenem Anlass.
 
@@ -86,7 +86,7 @@ Später, in der Küche, steht Tante Marianne neben ihr und trocknet einen Topfde
 
 Julia dreht das Wasser ab.
 
-„Mich haben sie auch immer gefragt. Ich hab dann einen Witz gemacht.“ Marianne trocknet einen Topfdeckel ab. „Dein Satz ist besser.“
+„Mich haben sie auch immer gefragt. Ich hab dann einen Witz gemacht.“ Der Topfdeckel ist längst trocken. Marianne reibt weiter. „Dein Satz ist besser.“
 
 Als die beiden zurückkommen, steht auf Julias Platz ein zweites Eis. Es ist das von Heinz.
 
@@ -94,33 +94,33 @@ Als die beiden zurückkommen, steht auf Julias Platz ein zweites Eis. Es ist das
 
 **Bei der Erziehung** geht es oft um die Finger.
 
-„Bei uns hätte es das nicht gegeben“, sagt der Opa, „dass ein Kind mit den Händen isst.“
+„Bei uns hätte es das nicht gegeben“, sagt Oma, „dass ein Kind mit den Händen isst.“
 
-„Bei uns schon“, sagt der Vater.
+„Bei uns schon“, sagt Tom.
 
-Er hätte noch die Kinderärztin auf seiner Seite gehabt. Dann wäre es bis zum Nachtisch um die Kinderärztin gegangen.
+Rein sachlich hätte er noch die Kinderärztin auf seiner Seite gehabt. Er lässt sie weg.
 
-Das Kind schaut den Opa an. Der Opa schaut auf die Gänsekeule in seiner Hand.
+Emil betrachtet Oma. Oma betrachtet die Hähnchenkeule in ihrer Hand.
 
-„Das ist was anderes“, sagt er.
+„Ich bin über achtzig“, sagt sie.
 
 Schimpft jemand direkt mit deinem Kind, geh in die Knie und sprich zuerst mit dem Kind. Danach zum Erwachsenen: „Wenn was ist, sag es mir. Ich regle das.“
 
 **Beim Geld** hilft es, einfach nicht nachzufragen.
 
-„Wir haben uns jetzt was Kleines am Gardasee geholt“, sagt dein Cousin.
+„Wir haben uns jetzt was Kleines am Gardasee geholt“, sagt Cousine Birgit.
 
-„Freut mich für euch.“
+„Freut mich für euch“, sagt Lena.
 
-Er wartet. „Mit Seeblick.“
+Birgit wartet. „Mit Seeblick.“
 
 „Schön.“
 
-„Vom Bad aus“, sagt er. Und nach einer Weile: „Wenn man auf den Wannenrand steigt.“
+„Vom Bad aus“, sagt Birgit. Und nach einer Weile: „Wenn man auf den Wannenrand steigt.“
 
-**Und dann das Haus.** „Apropos, wer kriegt das hier eigentlich mal?“ Oma sitzt daneben. Oma hört ausgezeichnet.
+**Und dann das Haus.** „Apropos, wer kriegt eigentlich mal Omas Haus?“ Oma sitzt daneben. Oma hört ausgezeichnet.
 
-„Das besprechen wir an einem eigenen Termin“, sagst du. „Mit allen, die es betrifft.“
+„Das besprechen wir an einem eigenen Termin“, sagt Gerda. „Mit allen, die es betrifft.“
 
 „Da komm ich auch“, sagt Oma.
 
@@ -161,8 +161,6 @@ Du darfst helfen, du musst nicht. Drei Dinge, die gehen:
 - **Beenden:** Aufstehen, abräumen, Fenster auf. Nach zehn Sekunden fragt jemand, ob wir jetzt für draußen heizen, und dann streiten alle darüber.
 
 Wird jemand handgreiflich, geh nicht dazwischen. Bring die Kinder hinaus und ruf die Polizei.
-
-Und eines geht selten gut: in einem alten Streit Partei ergreifen. Die Vorgeschichte kennst du fast immer nur von einer Seite. (Bei einem gemeinen Spruch brauchst du keine Vorgeschichte. Da darfst du sofort.)
 
 ## Rauskommen: Das deutsche „So“
 

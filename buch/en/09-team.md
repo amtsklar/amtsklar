@@ -100,7 +100,7 @@ Laura has follow-up questions. Whether he was on his phone all weekend, for one.
 
 ## New to the Pack
 
-Anybody new needs three pieces of information (who's who, what's the touchy subject, where's the bathroom) and a stack of plates to carry. Then they belong.
+At work, a new hire gets boots, an orientation, and somebody to show them around. In a family, they get the folding chair, and they're supposed to figure it out. All they need is three pieces of information (who's who, what's the touchy subject, where's the bathroom) and a stack of plates to carry. Then they belong.
 
 A stepkid needs a little more than that: nobody they have to call Grandma, a present that isn't the small one, and a table that doesn't go quiet when they mention their other parent.
 
@@ -122,7 +122,7 @@ Josh keeps eating. Then he puts his sandwich down. "Should I have?"
 
 Not really, Megan thinks. Her uncle, her line. "You could've stopped chewing."
 
-"Technically, I stopped. Then I swallowed."
+"I stopped on the inside."
 
 "Josh."
 
