@@ -48,7 +48,7 @@ Und schon steht Jürgen im Ring, jemand weint, und jemand anders sagt „Verfass
 
 ## 2. Dein Körper und dein Teller
 
-„Na, dir schmeckt's aber.“ „Du bist ja nur noch Haut und Knochen.“ „Eine Portion geht doch noch!“
+„Na, dir schmeckt's aber.“ „Du bist ja nur noch Haut und Knochen.“ „Eine Portion geht doch noch!“ Alle drei Sätze kommen am selben Abend von derselben Person.
 
 **Satz:** „Über meinen Körper reden wir nicht. Gibst du mir das Salz?“
 
@@ -114,7 +114,7 @@ Geld ist in Familien selten nur Geld. Es ist auch: Wer wurde mehr geliebt?
 
 **Geschenke:** Vorher regeln (Wichteln, Obergrenze, nur Kinder). Bei einem Missgriff reicht „Danke, dass du an mich gedacht hast“. Das ist auch dann wahr, wenn es das dritte Raclettegerät ist.
 
-**Protzen:** „Freut mich für dich.“
+**Protzen:** „Freut mich für dich.“ Danach fällt keinem mehr etwas ein. Das ist ja das Schöne.
 
 **Erbe:** „Das besprechen wir mit allen, die es betrifft, an einem eigenen Termin.“ Und dann wirklich mit eigenem Termin, eigener Tagesordnung und bei Bedarf mit Notar oder Mediator. Niemals mit Dessertlöffel in der Hand.
 

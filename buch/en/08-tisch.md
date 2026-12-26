@@ -51,7 +51,7 @@ And now Greg's in the ring, somebody's crying, and somebody else says "Constitut
 
 ## 2. Your Body and Your Plate
 
-"Well, somebody's hungry!" "You're nothing but skin and bones." "Oh, come on, one more helping!"
+"Well, somebody's hungry!" "You're nothing but skin and bones." "Oh, come on, one more helping!" All three come from the same person, on the same day.
 
 **Line:** "I came for the food, not the review. Could you pass the salt?"
 
@@ -115,7 +115,7 @@ In families, money is rarely just money. It's love, with receipts.
 
 **Gifts:** Settle it beforehand (Secret Santa, a spending limit, kids only). For a misfire, "Thank you for thinking of me" is enough. It's true even when it's your third air fryer.
 
-**Bragging:** "Good for you, I'm happy for you."
+**Bragging:** "Good for you, I'm happy for you." There's nothing to say after that. That's the beauty of it.
 
 **Inheritance:** "Let's sit down with everyone it affects and set a separate date." And then really do it, with its own date, its own agenda, and if needed a lawyer or a mediator. Never over pie.
 

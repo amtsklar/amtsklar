@@ -31,7 +31,7 @@ Früh, kurz, freundlich, ohne Roman:
 
 > „Wir feiern dieses Jahr zu Hause. Wir wünschen euch ein schönes Fest und melden uns am ersten Feiertag.“
 
-Erfinde keine Grippe. Erstens musst du dann husten. Zweitens brauchst du nächstes Jahr eine neue Krankheit.
+Erfinde keine Grippe. Sonst steht Tante Gerda mit Hühnersuppe vor der Tür, und du feierst Weihnachten im Bademantel mit genau den Leuten, denen du entkommen wolltest.
 
 **Wenn Druck kommt:**
 

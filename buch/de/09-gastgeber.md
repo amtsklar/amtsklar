@@ -40,7 +40,7 @@ Erlaubt sind ausdrücklich:
 - gekaufte Plätzchen auf Omas gutem Teller (die Packung kommt in die Gelbe Tonne, ganz nach unten)
 - ein Essen im Restaurant, bei dem niemand abwäscht
 - jedes zweite Jahr woanders
-- ein Fest am 28., wenn alle entspannter sind
+- ein Fest am 28., gleiche Leute, Lebkuchen zum halben Preis
 
 ## Falls du die Märtyrerin bist
 
@@ -64,7 +64,7 @@ Du darfst nach zehn, zwanzig oder dreißig Jahren aufhören. Sag es im Sommer un
 
 > „Dieses Jahr richte ich Weihnachten nicht aus. Ich komme gern als Gast. Klärt untereinander, wer übernimmt, oder wir gehen essen.“
 
-Dann wird es still im Familienchat. Irgendwann schreibt jemand. Und falls nicht: Ein ruhiger Abend mit den Menschen, die du wirklich sehen willst, ist auch ein Fest.
+Dann wird es still im Familienchat. Elf Leute haben das gelesen. Du kennst das. Irgendwann schreibt jemand. Und falls nicht: Ein ruhiger Abend mit den Menschen, die du wirklich sehen willst, ist auch ein Fest.
 
 ## Hausordnung für Erwachsene
 

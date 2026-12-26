@@ -58,7 +58,7 @@ You're allowed to stop after ten, twenty, or thirty years. Say so in the summer,
 
 > "I'm not hosting Thanksgiving this year. I'd love to come as a guest. You all figure out who's taking over, or we'll go to a restaurant."
 
-Then the family chat will go quiet. Eventually somebody will write. And if nobody does: a calm evening with the people you really want to see is a holiday, too.
+Then the family chat will go quiet. Eleven people have seen it. You know how this goes. Eventually somebody will write. And if nobody does: a calm evening with the people you really want to see is a holiday, too.
 
 ## House Rules for Grown-Ups
 
