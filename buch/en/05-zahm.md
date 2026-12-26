@@ -45,7 +45,7 @@ Acknowledging does **not** mean agreeing. It means showing that you heard.
 - "You're worried, huh?"
 - "It was simpler back then, no question."
 
-Talk like yourself. Nobody has ever been calmed down by a training video.
+Talk like yourself. If you've never said "I hear you" in your life, don't start with Uncle Pete. He'll think you're selling something.
 
 This feels wrong, because you happen to be right. Do it anyway. People who don't feel heard get louder.
 

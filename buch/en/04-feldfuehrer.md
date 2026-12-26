@@ -114,9 +114,17 @@ She tosses a topic into the room the way other people toss a match, leans back, 
 
 **Food:** your red face.
 
-**Taming line:** "Nice try." Smile. "Who wants more stuffing?"
+**Taming line:** "Nice try." Smile. "Who needs a refill?"
 
 That's all I'm going to say about her. She'd enjoy it too much.
+
+## Coffee Break
+
+After five candidates you take a break, or they start to blur.
+
+Where we stand: If every species so far has made you think of the same person, book a hotel. If one of them made you think of yourself for a second, don't tell anybody. We'll deal with it in Chapter 12, just the two of us.
+
+All right. The next one brought his paperwork. All of it, back to 2003.
 
 ## 6. The Accountant
 

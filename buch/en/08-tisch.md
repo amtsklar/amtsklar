@@ -8,19 +8,11 @@ You're not going to convince anyone today. You didn't convince anyone last time,
 
 When researchers looked at phone location data from Thanksgiving 2016, right after the presidential election, dinners that mixed guests from politically opposing precincts were 30 to 50 minutes shorter.[^turkey] You can find that sad or you can find it efficient.
 
-**Beforehand:** "The table's a politics-free zone today. If you want to debate, the porch is ten degrees and all yours."
+So say it ahead of time: "The table's a politics-free zone today. If you want to debate, the porch is ten degrees and all yours."
 
-**In the middle of it:** "We're not going to agree on this today. We don't have to."
+If cable news is blaring, put the Lions on and let everybody yell at the same thing for once. If somebody shows up in the hat, say nothing. It was put on for your reaction. And if somebody asks who you voted for: "Secret ballot. Greatest thing about this country."
 
-**Lines for the usual suspects:**
-
-- *Cable news is blaring:* "I'm putting the Lions on. Let's all yell at the same thing for once."
-- *The hat, the shirt, the button:* Say nothing. It was put on for your reaction.
-- *"You people always…":* "There's no 'you people' here. It's just me."
-- *The meme in the family chat:* Mute. Not a comment, not a thumbs-down. Mute.
-- *"So who did you vote for?":* "Secret ballot. Greatest thing about this country."
-
-**When the formula fails.** Pete, for all his faults, will eventually take a hint. Some uncles won't. Let's call this one Ray:
+Pete, for all his faults, will eventually take a hint. Some uncles won't. Let's call this one Ray:
 
 > **Uncle Ray:** "Say what you want, your side is ruining this country."
 >
@@ -40,11 +32,13 @@ When researchers looked at phone location data from Thanksgiving 2016, right aft
 >
 > **Your cousin:** "Well, actually, Ray…"
 
-And now your cousin's in the ring, and somebody's new boyfriend says his first word of the day. It's "Constitution." You did nothing wrong. Take the kids, the dog, and the pie, and move the party one room over. You'd be amazed how fast a debate dies when dessert leaves the room.
+And now your cousin's in the ring, and somebody's new boyfriend says his first word of the day. It's "Constitution."
 
-**If you really want to talk:** Ask a question you don't know the answer to. "When did this get so important to you?" gets you further than any fact-check. One-on-one, not in front of an audience.
+You did nothing wrong. Take the kids, the dog, and the pie, and move the party one room over. Fifteen minutes later, Ray and your cousin will turn up in the doorway, still red in the face, with one joint question: whether there's any pie left.
 
-**The exception:** When someone gets put down for where they come from, their religion, their gender, or who they love, it's no longer a difference of opinion. Say something. "Not at this table" is enough. To the person it's aimed at, your silence is louder than the remark.
+**But never skip the line about Dana.** When someone gets put down for where they come from, their religion, their gender, or who they love, it's no longer a difference of opinion. To the person it's aimed at, your silence is louder than the remark.
+
+And if you honestly want to know what's eating Ray, ask him some other time, one-on-one: "When did this get so important to you?" It'll get you further than any fact-check. The porch is still available.
 
 **And religion?** Same rules. If you don't pray, sit quietly while others do; it takes thirty seconds and costs you nothing. If you do pray, keep grace a blessing and not a sermon aimed at the third chair on the left. And if someone won't come because your son is bringing his boyfriend: "He's invited. So are you. We eat at one."
 

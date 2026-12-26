@@ -24,11 +24,11 @@
 
 **Wenn jemand alles besser weiß:** „Bei uns machen wir das so.“ Oder: „Erzähl mir das nachher in Ruhe. Jetzt will ich essen.“
 
-**Wenn es laut wird:** „Ich hör dir zu, wenn du leiser redest.“ Oder: „So reden wir hier nicht über Menschen.“
+**Wenn es laut wird:** „Ich hör dir zu, wenn du leiser redest.“ Oder: „Leiser, bitte. Die Kinder sind nebenan.“
 
 **Wenn du gehen willst:** „Wir fahren jetzt. Schön, dass wir euch gesehen haben.“ Oder: „Den Rest vom Kuchen nehm ich gern mit.“
 
-**Wenn du es warst:** „Kann ich noch einmal von vorn anfangen?“ Oder: „Du hast recht.“ *(Der seltenste Satz jedes Familienfestes.)*
+**Wenn du es warst:** „Kann ich noch einmal von vorn anfangen?“ Oder: „Du hast recht.“ *(Vorher hinsetzen. Der andere auch.)*
 
 # Familienfest-Bingo
 

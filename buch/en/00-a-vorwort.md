@@ -24,7 +24,7 @@ Now the other one of the two, the quiche mover's husband, jumps in to defend her
 
 For the record: at Easter, at my in-laws', I volunteered to handle all the drinks. Wine, beer, glasses in, glasses out, and I cleared the table, too. And tonight I've been helping out again, even though I'm a guest. He's also a guest. He's sitting. Right across from me, in fact.
 
-And grinning in my face. There's a kind of grin that makes you understand why boxing is a sport.
+And grinning right at me. There's a kind of grin that makes you understand why boxing is a sport.
 
 "You two are downright primitive," I say. "I want nothing to do with assholes."
 
@@ -44,11 +44,11 @@ That sounds easy until he grins. Hence the next fifteen chapters.
 
 Me. It's a pen name, because I'd like to keep getting invited to Christmas. My real name is on the copyright page, but who in the family ever reads the copyright page?
 
-It's also what I'm after: a Christmas truce. There really was one. In December 1914, soldiers along parts of the Western Front put down their weapons, sang carols, and traded tobacco.
+It's also what I'm after: a Christmas truce. There really was one. In December 1914, soldiers along parts of the Western Front put down their weapons, sang carols, and traded tobacco. In most places it didn't last much more than a day. I only need until dessert.
 
 I work in hiring. You look at a person, you talk to them, you think it over, and if it isn't a fit, you send a friendly no. Families skip the interview. Nobody ever asked Uncle Pete where he sees himself in five years. He sees himself at your table, at the head of it.
 
-On weekends, I'd rather be sailing. Same problem, less gravy: it's cramped, nobody can leave, and somebody always knows a better way to dock.
+On weekends, I'd rather be sailing. Same problem: it's cramped, nobody can leave, and somebody always knows a better way to dock.
 
 Between the job and the water, I've come to believe that most people aren't mean. They're tired, hurt, envious, insecure, or hungry. That doesn't make them any more pleasant. But it does make them more predictable.
 

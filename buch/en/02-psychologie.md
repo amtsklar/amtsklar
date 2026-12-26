@@ -78,13 +78,39 @@ Any recruiter will tell you: the reference is in the pause.
 
 ## The Favorite: "They Always Liked You Better"
 
-Two siblings, both over fifty, are fighting over Grandma's gravy boat. Neither of them makes gravy.
+Mom's moving to a smaller place. Two siblings, both over fifty, are standing in her empty kitchen with the last thing nobody's packed: Grandma's gravy boat. Neither of them makes gravy.
 
-In a study of 708 adult children from 274 American families, siblings were less close when they felt their mother played favorites. And that was true **no matter who the favorite was.** When it came to tension, memories of childhood mattered even more than what was going on now.[^favorite]
+> **Him:** "You take it."
+>
+> **Her:** "No, you take it. You always got the good stuff."
+>
+> **Him:** "What good stuff?"
+>
+> **Her:** "You got the car."
+>
+> **Him:** "It was a Chevette."
+>
+> **Her:** "And who got grounded for the dent?"
+>
+> **Him:** "…You did."
+>
+> **Her:** "And who made the dent?"
+>
+> *(He takes a real interest in the gravy boat.)*
 
-So the fight about the gravy boat may really be about 1983. You can hear it in the words: "always," "never," and "you got to."
+Nobody's fighting about gravy anymore. It's 1987, and it's about a dent. You can always hear it in the words: "always," "never," and "you got to."
 
-Don't audit who got more. Say what you see: "I think you got the short end of the stick a lot." Somebody may have been waiting forty years to hear it. Only say it if you mean it. And if you were the kid who got shortchanged, it's not your job to comfort anyone here.
+In a study of 708 adult children from 274 American families, siblings were less close when they felt their mother played favorites. And that was true **no matter who the favorite was.**[^favorite] So the guy with the Chevette didn't come out ahead, either.
+
+> **Him:** "I should've said something."
+>
+> **Her:** "Yep."
+>
+> **Him:** "You got the short end of the stick a lot."
+
+She'd been waiting almost forty years for that. He didn't audit who got more. He said what he saw. (Only say it if you mean it. And if you were the kid who got shortchanged, it's not your job to comfort anyone here.)
+
+The gravy boat went to Goodwill. They drove it over there together. She drove.
 
 **If you've got kids yourself:** "Your sister calls every Sunday" won't get you a second caller, just two rivals.
 

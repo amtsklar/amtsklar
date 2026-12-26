@@ -58,11 +58,19 @@ You've been saying what you need for years. Nobody hears it. So you do it yourse
 
 The cycle only breaks in one place: **just once, something has to actually not get done.**
 
-Pick something people will survive. Greg's bringing the drinks? Remind him once, and don't buy a backup. If he shows up empty-handed, there's tap water, and you say pleasantly, "Greg's got the drinks."
+Pick something people will survive. Greg's drinks, for instance. Remind him once, and don't buy a backup.
 
-**With the person you live with,** have a different talk. Not on the day itself but weeks ahead, sitting down: "I want us to do this holiday together. You take the shopping and the dishes, all of it, including the remembering. If that's too much, we'll have a smaller holiday. I'm not doing it alone anymore."
+> **Greg** *(comes in, rubbing his hands)*: "All right! What are we drinking?"
+>
+> **You:** "Greg's got the drinks."
+>
+> **Greg:** "…"
+>
+> *(It's tap water. Ten people raise a glass of it. Grandma says it's got a nice finish.)*
 
-And if all you get is "Yeah, yeah," and nothing happens? Then that last sentence counts. A week ahead, you text everyone: "It's soup and bread this year."
+No sigh, no lecture. Next year, Greg shows up with four coolers.
+
+**With the person you live with,** have the talk weeks ahead, sitting down: "You take the shopping and the dishes, all of it, including the remembering. If that's too much, we'll have a smaller holiday. I'm not doing it alone anymore." And if all you get is "Yeah, yeah," it's soup and bread this year.
 
 And one question only you can answer: What if nobody needed you anymore and they all came anyway? Some people never hand anything over because they're afraid of exactly that answer. I don't know how it would turn out at your house. You'll only find out if you stay in your chair for once.
 

@@ -32,7 +32,7 @@ If your child suddenly steers clear of one particular person, ask about it later
 >
 > **4:15.** Mom and Grandma are talking very quietly in the kitchen. I like it better when they're loud.
 >
-> **5:00.** Dinner! First everybody has to say what they're thankful for. There are eleven people. I say Goldfish. I meant the crackers. Everybody says aww.
+> **5:00.** Dinner! First everybody has to say what they're thankful for. There are fourteen people. I say Goldfish. I meant the crackers. Everybody says aww.
 >
 > **5:20.** The gravy touched the corn.
 >
@@ -65,7 +65,7 @@ And if you make up with Pete later, let your child see it. They already know how
 It wobbles, it's in another room, and it's the best seat in the house. Nobody there has ever asked about anyone's mortgage. The rules:
 
 - There's no graduation ceremony. If you're thirty-one and still sitting there, count your blessings and pass the rolls.
-- One grown-up sits with them. This is not a punishment. It's a promotion, and people will figure that out by the second year.
+- One grown-up sits with them. The first year, you have to assign somebody. By the second year, there's a waiting list.
 - What's said at the kids' table stays at the kids' table. Unless somebody swallowed something, or somebody got hurt or scared. Then it goes straight to a grown-up.
 
 ## Teenagers

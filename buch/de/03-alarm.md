@@ -32,7 +32,7 @@ Quitt sind sie deshalb nicht. Peter hat angefangen, und sein Spruch war gemein. 
 
 Der Spruch ist nur das, was oben herausschaut. Darunter liegt zu wenig Schlaf, zu wenig im Magen und zu viel im Glas.[^schlaf]^,^[^hunger]^,^[^tunnel]
 
-Ganz unten liegt **Scham.** Wer sich bloßgestellt fühlt, will verschwinden. Und wenn das nicht geht, sollen manchmal die anderen verschwinden.[^scham] Du hörst einen Satz über Mayonnaise. Er hört etwas ganz anderes, und er sagt dir nicht, was.
+Ganz unten liegt **Scham.** Wer sich bloßgestellt fühlt, will verschwinden. Und wenn das nicht geht, wird aus der Scham leicht Groll auf die, die zugeschaut haben.[^scham] Du hörst einen Satz über Mayonnaise. Er hört etwas ganz anderes, und er sagt dir nicht, was.
 
 **Wenn die Reaktion größer ist als der Anlass, geht es selten um den Anlass.**
 
@@ -44,14 +44,9 @@ Jetzt zu dir. Du hast nichts geworfen und niemanden angeschrien. Trotzdem klopft
 
 Alarm steckt an. In einem Versuch sahen Menschen nur dabei zu, wie jemand anders unter Druck gesetzt wurde. Bei gut einem Viertel der Zuschauer stieg das Stresshormon messbar mit. War es der eigene Partner, bei 40 Prozent.[^mitstress] Wenn dir beim Streit der anderen schlecht wird, bist du nicht überempfindlich. Du bist verwandt.
 
-Meistens springt eines von vier Programmen an:
+Meistens springt eines von vier Programmen an. An Gerdas Tisch liefen letztes Jahr alle vier gleichzeitig. Lena hat **angegriffen.** Peter ist **geflüchtet,** ohne Mantel. Gerda hat **beschwichtigt,** mit Würstchen. Und der Rest ist **erstarrt** und hat eine Garderobe angeschaut.
 
-- **Angreifen:** „Ach ja? Und was war 2011?“
-- **Flüchten:** Du musst dringend nach dem Auto sehen.
-- **Erstarren:** Du sagst nichts und ärgerst dich drei Tage.
-- **Beschwichtigen:** „Ist ja nicht so schlimm. Noch Soße?“ Dabei ist dir zum Heulen.
-
-Du suchst es dir nicht aus. Gerade das **Erstarren** nehmen sich viele übel: „Warum hab ich nichts gesagt?“ Weil dein Körper auf der Bremse stand.[^starre]
+Du suchst es dir nicht aus. Gerade das Erstarren nehmen sich viele übel: „Warum hab ich nichts gesagt?“ Weil dein Körper auf der Bremse stand.[^starre]
 
 Der gute Satz fällt dir deshalb erst unter der Dusche ein. Da hat die Professorin den Schlüssel gefunden. Leider hört sie dann nicht mehr auf. Nachts um drei hältst du die perfekte Rede, Peter ist sprachlos, und sogar Oma nickt. Das fühlt sich an wie Verarbeiten, aber wer grübelt, wird danach schneller bei Kleinigkeiten wütend.[^gruebeln] Die Kleinigkeit ist am nächsten Morgen dein Partner, der die falschen Brötchen geholt hat. Erzähl die Sache lieber einmal einer Person statt siebenmal der Zimmerdecke. (Außer es ging um Drohungen oder Gewalt. Dann erzähl es, bis dir jemand hilft.)
 
@@ -67,7 +62,7 @@ Spielen wir die Szene noch einmal. Peter steht, der Stuhl liegt, und diesmal wol
 >
 > **Tom:** „Rein sachlich hat Lena ja gar nicht behauptet, dass …“
 >
-> *(Stopp. Die Professorin ist in der Besenkammer. Jedes Argument landet beim Wachmann, und für den ist es ein Angriff.)*
+> *(Stopp. Tom hat recht, und das ist jetzt das Schlimmste, was man haben kann.)*
 >
 > **Gerda**, leise: „Peter. Wir machen eine Pause.“
 >

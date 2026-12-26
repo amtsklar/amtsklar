@@ -80,13 +80,35 @@ Aber wer viele solche Gespräche führt, achtet irgendwann auf die Stelle, an de
 
 ## Das Lieblingskind: „Dich hatten sie immer lieber“
 
-Zwei Geschwister, beide über fünfzig, streiten um eine Kuckucksuhr. Keiner von beiden mag Kuckucksuhren.
+Mama zieht in eine kleinere Wohnung. Zwei Geschwister, beide über fünfzig, stehen im leeren Flur vor einer Kuckucksuhr. Keiner von beiden mag Kuckucksuhren.
 
-In einer amerikanischen Studie mit 708 erwachsenen Kindern aus 274 Familien waren Geschwister einander weniger nah, wenn sie fanden, dass die Mutter jemanden bevorzugt. Und zwar **egal, wer das Lieblingskind war.** Für Spannungen zählte die Erinnerung an die Kindheit sogar mehr als das, was heute passiert.[^liebling]
+> **Er:** „Nimm du sie.“
+>
+> **Sie:** „Nein, nimm du sie. Du durftest sie ja auch immer aufziehen.“
+>
+> **Er:** „Weil du sie kaputt gemacht hast.“
+>
+> **Sie:** „Das warst du! 1983, mit dem Fußball! Und wer hatte Hausarrest?“
+>
+> **Er:** „… Du.“
+>
+> **Sie:** „Ich.“
+>
+> *(Der Kuckuck kommt heraus und ruft viermal. Es ist zwanzig nach zehn.)*
 
-Der Streit um die Uhr handelt also vielleicht von 1983. Man hört es an den Wörtern: „immer“, „nie“ und „du durftest ja“.
+Willkommen im Jahr 1983. Man erkennt es an den Wörtern: „immer“, „nie“ und „du durftest ja“.
 
-Rechne nicht nach, wer mehr bekommen hat. Sag, was du siehst: „Ich glaub, du bist da oft zu kurz gekommen.“ Vielleicht wartet jemand seit vierzig Jahren darauf. Sag es nur, wenn du es ehrlich meinst. Und warst du selbst das Kind, das zu kurz kam, musst du hier niemanden trösten.
+In einer amerikanischen Studie mit 708 erwachsenen Kindern waren Geschwister einander weniger nah, wenn sie fanden, dass die Mutter jemanden bevorzugt. Und zwar **egal, wer das Lieblingskind war.**[^liebling] Der mit dem Fußball hat also auch nichts davon gehabt.
+
+> **Er:** „Ich hätt damals was sagen sollen.“
+>
+> **Sie:** „Ja.“
+>
+> **Er:** „Du bist da oft zu kurz gekommen.“
+
+Darauf hat sie über vierzig Jahre gewartet. Er hat nicht nachgerechnet, wer mehr bekommen hat. Er hat gesagt, was er gesehen hat. (Sag so etwas nur, wenn du es ehrlich meinst. Und warst du selbst das Kind, das zu kurz kam, musst du hier niemanden trösten.)
+
+Die Uhr wollte am Ende immer noch keiner. Sie hängt jetzt in Mamas neuer Wohnung und geht falsch.
 
 **Falls du selbst Kinder hast:** „Deine Schwester ruft jeden Sonntag an“ bringt dir keinen zweiten Anruf, sondern zwei Rivalinnen.
 

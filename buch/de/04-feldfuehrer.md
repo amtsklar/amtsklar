@@ -114,13 +114,21 @@ Du sitzt inzwischen mit deinem Kaffee da und fühlst dich wie ein Dieb. Aus der 
 
 **Ruf:** „Ich sag ja nur.“
 
-Sie wirft ein Thema in die Runde wie ein Streichholz ins Heu, lehnt sich zurück und nimmt sich Popcorn. Impfen, Gendern, wer den Schmuck von Oma bekommt: völlig egal. Ihr war langweilig, und wenn alle brennen, ist sie die Einzige, die ruhig bleibt.
+Sie wirft ein Thema in die Runde, lehnt sich zurück und schaut, wer zuerst rot wird. Impfen, Gendern, wer den Schmuck von Oma bekommt: völlig egal. Ihr war langweilig, und wenn alle brennen, ist sie die Einzige, die ruhig bleibt.
 
 **Futter:** Dein roter Kopf.
 
 **Zähmsatz:** „Netter Versuch.“ Lächeln. „Wer möchte noch Würstchen?“
 
 Mehr gibt es zu ihr nicht zu sagen. Sonst freut sie sich.
+
+## Kurze Kaffeepause
+
+Nach fünf Bewerbern macht man eine Pause, sonst verwechselt man sie.
+
+Zwischenstand: Hast du bisher bei jeder Art an dieselbe Person gedacht, dann buch ein Hotel. Hast du bei einer Art kurz an dich gedacht, dann sag es keinem. Das klären wir in Kapitel 12, unter uns.
+
+Weiter. Der Nächste hat seine Unterlagen dabei. Alle, seit 2003.
 
 ## 6. Der Buchhalter
 
@@ -188,7 +196,7 @@ Wenn das Trinken jedes Jahr den Abend bestimmt, hilft kein Satz mehr. Suchtberat
 
 Sie hat ein perfektes Fest im Kopf, und ihr seid alle falsch besetzt. (Den Onkel Regisseur gibt es übrigens auch. Er dirigiert die Autos in der Einfahrt.)
 
-Du willst aus reinem Trotz die Serviette falsch falten. Warte noch. Oft ist es ein Fest von früher, das sie nachdrehen möchte, und jemand aus der Originalbesetzung sitzt nicht mehr am Tisch.
+Du willst aus reinem Trotz die Serviette falsch falten. Warte noch. Oft will sie ein Fest von früher nachdrehen, und jemand aus der Originalbesetzung sitzt nicht mehr am Tisch.
 
 **Futter:** Sabotage. Und der Satz „Jetzt entspann dich doch mal“.
 
@@ -259,7 +267,7 @@ Beim letzten Satz bleibt sie hängen. Wann waren sie eigentlich zuletzt allein?
 
 Da war sie elf, und es war in seiner Werkstatt. Er hat ihr einen Schreibtisch gebaut, aus einer alten Tür. „Weil du so viel schreibst“, hat er gesagt. Damals klang das wie etwas Gutes.
 
-Lena schaut auf das Holz unter ihrem Zettel. Links ist noch das Loch von der Türklinke. Sie stellt immer ihre Stifte hinein.
+Lena schaut auf das Holz unter ihrem Zettel. Links ist noch das Loch von der Türklinke. Von unten hat er ein Brettchen dagegengeschraubt, damit ihr die Stifte nicht durchfallen.
 
 Den Spruch macht das nicht besser.
 

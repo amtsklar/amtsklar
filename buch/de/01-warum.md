@@ -14,7 +14,7 @@ Man kann das auch umgekehrt lesen: Die Mehrheit meldet keinen Streit.
 
 Thomas ist 43, führt ein Team und zahlt einen Kredit ab. Am ersten Feiertag geht er durch die Haustür seiner Eltern, und neun Sekunden später hört er sich rufen: „Ich *hab* die Schuhe doch ausgezogen!“
 
-Er bekommt den Platz in der Mitte der Eckbank. Den hatte er schon mit vierzehn. Links von ihm sitzen zwei, rechts sitzen zwei, hinten ist Wand. Will er aufs Klo, müssen vier Leute aufstehen, und eine davon ist Oma.
+Er bekommt den Platz ganz hinten auf der Eckbank. Den hatte er schon mit vierzehn. Links ist Wand, hinten ist Wand, und rechts sitzen vier Leute. Will er aufs Klo, müssen alle vier aufstehen, und eine davon ist Oma.
 
 **12.40 Uhr.** Thomas beschließt, nichts zu trinken.
 
@@ -40,7 +40,7 @@ Oma steht auf. Das dauert. Tante Gisela steht auf und sucht ihren zweiten Schuh.
 
 „Wo kam *das* denn jetzt her?“, fragt seine Mutter.
 
-Von der Eckbank. Da saß nämlich nicht nur Thomas. Da saßen auch die Erwartung, dass es schön zu werden hat, die Enge, die Müdigkeit und der Schnaps. Dazu eine Rolle, die er seit fast dreißig Jahren nicht mehr spielt, und eine Tante, die seine letzte Aktualisierung verpasst hat. An einem Dienstag im Februar wird er mit jedem davon fertig. Am 25. Dezember rutschen sie alle auf dieselbe Bank.
+Von der Eckbank. Da saß nämlich nicht nur Thomas. Da saßen auch die Erwartung, dass es schön zu werden hat, die Enge, die Müdigkeit und der Schnaps. Und ein Vierzehnjähriger, den er seit fast dreißig Jahren nicht mehr gesehen hat. An einem Dienstag im Februar wird er mit jedem davon fertig. Am 25. Dezember rutschen sie alle auf dieselbe Bank.
 
 ## Der Teufelskreis mit Soße
 

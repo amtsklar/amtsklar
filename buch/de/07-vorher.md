@@ -7,7 +7,7 @@ Auf dem Boot bespricht man das Anlegen, bevor man im Hafen ist. Wer welche Leine
 ## Vier Wochen vorher: drei ehrliche Fragen
 
 1. **Will ich da hin?** Nicht: Muss ich? Die Antwort darf „teilweise“ lauten.
-2. **Was wäre für mich ein gutes Fest?** Ein Satz. „Mit Papa spazieren gehen und keinen Streit mit Jürgen“ ist ein gutes Ziel. „Alle haben sich endlich lieb“ ist ein Weihnachtsfilm.
+2. **Was wäre für mich ein gutes Fest?** Ein Satz. „Mit Papa spazieren gehen und keinen Streit mit Jürgen“ ist ein gutes Ziel. „Alle haben sich endlich lieb“ läuft um 20.15 Uhr im Fernsehen.
 3. **Wie viele Stunden schaffe ich, ohne unausstehlich zu werden?** Diese Zahl ist deine Aufenthaltsdauer.
 
 Zu Frage 3: Kürzer ist oft besser. Vier gute Stunden schlagen drei zähe Tage. Niemand hat je gesagt: „Schön war's, aber wir hätten uns ruhig noch einen Tag länger anschweigen können.“
@@ -94,7 +94,7 @@ Einundvierzig Nachrichten, und keiner ist für die Getränke zuständig. Frag al
 
 > „Peter, ich freu mich auf dich. Eine Bitte: Politik halt ich dieses Jahr nicht aus. Bringst du dafür den Kindern Pokern bei?“
 
-Eine Freude, eine Bitte, eine Aufgabe. So hat es auch Lena in Kapitel 4 gemacht. Gestichelt hat er trotzdem. Aber er stand mit einem Stollen vor der Tür, und sie hatte ihren Satz schon fertig. Am Telefon verliert auch keiner das Gesicht, es schaut ja keiner zu. (Wer dir Angst macht, bekommt keinen Anruf.)
+Eine Freude, eine Bitte, eine Aufgabe. So hat es auch Lena in Kapitel 4 gemacht. Gestichelt hat er trotzdem. Aber er stand mit einem Stollen vor der Tür, und sie hatte ihren Satz schon fertig. Am Telefon verliert auch keiner das Gesicht, es schaut ja keiner zu. Und wenn nur ein „Aha“ kommt: Das reicht. Er hat es gehört. (Wer dir Angst macht, bekommt keinen Anruf.)
 
 ## Eine Woche vorher: ein Zettel
 
@@ -104,7 +104,7 @@ Und klärt noch, ob ihr zuerst esst oder zuerst beschert, denn am Tisch sitzen z
 
 ## Die Sitzordnung: Ein Küchendrama
 
-Wenn du Gastgeber bist, versuch nicht, die Menschen zu ändern. Ändere den Rahmen. Das klingt einfach, bis zwei Leute abends mit zehn Zetteln am Küchentisch sitzen.
+Wenn du Gastgeber bist, versuch nicht, die Menschen zu ändern. Ändere den Rahmen. Dafür sitzen dann zwei Leute abends mit zehn Zetteln am Küchentisch.
 
 > **Du:** „Peter neben Jürgen?“
 >
@@ -122,7 +122,7 @@ Wenn du Gastgeber bist, versuch nicht, die Menschen zu ändern. Ändere den Rahm
 >
 > **Du:** „Er wollte uns doch kennenlernen.“
 
-Lass die Kärtchen von den Kindern malen. Mit einem Kärtchen, auf dem ein Einhorn ist, diskutiert niemand.
+Lass die Kärtchen von den Kindern malen. Mit einem Einhorn diskutiert niemand.
 
 Feiert mittags statt abends, stellt von Anfang an Essen und gutes Alkoholfreies auf den Tisch und den Schnaps in den Schrank.[^alk] Und schreibt das Ende auf die Einladung. „Von 12 bis 17 Uhr“ ist für viele eine Erlösung.
 

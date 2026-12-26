@@ -8,18 +8,11 @@ Du wirst heute niemanden überzeugen. Ihr habt schon beim letzten Mal niemanden 
 
 In einer Umfrage von 2023 sagten 27 Prozent: „In meiner Familie können wir über alles reden.“[^chrismon] Vermutlich hat man in jeder Familie den gefragt, der redet.
 
-**Vorher:** „Bei uns ist der Tisch heute politikfreie Zone. Wer diskutieren will: Der Balkon hat drei Grad und Nieselregen und ist frei.“
+Sag es deshalb vorher: „Bei uns ist der Tisch heute politikfreie Zone. Wer diskutieren will: Der Balkon hat drei Grad und Nieselregen und ist frei.“
 
-**Mittendrin:** „Da kommen wir zwei heute nicht zusammen. Muss auch nicht sein.“
+Und wenn doch einer fragt, wen du gewählt hast: „Das ist geheim. Darum die Kabine.“
 
-**Für die üblichen Verdächtigen:**
-
-- *Der Fernseher läuft, und alle regen sich auf:* „Ich schalt das jetzt aus. Ihr überlebt das.“
-- *„Ihr seid ja alle gleich“:* „Hier sitzt kein ‚ihr‘. Hier sitze nur ich.“
-- *Das Video im Familienchat:* Stumm schalten. Kein Kommentar, kein Daumen nach unten.
-- *„Und, wen hast du gewählt?“:* „Das ist geheim. Steht im Grundgesetz.“
-
-**Wenn die Formel nicht reicht.** Peter versteht irgendwann einen Wink. Es gibt aber auch Onkel, die keinen verstehen. Nennen wir ihn Dieter:
+Peter versteht irgendwann einen Wink. Es gibt aber auch Onkel, die keinen verstehen. Nennen wir ihn Dieter:
 
 > **Dieter:** „Leute wie du machen dieses Land kaputt.“
 >
@@ -39,11 +32,13 @@ In einer Umfrage von 2023 sagten 27 Prozent: „In meiner Familie können wir ü
 >
 > **Jürgen:** „Also, Dieter, da muss ich jetzt schon sagen …“
 
-Und schon steht Jürgen im Ring, und der neue Freund der Cousine sagt zum ersten Mal an diesem Tag etwas. Es ist das Wort „Verfassung“. Du hast nichts falsch gemacht. Nimm die Kinder, den Hund und den Nachtisch und verleg das Fest ins Nebenzimmer. Du wirst staunen, wie schnell eine Debatte stirbt, wenn der Kuchen den Raum verlässt.
+Und schon steht Jürgen im Ring, und der neue Freund der Cousine sagt zum ersten Mal an diesem Tag etwas. Es ist das Wort „Verfassung“.
 
-**Wenn du wirklich reden willst:** Stell eine Frage, deren Antwort du nicht kennst. „Wann ist dir das so wichtig geworden?“ bringt dich weiter als jeder Faktencheck. Und zwar zu zweit, nicht vor Publikum.
+Du hast nichts falsch gemacht. Nimm die Kinder, den Hund und den Nachtisch und verleg das Fest ins Nebenzimmer. Eine Viertelstunde später stehen Dieter und Jürgen in der Tür, noch rot im Gesicht, und wollen gemeinsam etwas wissen: ob vom Kuchen noch was da ist.
 
-**Die Ausnahme:** Wenn jemand am Tisch wegen Herkunft, Religion, Geschlecht oder Liebe heruntergemacht wird, ist das keine Meinungsverschiedenheit mehr. Dann sag etwas. „So reden wir hier nicht über Menschen“ genügt. Wer gemeint war, hört das Schweigen lauter als den Spruch.
+**Den Satz über Dana lass aber nie aus.** Wird jemand wegen Herkunft, Religion, Geschlecht oder Liebe heruntergemacht, ist das keine Meinungsverschiedenheit mehr. Wer gemeint war, hört das Schweigen lauter als den Spruch.
+
+Und wenn dich wirklich interessiert, was Dieter umtreibt, dann frag ihn ein andermal, zu zweit: „Wann ist dir das so wichtig geworden?“ Das bringt dich weiter als jeder Faktencheck. Auf dem Balkon wäre noch Platz.
 
 ## 2 und 3. Dein Teller und dein Gehalt
 

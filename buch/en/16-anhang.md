@@ -36,7 +36,7 @@
 
 | | | |
 |---|---|---|
-| "You know what that costs now?" | Somebody says, "I'm just saying." | The turkey is "a little dry" |
+| Somebody brought chips. Nice chips. | Somebody says, "I'm just saying." | The turkey is "a little dry" |
 | An old grudge, including the year | "So when are you two…?" | Someone is asleep sitting up |
 | A fight about the dishwasher | "You've hardly eaten anything!" | Everyone laughs at the same time |
 

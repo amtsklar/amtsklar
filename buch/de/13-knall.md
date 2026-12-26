@@ -42,7 +42,7 @@ Schau dir noch einmal an, was Katrin in Socken gesagt hat. Was sie getan hat, vo
 
 Bei „Tut mir leid, **wenn** du dich verletzt fühlst“ entschuldigst du dich für die Gefühle des anderen. Bei „Tut mir leid, **aber** du hast angefangen“ gar nicht.
 
-Und dann musst du aushalten, dass vielleicht keiner Hausschuhe holt. Eine Entschuldigung ist kein Pfandautomat. Manchmal blinkt nur das Lämpchen, und du stehst da mit deiner leeren Flasche.
+Und dann musst du aushalten, dass vielleicht keiner Hausschuhe holt. Eine Entschuldigung ist kein Pfandautomat. Manchmal kommt kein Bon.
 
 ## Wenn du auf eine Entschuldigung wartest
 

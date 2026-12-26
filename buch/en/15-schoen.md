@@ -22,7 +22,7 @@ He won't be around forever. That's no reason to put up with everything, and none
 
 Maybe he'll be a man who talks too loud right to the end. But maybe he's also the only one left who knows how your grandfather laughed. Ask him about it.
 
-And maybe nothing happens at all. The two from the quiche story have never once pleasantly surprised me. Some people don't change. I'd settle for quiche.
+And maybe nothing happens at all. The two from the quiche story have never once pleasantly surprised me. Some people don't change.
 
 On the drive home, I think: Man, those two have a lot to learn. It's a wonderful feeling, being above it all. You can check it on the speedometer. People who are truly above it all don't do ninety-five.
 

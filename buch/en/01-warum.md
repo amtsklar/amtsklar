@@ -40,7 +40,7 @@ They both look at it. It's the smoke detector.
 
 **4:15.** "Does anybody else feel a draft?" the cardigan asks the entire living room.
 
-And now Dan says something. For one sentence, it's about the draft. Then it's about 1994, and who forgot to feed the hamster. He gets pretty far. He gets pretty loud.
+And now Dan says something. For one sentence, it's about the draft. Then it's about 1992, and who forgot to feed the hamster. He gets pretty far. He gets pretty loud.
 
 "Where did *that* come from?" asks his mother.
 

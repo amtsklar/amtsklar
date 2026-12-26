@@ -64,11 +64,19 @@ Du sagst seit Jahren, was du brauchst. Keiner hört es. Also machst du es selbst
 
 Der Kreis reißt nur an einer Stelle: **Es muss einmal etwas wirklich nicht passieren.**
 
-Such dir dafür etwas, das man überlebt. Jürgen bringt die Getränke? Dann erinnerst du ihn einmal, und du kaufst keine Reserve. Kommt er ohne, dann gibt es Leitungswasser, und du sagst freundlich: „Die Getränke hat Jürgen.“ Kein Seufzen, kein Vortrag.
+Such dir dafür etwas, das man überlebt. Zum Beispiel Jürgens Getränke. Du erinnerst ihn einmal, und du kaufst keine Reserve.
 
-**Mit dem Menschen, der mit dir wohnt,** redest du anders. Nicht am 24., sondern Anfang Dezember, im Sitzen: „Ich will, dass wir das Fest gemeinsam machen. Du übernimmst Einkauf und Abwasch, komplett, auch das Drandenken. Wenn dir das zu viel ist, machen wir ein kleineres Fest. Allein mach ich es nicht mehr.“
+> **Jürgen** *(kommt herein, reibt sich die Hände)*: „So! Was gibt's denn zu trinken?“
+>
+> **Du:** „Die Getränke hat Jürgen.“
+>
+> **Jürgen:** „…“
+>
+> *(Es gibt Leitungswasser. Zehn Leute stoßen damit an. Oma sagt, nach dem Krieg war das auch so.)*
 
-Und wenn als Antwort nur „Ja, ja“ kommt und nichts passiert? Dann gilt der letzte Satz. Eine Woche vorher schreibst du allen: „Dieses Jahr gibt es Suppe und Brot.“
+Kein Seufzen, kein Vortrag. Im Jahr darauf kommt Jürgen mit sieben Kisten.
+
+**Mit dem Menschen, der mit dir wohnt,** redest du Anfang Dezember, im Sitzen: „Du übernimmst Einkauf und Abwasch, komplett, auch das Drandenken. Wenn dir das zu viel ist, machen wir ein kleineres Fest. Allein mach ich es nicht mehr.“ Kommt darauf nur „Ja, ja“, dann gibt es Suppe und Brot.
 
 Und eine Frage, die nur du beantworten kannst: Was wäre, wenn dich keiner mehr bräuchte und trotzdem alle kämen? Manche geben nichts ab, weil sie Angst vor genau dieser Antwort haben. Ich weiß nicht, wie sie bei dir ausfällt. Du erfährst es nur, wenn du einmal sitzen bleibst.
 

@@ -41,7 +41,7 @@ Erfinde keine Grippe. Sonst steht Tante Gerda mit Hühnersuppe vor der Tür, und
 
 Schuldgefühle sind dabei normal. Sie kommen auch, wenn du alles richtig machst.
 
-**Wenn du an Feiertagen arbeitest:** In der Pflege, in der Küche, bei der Polizei und an der Tankstelle kennt man das. „Ich hab Dienst“ reicht als Erklärung, und ein schlechtes Gewissen schuldest du niemandem obendrauf. Such dir ein eigenes Datum: Weihnachten am 28. schmeckt genauso. Und falls du dich heimlich freiwillig für den Dienst gemeldet hast: Schau auf die Liste. Du bist nicht der Einzige.
+**Wenn du an Feiertagen arbeitest:** In der Pflege, in der Küche, bei der Polizei und an der Tankstelle kennt man das. „Ich hab Dienst“ reicht als Erklärung, und ein schlechtes Gewissen schuldest du niemandem obendrauf. Such dir ein eigenes Datum: Die Gans weiß nicht, welcher Tag ist. Und falls du dich heimlich freiwillig für den Dienst gemeldet hast: Schau auf die Liste. Du bist nicht der Einzige.
 
 ## Wenn der Kontakt ganz abbricht
 

@@ -7,7 +7,7 @@ On a boat, you talk through the docking before you're in the harbor. Who takes w
 ## Four Weeks Out: Three Honest Questions
 
 1. **Do I want to go?** Not: Do I have to? "Partly" is an acceptable answer.
-2. **What would make this a good holiday for me?** One sentence. "Take a walk with Dad and not fight with Greg" is a good goal. "Everybody finally loves each other" takes Hallmark ninety minutes, and those people are paid.
+2. **What would make this a good holiday for me?** One sentence. "Take a walk with Dad and not fight with Greg" is a good goal. "Everybody finally loves each other" is not. You've met everybody.
 3. **How many hours can I do before I become unbearable?** That number is the length of your visit.
 
 About question 3: shorter is often better. Four good hours beat three grim days. Nobody has ever said, "That was lovely, but I wish we'd had one more day of not speaking to each other."

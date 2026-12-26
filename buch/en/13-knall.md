@@ -70,7 +70,7 @@ The second question was going to be what the worst part was. Rachel crosses it o
 
 In the end they settle on one word. Whoever notices she's getting loud says "slippers" and goes outside. That's the whole agreement. Thirty years won't fit into one phone call.
 
-Pick a quiet day like that yourself, and call instead of texting. Then put the holiday in the logbook in the back, while you still remember where it tipped.
+Pick a quiet day of your own, and call. Don't text. Then put the holiday in the logbook in the back, while you still remember where it tipped.
 
 ## The Performance Review
 

@@ -106,7 +106,7 @@ Im Hintergrund hört man seine Küchenuhr.
 
 Jetzt wäre er da, der Satz. Seit fast drei Jahren hat sie ihn auf der Zunge, und immer hätte sie ihn gesagt, um zu gewinnen. Sie wartet, bis er sich nicht mehr so anfühlt.
 
-„Die für Renate war von mir. Die Gerda vorgelesen hat. Gerda hatte mich gebeten. Ich hätt's dir längst sagen sollen.“
+„Die für Renate war von mir. Die Gerda vorgelesen hat. Gerda hatte mich gebeten. Nach der Beerdigung wollten wir's dir sagen. Und dann hat's nie gepasst.“
 
 Lange nichts. Nur die Uhr.
 

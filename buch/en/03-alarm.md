@@ -32,7 +32,7 @@ That doesn't make it fifty-fifty. Pete started it, and his crack was mean. But i
 
 The remark is just the tip. The rest was there before anybody sat down: not enough sleep, not enough lunch, and in plenty of families, too much bourbon.[^sleep]^,^[^hunger]^,^[^myopia] (Pete, for the record, was on coffee. Greg wouldn't have moved the cars otherwise.) A two o'clock dinner that's served at five is a safety hazard.
 
-At the very bottom there's **shame.** People who feel exposed want to disappear. If they can't, some of them would like everybody else to.[^shame] You hear a remark about a turkey. He hears something else entirely, and he's not going to tell you what.
+At the very bottom there's **shame.** People who feel exposed want to disappear. If they can't, the shame easily turns into a grudge against whoever was watching.[^shame] You hear a remark about a turkey. He hears something else entirely, and he's not going to tell you what.
 
 **When the reaction is bigger than the reason, it's rarely about the reason.**
 
@@ -44,14 +44,9 @@ Now for you. You didn't throw anything, and you didn't yell at anyone. Your hear
 
 Alarm is contagious. In one experiment, people simply watched somebody else being put under pressure. In about a quarter of them, the stress hormone went up measurably, too. When it was their own partner, it was 40 percent.[^contagion] If other people's fights make you sick to your stomach, you're not oversensitive. You're related.
 
-Usually one of four programs starts running:
+Usually one of four programs starts running. At Linda's last year, you could see all four at once. Megan went with **fight.** Pete went with **flight,** as far as Greg's Subaru. Linda tried to **appease** everybody with stuffing. And the rest of the table **froze,** forks in the air, in the headlights. Literally.
 
-- **Fight:** "Oh yeah? And what about 2011?"
-- **Flight:** You suddenly need to check on the car.
-- **Freeze:** You say nothing and stew for three days.
-- **Appease:** "Oh, it's fine. More gravy?" And you feel like crying.
-
-You don't get to pick. **Freezing** is the one people hold against themselves: "Why didn't I say anything?" Because your body was standing on the brake.[^freeze]
+You don't get to pick. Freezing is the one people hold against themselves: "Why didn't I say anything?" Because your body was standing on the brake.[^freeze]
 
 That's why the good line comes to you in the shower. The professor's back on duty. Unfortunately, she doesn't clock out. At three in the morning you're giving the perfect speech, Pete is speechless, and even Grandma nods. It feels like processing, but people who brood get mad faster at the next little thing.[^brooding] The next little thing is your spouse, at breakfast, who bought the wrong coffee creamer. Better to tell one person once than the ceiling seven times. (Unless there were threats or violence. Then keep telling people until somebody helps.)
 
@@ -67,7 +62,7 @@ Let's run it again. Pete's on his feet, and this time everybody wants to help.
 >
 > **Josh,** Megan's husband: "Technically, the USDA says…"
 >
-> *(Cut. The professor can't come to the phone. Every argument goes to the guard, and to him it's an attack.)*
+> *(Cut. Josh is right, which is the worst thing you can be at this point.)*
 >
 > **Linda,** quietly: "Pete. Let's take a break."
 >
@@ -85,7 +80,7 @@ Maybe Pete still leaves. But he leaves slower, he takes his glasses, and he gets
 
 And you? For yourself, three things are enough: both feet on the floor, three breaths that are longer going out than coming in, and the question of whether something's really on fire or just loud. If the mean line's already on the tip of your tongue, go to the garage fridge. No trip to the garage fridge has ever been questioned.
 
-And if something is on fire, because somebody threatens, hits, or scares you, then your alarm is right. Get yourself and the kids to safety and get help. The numbers are in the back.
+And if somebody threatens, hits, or scares you, your alarm is right. Get yourself and the kids out and get help. The numbers are in the back.
 
 ## The Family Storm Scale
 

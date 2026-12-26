@@ -57,7 +57,7 @@ Flip it around for once. Assume Greg hit traffic, too. And with yourself, skip h
 
 - **Ask one person you trust:** "What do I do at family holidays that drives you nuts?" Then say only, "Thank you." Not "But." Write it down and keep quiet until the next day.
 - **Talk half as much.** When you've just told a story, ask two questions.
-- **Hold the advice.** Ask first: "Do you want a suggestion, or should I just listen?" That one question can save relationships.
+- **Hold the advice.** Ask first: "Do you want a suggestion, or should I just listen?" Most people want you to listen. The rest want help with the printer.
 - **Do the dishes.** Unprompted, unannounced, with no photographic evidence.
 
 ## "That's Just Who I Am"
@@ -106,7 +106,7 @@ She can hear his kitchen clock.
 
 So here it is, the sentence. It's been on the tip of her tongue for almost three years, and every time, she would have said it to win. She waits until it doesn't feel like that anymore.
 
-"I wrote Carol's. The one Linda read. Linda asked me to. We should have told you."
+"I wrote Carol's. The one Linda read. Linda asked me to. We were going to tell you right after. And then after kept moving."
 
 Nothing, for a long time. Just the clock.
 
