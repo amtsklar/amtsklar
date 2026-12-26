@@ -29,7 +29,7 @@ Ich habe bei Nummer 10 übrigens auch nicht an mich gedacht. Ich habe an zwei ge
 
 ## Art Nummer 11: Du
 
-Im Feldführer fehlt noch jemand. Stell dir vor, Onkel Peter hätte ihn geschrieben.
+Im Feldführer fehlt noch jemand. Stell dir vor, Onkel Peter hätte diesen Eintrag geschrieben.
 
 **Ruf:** „Darüber rede ich nicht. Gibst du mir das Salz?“
 
@@ -120,7 +120,7 @@ Lange nichts. Nur die Uhr.
 
 „Ja.“
 
-Sie hört, wie er sich die Nase putzt. Es klingt wie ein kleiner Lkw.
+Sie hört, wie er den Hörer weglegt und sich die Nase putzt. Dann ist er wieder da.
 
 „Die war gut“, sagt Peter.
 

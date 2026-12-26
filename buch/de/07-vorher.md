@@ -102,7 +102,7 @@ In Amerika ist Weihnachten nach einem Tag vorbei. Wir haben zweieinhalb, und jed
 - **Ostern:** Weihnachten ohne Druck, dafür mit Garten. Wer nur ein Fest schafft, nimmt dieses.
 - **Omas Achtzigster:** Restaurant, lange Tafel, eine Rede. Setz dich in die Nähe der Tür und weit weg vom Beamer.
 - **Konfirmation und Kommunion:** Es geht einen Tag lang um ein Kind. Merk dir das, falls du über das Erbe reden willst.
-- **Hochzeiten:** Hier spricht nach Mitternacht nur noch der Alkohol. Geh um halb zwölf.
+- **Hochzeiten:** Die offiziellen Reden sind um zehn vorbei. Nach Mitternacht kommen die inoffiziellen. Geh um halb zwölf.
 
 ## Das Gespräch, das vorher stattfinden muss
 

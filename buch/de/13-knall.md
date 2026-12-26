@@ -35,7 +35,7 @@ Diese hier funktionieren **nicht:**
 - „Tut mir leid, **aber** du hast angefangen.“ (Alles vor dem „aber“ ist gestrichen.)
 - „Ich hab mich doch schon entschuldigt!“ (Offenbar nicht erfolgreich.)
 
-Und dann musst du aushalten, dass der andere nicht sofort sagt: „Schon gut.“ Eine Entschuldigung ist kein Pfandautomat. Man wirft sie nicht ein und wartet auf den Bon.
+Und dann musst du aushalten, dass der andere nicht sofort sagt: „Schon gut.“ Eine Entschuldigung ist kein Pfandautomat. Nur weil du etwas eingeworfen hast, kommt noch lange kein Bon.
 
 Aus der Quiche-Geschichte kann ich an dieser Stelle leider nichts beisteuern. Nimm Katrin.
 

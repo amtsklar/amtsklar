@@ -20,7 +20,7 @@ Und was der Wachmann für Gefahr hält, muss keine Zähne haben. Der Körper rea
 
 Der Spruch ist nur das, was oben herausschaut. Darunter liegt schon einiges: zu wenig Schlaf, zu wenig im Magen, zu viel im Glas.[^schlaf]^,^[^hunger]^,^[^tunnel] Wenn vor den Würstchen noch vier Strophen gesungen werden, ist das ein Sicherheitsrisiko.
 
-Dazu kommt etwas, über das keiner redet: **Scham.** Wer sich bloßgestellt fühlt, will verschwinden. Und wenn das nicht geht, sollen die anderen verschwinden. Wut kann sich da besser anfühlen, denn sie macht einen wenigstens groß.[^scham]
+Dazu kommt etwas, worüber keiner redet: **Scham.** Wer sich bloßgestellt fühlt, will verschwinden. Und wenn das nicht geht, sollen die anderen verschwinden. Wut kann sich da besser anfühlen, denn sie macht einen wenigstens groß.[^scham]
 
 Und ganz unten liegt etwas von früher. Du hörst einen Satz über Mayonnaise. Er hört einen Satz von 1983.
 
@@ -90,7 +90,7 @@ Und wenn es doch brennt, wenn also jemand droht, wirft, schlägt, dir den Weg ve
 
 ## Wie lange dauert das?
 
-Länger, als alle glauben. Darum geht die Versöhnung nach fünf Minuten so oft schief: Beide reden schon wieder nett, und beide sind noch geladen. Gebt euch eine gute halbe Stunde, besser den Abend. Niemand muss um 20.05 Uhr eine Aussprache führen. Um 20.05 Uhr muss man höchstens den Stuhl aufheben.
+Länger, als alle glauben. Darum geht die Versöhnung nach fünf Minuten so oft schief: Beide reden schon wieder nett, und beide sind noch geladen. Gebt euch eine gute halbe Stunde, besser den Abend. (Zehn Minuten frische Luft reichen zum Abkühlen. Zum Aussprechen reichen sie nicht.) Niemand muss um 20.05 Uhr eine Aussprache führen. Um 20.05 Uhr muss man höchstens den Stuhl aufheben.
 
 ## Nachts um drei: Das Kopfkino
 

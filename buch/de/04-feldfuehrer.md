@@ -20,7 +20,7 @@ Er hat ein Video gesehen, und jetzt hat er einen Vortrag. Er kennt die Lösung f
 
 **Futter:** Gegenbeweise. Jede Zahl, die du nennst, verlängert den Abend um zwanzig Minuten.
 
-**Zähmsatz:** „Heute keine Politik. Sag lieber: Wie hättest du das mit unserem Dach gemacht?“
+**Zähmsatz:** „Politik halt ich heute nicht aus. Wie hättest du eigentlich das mit unserem Dach gemacht?“
 
 **Warum das wirkt:** Er bekommt Beachtung für etwas, das er wirklich kann. Stell die Frage nur, wenn du die Antwort hören willst. Gespieltes Interesse merkt er.
 

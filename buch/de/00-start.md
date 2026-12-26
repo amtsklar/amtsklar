@@ -10,7 +10,7 @@ Dieses Buch ist für genau diesen Moment. Und für die vier Wochen davor.
 
 **Was es kann:** dir helfen, dass du ruhiger hinfährst, klarer antwortest und früher heimkommst. Mit Sätzen, die du wörtlich benutzen kannst, und mit einer Formel, die man sich auch nach zwei Gläsern Sekt noch merkt.
 
-**Was es nicht kann:** andere Menschen umbauen. Das haben schon ganze Generationen von Schwiegertöchtern versucht.
+**Was es nicht kann:** andere Menschen umbauen. Das haben schon ganze Generationen von Schwiegertöchtern versucht. Die Schwiegermütter sind unverändert im Einsatz.
 
 Das ist die unbequeme Nachricht gleich zu Beginn: Du zähmst nicht den Onkel. Du zähmst die Situation. Du bestimmst, was du fütterst, wie lange du bleibst und wo die Tür ist. Erstaunlich oft reicht das.
 

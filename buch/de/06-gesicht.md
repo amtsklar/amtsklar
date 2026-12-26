@@ -8,7 +8,7 @@ Die wichtigste Regel dazu: **Wer sein Gesicht zu verlieren droht, gibt selten na
 
 ## Dein Gesicht: sieben Wege, würdevoll zu bleiben
 
-**1. Werd langsamer, nicht lauter.** Wer eine Pause aushält, wirkt sicher. Auch wenn innen gerade die Feuerwehr ausrückt.
+**1. Werd langsamer, nicht lauter.** Wer eine Pause aushält, wirkt sicher. Auch wenn innen gerade jemand den Feuerlöscher sucht und nur die Gebrauchsanweisung findet.
 
 **2. Sag weniger.** Nach dem dritten Satz verteidigst du dich. Bei der Quiche hätte ich nach „Ich glaub, die ist für mich“ den Mund halten können. Dann wäre das Fest ruhiger gewesen und dieses Buch dünner.
 
