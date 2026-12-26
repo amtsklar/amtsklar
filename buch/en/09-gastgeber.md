@@ -1,6 +1,6 @@
 # For Hosts: You Are Not a Hotel
 
-It's 11 p.m. The kitchen looks like it was hosted by raccoons, and you're standing in the middle of it with a dish towel. From the living room somebody says, "Well, that was nice."
+It's 11 p.m. Every pot you own is dirty, plus one you've never seen before, and you're standing in the middle of it with a dish towel. From the living room somebody says, "Well, that was nice."
 
 If you know this scene, this chapter is for you. If you're the one in the living room, it's especially for you.
 

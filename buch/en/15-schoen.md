@@ -37,7 +37,7 @@ Maybe he'll be a man who talks too loud right to the end. But maybe he's also th
 
 And maybe nothing happens at all. The two from the quiche story have yet to pleasantly surprise me even once. Some people you don't change. I'd settle for quiche.
 
-On the drive home, I think: Man. Those two still have a lot to learn in life. It's a wonderful feeling, being above it all. You can check it on the speedometer, by the way. People who are truly above it all don't do ninety-five.
+On the drive home, I think: Man, those two have a lot to learn. It's a wonderful feeling, being above it all. You can check it on the speedometer, by the way. People who are truly above it all don't do ninety-five.
 
 ## Your Goals for Next Year
 
@@ -73,7 +73,7 @@ You don't have to get it all done in one holiday. Give it five years. There's a 
 
 **Year three.** The two jealous ones leave at seven, too.
 
-**Year four.** Pete makes his crack and looks over at you. You pass the rolls. He seems a little let down.
+**Year four.** Your own Uncle Pete makes his crack and looks over at you. You pass the rolls. He seems a little let down.
 
 **Year five.** Your cousin's new boyfriend is at the table. He's pale. He corners you by the coats and whispers, "How do you *do* this?"
 

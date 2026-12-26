@@ -38,7 +38,7 @@ So here's what I know now:
 
 > **You can't get rid of the asshole. But you can stop catering.**
 
-The rest of this book is about how to stick to that while he's grinning.
+That sounds easy until he grins. Hence the other fifteen chapters.
 
 ## So Who's Noel Truce?
 

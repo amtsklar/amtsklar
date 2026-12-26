@@ -106,9 +106,9 @@ You remember: two quiches, one grin, and a word that's now on a book cover. Here
 - **M:** present. Tone needs work. Also, this book defines "asshole" as a behavior, not a person. The behavior was sitting across from me, grinning.
 - **E:** missed it. I went into overtime.
 
-And watch out for the move her husband made. One second we're talking about her tone. The next, we're talking about whether I'm lazy. She was on trial, and now I am. The minute you start listing your wineglasses, you've lost. (I know. You've read the list.) Better: "Happy to talk about that. Right now we were talking about the tone."
+And watch out for the move her husband made. One second we're talking about her tone. The next, we're talking about whether I'm lazy. She was on trial, and now I am. The minute you start listing your wineglasses, you've lost. (I know. You've read the list.) Better: "Happy to talk about that later. Right now we're talking about how she said it."
 
-With the formula, even the beginning would have sounded different: "Right, that makes two of us with no bacon. Let's put it in the middle. And please talk to me like a normal person." Three sentences, and we both would've had quiche.
+With the formula, even the beginning would have sounded different: "Oh, so there are two of us who don't eat bacon. Let's put it in the middle. And next time, just ask me." Three sentences, and we both would've had quiche.
 
 Do I regret what I said? No. Do I recommend it? Also no.
 

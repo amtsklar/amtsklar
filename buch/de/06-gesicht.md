@@ -6,34 +6,6 @@ Der Soziologe Erving Goffman hat dieses „Gesicht“ schon 1955 beschrieben: da
 
 Die wichtigste Regel dazu: **Wer sein Gesicht zu verlieren droht, gibt selten nach. Meistens legt er nach.** Das gilt für Peter genauso wie für dich.
 
-## Dein Gesicht: sieben Wege, würdevoll zu bleiben
-
-**1. Werd langsamer, nicht lauter.** Wer eine Pause aushält, wirkt sicher.
-
-**2. Sag weniger.** Nach dem dritten Satz verteidigst du dich. Bei der Quiche hätte ich nach „Ich glaub, die ist für mich“ den Mund halten können. Dann wäre das Fest ruhiger gewesen und dieses Buch dünner.
-
-**3. Gib den wahren Teil zu.** „Stimmt, ich komm immer zu spät.“ Damit ist die Luft raus. Über etwas, das du selbst schon gesagt hast, kann dich keiner mehr stolpern lassen.
-
-**4. Lach über dich, nicht über ihn.** „Kochen kann ich wirklich nicht. Aber ihr habt es bisher alle überlebt.“ Mach das nur bei Dingen, die dir nicht wehtun, sonst wirst du zum Hofnarren.
-
-**5. Benenn es, wenn man es dir ansieht.** Rot geworden? Tränen? „Das hat mich jetzt erwischt. Ich hol mir ein Wasser.“ Du verlierst dein Gesicht nicht, weil du etwas fühlst.
-
-**6. Red nicht für das Publikum.** Du musst den Tisch nicht überzeugen. Die meisten hoffen ohnehin nur, dass jemand das Thema wechselt.
-
-**7. Geh, bevor du musst.** Wer erst nach dem Brüllen geht, vergisst den Mantel.
-
-**Der Nächstes-Jahr-Test:** Stell dir vor, dein Satz wird beim nächsten Fest nacherzählt. Willst du dann der sein, der ihn gesagt hat? Falls ja: raus damit. Falls nein: Kartoffelsalat.
-
-## Und wenn du schon explodiert bist?
-
-Dann hast du nicht dein Gesicht verloren, sondern kurz deine Nerven. Es kommt darauf an, was du danach tust.
-
-> „Das war zu laut. Der Ton tut mir leid. In der Sache bleib ich dabei.“
-
-(Das reicht, wenn nur die Lautstärke falsch war. Waren auch die Worte falsch, lass den letzten Satz weg und lies Kapitel 13.)
-
-Eine Entschuldigung für den Ton ist kein Rückzug in der Sache. Wer zurückkommt und das sagen kann, steht am Ende besser da als der, der nie laut wurde und seit Mai schmollt.
-
 ## Aus meinem Beruf: Der Mann in der Badehose
 
 Sommer 2003, die große Hitze. Ein Bewerber hatte ein paar Tage vorher angerufen und einen Termin ausgemacht. Er hatte also Zeit, sich etwas zu überlegen. Zum Beispiel ein T-Shirt.
@@ -53,6 +25,28 @@ Dreht sich um und geht. Die Freundin auch.
 Ich führe solche Gespräche seit vielen Jahren, und es war das schrägste von allen. Aber eins muss ich ihm lassen: Er hatte kein Hemd, keine Schuhe und keine Unterlagen, und trotzdem hat er sein Gesicht nicht verloren. Es war das Einzige, was er dabeihatte.
 
 Wer vor Publikum gefragt wird, was das für eine Art ist, zieht sich nicht um. Er geht. Das gilt auch für Leute mit Hemd.
+
+## Dein Gesicht: vier Dinge, die auch mit Hemd gehen
+
+**Sag weniger.** Wer eine Pause aushält, wirkt sicher, und nach dem dritten Satz verteidigst du dich. Bei der Quiche hätte ich nach „Ich glaub, die ist für mich“ den Mund halten können. Dann wäre das Fest ruhiger gewesen und dieses Buch dünner.
+
+**Gib den wahren Teil zu.** „Stimmt, ich komm immer zu spät.“ Damit ist die Luft raus. Über etwas, das du selbst schon gesagt hast, kann dich keiner mehr stolpern lassen.
+
+**Benenn es, wenn man es dir ansieht.** Rot geworden? Tränen? „Das hat mich jetzt erwischt. Ich hol mir ein Wasser.“ Danach reden die anderen leiser, und du hast ein Wasser.
+
+**Geh, bevor du musst.** Wer erst nach dem Brüllen geht, vergisst den Mantel.
+
+**Der Nächstes-Jahr-Test:** Stell dir vor, dein Satz wird beim nächsten Fest nacherzählt. Willst du dann der sein, der ihn gesagt hat? Falls ja: raus damit. Falls nein: Kartoffelsalat.
+
+## Und wenn du schon explodiert bist?
+
+Dann hast du nicht dein Gesicht verloren, sondern kurz deine Nerven. Es kommt darauf an, was du danach tust.
+
+> „Das war zu laut. Der Ton tut mir leid. In der Sache bleib ich dabei.“
+
+(Das reicht, wenn nur die Lautstärke falsch war. Waren auch die Worte falsch, lass den letzten Satz weg und lies Kapitel 13.)
+
+Eine Entschuldigung für den Ton ist kein Rückzug in der Sache. Wer zurückkommt und das sagen kann, steht am Ende besser da als der, der nie laut wurde und seit Mai schmollt.
 
 ## Sein Gesicht: Bau ihm eine Brücke
 

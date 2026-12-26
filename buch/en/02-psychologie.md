@@ -74,7 +74,7 @@ Before you hire somebody, you call a reference. Uncle Pete got his seat without 
 >
 > **Linda:** "I didn't say that."
 
-On paper, I'd have to pass. But any recruiter will tell you: the reference is in the pause.
+Any recruiter will tell you: the reference is in the pause.
 
 ## The Favorite: "They Always Liked You Better"
 

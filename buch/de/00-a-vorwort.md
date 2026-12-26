@@ -38,7 +38,7 @@ Seitdem weiß ich:
 
 > **Du wirst das Arschloch nicht los. Aber du kannst aufhören, es zu füttern.**
 
-Der Rest dieses Buches handelt davon, wie man das durchhält, wenn er grinst.
+Das klingt einfach, bis er grinst. Darum hat dieses Buch noch fünfzehn Kapitel.
 
 ## Und wer ist Noel Truce?
 

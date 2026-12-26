@@ -26,4 +26,4 @@ Megan, Pete's niece, had cooked the turkey. It was the turkey that had started i
 
 So why does a grown man walk out on a turkey? And how do you sit down at that table again a year later, when everybody can see the driveway from their chair?
 
-That's what this book is about, along with parking.
+That's what this book is about. That and parking.

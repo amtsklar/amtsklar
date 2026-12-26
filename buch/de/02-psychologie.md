@@ -98,9 +98,9 @@ Vierzig Jahre lang hat Vater den Braten angeschnitten. Jetzt steht der Schwieger
 
 Vater setzt sich nicht hin. Vater wird sich heute überhaupt nicht mehr hinsetzen.
 
-Da sind zwei Dinge auf einmal passiert. Das erste: Jeder Mensch muss irgendwo dazugehören,[^dazu] und Familien sortieren sich um. Kinder werden Chefs, Eltern werden alt, neue Leute bringen ihr eigenes Messer mit. Dahinter steckt immer dieselbe leise Frage: *Bin ich hier noch wichtig?*
+Da sind zwei Dinge auf einmal passiert. Das erste: Jeder Mensch muss irgendwo dazugehören,[^dazu] und Familien sortieren sich um. Kinder werden Chefs, Eltern werden alt, neue Leute bringen ihr eigenes Messer mit. Dahinter steckt oft dieselbe leise Frage: *Bin ich hier noch wichtig?*
 
-Das zweite ist der Trotz. Psychologen nennen ihn Reaktanz: Wir wehren uns, wenn wir das Gefühl haben, jemand nimmt uns die Freiheit.[^trotz] Bei Dreijährigen heißt es Trotzphase, bei Onkeln Charakter. Darum macht auch „Hör endlich auf mit der Politik!“ oft alles schlimmer.
+Das zweite ist der Trotz. Psychologen nennen ihn Reaktanz: Wir wehren uns, wenn wir das Gefühl haben, jemand nimmt uns die Freiheit.[^trotz] Darum macht auch „Hör endlich auf mit der Politik!“ oft alles schlimmer.
 
 Zwei Sätze hätten den Braten gerettet. Vorher: „Schneidest du an? Keiner kann das wie du.“ Und wenn der Trotz schon da ist, eine echte Wahl: „Willst du schneiden oder den Wein aufmachen?“ Dir ist beides recht, und er hat entschieden.
 

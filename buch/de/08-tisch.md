@@ -125,7 +125,7 @@ In jeder Familie bleibt man das, was man mit zwölf war: der Faule, die Brave, d
 
 ## 8. Der Klassiker ohne Thema
 
-Manchmal geht es um gar nichts. Zum Beispiel darum, wie man die Spülmaschine richtig einräumt. In Nordrhein-Westfalen ist das laut einer Umfrage der häufigste Haushaltsstreit unter Paaren.[^spuel] Es gibt genau eine richtige Art, und in jedem Haushalt wohnen zwei Leute, die sie kennen. Um Teller geht es dabei selten. Meistens ist jemand müde, hungrig oder hört noch immer ein altes „Du hörst mir nie zu“.
+Manchmal geht es um gar nichts. Zum Beispiel darum, wie man die Spülmaschine richtig einräumt. In Nordrhein-Westfalen ist das laut einer Umfrage der häufigste Haushaltsstreit unter Paaren.[^spuel] Es gibt genau eine richtige Art, und in jedem Haushalt wohnen zwei Leute, die sie kennen. Um Teller geht es dabei selten. Meistens ist jemand müde, hungrig oder hat das Gefühl, dass ihm sowieso keiner zuhört.
 
 **Satz:** „Ich glaub, wir sind beide fertig. Machen wir zehn Minuten Pause?“
 
@@ -181,7 +181,7 @@ Das erste „So“ ist allerdings nur die Vorwarnung. Zwischen ihm und dem Auto 
 
 Emil kreischt vor Lachen. Oma sagt, es war Wein. Sie war dabei. Peter war noch nicht geboren.
 
-Zwölf Minuten ist es her, dass Peter das mit dem Schreiben gesagt hat, trotz Anruf. Zwölf Minuten, dass Lena ihren Satz gesagt hat, zweimal, und dann nach dem Baum gefragt hat. Ihr Herz klopft immer noch.
+Zwölf Minuten ist das mit dem Schreiben her. Lena hat ihren Satz gesagt, zweimal, und dann nach dem Baum gefragt. Ihr Herz klopft immer noch.
 
 Auf dem Tisch stehen zwei Schüsseln Kartoffelsalat. Eine mit Mayonnaise, eine mit Brühe. Gerda hat sie hingestellt, ohne ein Wort darüber zu verlieren, und seit einer Stunde beobachten alle, wer sich woraus nimmt.
 

@@ -83,7 +83,7 @@ Spielen wir die Szene noch einmal. Peter steht, der Stuhl liegt, und diesmal wol
 
 Vielleicht geht Peter trotzdem. Aber er geht langsamer, und er nimmt den Mantel mit.
 
-(Hat jemand getrunken und den Autoschlüssel in der Hand, bietet ihm einer, den er mag, ein Taxi oder das Sofa an. Fährt er trotzdem, ruft ihr die Polizei.)
+(Will einer betrunken ans Steuer, ist die Szene vorbei: Taxi oder Sofa. Fährt er trotzdem, ruft ihr die Polizei.)
 
 Und du? Für dich selbst reichen drei Dinge: beide Füße auf den Boden, drei Atemzüge, bei denen du länger aus- als einatmest, und die Frage, ob es wirklich brennt oder nur laut ist. Liegt der böse Satz schon auf der Zunge, geh aufs Klo. Das ist der einzige Raum, in den dir keiner nachkommt, es sei denn, du hast Kinder.
 

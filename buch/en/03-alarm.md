@@ -20,17 +20,17 @@ Here's last year again, right before the storm door. Megan brings out the turkey
 
 **Inside Megan:** *Again. In front of everybody. I'm thirty-four, and I'm on trial for a turkey. Linda's looking away. Of course she's looking away. My hands are shaking, please don't let anyone see. Say something. Say anything. "You have no idea what you're talking about." Now he's getting up. Now it's my fault again.*
 
-**Inside Pete:** *That was funny. Why is nobody laughing? They used to laugh. "No idea." She says that in front of the kids. Forty years I worked, and I have no idea. They're all staring at me. I need to get out of here. Hat. Door. Truck. Why is there a Subaru.*
+**Inside Pete:** *That was funny. Why is nobody laughing? They used to laugh. "No idea." She says that in front of the kids. Forty years I worked, and I have no idea. They're all staring at me. I need to get out of here. Cap. Door. Truck. Why is there a Subaru.*
 
 Two people, one turkey, and each of them is sure the other one's winning.
 
 That doesn't make it fifty-fifty. Pete started it, and his crack was mean. But if you know there may be an embarrassed person inside the loud one, you've got a half-second head start.
 
-## What Was Already Piled Up
+## What Was Already Under There
 
 ![A small casserole floats above the waterline, with a gigantic iceberg hanging below it.](bilder/{L}/eisberg.png)
 
-The remark is just the last straw. The pile was there before anybody sat down: not enough sleep, not enough lunch, and in plenty of families, too much bourbon.[^sleep]^,^[^hunger]^,^[^myopia] (Pete, for the record, was on coffee. Greg wouldn't have moved the cars otherwise.) A two o'clock dinner that's served at five is a safety hazard.
+The remark is just the tip. The rest was there before anybody sat down: not enough sleep, not enough lunch, and in plenty of families, too much bourbon.[^sleep]^,^[^hunger]^,^[^myopia] (Pete, for the record, was on coffee. Greg wouldn't have moved the cars otherwise.) A two o'clock dinner that's served at five is a safety hazard.
 
 At the very bottom there's **shame.** People who feel exposed want to disappear. If they can't, some of them would like everybody else to.[^shame] You hear a remark about a turkey. He hears one from 1983.
 
@@ -65,7 +65,7 @@ Let's run it again. Pete's on his feet, and this time everybody wants to help.
 >
 > *(Cut. In the history of calming down, that has never been how it started. Again.)*
 >
-> **Josh:** "Technically, the USDA says…"
+> **Josh,** Megan's husband: "Technically, the USDA says…"
 >
 > *(Cut. The professor can't come to the phone. Every argument goes to the guard, and to him it's an attack.)*
 >
@@ -83,7 +83,7 @@ Let's run it again. Pete's on his feet, and this time everybody wants to help.
 
 Maybe Pete still leaves. But he leaves slower, he takes his glasses, and he gets out of the driveway.
 
-(If somebody's been drinking and he's got his keys, someone he likes offers him a ride. If he drives anyway, call 911.)
+(If he's drunk and reaching for his keys, the scene is over: a ride or the couch. If he drives anyway, call 911.)
 
 And you? For yourself, three things are enough: both feet on the floor, three breaths that are longer going out than coming in, and the question of whether something's really on fire or just loud. If the mean line's already on the tip of your tongue, go to the garage fridge. No trip to the garage fridge has ever been questioned.
 
@@ -103,7 +103,7 @@ But dining rooms never had a scale. Until now.
 | **Category 1** | Somebody mentions a year. |
 | **Category 2** | "You're just like your mother." Your mother is right there. |
 | **Category 3** | Three people are talking, none are listening, and Greg has gone to check on the grill. It's November. There is no grill. |
-| **Category 4** | "Fine! We'll just go, then!" |
+| **Category 4** | "Fine! Kids, get your shoes on!" |
 | **Category 5** | The driveway. |
 
 Up to a storm warning, keep eating. At Category 1, change the subject. At Category 2, no more jokes, just short sentences. At Category 3, go get some air. At Category 4, let them go, and find out who's blocking the driveway.

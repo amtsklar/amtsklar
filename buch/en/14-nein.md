@@ -45,7 +45,7 @@ Feeling guilty is normal. It shows up even when you're doing everything right.
 
 ## When Contact Ends Completely
 
-This is more common than anyone admits at the holidays. In a US survey of more than 1,300 adults, 27 percent said they had cut off contact with a relative.[^pillemer] In another large American study, which used a broader definition than zero contact, about 6 percent of adult children had been estranged from their mothers at some point and 26 percent from their fathers. Most of them later reconnected: 81 percent with their mothers, 69 percent with their fathers.[^reczek] So you're not alone in this, and it doesn't have to be forever, though it can be.
+This is more common than anyone admits at the holidays. In a US survey of more than 1,300 adults, 27 percent said they had cut off contact with a relative.[^pillemer] And in another large American study, which used a broader definition than zero contact, most adult children who had been estranged from a parent later reconnected: 81 percent with their mothers, 69 percent with their fathers.[^reczek] So you're not alone in this, and it doesn't have to be forever, though it can be.
 
 Sometimes going no-contact is the healthiest way out, and sometimes it's a door you wish you'd left open a crack. Often you don't find out which until later. If you're thinking about it, talk first with someone outside the family: a friend, a counselor, a therapist.
 

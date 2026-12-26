@@ -8,7 +8,7 @@ Das liegt selten am Kartoffelsalat.
 
 In einer YouGov-Umfrage von 2019 sagte rund ein Viertel der Deutschen, dass es zu Weihnachten immer oder gelegentlich Streit gibt.[^yougov] Am häufigsten kracht es mit dem Partner, knapp dahinter mit den Eltern. Und worüber? An erster Stelle steht **die Organisation der Feiertage.** Wer holt wen, wer kocht was, wer fährt wann wohin.
 
-Man kann das auch umgekehrt lesen: Die Mehrheit meldet keinen Streit. Frag dort mal den, der ständig den Müll rausbringt.
+Man kann das auch umgekehrt lesen: Die Mehrheit meldet keinen Streit. Vielleicht hat man den nicht erreicht, der gerade den Müll rausbringt.
 
 ## Die sechs Zutaten der Feiertagsexplosion
 
@@ -64,7 +64,7 @@ Vier Stunden lang antwortet niemand. Man sieht nur, wer es gelesen hat. Alle hab
 
 Peters Mantel hängt noch immer in Gerdas Garderobe. Er hat sich im Januar lieber einen neuen gekauft. Der Stuhl steht in der Ecke des Esszimmers, weil er seit damals wackelt, und Gerda stapelt Zeitungen darauf, damit sich keiner hinsetzt. Mit Lena, seiner Nichte, hat er seither nicht gesprochen. Zu seinem Geburtstag hat sie ihm geschrieben. Er hat einen Daumen geschickt. Vermitteln könnte Lenas Vater, der dritte von den Geschwistern. Aber der verbringt Weihnachten auf Teneriffa. Der Mann weiß, was er tut.
 
-Um 17.40 Uhr schreibt Jürgen, der Bruder von Lenas Mann, der seit seiner Scheidung immer mitkommt: *Passt.*
+Um 17.40 Uhr schreibt Jürgen: *Passt.* Er ist der Bruder von Lenas Mann und kommt seit seiner Scheidung immer mit.
 
 Um 17.41 Uhr schreibt Peter: *Mal sehen.*
 

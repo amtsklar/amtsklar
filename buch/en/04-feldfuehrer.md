@@ -20,7 +20,7 @@ He watched a video, and now he has a lecture. He knows how to fix the climate, t
 
 **Food:** counterevidence. Every statistic you cite adds twenty minutes to the evening.
 
-**Taming line:** "No politics today. Tell me instead: How would you fix our roof?"
+**Taming line:** "No politics today. But I've got a question about our roof."
 
 **Why it works:** He gets attention for something he's really good at. Only ask if you want to hear the answer, because he can smell fake interest.
 

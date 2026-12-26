@@ -7,7 +7,7 @@ On a boat, you talk through the docking before you're in the harbor. Who takes w
 ## Four Weeks Out: Three Honest Questions
 
 1. **Do I want to go?** Not: Do I have to? "Partly" is an acceptable answer.
-2. **What would make this a good holiday for me?** One sentence. "Take a walk with Dad and not fight with Greg" is a good goal. "Everybody finally loves each other" takes Hallmark ninety minutes, a snowstorm, and a golden retriever, and those people are paid.
+2. **What would make this a good holiday for me?** One sentence. "Take a walk with Dad and not fight with Greg" is a good goal. "Everybody finally loves each other" takes Hallmark ninety minutes, and those people are paid.
 3. **How many hours can I do before I become unbearable?** That number is the length of your visit.
 
 About question 3: shorter is often better. Four good hours beat three grim days. Nobody has ever said, "That was lovely, but I wish we'd had one more day of not speaking to each other."
@@ -44,7 +44,7 @@ Notice what's missing: an apology and an explanation. The gifts are a question, 
 
 **Grandma:** Who is this
 
-**Linda:** Mom it's the family group
+**Linda:** Mom it's the group chat
 
 **Grandma:** I am at the store
 
@@ -62,13 +62,9 @@ Forty-one messages, and the potatoes are still an open position. So don't ask th
 
 ## Two Weeks Out: Find Your Allies
 
-Every family has at least one person who rolls their eyes at the same moment you do. Call them.
+Every family has at least one person who rolls their eyes at the same moment you do. Call them, and agree on who steps in for whom. It's much easier to defend someone else than yourself.
 
-Agree on three things:
-
-- **A code phrase** for "rescue me." Subtle but unmistakable. "Have you seen my keys?" is good. "Mayday" is not. Neither is "Have you seen my keys?" while you're holding them.
-- **Who steps in** when you're the target. It's much easier to defend someone else than yourself.
-- **Which bait you both ignore,** no matter what.
+You'll need a **code phrase** for "rescue me." "Have you seen my keys?" is good. "Mayday" is not. Neither is "Have you seen my keys?" while you're holding them.
 
 ## And the Difficult One? Call Him.
 
@@ -86,13 +82,11 @@ Good intentions ("This year I'll stay calm") last until roughly the appetizers. 
 - **If** my mother comments on what I'm eating, **then** I'll say, "I don't discuss that."
 - **If** I notice my voice getting louder, **then** I'll step outside for ten minutes.
 
-This format is well studied and clearly beats good intentions alone.[^ifthen]
-
-Three at most. Write them down and put the note in your pocket.
+This format is well studied and clearly beats good intentions alone.[^ifthen] Three at most, on a note in your pocket.
 
 ## If You're Flying In
 
-Fish and visitors stink after three days, said Benjamin Franklin, and he never shared an air mattress. A few rules from people who've done it:
+Fish and visitors stink in three days, said Benjamin Franklin, and he never shared an air mattress. A few rules from people who've done it:
 
 - **Rent the car.** Yes, your dad offered to pick you up. A person without a car is a hostage with a carry-on.
 - **Day one is for hugging, day two is for the holiday, day three is for leaving.** By day four, somebody will bring up your haircut.
@@ -141,7 +135,7 @@ If you're hosting, don't try to change the people. Change the setup. That sounds
 
 Have the kids make the place cards. Nobody argues with a place card that has a unicorn on it.
 
-The other four fixes are quicker. **The time:** lunch instead of dinner. **The alcohol:** slow it down, don't ban it. Food from the start, good nonalcoholic drinks on the table, hard liquor out of sight.[^alc] **The activity:** cookies, cards, old photos, a walk around the block. **The end:** It goes on the invitation. For many guests, "noon to five" is a relief.
+Eat at lunch instead of dinner, put out food and good nonalcoholic drinks from the start, and keep the hard liquor out of sight.[^alc] And put the end on the invitation. For many guests, "noon to five" is a relief.
 
 ## The Day Of
 

@@ -6,34 +6,6 @@ The sociologist Erving Goffman described this "face" back in 1955: the image of 
 
 If you keep one thing from this chapter, keep this: **People who are about to lose face rarely back down. Mostly, they double down.** That goes for Pete and for you.
 
-## Your Face: Seven Ways to Keep Your Dignity
-
-**1. Get slower, not louder.** If you can sit through a pause, you look confident.
-
-**2. Say less.** By the third sentence, you're defending yourself. With the quiche, I could have stopped after "I think that one's for me." Six words, and I was winning.
-
-**3. Admit the true part.** "It's true, I'm always late." That takes the air right out of it. Nobody can trip you with something you already said yourself.
-
-**4. Laugh at yourself, not at them.** "I followed the recipe. We're no longer speaking." But only about things that don't hurt.
-
-**5. If it shows, say so.** Turned red? Tears? "Wow, that one got me. I'm going to get some water." You don't lose face by having feelings.
-
-**6. Don't play to the audience.** You don't have to win over the table. Most of them are just hoping somebody changes the subject.
-
-**7. Leave before you have to.** Meaning before the yelling.
-
-**The next-year test:** Imagine your line being retold at next year's dinner. Do you want to be the one who said it? If yes, let it fly. If no: mashed potatoes.
-
-## What If You Already Blew Up?
-
-Then you didn't lose face. You lost your temper for a minute. What counts is what you do next.
-
-> "That was too loud. I'm sorry about my tone. I stand by what I said."
-
-(That's enough if only the volume was wrong. If the words were wrong, too, drop the last sentence and see Chapter 13.)
-
-Apologizing for your tone isn't backing down on the substance. Someone who can come back and say that ends up looking better than the person who never raised their voice and has been sulking since May.
-
 ## From My Day Job: The Man in the Swim Trunks
 
 Summer of 2003, a brutal heat wave. A candidate had called a few days ahead and set up an interview. So he'd had time to think about what to wear.
@@ -53,6 +25,28 @@ He turns around and leaves. So does the bikini.
 I've done this job for a lot of years, and that's still the strangest interview I've ever had. But I'll give him this: he had no shirt, no shoes, and no résumé, and he still didn't lose face. It was the only thing he'd brought.
 
 People with shirts do the same thing. Corner a man in front of an audience, and he won't go home and change. He'll just go.
+
+## Your Face: Four Things That Also Work with a Shirt On
+
+**Say less.** If you can sit through a pause, you look confident. By the third sentence, you're defending yourself. With the quiche, I could have stopped after "I think that one's for me." Six words, and I was winning.
+
+**Admit the true part.** "It's true, I'm always late." That takes the air right out of it. It's hard to trip you with something you already said yourself.
+
+**If it shows, say so.** Turned red? Tears? "Wow, that one got me. I'm going to get some water." Now the table's a little quieter, and you have water.
+
+**Leave before you have to.** Before the yelling, and before anybody parks behind you.
+
+**The next-year test:** Imagine your line being retold at next year's dinner. Do you want to be the one who said it? If yes, let it fly. If no: mashed potatoes.
+
+## What If You Already Blew Up?
+
+Then you didn't lose face. You lost your temper for a minute. What counts is what you do next.
+
+> "That was too loud. I'm sorry about my tone. I stand by what I said."
+
+(That's enough if only the volume was wrong. If the words were wrong, too, drop the last sentence and see Chapter 13.)
+
+Apologizing for your tone isn't backing down on the substance. Someone who can come back and say that ends up looking better than the person who never raised their voice and has been sulking since May.
 
 ## Their Face: Build Them a Bridge
 

@@ -60,7 +60,7 @@ Anger isn't a pressure cooker. It's a stray cat. Feed it once, and it's on the p
 
 ## The Driveway: Eleven Months Later
 
-In early November, Linda texts the family group: *Thanksgiving at my place, same as always?* With a little turkey after it.
+In early November, Linda texts the family group chat: *Thanksgiving at my place, same as always?* With a little turkey after it.
 
 For four hours, silence. This is a group that once produced sixty-one messages about a lost Tupperware lid.
 

@@ -58,13 +58,9 @@ Einundvierzig Nachrichten, und keiner ist für die Getränke zuständig. Frag al
 
 ## Zwei Wochen vorher: Verbündete suchen
 
-Es gibt in jeder Familie mindestens eine Person, die an derselben Stelle die Augen verdreht wie du. Ruf sie an.
+In jeder Familie verdreht mindestens einer an derselben Stelle die Augen wie du. Ruf ihn an und macht aus, wer wem beispringt. Es ist viel leichter, jemand anderen zu verteidigen als sich selbst.
 
-Vereinbart drei Dinge:
-
-- **Ein Codewort** für „Rette mich“. Unauffällig, aber eindeutig. „Hast du den Schlüssel gesehen?“ ist gut. „Ist noch Senf da?“ ist schlecht. Dann bekommst du Senf.
-- **Wer springt ein,** wenn es dich trifft? Es ist viel leichter, jemand anderen zu verteidigen als sich selbst.
-- **Wo steigt ihr beide nicht ein,** egal was kommt?
+Dazu braucht ihr ein **Codewort** für „Rette mich“. „Hast du den Schlüssel gesehen?“ ist gut. „Ist noch Senf da?“ ist schlecht. Dann bekommst du Senf.
 
 ## Und der Schwierige selbst? Ruf ihn an.
 
@@ -72,7 +68,7 @@ Das vergessen fast alle: Die ganze Familie redet **über** Onkel Peter, und kein
 
 > „Peter, ich freu mich auf dich. Eine Bitte: Politik halt ich dieses Jahr nicht aus. Bringst du dafür den Kindern Pokern bei?“
 
-Eine Freude, eine Bitte, eine Aufgabe. So hat es auch Lena in Kapitel 4 gemacht. Gestichelt hat er trotzdem, wie du weißt. Aber er stand mit einem Stollen vor der Tür, und sie hatte ihren Satz schon fertig. Er verliert vor niemandem das Gesicht. (Das gilt für Nervensägen. Wer dir Angst macht, bekommt keinen Anruf.)
+Eine Freude, eine Bitte, eine Aufgabe. So hat es auch Lena in Kapitel 4 gemacht. Gestichelt hat er trotzdem, wie du weißt. Aber er stand mit einem Stollen vor der Tür, und sie hatte ihren Satz schon fertig. Und am Telefon verliert keiner das Gesicht, denn es schaut keiner zu. (Das gilt für Nervensägen. Wer dir Angst macht, bekommt keinen Anruf.)
 
 ## Eine Woche vorher: Wenn-dann-Sätze
 
@@ -82,21 +78,17 @@ Gute Vorsätze („Dieses Jahr bleib ich ruhig“) halten ungefähr bis zur Vors
 - **Wenn** meine Mutter meinen Teller kommentiert, **dann** sag ich: „Darüber rede ich nicht.“
 - **Wenn** ich merke, dass meine Stimme lauter wird, **dann** geh ich zehn Minuten raus.
 
-Diese Bauart ist gut untersucht und schlägt den bloßen Vorsatz deutlich.[^wenndann]
+Diese Bauart ist gut untersucht und schlägt den bloßen Vorsatz deutlich.[^wenndann] Nimm höchstens drei und steck den Zettel ein.
 
-Nimm höchstens drei. Schreib sie auf und steck den Zettel ein.
+## Erst essen oder erst Bescherung?
 
-## Drei Tage, drei Gefahrenstufen
+In Amerika ist Weihnachten nach einem Tag vorbei. Wir haben zweieinhalb. Klärt für Heiligabend vorher diese eine Frage, denn am Tisch sitzen zwei Familien, und jede hält ihre Reihenfolge für ein Naturgesetz.
 
-In Amerika ist Weihnachten nach einem Tag vorbei. Wir haben zweieinhalb, und jeder ist auf seine Art gefährlich.
-
-- **Heiligabend:** höchste Erwartung, dünnste Nerven. Am Vormittag war noch jemand im Supermarkt. Klärt vorher eine einzige Frage: erst essen oder erst Bescherung? Am Tisch sitzen zwei Familien, und jede hält ihre Reihenfolge für ein Naturgesetz.
-- **Erster Feiertag:** Gans, Rotkohl, gute Bluse. Viel Sitzen. Plant den Spaziergang fest ein, und zwar bevor es dunkel wird, also ungefähr um elf.
-- **Zweiter Feiertag:** die Rundreise zur anderen Familie. Alle sind satt, keiner will noch. Hier reicht Kaffee und Kuchen, von drei bis fünf.
+Für den ersten Feiertag plant ihr den Spaziergang ein, und zwar bevor es dunkel wird, also ungefähr um elf. Am zweiten sind alle satt und keiner will noch. Da reicht Kaffee und Kuchen, von drei bis fünf.
 
 ## Der Stuhl: Drei Tage vorher
 
-Noch einmal zurück, drei Tage vor Heiligabend. Gerda hängt Peters alten Mantel hinaus an die Wäscheleine. Ein Jahr Garderobe, der riecht nach allen anderen Mänteln.
+Noch einmal zurück: Peter hat noch nicht geklingelt, und bis Heiligabend sind es drei Tage. Gerda hängt Peters alten Mantel hinaus an die Wäscheleine. Ein Jahr Garderobe, der riecht nach allen anderen Mänteln.
 
 Vorher leert sie die Taschen. Ein Hustenbonbon. Ein Einkaufschip. Ein Umschlag vom Finanzamt, schon aufgerissen. Sie hat ihn halb im Altpapier, da sieht sie, dass hinten etwas draufsteht. Es ist nicht Peters Schrift.
 
@@ -138,7 +130,7 @@ Wenn du Gastgeber bist, versuch nicht, die Menschen zu ändern. Ändere den Rahm
 
 Lass die Kärtchen von den Kindern malen. Mit einem Kärtchen, auf dem ein Einhorn ist, diskutiert niemand.
 
-Die anderen vier Schrauben gehen schneller. **Uhrzeit:** mittags statt abends. **Alkohol:** verlangsamen statt verbieten, also Essen von Anfang an, gutes Alkoholfreies auf den Tisch, Schnaps in den Schrank.[^alk] **Beschäftigung:** Plätzchen, Karten, alte Fotos, eine Runde um den Block. **Ende:** Es steht auf der Einladung. „Von 12 bis 17 Uhr“ ist für viele eine Erlösung.
+Feiert mittags statt abends, stellt von Anfang an Essen und gutes Alkoholfreies auf den Tisch und den Schnaps in den Schrank.[^alk] Und schreibt das Ende auf die Einladung. „Von 12 bis 17 Uhr“ ist für viele eine Erlösung.
 
 ## Am Tag selbst
 
