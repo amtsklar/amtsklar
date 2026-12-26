@@ -1,6 +1,6 @@
 # The Field Guide: Eight Species and How Not to Feed Them
 
-Purebreds are rare. Most people are mutts, and many of them are perfectly fine the rest of the year. The field guide helps with the part that matters most: spotting the pattern **before** you're in it.
+Nobody is just one of these, and many of them are perfectly fine the rest of the year. The field guide helps with the part that matters most: spotting the pattern **before** you're in it.
 
 Three things matter: its **food** (what makes the behavior bigger), a **taming line** (what makes it smaller), and a **new job** (where the same trait would come in handy). Say the taming line calmly, don't explain it, and help yourself to some mashed potatoes. As for why they do it, I'm guessing.
 
@@ -16,7 +16,7 @@ He watched twelve minutes of a forty-minute video, and now you're getting the ot
 
 **What may be behind it:** Maybe people used to line up at his desk for advice. Then he retired, and the phone went quiet. Being right is the replacement. So he doesn't hear disagreement as another opinion. He hears, "We don't need you anymore."
 
-**Food:** counterevidence. Every statistic you cite adds twenty minutes to the evening.
+**Food:** counterevidence. He eats it by the handful.
 
 **Taming line:** "No politics today. But I've got a question about our roof."
 
@@ -54,6 +54,8 @@ A dig only works as long as nobody asks what it means. Once somebody does, she h
 
 **New job:** final inspection, before the guests get there. She can spot a smudge on a wineglass from the hallway. Let her find it while it's still on the glass and not on you.
 
+You may recall that I met something similar over a quiche. You may also recall that I didn't say, "What do you mean by that?"
+
 ## 3. The Interrogator
 
 ![A man leans way in and shines a desk lamp in somebody's face.](bilder/{L}/verhoer.png)
@@ -74,7 +76,9 @@ He may be stepping right on something he knows nothing about. You're allowed to 
 >
 > **Him:** "Mine? …Huh. I'd have to think."
 
-Let him think. It's been years since anyone asked.
+Let him think.
+
+I ask people questions for a living, so I know the look on the other side of the table. The difference is that my people applied.
 
 **Food:** any answer with a date in it.
 
@@ -98,7 +102,7 @@ Here's her time sheet:
 | **Overtime** | yes, since 1994 |
 | **Complaint filed** | verbally, as a sigh |
 
-Before you roll your eyes: that time sheet is usually accurate. She really is doing everything alone. Somewhere along the way she probably learned that you're loved when you're useful. So she can't stop, and she can't ask, either, and the sigh is as close to a request as you're going to get.
+Before you roll your eyes: that time sheet is usually accurate. She really is doing everything alone. She can't stop, and she can't ask, either. The sigh is as close to a request as you're going to get.
 
 Meanwhile you're sitting there with your coffee, feeling like a thief. Guilt turns into annoyance pretty fast, and then you're both grumbling in separate rooms.
 
@@ -106,7 +110,7 @@ Meanwhile you're sitting there with your coffee, feeling like a thief. Guilt tur
 
 **Taming line:** Not "Can I help?" because a question can be turned down. Say "I'm doing the dishes, you're having some coffee," and have the water running before you finish the sentence.
 
-**New job:** management. She says what goes where, and she doesn't touch a thing. The first half hour will be agony for her.
+**New job:** management. She says what goes where, and she doesn't touch a thing. The first half hour will be agony for her. (According to one person at the quiche table, I'm the reason she exists. I refer you to my list of wineglasses.)
 
 ## 5. The Accountant
 
@@ -130,7 +134,7 @@ Your first instinct is to audit him. *You* paid for the drinks in 2011, and you 
 
 Pay the last line instead, if it's true: "I should have come to see you in the hospital." He never asked for that. He won't know which column to put it in.
 
-Then make him treasurer for the group gift. Nobody in this family has ever been paid back so fast.
+Then make him treasurer for the group gift.
 
 ## 6. The Drinker at Cruising Altitude
 
@@ -170,7 +174,7 @@ Last year it was leggings. The year before that, essential oils. Her brother doe
 
 Don't buy one to be nice. You won't close the sale. You'll open an account. Try "I don't mix family and money. But how are *you* doing?" Then wait, because the second half is the real question. She's selling to family because family is who's left.
 
-And next year, put her in charge of getting fourteen relatives to commit to a date. If anybody can close that, it's Tammy.
+And next year, put her in charge of getting fourteen relatives to commit to a date.
 
 ## 8. The Comedian at Your Expense
 
@@ -199,6 +203,8 @@ If you've always laughed along even though it hurt, so has practically everybody
 He runs on applause, and polite laughter counts. "I don't think that's funny" is all you need. Your voice is allowed to shake. Just skip the lecture. If the target is someone else, even better: "Leave her alone, Pete."
 
 If he's good with kids, give him the kids' table, within earshot, on one condition: no jokes about kids. It's the most honest audience in America. When something isn't funny, they say, "That wasn't funny."
+
+I've been this one, too, by the way. For exactly one joke. My wife handled it, and you'll get to watch in Chapter 11.
 
 ## What If He Never Used to Be Like This?
 

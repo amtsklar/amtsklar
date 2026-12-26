@@ -22,7 +22,7 @@ Ein Fest besteht nicht nur aus Kochen. Jemand hat daran gedacht, dass Emil Rosin
 >
 > **Bewerbungen:** nicht nötig. Sie wurden bereits ausgewählt.
 
-Ich bin lange im Geschäft, und diese Stelle bekomme ich nicht besetzt. Häng sie an den Kühlschrank, wo alle sie sehen.
+Häng sie an den Kühlschrank, wo alle sie sehen.
 
 ## Aufgaben verteilen, ohne zu betteln
 
@@ -56,7 +56,7 @@ Und zum ersten Mal seit Jahren gibt Bernd keine Note. Er hat keine Zeit. Er muss
 
 Nächstes Jahr bekommt er wieder die Soße. Und eine Uhrzeit.
 
-Lehnt er auch beim zweiten Mal ab, dann lass es gut sein. Dann ist er Gast, und für Gäste gilt Kapitel 5.
+Will deiner weder Soße noch Wein, dann lass es gut sein. Dann ist er Gast, und für Gäste gilt Kapitel 5.
 
 ## Weniger Fest
 
@@ -138,6 +138,6 @@ Gerda spült. Peter trocknet ab.
 
 „Ist doch nur Salat“, sagt Peter.
 
-Gerda zieht sich einen Küchenstuhl heran und setzt sich. Der große Topf steht noch in der Spüle. Sie wartet, was passiert.
+Gerda zieht sich einen Küchenstuhl heran und setzt sich. Der große Topf steht noch in der Spüle.
 
 Peter nimmt den Schwamm.

@@ -34,7 +34,7 @@ Seinen Chef hat Peter übrigens nie angeschrien. Den Wachmann kann man also erzi
 
 An Gerdas Tisch hatte jeder einen. Der von Lena griff an. Der von Peter flüchtete, ohne Mantel. Der von Gerda bot Würstchen an. Die anderen erstarrten und sahen eine Garderobe an, bis auf Emil, der war fünf und wollte etwas wissen.
 
-Bist du auch einmal erstarrt? Du hast das nicht beschlossen. Dein Körper stand auf der Bremse.[^starre] Der gute Satz kommt dann unter der Dusche, und nachts um drei hältst du die perfekte Rede. Peter ist sprachlos, und sogar Oma nickt.[^gruebeln]
+Bist du auch einmal erstarrt? Du hast das nicht beschlossen. Dein Körper stand auf der Bremse.[^starre] Der gute Satz kommt dann unter der Dusche, und nachts um drei hältst du die perfekte Rede. Peter ist sprachlos, und sogar Oma nickt. Ruhiger wirst du davon nicht, Grübeln hält den Ärger warm.[^gruebeln]
 
 ## Dieselben vierzig Sekunden, dritter Versuch
 

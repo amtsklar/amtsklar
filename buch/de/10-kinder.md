@@ -44,7 +44,7 @@ Um halb acht sagst du dann: „Die Kinder sind müde.“ Einen besseren Abschied
 
 ## Wenn die Großen streiten
 
-Kinder merken Streit lange, bevor er laut wird. Schlimm ist für sie nicht jede Meinungsverschiedenheit. Schlimm ist, wenn niemand erklärt, was los ist, und wenn es nie aufhört.
+Kinder merken Streit, lange bevor er laut wird. Schlimm ist für sie nicht jede Meinungsverschiedenheit. Schlimm ist, wenn niemand erklärt, was los ist, und wenn es nie aufhört.
 
 Drei Sätze danach:
 

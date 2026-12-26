@@ -97,8 +97,6 @@ Dreht sich um und geht. Die Freundin auch.
 
 Ich führe solche Gespräche seit vielen Jahren, und es war das schrägste von allen. Aber eins muss ich ihm lassen: Er hatte kein Hemd, keine Schuhe und keine Unterlagen, und trotzdem hat er sein Gesicht nicht verloren. Es war das Einzige, was er dabeihatte.
 
-Nimm dir ein Beispiel an ihm. Nicht an der Hose.
-
 ## Der Stuhl: Dieses Jahr, 19.40 Uhr
 
 Heiligabend, wieder bei Gerda. Abgemacht war drei. Um Viertel vor fünf klingelt es, und im Wohnzimmer wird es still. Lena geht aufmachen. Vor der Tür steht Peter mit einem Christstollen. Selbst gebacken. Man sieht es ihm an.
@@ -153,9 +151,7 @@ Stille. Jürgen hat mit einem Gegenschlag gerechnet und steht jetzt mit erhobene
 
 Hat er. Eine halbe Stunde später sitzen zwei erwachsene Männer in der Einfahrt im Auto, fahren nirgendwohin und vergleichen Stufe zwei mit Stufe drei.
 
-Erst der wahre Teil, dann die Bitte, dann ein Ausgang. Das „Na also!“ hat Tom sich verkniffen.
-
-Hast du gerade kein Auto da, geht auch: „Vielleicht hast du es anders gemeint.“ Schau, wie schnell er zugreift: „Nein, nein, ich mein ja nur die *Farbe*.“ Du musst es nicht glauben. Kommt derselbe Spruch wieder, ist die Tür zu. Und wer dich Jahr für Jahr erniedrigt, bekommt gar keine Tür. Da reicht „Nein, so nicht“, und dann gehst du.
+Erst der wahre Teil, dann die Bitte, dann ein Ausgang. Kommt derselbe Spruch nächstes Jahr wieder, ist die Tür zu. Und wer dich Jahr für Jahr erniedrigt, bekommt gar keine Tür. Da reicht „Nein, so nicht“, und dann gehst du.
 
 ## Noch einmal die Quiche, diesmal mit Formel
 
@@ -166,9 +162,9 @@ Du erinnerst dich: zwei Quiches, ein Grinsen, ein Wort, das jetzt auf einem Umsc
 - **H:** vorhanden, aber streng genommen eine Forderung und keine Grenze. Und dass „Arschloch“ in diesem Buch ein Verhalten ist und keine Person, hätte ich dazusagen können.
 - **M:** Weitergemacht habe ich. So war das M nur nicht gemeint. Nach zwei Sätzen wäre ich ein souveräner Mann ohne Quiche gewesen. Danach kamen noch drei.
 
-Und merk dir den Trick mit dem Bewirten. Eben ging es noch um ihren Ton. Einen Satz später geht es darum, ob ich faul bin. Der Spieß ist umgedreht, und wer jetzt seine Weingläser aufzählt, hat schon verloren. (Ich weiß. Du hast die Liste ja gelesen.) Besser: „Darüber können wir gern reden. Gerade ging es um den Ton.“
+Und merk dir den Trick mit dem Bewirten. Eben ging es noch um ihren Ton. Einen Satz später geht es darum, ob ich faul bin. Wer jetzt seine Weingläser aufzählt, hat schon verloren. (Ich weiß. Du hast die Liste ja gelesen.) Besser: „Darüber können wir gern reden. Gerade ging es um den Ton.“
 
-Mit Formel hätte schon der Anfang anders geklungen: „Stimmt, wir sind zwei ohne Speck. Stell sie doch in die Mitte. Und in dem Ton rede ich nicht weiter.“ Und jeder von uns hätte sein Stück gehabt.
+Mit Formel: „Stimmt, wir sind zwei ohne Speck. Stell sie doch in die Mitte. Und in dem Ton rede ich nicht weiter.“ Und jeder von uns hätte sein Stück gehabt.
 
 Bereue ich meine Sätze? Nein. Empfehle ich sie? Auch nicht.
 

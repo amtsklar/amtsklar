@@ -20,7 +20,7 @@ Er hat ein Video gesehen, und jetzt hat er einen Vortrag. Er kennt die Lösung f
 
 **Zähmsatz:** „Politik halt ich heute nicht aus. Wie hättest du eigentlich das mit unserem Dach gemacht?“
 
-**Neue Stelle:** Gutachter für das Dach. Die Besichtigung findet vor Ort statt, also draußen.
+**Neue Stelle:** Gutachter für das Dach. Die Besichtigung ist draußen und beginnt sofort.
 
 Ein Geständnis: Ich handle in meiner Freizeit mit Optionen. Falls du dazu eine Frage hast: Bitte nicht. Ich würde antworten.
 
@@ -98,7 +98,7 @@ In meinem Beruf würde man ihr zuerst den Stundenzettel abnehmen:
 | **Überstunden** | ja, seit 1994 |
 | **Beschwerde eingereicht** | mündlich, als Seufzen |
 
-Bevor du die Augen verdrehst: Der Zettel stimmt meistens. Sie macht wirklich alles allein. Vermutlich hat sie irgendwann gelernt, dass man geliebt wird, wenn man nützlich ist. Darum kann sie nicht aufhören und auch nicht bitten, und das Seufzen ist das Nächste an einer Bitte, was du bekommen wirst.
+Bevor du die Augen verdrehst: Der Zettel stimmt meistens. Sie macht wirklich alles allein. Sie kann nicht aufhören und auch nicht bitten, und das Seufzen ist das Nächste an einer Bitte, was du bekommen wirst.
 
 Du sitzt inzwischen mit deinem Kaffee da und fühlst dich wie ein Dieb. Aus der Schuld wird schnell Ärger, und dann schimpft ihr beide leise in verschiedenen Zimmern.
 
@@ -187,6 +187,8 @@ Er hat vier Witze. In dreien kommst du vor, in keinem er.
 Er lebt von Applaus, und dazu zählt auch höfliches Mitlachen. Mehr als „Ich find's nicht lustig“ brauchst du nicht, ohne Zittern, ohne Vortrag. Trifft es jemand anderen, noch besser: „Lass sie in Ruhe, Peter.“
 
 Mag er Kinder, dann gib ihm den Kindertisch, in Hörweite und mit einer Bedingung: keine Witze über Kinder. Es ist das ehrlichste Publikum, das es gibt. Wenn etwas nicht lustig war, sagen sie: „Das war nicht lustig.“
+
+Ich war übrigens auch schon einer. Einen Witz lang. Meine Frau hat das geregelt, nachzulesen in Kapitel 11.
 
 ## Und wenn er früher ganz anders war?
 

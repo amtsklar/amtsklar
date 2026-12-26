@@ -56,7 +56,7 @@ Ein Mann sitzt seit Jahrzehnten am Kopfende, und keiner hat je ein Gespräch mit
 >
 > **Ich:** „Wo sehen Sie Ihre Stärken?“
 >
-> **Peter:** „Wo nicht?“
+> **Peter:** „Haben Sie was zum Schreiben?“
 >
 > **Ich:** „Und Ihre Schwächen?“
 >
@@ -80,7 +80,7 @@ Ein Mann sitzt seit Jahrzehnten am Kopfende, und keiner hat je ein Gespräch mit
 
 Ich hätte ihm freundlich abgesagt. Er wäre trotzdem gekommen, um halb drei.
 
-Aber wer viele solche Gespräche führt, achtet irgendwann auf die Stelle, an der einer nichts mehr sagt. Bei Peter ist das der Mantel.
+Aber wer viele solche Gespräche führt, achtet irgendwann auf die Stelle, an der einer nichts mehr sagt.
 
 ## Das Lieblingskind: „Dich hatten sie immer lieber“
 

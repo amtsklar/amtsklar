@@ -8,7 +8,7 @@ It's rarely about the casserole.
 
 In late November 2024, 72 percent of American adults in a national poll said they hoped to avoid discussing politics with family over the holidays. Thirty-eight percent said they were avoiding relatives they disagree with.[^politics]
 
-Two years later, another poll asked people whether they expected an actual political argument at their Thanksgiving. Ten percent did.[^yougov] Different years, different questions. Either we've gotten better at changing the subject, or we've gotten better at lying to pollsters.
+Two years later, another poll asked people whether they expected an actual political argument at their Thanksgiving. Ten percent did.[^yougov] Different years, different questions, so don't hold them up against each other.
 
 Which leaves the fights the pollsters don't ask about. Who's hosting. Who hosted last time. What "I'll bring something" means. Whether two o'clock means two o'clock.
 
@@ -68,13 +68,13 @@ It's not your fault. But you happen to be sitting at one of the spots where the 
 | Whether everyone gets along | Who you sit next to |
 | The last thirty years | The next thirty seconds |
 
-The left column is what we talk about for the entire drive there. The right column is what the rest of this book is about.
+The left column is what we talk about for the entire drive there. The right column is the rest of this book.
 
 ## Can't I Just Blow Off Some Steam?
 
 "I just need to let it out!" sounds healthy. The research says otherwise: things that **calm** the body, like breathing and relaxation, bring anger down. Things that rev it up, on average, don't.[^steam]
 
-Punch a pillow for an hour, and you don't come out calm. You come out sweaty, mad, and in the market for a pillow.
+Punch a pillow for an hour, and you don't come out calm.
 
 ## The Driveway: Eleven Months Later
 

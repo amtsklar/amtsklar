@@ -95,8 +95,6 @@ He turns around and leaves. So does the bikini.
 
 I've done this job for a lot of years, and that's still the strangest interview I've ever had. But I'll give him this: he had no shirt, no shoes, and no résumé, and he still didn't lose face. It was the only thing he'd brought.
 
-Learn from him. Just not about the trunks.
-
 ## The Driveway: This Year, 4:40 p.m.
 
 Thanksgiving, back at Linda's. At a quarter to two, a pickup rolls past the house, slowly. Then it rolls past again.
@@ -109,7 +107,7 @@ Megan opens the door. "You're early."
 
 That's it for almost three hours. At 4:40 the food finally hits the table, late again, and he says across it to Megan: "Nobody makes a living writing. Get a real job."
 
-**T:** *Water. Feet. The one thing I asked him on the phone. He made it almost three hours. Okay, Megan, you're mad.*
+**T:** *Water. Feet. The one thing I asked him on the phone. He almost made it to the pie. Okay, Megan, you're mad.*
 
 **A:** "I know you worry about me."
 
@@ -151,9 +149,7 @@ Silence. Greg was braced for a counterpunch, and now he's sitting there with his
 
 It does. Half an hour later, two grown men are sitting in a parked car in the driveway, going nowhere, comparing level two to level three.
 
-The true part first, then the line, then somewhere to go. The one thing he kept to himself was "There, was that so hard?"
-
-If you don't have a car handy, try "Maybe you didn't mean it that way." Watch how fast he takes it. "No, no, I just meant the *color*." You don't have to believe it. If the same crack comes back, the door's closed. And if somebody humiliates you year after year, there's no door at all. "No, not like this" is plenty, and then you leave.
+The true part first, then the line, then somewhere to go. If the same crack comes back next year, the door's closed. And if somebody humiliates you year after year, there's no door at all. "No, not like this" is plenty, and then you leave.
 
 ## The Quiche Again, This Time with the Formula
 
@@ -164,9 +160,9 @@ You remember: two quiches, one grin, and a word that's now on a book cover. Here
 - **M:** present. Tone needs work. Also, this book defines "asshole" as a behavior, not a person. The behavior was sitting across from me, grinning.
 - **E:** missed it. I could have stopped after "I think that one's for me." Six words, and I was winning.
 
-And watch out for the move her husband made. One second we're talking about her tone. The next, we're talking about whether I'm lazy. She was on trial, and now I am. The minute you start listing your wineglasses, you've lost. (I know. You've read the list.) Better: "Happy to talk about that later. Right now we're talking about how she said it."
+And watch out for the move her husband made. One second we're talking about her tone. The next, we're talking about whether I'm lazy. The minute you start listing your wineglasses, you've lost. (I know. You've read the list.) Better: "Happy to talk about that later. Right now we're talking about how she said it."
 
-With the formula, even the beginning would have sounded different: "Oh, so there are two of us who don't eat bacon. Let's put it in the middle. And next time, just ask me." And we both would've had quiche.
+With the formula: "Oh, so there are two of us who don't eat bacon. Let's put it in the middle." And we both would've had quiche.
 
 Do I regret what I said? No. Do I recommend it? Also no.
 

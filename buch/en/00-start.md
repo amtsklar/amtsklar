@@ -18,11 +18,7 @@ This book is for that exact moment, and for the four weeks before it. It can't f
 - ☐ You've walked their dog four times in one afternoon. It's a cat.
 - ☐ While reading this list, you muttered a name.
 
-**Four or five checks:** Sit down. You're among friends.
-
-**One to three:** You have a family.
-
-**None:** Next time, notice who keeps volunteering to walk the cat, and what you were saying right before.
+**No checks at all?** Next time, notice who keeps volunteering to walk the cat, and what you were saying right before.
 
 ## So What's an Asshole, Exactly?
 
@@ -32,7 +28,7 @@ A behavior can stop. And it can happen to anyone. It happened to me, over quiche
 
 ## Where to Start
 
-If you still have weeks, start at the beginning. Pete, Megan, and the parking situation come along for the ride. (Who's related to whom is in the back, in case you feel like somebody's new boyfriend.) Otherwise, there are three shortcuts:
+At the beginning, if you still have weeks. (Who's related to whom is in the back, in case you feel like somebody's new boyfriend.) If you don't:
 
 - **It's tomorrow?** Chapter 5, plus your suspect from Chapter 4.
 - **Somebody gave you this book, and you're not sure how they meant it?** Chapter 11, "If Somebody Gave You This Book."

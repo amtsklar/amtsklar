@@ -78,8 +78,6 @@ Before you hire somebody, you call a reference. Uncle Pete got his seat without 
 >
 > **Linda:** "I didn't say that."
 
-Any recruiter will tell you: the reference is in the pause.
-
 ## The Favorite: "They Always Liked You Better"
 
 Mom's moving to a smaller place. Two siblings, both over fifty, are standing in her empty kitchen with the last thing nobody's packed: Grandma's gravy boat. Neither of them makes gravy.
@@ -147,5 +145,3 @@ So post a different one. A man who's carving the turkey is in no position to com
 - **You stay out of it.** Even if the slices come out like paperbacks.
 
 This isn't a reward for bad behavior. A mean remark gets a boundary, and that's Chapter 5. But an amazing number of annoying people are just in the wrong job.
-
-So in the field guide, almost every species comes with a suggested transfer.

@@ -24,9 +24,9 @@ Peter versteht irgendwann einen Wink. Dieter, der in einer anderen Familie sitzt
 >
 > **Du:** *(nimmst dir Salat)*
 >
-> **Dieter** *(dreht sich zum Rest des Tisches)*: „Leute wie diese Dana sind doch das Problem.“
+> **Dieter** *(dreht sich zum Rest des Tisches)*: „Und diese Dana, die bei euch im Haus eingezogen ist, solche Leute sind doch das Problem.“
 >
-> **Du:** „Dana ist meine Freundin. So reden wir hier nicht über Menschen.“
+> **Du:** „Dana ist eine Freundin von mir. So reden wir hier nicht über Menschen.“
 >
 > **Jürgen:** „Also, Dieter, da muss ich jetzt schon sagen …“
 

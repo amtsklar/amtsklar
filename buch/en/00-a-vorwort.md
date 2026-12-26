@@ -20,7 +20,7 @@ And then me, future author of a book about staying calm:
 
 "Cut the crap."
 
-Now the other one of the two, the quiche mover's husband, jumps in to defend her. All I do, he says, is sit there and get waited on.
+Now her husband, the other half of the two, jumps in to defend her. All I do, he says, is sit there and get waited on.
 
 For the record: at Easter, at my in-laws', I volunteered to handle all the drinks. Wine, beer, clean glasses out, dirty glasses back, and I cleared the table, too. And tonight I've been helping out again, even though I'm a guest. He's also a guest. He's sitting. Right across from me, in fact.
 
@@ -38,7 +38,7 @@ So here's what I know now:
 
 > **You can't get rid of the asshole. But you can stop catering.**
 
-That sounds easy until he grins. Hence the next fifteen chapters.
+That sounds easy until he grins. Hence the next fourteen chapters.
 
 ## So Who's Noel Truce?
 

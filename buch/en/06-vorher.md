@@ -2,7 +2,7 @@
 
 Most holiday disasters are reruns, and you can plan for a rerun.
 
-On a boat, you talk through the docking before you're in the harbor. Who takes which line, who jumps, who keeps quiet. You can always spot the couples who put that talk off until later. They're the ones screaming at the dock.
+On a boat, you talk through the docking before you're in the harbor. Who takes which line, who jumps, who keeps quiet. The couples screaming at the dock are the ones who put that talk off until later.
 
 ## Four Weeks Out: Three Honest Questions
 
@@ -102,7 +102,7 @@ One nice thing, one request, one job. The job matters most, because that's the t
 
 ## One Week Out: One Note
 
-"This year I'll stay calm" lasts until somebody takes your coat. A plan with a trigger works better: **If** Uncle Pete starts in on my job, **then** I'll say my one line and take some salad. **If** my voice gets louder, **then** I'll step outside for ten minutes. This format is well studied and clearly beats good intentions alone.[^ifthen] Two or three will fit on a note, and the note will fit in your pocket.
+"This year I'll stay calm" lasts until somebody takes your coat. A plan with a trigger works better: **If** Uncle Pete starts in on my job, **then** I'll say my one line and take some mashed potatoes. **If** my voice gets louder, **then** I'll step outside for ten minutes. This format is well studied and clearly beats good intentions alone.[^ifthen] Two or three will fit on a note, and the note will fit in your pocket.
 
 And if you're flying in, **rent the car.** Yes, your dad offered to pick you up. A person without a car leaves when Dad's done with his coffee. Day one is for hugging, day two is for the holiday, and day three is for leaving. By day four, somebody will bring up your haircut.
 
@@ -138,7 +138,7 @@ Serve at one instead of five, put out snacks and good nonalcoholic drinks from t
 
 ## The Driveway: Thanksgiving Morning, 11:30 a.m.
 
-Back up a few hours, to before the pie got anywhere near the porch. Linda said two. It's eleven thirty, and Pete is four minutes from her house, in the Kroger parking lot, with the engine off.
+You've met the pie. Here's how it spent the morning. Linda said two. It's eleven thirty, and Pete is four minutes from her house, in the Kroger parking lot, with the engine off.
 
 The pie is in the passenger seat, wearing the seat belt. Nobody's sat there in a while. The road map's still in the door pocket on that side, upside down. It's his third pie. The first two are out behind his garage, for the raccoons. The raccoons have passed.
 

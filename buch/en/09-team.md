@@ -106,7 +106,7 @@ They'd settled the time and place in writing back in October, when the holidays 
 
 ## New to the Pack
 
-When someone new joins, whether a new partner, a stepchild, or your daughter's girlfriend, give them three pieces of information up front (who's who, what's the touchy subject, where's the bathroom) and one job. It's like a first day at work: everybody's nice, and nobody tells you where to sit. Hand somebody a stack of plates, and they belong.
+When someone new joins, whether a new partner, a stepchild, or your daughter's girlfriend, give them three pieces of information up front (who's who, what's the touchy subject, where's the bathroom) and one job. Hand somebody a stack of plates, and they belong.
 
 It's no guarantee. We once had a new hire who signed the paperwork and picked up a full set of gear: work clothes, brand-new shoes, a hard hat, a cap, an umbrella, sunglasses. The next day he was gone. Phone dead. We'd given him a place to stay, too, and the bed hadn't been slept in. Our best guess is that he was on a train home that same night. We never saw him again. Or the umbrella.
 

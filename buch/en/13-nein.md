@@ -14,8 +14,6 @@ And if those two don't like it, that's their problem, not ours. They say there a
 
 At the start of this book, I said I'd like to keep getting invited to Christmas. That's still true. I didn't say anything about going. I also told you that you can't get rid of the asshole. Also true. But you don't have to eat with him.
 
-I've already taken the test you're about to take. Have I said clearly what bothers me? You could say that. Did anything change? He grinned.
-
 But this is about two people. The rest of the table didn't do anything. My wife stuck up for me, and somebody made a point of putting the no-bacon quiche in front of me. People like that, you can see on a different day. There are 364 that aren't Christmas.
 
 ## Before You Cancel
@@ -27,7 +25,9 @@ Ask yourself:
 - Is there a smaller dose I'd be fine with? Coffee instead of a weekend, a walk instead of a feast, a video call instead of a flight?
 - What would I tell a friend who described exactly this to me?
 
-Often the answer isn't "never again" but "shorter" or "different."
+I've taken the test myself. Have I said clearly what bothers me? You could say that. Did anything change? He grinned.
+
+If you feel awful every time and talking changed nothing, try the smaller dose first. If that's no good, either, stay home. And if you never said what bothers you, start there, once. Apparently it can be done without the word "asshole."
 
 ## How to Say No
 

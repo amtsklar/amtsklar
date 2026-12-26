@@ -21,7 +21,7 @@ For everybody else: Count every one that makes you think, "Okay, guilty." This i
 
 **0 to 2:** You're either very pleasant or not quite honest. Ask someone who loves you and isn't in your will.
 
-**3 to 6:** Welcome to the human race. Pick one item and drop it this year.
+**3 to 6:** You're a relative. Pick one item and drop it this year.
 
 **7 to 10:** You counted honestly, and most people with your score can't. Pick one item and start there.
 

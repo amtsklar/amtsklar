@@ -24,7 +24,7 @@ Pete, for all his faults, will eventually take a hint. Uncle Ray won't:
 >
 > **Uncle Ray:** "Because you've got nothing!"
 >
-> **You:** *(help yourself to salad)*
+> **You:** *(help yourself to mashed potatoes)*
 >
 > **Uncle Ray** *(turning to the rest of the table)*: "And that friend of yours, Dana? She's exactly the kind of person I'm talking about."
 >
@@ -70,7 +70,7 @@ Easy for me to say. Somebody at the table once asked me why I wasn't eating ever
 
 "I watch what I eat. I look after my body. I'm not going to shovel in any old garbage with poison in it."
 
-That was honest. It just wasn't a boundary. It was a health inspection.
+That wasn't a boundary. It was a health inspection.
 
 **For everybody else at the table:** If you see someone being pushed, slide the water over and change the subject. And if you know what somebody eats, put it in front of them, and leave it there. I have my reasons for bringing this up.
 

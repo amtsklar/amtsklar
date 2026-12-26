@@ -18,11 +18,7 @@ Dieses Buch ist für genau diesen Moment und für die vier Wochen davor. Andere 
 - ☐ Du hast an einem einzigen Abend dreimal den Müll rausgebracht.
 - ☐ Du hast bei einem dieser Punkte gerade einen Namen gemurmelt.
 
-**Vier oder fünf Kreuze:** Setz dich. Du bist unter Freunden.
-
-**Eins bis drei:** Du hast eine Familie.
-
-**Kein einziges:** Dann achte beim nächsten Fest darauf, wer ständig den Müll rausbringt. Es könnte an dir liegen.
+**Kein einziges Kreuz?** Dann achte beim nächsten Fest darauf, wer ständig den Müll rausbringt. Es könnte an dir liegen.
 
 ## Was ist hier eigentlich ein Arschloch?
 

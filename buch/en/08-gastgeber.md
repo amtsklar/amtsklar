@@ -22,7 +22,7 @@ A holiday is more than cooking. Somebody remembered that Emma can't have nuts an
 >
 > **To apply:** No need. You've already been selected.
 
-I've been in this business a long time, and I couldn't fill that job. Hang it on the fridge where everyone can see it.
+Hang it on the fridge where everyone can see it.
 
 ## Handing Out Jobs Without Begging
 
@@ -40,23 +40,23 @@ If you're a guest and you get to pick: take the drinks. I do it at Easter. Every
 
 ## When the Transfer Goes Wrong
 
-Your brother-in-law Gary has been grading the gravy for years. So this year, he's making it.
+Your brother-in-law Warren has been grading the gravy for years. So this year, he's making it.
 
-"Gary, would you do the gravy?"
+"Warren, would you do the gravy?"
 
 "I'm a guest."
 
 You give it ten minutes. Then you stop asking whether and start asking which. "Gravy or wine?"
 
-Gary takes the gravy.
+Warren takes the gravy.
 
-At one, the turkey's done. At one thirty, Gary's still at the stove. He's got four pans going and he won't let anyone taste. At two, nine people sit down to cold turkey and the best gravy of their lives.
+At one, the turkey's done. At one thirty, Warren's still at the stove. He's got four pans going and he won't let anyone taste. At two, nine people sit down to cold turkey and the best gravy of their lives.
 
-And for the first time in years, Gary doesn't give it a grade. He's too busy checking everybody's plate to see if they're leaving any.
+And for the first time in years, Warren doesn't give it a grade. He's too busy checking everybody's plate to see if they're leaving any.
 
 Next year he gets the gravy again. And a deadline.
 
-If he says no the second time, too, let it go. Then he's a guest, and guests get Chapter 5.
+And if yours turns down both the gravy and the wine, let it go. Then he's a guest, and guests get Chapter 5.
 
 ## Do Less
 
@@ -106,7 +106,7 @@ If you do the inviting, you get to make the rules. Announce them ahead of time, 
 
 > "We're so glad you're coming. Two requests: politics stays outside, and smoking's on the patio. We'll wrap up around five. At five fifteen, I start vacuuming."
 
-If someone ignores that, it works like any office. First the private talk ("Hey, we agreed on this"), then the written warning, minus the writing ("If this keeps going, we're calling it a night"), and then the Uber. You order it calmly, no speech.
+If someone ignores that, say so once in private ("Hey, we agreed on this") and once out loud ("If this keeps going, we're calling it a night"). After that you call him an Uber, calmly, no speech.
 
 ## The Driveway: The Morning After
 
@@ -132,6 +132,6 @@ On March 9, it'll be three years since his wife died. There's still an index car
 
 "It's just a turkey," says Pete.
 
-Linda pulls out a kitchen chair and sits down. The roasting pan is still in the sink. She waits to see what happens.
+Linda pulls out a kitchen chair and sits down. The roasting pan is still in the sink.
 
 Pete picks up the sponge.
