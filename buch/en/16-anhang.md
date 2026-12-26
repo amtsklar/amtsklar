@@ -22,7 +22,7 @@
 
 **When someone pries:** "I'm keeping that one to myself. How was your vacation?" Or: "Why do you ask?"
 
-**When someone knows better:** "That's how we do it at our house." Or: "Tell me about it later. Right now I want to eat."
+**When someone's a know-it-all:** "That's how we do it at our house." Or: "Tell me about it later. Right now I want to eat."
 
 **When it gets loud:** "I want to hear this. Just not at this volume." Or: "Let's take ten minutes and try this again."
 

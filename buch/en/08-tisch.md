@@ -34,7 +34,7 @@ Pete, for all his faults, will eventually take a hint. Uncle Ray won't:
 
 And now your cousin's in the ring, and somebody's new boyfriend says his first word of the day. It's "Constitution."
 
-You did nothing wrong. Take the kids, the dog, and the pie, and move the party one room over. Fifteen minutes later, Ray and your cousin will turn up in the doorway, still red in the face, and finally agreed on something: they'd like to know if there's any pie left.
+You did nothing wrong. Take the kids, the dog, and the pie, and move the party one room over. Fifteen minutes later, Ray and your cousin will turn up in the doorway, still red in the face. They've finally agreed on something: they'd like to know if there's any pie left.
 
 **But never skip the line about Dana.** When someone gets put down for where they come from, their religion, their gender, or who they love, it's no longer a difference of opinion. To the person it's aimed at, your silence is louder than the remark. And if it's your house and he says it again, he doesn't get pie. He gets his coat.
 
@@ -68,9 +68,9 @@ It was. All Brian had to do after that was chew. A good line almost always gets 
 
 Easy for me to say. Somebody at the table once asked me why I wasn't eating everything. "I'm good, thanks" would have covered it. Here's what I said:
 
-"I watch what I eat. I look after my body. I'm not going to shovel in every kind of garbage with poison in it."
+"I watch what I eat. I look after my body. I'm not going to shovel in any old garbage with poison in it."
 
-That was honest. It just wasn't a boundary. It was a health inspection. They'd asked about my plate, and I answered for the whole table.
+That was honest. It just wasn't a boundary. It was a health inspection.
 
 **For everybody else at the table:** If you see someone being pushed, slide the water over and change the subject. And if you know what somebody eats, put it in front of them, and leave it there. I have my reasons for bringing this up.
 

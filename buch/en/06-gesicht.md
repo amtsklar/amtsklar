@@ -54,7 +54,7 @@ It does. Half an hour later, two grown men are sitting in a parked car in the dr
 
 The true part first, then the line, then somewhere to go. The one thing he kept to himself was "There, was that so hard?"
 
-If you don't have a car handy, try "Maybe you didn't mean it that way." Watch how fast he takes it. "No, no, I just meant the *color*." You don't have to believe it. If the same crack comes back, the door's closed.
+If you don't have a car handy, try "Maybe you didn't mean it that way." Watch how fast he takes it. "No, no, I just meant the *color*." You don't have to believe it. If the same crack comes back, the door's closed. And if somebody humiliates you year after year, there's no bridge at all. "No, not like this" is plenty, and then you leave.
 
 ## Your Face: Say Less
 
@@ -69,9 +69,3 @@ And if it shows, because you turned red or you're tearing up, say so: "Wow, that
 Then find your **early sign.** Almost everyone has one: the jaw, the hot ears, the voice that slides up a notch. At that point you still have a choice, and ten seconds later you barely do. So say it: "I can tell I'm getting loud. I'm going to step out for a minute, and I'll be back." The second part matters. If you just leave, everybody else is still sitting there in your headlights.
 
 If it happens a lot, if people are afraid of you, or if you scare yourself: get help now, not after the next holiday. A counselor can teach you to handle anger.
-
-## Saving Face Doesn't Mean Swallowing Everything
-
-You don't have to smile while somebody cuts you down. Saying "No, not like this" and leaving is plenty.
-
-And if somebody humiliates you every chance they get, you don't owe them a bridge.

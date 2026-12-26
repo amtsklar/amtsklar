@@ -8,7 +8,9 @@ Du darfst. Es steht in keinem Gesetz, dass erwachsene Menschen Feiertage mit Leu
 
 Nach dem Weihnachten mit der Quiche habe ich zu meiner Frau gesagt: „Ich brauch die nicht. Ich bin nicht auf sie angewiesen. Den Scheiß mach ich nicht mehr mit.“
 
-Dabei bleibt es. Die zwei treffe ich jetzt mindestens zwei Jahre nicht. Nächstes Weihnachten sind wir gar nicht daheim, da sind wir unterwegs. Lenas Vater würde das verstehen.
+Dabei bleibt es. Die zwei treffe ich jetzt mindestens zwei Jahre nicht. Nächstes Weihnachten sind wir gar nicht daheim, da sind wir unterwegs.
+
+Angeblich gibt es acht bis neun Milliarden Menschen. Nachgezählt habe ich nicht. Ich mag sie alle. Aber ich muss nicht mit jedem auskommen. Bei zweien habe ich es probiert. Und wenn den beiden das nicht passt, ist das ihr Problem, nicht unseres.
 
 Ganz vorne in diesem Buch steht, ich möchte zu Weihnachten weiterhin eingeladen werden. Das stimmt auch. Eingeladen. Eine Einladung ist eine Option, und die nächsten lasse ich verfallen.
 
@@ -59,17 +61,15 @@ Um sechs klingelt ihre Nachbarin, die auch allein ist, mit einem Kuchen, der in 
 
 ## Wenn der Kontakt ganz abbricht
 
-Das ist häufiger, als an Festtagen zugegeben wird. In einer deutschen Langzeitstudie war jedes fünfte erwachsene Kind irgendwann dem Vater entfremdet, etwa jedes elfte der Mutter. Das heißt nicht immer Funkstille, manchmal ist man sich nur sehr fern. Zur Mutter fanden später 62 Prozent wieder zurück, zum Vater 44.[^entfremdung] Es muss also nicht für immer sein. Es darf aber.
+Das ist häufiger, als an Festtagen zugegeben wird. In einer deutschen Langzeitstudie war jedes fünfte erwachsene Kind irgendwann dem Vater entfremdet, etwa jedes elfte der Mutter. Das heißt nicht immer Funkstille, manchmal ist man sich nur sehr fern. Zur Mutter fanden später 62 Prozent wieder zurück, zum Vater 44.[^entfremdung] Es muss also nicht für immer sein. Es darf aber. Und wer zurückwill, fängt klein an: ein Kaffee, eine Stunde, nicht gleich Heiligabend mit dreizehn Leuten.
 
 Ein Kontaktabbruch ist manchmal der gesündeste Weg und manchmal eine Tür, die man lieber angelehnt hätte. Wenn du darüber nachdenkst, sprich vorher mit jemandem, der nicht zur Familie gehört: einer Freundin, einer Beratungsstelle, einer Therapeutin.
 
-Und falls du irgendwann zurückwillst: ein Kaffee, eine Stunde. Nicht gleich Heiligabend mit dreizehn Leuten.
-
-Und falls du die Person bist, zu der jemand den Kontakt abgebrochen hat: Eine kurze Nachricht ohne Vorwurf ist besser als zehn mit. „Ich denke an dich. Du musst nicht antworten. Wenn du reden magst, höre ich zu.“ Und dann hältst du dich daran. Hat die Person dich gebeten, gar nicht zu schreiben, dann ist auch diese Nachricht eine zu viel.
+Bist du selbst die Person, zu der jemand den Kontakt abgebrochen hat, dann ist eine kurze Nachricht ohne Vorwurf besser als zehn mit. „Ich denke an dich. Du musst nicht antworten. Wenn du reden magst, höre ich zu.“ Und dann hältst du dich daran. Hat die Person dich gebeten, gar nicht zu schreiben, dann ist auch diese Nachricht eine zu viel.
 
 Kaum jemand sagt einem vorher, dass man trauert, auch wenn die Entscheidung richtig war. Oft trauert man um die Mutter oder den Vater, den man gern gehabt hätte. Dass du an Weihnachten weinst, heißt nicht, dass du zurückmusst.
 
-Und rechne mit Boten. Der Bruder, die Tante, der Vater: „Sie meint es doch nicht so. Ruf sie halt an.“ Der Satz dafür: „Ich weiß, dass du es gut meinst. Das ist eine Sache zwischen ihr und mir, und ich will dich da nicht hineinziehen.“
+Rechne außerdem mit Boten. Der Bruder, die Tante, der Vater: „Sie meint es doch nicht so. Ruf sie halt an.“ Der Satz dafür: „Ich weiß, dass du es gut meinst. Das ist eine Sache zwischen ihr und mir, und ich will dich da nicht hineinziehen.“
 
 ## Wenn es nicht mehr um Benehmen geht
 

@@ -6,7 +6,7 @@ Dieses Kapitel gilt für Streit auf Augenhöhe. Wenn jemand geschlagen oder bedr
 
 ## Die erste halbe Stunde
 
-Rede jetzt nicht. Du bist randvoll mit Adrenalin, und die Professorin sitzt noch in der Besenkammer. Geh raus, geh um den Block, spül Gläser.
+Rede jetzt nicht. Du bist randvoll mit Adrenalin, und am Mikrofon steht immer noch der Wachmann. Geh raus, geh um den Block, spül Gläser.
 
 Sag aber dazu, **dass du wiederkommst:** „Ich brauch eine Pause. In einer halben Stunde bin ich wieder da.“ Die Uhrzeit macht den Unterschied zwischen einer Pause und dem Davonlaufen.
 
@@ -86,7 +86,7 @@ In meinem Beruf darf man über niemanden schreiben, dass er unerträglich war. M
 >
 > Von seinem Platz erhob er sich mit Nachdruck.
 >
-> Beim Abwasch zeigte er Verständnis für die Arbeit der anderen.
+> Den Abwasch überließ er vertrauensvoll den Kollegen.
 >
 > Das Arbeitsverhältnis endete auf eigenen Wunsch. Der Mantel kann abgeholt werden.
 >

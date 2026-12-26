@@ -10,11 +10,13 @@ After the quiche Christmas, I told my wife, "I don't need them. I don't depend o
 
 And I am. I won't be seeing those two for at least two years. Next Christmas we won't even be home. We'll be traveling.
 
+They say there are eight or nine billion people in the world. I haven't counted. I like all of them. I just don't have to get along with every single one. With two of them, I tried. And if those two don't like it, that's their problem, not ours.
+
 At the start of this book, I said I'd like to keep getting invited to Christmas. That's still true. Invited. An invitation is an option, remember, and I'm letting the next couple expire.
 
 I've already taken the test you're about to take. Have I said clearly what bothers me? You could say that. Did anything change? He grinned.
 
-But this is about two people. The rest of the table didn't do anything. My wife stuck up for me, and somebody made a point of putting the quiche without bacon in front of me. People like that, you can see on a different day. There are plenty of them that aren't Christmas.
+But this is about two people. The rest of the table didn't do anything. My wife stuck up for me, and somebody made a point of putting the quiche without bacon in front of me. People like that, you can see on a different day. There are 364 that aren't Christmas.
 
 ## Before You Cancel
 
@@ -59,11 +61,9 @@ At six, the bell rings. It's her neighbor, who's alone tonight, too, and who's h
 
 ## When Contact Ends Completely
 
-This is more common than anyone admits at the holidays. In a US survey of more than 1,300 adults, 27 percent said they had cut off contact with a relative.[^pillemer] And in another large American study, which also counted rifts short of total silence, most adult children who had been estranged from a parent later reconnected: 81 percent with their mothers, 69 percent with their fathers.[^reczek] So you're not alone in this, and it doesn't have to be forever, though it can be.
+This is more common than anyone admits at the holidays. In a US survey of more than 1,300 adults, 27 percent said they had cut off contact with a relative.[^pillemer] It often isn't forever, either. In another large American study, which also counted rifts short of total silence, 81 percent of adult children who had been estranged from their mothers later reconnected. With fathers, it was 69 percent.[^reczek] You can go back. You don't have to. If you do, start small: coffee, somewhere neutral, for an hour. Not Christmas dinner with thirteen people.
 
 Sometimes going no-contact is the healthiest way out, and sometimes it's a door you wish you'd left open a crack. Often you don't find out which until later. If you're thinking about it, talk first with someone outside the family: a friend, a counselor, a therapist.
-
-If you ever want to get back in touch, start small. Coffee, somewhere neutral, for an hour. Not Christmas dinner with thirteen people.
 
 And if you're the one somebody cut off: one short message without blame beats ten with it. "I'm thinking of you. You don't have to answer. If you want to talk, I'll listen." Then stick to it. If the person has asked you not to write at all, even that message is one too many.
 

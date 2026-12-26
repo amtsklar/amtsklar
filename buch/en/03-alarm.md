@@ -30,7 +30,7 @@ He's quickest when you're being **judged in front of other people** and can't do
 
 **When the reaction is bigger than the reason, it's rarely about the reason.**
 
-Pete never yelled at his boss, by the way. So the guard can be trained. Hang on to that for the moment somebody says, "That's just how I am."
+Pete never yelled at his boss, by the way. So the guard can be trained. Hang on to that for the moment somebody says, "That's just who I am."
 
 ## What About Everybody Else at the Table?
 

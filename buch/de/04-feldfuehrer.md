@@ -110,9 +110,7 @@ Du sitzt inzwischen mit deinem Kaffee da und fühlst dich wie ein Dieb. Aus der 
 
 ## Kurze Kaffeepause
 
-Vier hast du geschafft, vier kommen noch.
-
-Hast du bisher bei jeder Art an dieselbe Person gedacht, dann buch ein Hotel. Hast du bei einer Art kurz an dich gedacht, dann sag es keinem. Das klären wir in Kapitel 12, unter uns.
+Hast du bisher bei jeder Art an dieselbe Person gedacht, dann ist sie vielseitiger, als du dachtest. Hast du bei einer Art kurz an dich gedacht, dann sag es keinem. Das klären wir in Kapitel 12, unter uns.
 
 ## Feldnotiz
 
@@ -146,12 +144,6 @@ Den Spruch macht das nicht besser.
 Einen Satz gäbe es, der ihn sofort zum Schweigen bringen würde. Sie hat ihn seit mehr als zwei Jahren auf der Zunge. Sie schreibt ihn nicht auf.
 
 *Zähmsatz: Meine Arbeit ist heute kein Thema.*
-
-## Und weiter, im Stehen
-
-Formulare gibt es ab jetzt kaum noch. Du weißt inzwischen, worauf man schaut: Was füttert ihn, was bremst ihn, und wo wäre er besser aufgehoben?
-
-Der Nächste hat ohnehin eigene Unterlagen dabei. Alle, seit 2003.
 
 ## 5. Der Buchhalter
 
@@ -241,7 +233,7 @@ Mag er Kinder, dann gib ihm den Kindertisch, in Hörweite und mit einer Bedingun
 
 ## Und wenn er früher ganz anders war?
 
-Manchmal passt keine Art. Jemand war immer friedlich und ist seit einem Jahr misstrauisch, grob oder erzählt dieselbe Geschichte dreimal am Abend. Dann such keinen Zähmsatz, sondern einen Arzttermin. Kommt die Veränderung plötzlich, innerhalb von Stunden, ruf die 112. Hinter so einer Veränderung kann eine Krankheit stecken, und wer das früh weiß, erspart allen eine Menge Streit über etwas, wofür er nichts kann.
+Manchmal passt keine Art. Jemand war immer friedlich und ist seit einem Jahr misstrauisch, grob oder erzählt dieselbe Geschichte dreimal am Abend. Dann such keinen Zähmsatz, sondern einen Arzttermin. Kommt die Veränderung plötzlich, innerhalb von Stunden, ruf die 112. Hinter so einer Veränderung kann eine Krankheit stecken, und wer das früh weiß, erspart allen eine Menge Streit über etwas, wofür der Kranke nichts kann.
 
 ## Der Stuhl: Zwei Minuten achtunddreißig
 

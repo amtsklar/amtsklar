@@ -1,6 +1,6 @@
 # Am Tisch: Acht Minenfelder und wie man heil durchkommt
 
-Familien wechseln die Tapete, das Auto und manchmal den Ehepartner. Die Themen bleiben. Hier sind die acht Klassiker, mit Sätzen zum Mitnehmen.
+Das Essen ist jedes Jahr ein bisschen anders. Die Themen sind vom letzten Mal, aufgewärmt. Hier sind die acht Klassiker, mit Sätzen zum Mitnehmen.
 
 ## 1. Politik
 
@@ -66,7 +66,7 @@ Ich habe leicht reden. Mich hat am Tisch auch einmal jemand gefragt, warum ich n
 
 „Ich schau halt auf meine Ernährung und auf meinen Körper und hau mir nicht jeden Fraß rein, wo Gift drin ist.“
 
-Das war ehrlich. Es war nur keine Grenze, es war eine Lebensmittelkontrolle. Gefragt war mein Teller, und geantwortet habe ich für den ganzen Tisch.
+Das war ehrlich. Es war nur keine Grenze. Es war eine Lebensmittelkontrolle.
 
 **Für alle anderen am Tisch:** Wird jemand bedrängt, schieb das Wasser rüber und wechsle das Thema. Und wenn du weißt, was jemand isst, dann stell es ihm hin und lass es dort stehen. Ich schreibe das aus gegebenem Anlass.
 

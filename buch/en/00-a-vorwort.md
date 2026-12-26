@@ -14,7 +14,7 @@ Then one of the two comes along, picks it up, and puts it somewhere else.
 
 She's not even wrong. But she says it like she's looking down from a balcony, and what it means is: Shut your mouth, you don't get a say here.
 
-My wife tells her there's a nicer way to put that. We're not in grade school.
+My wife tells her there's a nicer way to put that, and that we're not in grade school.
 
 And then me, future author of a book about staying calm:
 
@@ -22,7 +22,7 @@ And then me, future author of a book about staying calm:
 
 Now the other one of the two, the quiche mover's husband, jumps in to defend her. All I do, he says, is sit there and get waited on.
 
-For the record: at Easter, at my in-laws', I volunteered to handle all the drinks. Wine, beer, glasses in, glasses out, and I cleared the table, too. And tonight I've been helping out again, even though I'm a guest. He's also a guest. He's sitting. Right across from me, in fact.
+For the record: at Easter, at my in-laws', I volunteered to handle all the drinks. Wine, beer, clean glasses out, dirty glasses back, and I cleared the table, too. And tonight I've been helping out again, even though I'm a guest. He's also a guest. He's sitting. Right across from me, in fact.
 
 And grinning right at me. There's a kind of grin that makes you understand why boxing is a sport.
 
@@ -52,6 +52,6 @@ On weekends, I'd rather be sailing. Same problem: it's cramped, nobody can leave
 
 Between the job and the water, I've come to believe that most people aren't mean. They're tired, hurt, envious, insecure, or hungry. That doesn't make them any more pleasant. But it does make them more predictable.
 
-Whatever I tell you about myself in here happened: the quiche, the man in the swim trunks, the new hire who lasted a day, and what my wife said to me. Pete, Megan, Aunt Linda, and everybody else who goes by a first name are made up. If you recognize somebody anyway: so do I.
+Whatever I tell you about myself in here happened: the quiche, the man in the swim trunks, the new hire who lasted a day, what my wife said to me, and, unfortunately, what I said about the food. Pete, Megan, Aunt Linda, and everybody else who goes by a first name are made up. If you recognize somebody anyway: so do I.
 
 *Noel Truce*

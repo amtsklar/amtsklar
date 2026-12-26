@@ -67,7 +67,7 @@ Don't give reasons. Every reason is something to argue with. "Because I'm on a d
 
 If they keep digging, say **the same line again.** Same words, same volume. After the third time, it gets boring for everyone.
 
-**A boundary is not a demand.** "Stop it!" is a demand, and whether it's met is up to the other person. "If this topic keeps going, I'm taking a walk" is a boundary, because it describes what **you** will do. Only announce what you'll really do. Most of the time, your line is enough by itself. Save the boundary for whoever still isn't listening the third time.
+**A boundary is not a demand.** "Stop it!" is a demand, and whether it's met is up to the other person. "If this topic keeps going, I'm taking a walk" is a boundary, because it describes what **you** will do. Only announce what you'll really do. You can still ask: "Please drop it." Just know what you'll do if they don't. Most of the time, your line is enough by itself. Save the boundary for whoever still isn't listening the third time.
 
 ## E: Exit the Topic (or the Room)
 

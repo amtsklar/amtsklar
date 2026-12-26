@@ -52,9 +52,9 @@ Stille. Jürgen hat mit einem Gegenschlag gerechnet und steht jetzt mit erhobene
 
 Hat er. Eine halbe Stunde später sitzen zwei erwachsene Männer in der Einfahrt im Auto, fahren nirgendwohin und vergleichen Stufe zwei mit Stufe drei.
 
-Erst der wahre Teil, dann die Grenze, dann ein Ausgang. Nur „Na also!“ hat er sich verkniffen.
+Erst der wahre Teil, dann die Grenze, dann ein Ausgang. Das „Na also!“ hat Tom sich verkniffen.
 
-Hast du gerade kein Auto da, geht auch: „Vielleicht hast du es anders gemeint.“ Schau, wie schnell er zugreift: „Nein, nein, ich mein ja nur die *Farbe*.“ Du musst es nicht glauben. Kommt derselbe Spruch wieder, ist die Tür zu.
+Hast du gerade kein Auto da, geht auch: „Vielleicht hast du es anders gemeint.“ Schau, wie schnell er zugreift: „Nein, nein, ich mein ja nur die *Farbe*.“ Du musst es nicht glauben. Kommt derselbe Spruch wieder, ist die Tür zu. Und wer dich Jahr für Jahr erniedrigt, bekommt gar keine Brücke. Da reicht „Nein, so nicht“, und dann gehst du.
 
 ## Dein Gesicht: Sag weniger
 
@@ -69,9 +69,3 @@ Und wenn man es dir ansieht, weil du rot wirst oder dir die Tränen kommen, dann
 Dann such dir dein **Frühzeichen.** Fast jeder hat eines: der Kiefer, die heißen Ohren, die Stimme, die eine Stufe höher rutscht. Da hast du noch die Wahl, zehn Sekunden später kaum mehr. Sag also: „Ich merk, ich werd laut. Ich geh kurz raus und komm wieder.“ Der zweite Teil ist wichtig. Wer nur geht, lässt die anderen mit dem umgefallenen Stuhl allein.
 
 Wenn das öfter passiert, wenn andere Angst vor dir haben oder du über dich selbst erschrickst: Hol dir Hilfe. Mit Wut umgehen kann man lernen, und Beratungsstellen helfen dabei.
-
-## Gesicht wahren heißt nicht, alles zu schlucken
-
-Du musst nicht lächeln, während dich jemand kleinmacht. „Nein, so nicht“ sagen und gehen reicht völlig.
-
-Und wer dich systematisch erniedrigt, bekommt keine Brücke.

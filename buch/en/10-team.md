@@ -64,6 +64,8 @@ His father reaches for the potatoes.
 
 **You can borrow that minute in the car,** with or without a vegetable: What are you dreading? How will I know you need help? What should I do then: step in, distract, or go outside with you? And when are we leaving? On the drive home, a lot of couples aren't fighting about the mother-in-law. They're fighting about the potatoes.
 
+Same goes for whose house you're driving to in the first place. Thanksgiving there, Christmas here, swap next year, and you never have to negotiate again. Decide as a couple, then announce it. "We've decided" is a complete sentence. "Josh doesn't want to" is how Josh ends up on the menu.
+
 ## "Honey, Just Let It Go"
 
 Your uncle's crack hurts. What's worse is when your mom comes over afterward, to **you:** "You know how he is. Did you have to say something?"
@@ -74,19 +76,31 @@ Tell her: "Mom, I didn't start it. If you want peace, talk to him." And if she l
 
 Maybe she never talks to him. That still doesn't make it your job.
 
-## Whose House This Year?
-
-You can't be perfectly fair, but you can be clear. Thanksgiving there, Christmas here, and swap next year: now you never have to negotiate again. Doing both in one day only works if it's a short drive. Otherwise your kids will remember a rest stop off I-71.
-
-Decide as a couple first, then announce it. "We've decided" is a complete sentence. "Josh doesn't want to" is how Josh ends up on the menu.
-
 ## Handoff, 2 p.m., in the Driveway
 
-There's your ex, there's your kid, and there's the backpack. It would be such a good moment to bring up the orthodontist bill.
+The day after Thanksgiving. On one side of the backpack, there's Laura. On the other, there's Scott, her ex. The backpack belongs to Ivy, who's seven.
 
-Say, "Hi, here's the backpack, happy holidays." You settled the time and the place in writing back in October, when December was far away and you were both still generous. And when your kid comes home, ask, "Did you have fun?" That's plenty. "So, was he on his phone all day again?" turns a kid into a witness.
+Laura has worked up three sentences on the way over. The first one has the orthodontist bill in it. The second one has his mother.
 
-Beforehand, tell them it's okay to look forward to seeing the other parent.
+"Hi," she says. "Here's the backpack. Happy Thanksgiving."
+
+Scott waits. "That's it?"
+
+"Bunny's in the side pocket." And to Ivy: "Have fun with Dad. You can tell me all about it. You don't have to."
+
+On Sunday night, Ivy's in the hallway, pulling off her boots.
+
+"Did you have fun?" says Laura.
+
+"Yeah."
+
+Laura has follow-up questions. Whether he was on his phone all weekend, for one. She hangs up the backpack.
+
+"That's all Dad asked, too," says Ivy. "You guys got really boring."
+
+"Thank you," says Laura.
+
+They'd settled the time and place in writing back in October, when the holidays were far away and everybody was still feeling generous.
 
 (This is for exes who are merely annoying. If you or your child is afraid of yours, get advice from a hotline or a lawyer before any handoff.)
 

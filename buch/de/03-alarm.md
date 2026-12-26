@@ -20,7 +20,7 @@ Quitt sind sie deshalb nicht. Peter hat angefangen, und sein Spruch war gemein. 
 
 In jedem Kopf arbeiten zwei. Eine **Professorin,** klug, geduldig, etwas langsam. Und ein **Wachmann,** schnell, laut und nur an einer Frage interessiert: *Gefahr oder nicht?*
 
-An ruhigen Tagen leitet die Professorin den Betrieb. Unter Stress wird genau der Teil des Gehirns ausgebremst, der für Überlegung zuständig ist.[^stirn] Dann fesselt der Wachmann die Professorin, schiebt sie in die Besenkammer und greift zum Mikrofon.
+An ruhigen Tagen leitet die Professorin den Betrieb. Unter Stress wird genau der Teil des Gehirns ausgebremst, der für Überlegung zuständig ist.[^stirn] Dann hat der Wachmann das Mikrofon.
 
 ![Im Kopf übernimmt der Wachmann das Steuer, die Vernunft sitzt gefesselt daneben.](bilder/{L}/zentrale.png)
 

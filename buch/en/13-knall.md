@@ -40,7 +40,7 @@ One study followed 120 married couples for two years. In the second year, half o
 
 Go back and look at what Rachel said in her socks. What she did, who was there, that it was wrong, and what she'll do differently. Four parts, ten seconds, no "but."
 
-With "I'm sorry **if** you feel hurt," you're apologizing for the other person's feelings. With "I'm sorry, **but** you started it," you're not apologizing.
+With "I'm sorry **if** you feel hurt," you're apologizing for the other person's feelings. With "I'm sorry, **but** you started it," you're filing a countersuit.
 
 And sometimes nobody goes to get the slippers. You apologize anyway, and you go home in wet socks.
 

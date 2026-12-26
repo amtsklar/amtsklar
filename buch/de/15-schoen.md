@@ -70,7 +70,7 @@ Vielleicht bleibt er bis zum Schluss ein Mann, der zu laut redet. Vielleicht ist
 
 Meine zwei haben sich auch nicht geändert. Die von der Quiche haben mich bis heute kein einziges Mal positiv überrascht.
 
-Auf der Heimfahrt habe ich mir gedacht: Mensch. Die haben noch viel zu lernen im Leben. Das ist ein herrliches Gefühl, so ganz über den Dingen. Man erkennt es übrigens am Tacho: Wer wirklich drübersteht, fährt nicht hundertsechzig.
+Auf der Heimfahrt habe ich mir gedacht: Mensch. Die haben noch viel zu lernen im Leben. Das ist ein herrliches Gefühl, so ganz über den Dingen. Wer wirklich drübersteht, schreibt darüber natürlich kein Buch.
 
 ## Deine Zielvereinbarung
 

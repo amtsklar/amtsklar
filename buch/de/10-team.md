@@ -64,6 +64,8 @@ Mehr sagt er nicht. Der Schwiegervater schaut in seine Suppe.
 
 **Die fünf Minuten im Auto könnt ihr übernehmen,** auch ohne Brotkorb: Wovor graut dir? Woran merke ich, dass du Hilfe brauchst? Was soll ich dann tun, eingreifen, ablenken oder mit dir rausgehen? Und wann fahren wir? Viele Paare streiten auf der Heimfahrt nicht über die Schwiegermutter, sondern darüber, dass der andere nichts gesagt hat oder das Falsche.
 
+Dasselbe gilt für die Frage, zu wem ihr überhaupt fahrt. Gerade Jahre dort, ungerade Jahre hier, dann müsst ihr nie wieder verhandeln. Entscheidet zu zweit und teilt es dann mit. „Wir haben entschieden“ ist ein kompletter Satz. „Stefan will nicht“ ist Verrat.
+
 ## „Lass doch gut sein“
 
 Der Spruch vom Onkel tut weh. Schlimmer ist, wenn deine Mutter danach zu **dir** kommt: „Du weißt doch, wie er ist. Musstest du das jetzt sagen?“
@@ -74,24 +76,36 @@ Sag ihr: „Mama, ich hab nicht angefangen. Wenn du Ruhe willst, red mit ihm.“
 
 Vielleicht redet sie nie mit ihm. Deine Aufgabe wird es trotzdem nicht.
 
-## Zu wem fahren wir?
-
-Gerecht wird es nie, aber klar kann es sein. Gerade Jahre dort, ungerade Jahre hier, dann müsst ihr nie wieder verhandeln. Mittags hier und abends dort geht nur, wenn die Strecke kurz ist. Sonst habt ihr am Ende die Raststätte länger gesehen als beide Mütter.
-
-Entscheidet zuerst zu zweit, dann teilt es mit. „Wir haben entschieden“ ist ein kompletter Satz. „Stefan will nicht“ ist Verrat.
-
 ## Übergabe, 14 Uhr, vor der Haustür
 
-Der Ex steht da, das Kind steht da, und der Rucksack steht auch da. Jetzt wäre Gelegenheit für die Sache mit dem Unterhalt.
+Zweiter Feiertag. Auf der einen Seite der Fußmatte steht Kathrin, auf der anderen ihr Ex-Mann Sven. Dazwischen steht Ida, sieben, mit Rucksack.
 
-Sag: „Hallo, hier ist der Rucksack, schöne Feiertage.“ Zeit und Ort habt ihr im Oktober schriftlich geklärt, da war Dezember noch weit weg und ihr wart großzügiger. Und wenn dein Kind zurückkommt, frag: „War's schön?“ Mehr nicht. „Und, hat er wieder den ganzen Tag telefoniert?“ macht aus einem Kind einen Zeugen.
+Kathrin hat auf der Fahrt drei Sätze vorbereitet. Im ersten kommt der Unterhalt vor. Im zweiten seine Mutter.
 
-Sag ihm vorher, dass es sich auf den anderen Elternteil freuen darf.
+„Hallo“, sagt sie. „Hier ist der Rucksack. Schöne Feiertage.“
+
+Sven wartet. „Ist das alles?“
+
+„Der Hase ist im Seitenfach.“ Und zu Ida: „Viel Spaß bei Papa. Ich freu mich, wenn du mir davon erzählst. Musst du aber nicht.“
+
+Zwei Tage später zieht Ida im Flur die Schuhe aus.
+
+„War's schön?“, fragt Kathrin.
+
+„Ja.“
+
+Kathrin hätte da noch ein paar Fragen. Zum Beispiel, ob er wieder den ganzen Tag telefoniert hat. Sie hängt den Rucksack auf.
+
+„Papa hat auch nur gefragt, ob's schön war“, sagt Ida. „Ihr seid ganz schön langweilig geworden.“
+
+„Danke“, sagt Kathrin.
+
+Zeit und Ort hatten die beiden schon im Oktober schriftlich geklärt. Da war Dezember noch weit weg, und sie waren großzügiger.
 
 (Das gilt für Ex-Partner, die nur anstrengend sind. Wenn du oder dein Kind Angst habt, dann mach keine Übergabe allein. Beratungsstellen wissen, wie es sicher geht.)
 
 ## Neue im Rudel
 
-Wenn jemand neu dazukommt, ob als neuer Partner, Stiefkind oder Freundin der Tochter: Gib ihm vorab drei Informationen (wer ist wer, was ist das heikle Thema, wo ist das Klo) und eine Aufgabe. Das ist wie am ersten Arbeitstag: Alle sind nett, und keiner sagt dir, wo du sitzt. Mit einem Stapel Teller in der Hand gehörst du sofort dazu.
+Wenn jemand neu dazukommt, ob als neuer Partner, Stiefkind oder Freundin der Tochter: Gib ihm vorab drei Informationen (wer ist wer, was ist das heikle Thema, wo ist das Klo) und eine Aufgabe. Sonst ist es wie am ersten Arbeitstag: Alle sind nett, und keiner sagt dir, wo du sitzt. Wer einen Stapel Teller in der Hand hat, gehört sofort dazu.
 
 Eine Garantie ist das nicht. Wir hatten einmal einen, der hat den Arbeitsvertrag unterschrieben und die komplette Ausstattung bekommen: Arbeitskleidung, nagelneue Schuhe, Helm, Kappe, Regenschirm, Sonnenbrille. Am nächsten Tag war er weg. Handy tot, das Bett in der Unterkunft unberührt. Vermutlich saß er noch am selben Abend im Zug nach Hause. Wir haben ihn nie wieder gesehen. Den Regenschirm auch nicht.

@@ -52,6 +52,6 @@ In der Freizeit segle ich. Auch da ist es eng, keiner kann weg, und irgendwer we
 
 Aus beidem kommt meine Überzeugung, dass die meisten Menschen nicht böse sind. Sie sind müde, gekränkt, neidisch, unsicher oder hungrig. Angenehmer macht sie das nicht, aber berechenbarer.
 
-Was ich von mir erzähle, ist passiert: die Quiche, der Mann in der Badehose, der Neue, der nur einen Tag da war, und was meine Frau zu mir gesagt hat. Peter, Lena, Tante Gerda und alle anderen mit Vornamen sind erfunden. Falls du trotzdem jemanden erkennst: Mir geht es genauso.
+Was ich von mir erzähle, ist passiert: die Quiche, der Mann in der Badehose, der Neue, der nur einen Tag da war, was meine Frau zu mir gesagt hat und leider auch, was ich über das Essen gesagt habe. Peter, Lena, Tante Gerda und alle anderen mit Vornamen sind erfunden. Falls du trotzdem jemanden erkennst: Mir geht es genauso.
 
 *Noel Truce*

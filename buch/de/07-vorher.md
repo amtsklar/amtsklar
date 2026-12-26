@@ -26,7 +26,7 @@ Beachte, was fehlt: eine Entschuldigung und eine Begründung. Die Geschenke sind
 
 ## „Wir schlafen im Hotel“
 
-Ein Hotelzimmer kostet Geld. Um Mitternacht auf der Luftmatratze neben dem Heizungskeller zu liegen und innerlich die Diskussion vom Abendessen zu gewinnen, kostet mehr. Man muss es nur vorher jemandem sagen.
+Ein Hotelzimmer kostet Geld. Um Mitternacht auf der Luftmatratze neben dem Heizungskeller zu liegen und innerlich die Diskussion vom Abendessen zu gewinnen, kostet mehr. Schwierig am Hotel ist nur, es vorher deiner Mutter zu sagen.
 
 > **Du:** „Mama, wir schlafen dieses Jahr im Hotel.“
 >

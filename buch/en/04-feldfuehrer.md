@@ -110,7 +110,7 @@ Meanwhile you're sitting there with your coffee, feeling like a thief. Guilt tur
 
 ## Coffee Break
 
-Four down, four to go. A quick check: If every species so far has made you think of the same person, book a hotel. If one of them made you think of yourself for a second, don't tell anybody. We'll deal with it in Chapter 12, just the two of us.
+A quick check: If every species so far has made you think of the same person, book a hotel. If one of them made you think of yourself for a second, don't tell anybody. We'll deal with it in Chapter 12, just the two of us.
 
 ## Field Notes
 
@@ -144,12 +144,6 @@ It doesn't make the crack any better.
 There's one sentence that would shut him up for good. It's been on the tip of her tongue for more than two years. She doesn't write it down.
 
 *Taming line: I'm not discussing my job today.*
-
-## Back to Work
-
-I'm cutting back on the forms from here on. By now you know what to look for: What feeds it, what slows it down, and where would it do less damage?
-
-The next one brought his own paperwork, anyway. All of it, back to 2003.
 
 ## 5. The Accountant
 
@@ -247,7 +241,7 @@ If he's good with kids, give him the kids' table, within earshot, on one conditi
 
 ## What If He Never Used to Be Like This?
 
-Sometimes none of the species fits. Somebody was easygoing all their life, and for the past year they've been suspicious, or rude, or they tell the same story three times in one evening. Skip the taming line and help them get to a doctor. If the change is sudden, within hours, call 911. A change like that can be an illness, and finding out early saves everybody a lot of fights over something he couldn't help.
+Sometimes none of the species fits. Somebody was easygoing all their life, and for the past year they've been suspicious, or rude, or they tell the same story three times in one evening. Skip the taming line and help them get to a doctor. If the change is sudden, within hours, call 911. A change like that can be an illness, and finding out early saves everybody a lot of fights over something the person couldn't help.
 
 ## The Driveway: Two Minutes and Thirty-Eight Seconds
 
