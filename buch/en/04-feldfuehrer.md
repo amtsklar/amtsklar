@@ -2,7 +2,7 @@
 
 Purebreds are rare. Most people are mutts, and many of them are perfectly fine the rest of the year. The field guide helps with the part that matters most: spotting the pattern **before** you're in it.
 
-Every species comes with two things: its **food** (what makes the behavior bigger) and a **taming line** (what makes it smaller). You say the taming line calmly, you don't explain it, and then you help yourself to some mashed potatoes. Whatever I say about what's behind the behavior is a guess. It's not a diagnosis, and it's not an excuse.
+Every species comes with two things: its **food** (what makes the behavior bigger) and a **taming line** (what makes it smaller). You say the taming line calmly, you don't explain it, and then you help yourself to some mashed potatoes. What's behind the behavior is, as always, my best guess.
 
 ## 1. The Explainer
 
@@ -28,19 +28,17 @@ He watched a video, and now he has a lecture. He knows how to fix the climate, t
 
 ![A smiling woman with cactus hair and a pin in her hand.](bilder/{L}/stichlerin.png)
 
-**BraveOfYouToWearThat® (20 mg)**
+**Call:** "Brave of you to wear that."
 
-*Ask your doctor if Aunt Diane is right for you.*
+Aunt Diane gives compliments the way other people do parallel parking: slowly, with a lot of looking around, until you hear the crunch.
 
-**What it is:** A compliment with an active ingredient. Administered in doorways, always just out of earshot of witnesses.
+She does it in doorways, just out of earshot of witnesses. It takes about four seconds for the compliment to go bad. By then she's moved on to the coats, and you spend the drive home looking for the needle. *Was that mean, or am I being weird?*
 
-**Ingredients:** One part praise, three parts comparison. The manufacturer probably never learned to say straight out what bothers her, or it never got her anywhere, so it comes out sideways.
+She probably never learned to say straight out what bothers her, or it never got her anywhere, so it comes out sideways.
 
-**Side effects** may include a small sting, sudden doubt ("Was that mean, or am I being weird?"), and searching for the needle all the way home.
+**Food:** long explanations. You don't owe anyone a defense of your sweater.
 
-**Do not take with (food):** long explanations. You don't owe anyone a defense of your sweater.
-
-**Antidote (taming line):** "What do you mean by that?" Say it in a friendly, curious voice, then stay quiet until it takes effect:
+**Taming line:** "What do you mean by that?" Say it in a friendly, curious voice, and then don't say anything else:
 
 > **Her:** "Wow, brave of you to wear that."
 >
@@ -54,7 +52,7 @@ He watched a video, and now he has a lecture. He knows how to fix the climate, t
 
 A dig survives by never being said out loud. If she has to explain it, she has to either own it or back off.
 
-**In case of overdose** ("Oh, don't be so sensitive!"): "About this, I am. Please drop it." Being hurt is not a mistake you have to justify.
+**And if she says "Oh, don't be so sensitive!":** "About this, I am. Please drop it." Being hurt is not a mistake you have to justify.
 
 ## 3. The Interrogator
 
@@ -220,19 +218,20 @@ She may be in for more money than she's told anyone, with a garage full of inven
 
 ![A man in a jester's hat laughs loudly and points his finger at someone.](bilder/{L}/witzbold.png)
 
-**Theater review: "It Was Just a Joke!"**
+**Set list, unchanged since 2006**
 
-*Live from the living room. Unchanged since 2006.*
+1. The one about your cooking
+2. The one about your cooking, louder, because Grandma missed it
+3. The one where he calls your husband by your ex's name
+4. Closer: "What? It was just a joke!"
 
-The artist performs in the middle of the room and has a repertoire of four jokes. You appear in three of them. The target rotates from time to time but is never the artist himself. The audience laughs politely, which he has mistaken for a hit.
+He's never on the list himself. That's probably how it started: getting laughs was his ticket in once, and the guy who picks the target never has to be it.
 
-*Backstage:* Getting laughs was probably his ticket in once. If you're funny, you get to stay, and the guy who picks the target never has to be it.
-
-*From the front row:* You laughed along even though it hurt, and now you're ashamed of both. You didn't betray yourself. That was your appease program. At the next performance, it's enough to just not laugh.
+You laughed along even though it hurt, and now you're ashamed of both. You didn't betray yourself. That was your appease program. Next time, it's enough to just not laugh.
 
 **Food:** applause. Polite laughter counts.
 
-**Taming line:** "I don't think that's funny." No trembling, no lecture. If the target is someone else, even better: "Leave her alone, Pete." It's four words, so by the time he interrupts, you're done.
+**Taming line:** "I don't think that's funny." No trembling, no lecture. If the target is someone else, even better: "Leave her alone, Pete." Four words. He'll still be inhaling.
 
 ## What If He Never Used to Be Like This?
 

@@ -32,7 +32,7 @@ Dann habe ich ein ganzes Buch über sie geschrieben.
 
 ## Das ganze Buch in zwei Sätzen
 
-Er hat gegrinst, und ich habe geliefert. Erst einen Spruch, dann noch einen, dann das Wort auf dem Umschlag. So viel zum Thema Bewirten: Der Mann ist an diesem Abend von keinem so gut versorgt worden wie von mir.
+Er hat gegrinst, und ich habe geliefert, bis hin zu dem Wort auf dem Umschlag. So viel zum Thema Bewirten: Der Mann ist an diesem Abend von keinem so gut versorgt worden wie von mir.
 
 Seitdem weiß ich:
 

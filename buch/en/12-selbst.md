@@ -84,8 +84,6 @@ There's one exception: if it comes from someone who's been cutting you down for 
 
 ## The Driveway: In January
 
-*(New here? The story starts on page one.)*
-
 In January, Megan's phone rings. No game in the background.
 
 "That thing I said about your writing was dumb," says Pete. "The one the year before, too."

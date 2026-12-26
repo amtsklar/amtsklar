@@ -36,7 +36,7 @@ Beachte, was fehlt: eine Entschuldigung und eine Begründung. Die Geschenke sind
 
 **Cousine Birgit:** Ich mach meinen Schichtsalat
 
-*(Elf Leute haben das gelesen. Niemand schreibt.)*
+*(Elf blaue Haken. Niemand schreibt.)*
 
 **Tom:** Super 👍
 
@@ -54,7 +54,7 @@ Beachte, was fehlt: eine Entschuldigung und eine Begründung. Die Geschenke sind
 
 **Peter:** Nein
 
-Einundvierzig Nachrichten, und keiner ist für die Getränke zuständig. Aus dem Personalwesen kann ich dazu nur sagen: Eine Aufgabe, die allen gehört, ist eine unbesetzte Stelle. Frag also nicht die Gruppe, wer was mitbringt. Schick eine Liste mit Namen, und lass Jürgen die Chips.
+Einundvierzig Nachrichten, und keiner ist für die Getränke zuständig. Frag also nicht die Gruppe, wer was mitbringt. Schick eine Liste mit Namen, und lass Jürgen die Chips.
 
 ## Zwei Wochen vorher: Verbündete suchen
 
@@ -65,8 +65,6 @@ Vereinbart drei Dinge:
 - **Ein Codewort** für „Rette mich“. Unauffällig, aber eindeutig. „Hast du den Schlüssel gesehen?“ ist gut. „Ist noch Senf da?“ ist schlecht. Dann bekommst du Senf.
 - **Wer springt ein,** wenn es dich trifft? Es ist viel leichter, jemand anderen zu verteidigen als sich selbst.
 - **Wo steigt ihr beide nicht ein,** egal was kommt?
-
-Wichtig: Das ist ein Rettungsdienst und kein Kriegsrat. Wenn ihr zwei Stunden über Tante Gerda herzieht, kommt ihr geladener an als vorher.
 
 ## Und der Schwierige selbst? Ruf ihn an.
 
@@ -140,7 +138,7 @@ Wenn du Gastgeber bist, versuch nicht, die Menschen zu ändern. Ändere den Rahm
 
 Lass die Kärtchen von den Kindern malen. Mit einem Kärtchen, auf dem ein Einhorn ist, diskutiert niemand.
 
-Die anderen vier Schrauben gehen schneller. **Uhrzeit:** mittags statt abends. **Alkohol:** verlangsamen statt verbieten, also Essen von Anfang an, gutes Alkoholfreies auf den Tisch, Schnaps in den Schrank. Dass Alkohol Aggression fördern kann, ist in Experimenten belegt.[^alk] **Beschäftigung:** Plätzchen, Karten, alte Fotos, eine Runde um den Block. **Ende:** Es steht auf der Einladung. „Von 12 bis 17 Uhr“ ist für viele eine Erlösung.
+Die anderen vier Schrauben gehen schneller. **Uhrzeit:** mittags statt abends. **Alkohol:** verlangsamen statt verbieten, also Essen von Anfang an, gutes Alkoholfreies auf den Tisch, Schnaps in den Schrank.[^alk] **Beschäftigung:** Plätzchen, Karten, alte Fotos, eine Runde um den Block. **Ende:** Es steht auf der Einladung. „Von 12 bis 17 Uhr“ ist für viele eine Erlösung.
 
 ## Am Tag selbst
 

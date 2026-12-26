@@ -67,7 +67,7 @@ Your line leaves a hole in the conversation. Don't leave it open, or someone wil
 
 ## The Driveway: This Year, 4:40 p.m.
 
-Let's fast-forward. This year, Thanksgiving, back at Linda's. At a quarter to two, a pickup rolled past the house, slowly. Then it rolled past again. Five minutes later, Pete came up the sidewalk on foot, carrying a homemade pecan pie and no explanation. The pie had seen better days. Now it's 4:40, dinner is late again, and he says across the table to Megan: "Nobody makes a living from writing. Get a real job."
+Let's fast-forward. This year, Thanksgiving, back at Linda's. At a quarter to two, a pickup rolled past the house, slowly. Then it rolled past again. Five minutes later, Pete came up the sidewalk on foot, carrying a homemade pecan pie and no explanation. The pie had seen better days. Megan opened the door. "You're early," she said. "It's pie," said Pete, and handed it to her. That's all they've said to each other so far. Now it's 4:40, the food has finally hit the table, late again, and he says across it to Megan: "Nobody makes a living from writing. Get a real job."
 
 **T:** *Water. Feet. Okay, Megan, you're mad.*
 

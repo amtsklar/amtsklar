@@ -103,7 +103,7 @@ An einem Dienstag im März klingelt bei Peter das Telefon. Er hat heute noch mit
 
 „Im März.“
 
-Lange nichts. Dann hört sie, wie ein Stuhl gerückt wird.
+Lange nichts. Dann wird ein Stuhl gerückt.
 
 „Hast du sie schon geschnitten?“
 

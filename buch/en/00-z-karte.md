@@ -4,7 +4,7 @@
 
 > **T – Take a beat.** Sip water. Feet on the floor. Breathe out longer than in.
 >
-> **A – Acknowledge.** "I get it."
+> **A – Acknowledge.** "I get it." (If it was just plain mean, skip this one.)
 >
 > **M – Make your line clear.** "I'm not discussing that today." Three times if needed, same words.
 >

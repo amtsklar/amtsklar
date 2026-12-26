@@ -8,66 +8,39 @@ Warum also tun sie, was sie tun? Meistens steckt keine Bosheit dahinter, sondern
 
 **Zwei Warnungen, bevor du weiterliest:** Du kannst niemandem in den Kopf schauen. Was hier steht, sind Möglichkeiten und keine Diagnosen. Und: Verstehen heißt nicht entschuldigen. Du verstehst auch, warum eine Wespe sticht.
 
-## 1. Das Ego: groß und dünnhäutig
+## Das Ego: groß und dünnhäutig
 
 Wer dauernd prahlt, belehrt und recht haben muss, wirkt, als hätte er zu viel Selbstbewusstsein. Oft ist es eher eines, das wackelt.
 
-Forscher haben schon in den Neunzigern die Studien zu Aggression durchgesehen und kamen zu einem überraschenden Schluss: Heikel ist weniger ein kleines Selbstwertgefühl als ein **aufgeblasenes, an dem jemand kratzt**.[^ego] Dort ging es um echte Gewalt und nicht um Tischgespräche. Aber das Muster kommt einem bekannt vor: Der Lauteste im Raum ist oft der, den eine kleine Korrektur am tiefsten trifft.
+Forscher haben schon in den Neunzigern die Studien zu Aggression durchgesehen und kamen zu einem überraschenden Schluss: Heikel ist weniger ein kleines Selbstwertgefühl als ein **aufgeblasenes, an dem jemand kratzt**.[^ego] Dort ging es um echte Gewalt und nicht um Tischgespräche. Aber das Muster kommt einem bekannt vor. Er lacht über alles, nur nicht über sich.
 
-**Daran erkennst du es:** Er kann über alles lachen, nur nicht über sich.
+Du musst ihn deshalb nicht loben. Du musst nur aufhören, ihn vor allen zu widerlegen.
 
-**Was hilft:** Kratz nicht vor Publikum daran. Du musst ihn nicht loben. Du musst nur aufhören, ihn vor allen zu widerlegen.
+## Der Neid: Führung durch die neue Küche
 
-## 2. Der Neid: Er sitzt am liebsten in der Nähe
+Samstag, 15 Uhr. Deine Schwester hat eine neue Küche. Du bist eingeladen, sie zu bewundern.
 
-Auf den Milliardär im Fernsehen ist kaum jemand richtig neidisch. Auf den Bruder mit der neuen Küche schon.
+> **Sie:** „Und das hier ist der Dampfgarer.“
+>
+> **Du:** „Schön.“
+>
+> **Sie:** „Und der spricht mit dem Handy.“
+>
+> **Du:** „Schön. Und was sagt er?“
+>
+> **Sie:** „Und schau, die Schublade. Die geht ganz von allein zu.“
+>
+> *(Alle schauen zu, wie eine Schublade zugeht. Es dauert.)*
+>
+> **Du:** „Viel zu putzen halt.“
 
-Der Psychologe Abraham Tesser hat das gut erklärt: Der Erfolg eines anderen tut dann besonders weh, wenn der andere uns **nahesteht** und wenn er ausgerechnet in dem gut ist, **was uns selbst wichtig ist.**[^naehe] Und wer ist uns näher als die Schwester? Kocht sie besser als du, und Kochen ist dir egal, bist du stolz auf sie. War Kochen immer *deine* Sache, wird es still am Herd.
+Da war er. Auf den Milliardär im Fernsehen ist kaum jemand richtig neidisch, der hat vermutlich auch so eine Schublade. Der Psychologe Abraham Tesser hat das gut erklärt: Der Erfolg eines anderen tut dann besonders weh, wenn der andere uns **nahesteht** und wenn er ausgerechnet in dem gut ist, **was uns selbst wichtig ist.**[^naehe] Ist dir Kochen egal, freust du dich für deine Schwester. War Kochen immer *deine* Sache, hasst du eine Schublade.
 
 Neid gibt es außerdem in zwei Sorten.[^neid] Die eine sagt: *Das will ich auch schaffen.* Die andere sagt: *Das soll er nicht haben.* Die erste kauft sich ein Kochbuch. Die zweite sagt bei Tisch: „Na ja, wenn man das Geld dafür hat.“
 
-**Daran erkennst du ihn:** Auf eine gute Nachricht folgt kein „Glückwunsch“, sondern ein „Aber“. „Schönes Haus. Aber viel zu putzen.“
+Und wenn du die mit der Küche bist? Mach dich nicht klein, du musst dich für dein Glück nicht entschuldigen. Aber nach dem Dampfgarer ist die Führung zu Ende. Frag lieber nach etwas, das der andere kann, und zwar, weil du es wissen willst.
 
-**Was hilft:**
-
-- **Mach dich nicht klein.** Du musst dich für dein Glück nicht entschuldigen.
-- **Reib es niemandem unter die Nase.** Drei Sätze über die neue Küche reichen. Die Dunstabzugshaube braucht keine eigene Führung.
-- **Zeig auch den Preis.** „Die Beförderung freut mich. Meine Kinder seh ich dafür zu selten.“ Aber nur, wenn es stimmt.
-- **Frag nach dem, was der andere kann.** Ehrlich, nicht als Trostpreis.
-
-**Und was du nie sagen solltest:** „Du bist ja nur neidisch.“ Vor allem dann nicht, wenn es stimmt.
-
-## 3. Das Lieblingskind: „Dich hatten sie immer lieber“
-
-Zwei Geschwister, beide über fünfzig, streiten um eine Kuckucksuhr. Keiner von beiden mag Kuckucksuhren.
-
-In einer amerikanischen Studie mit 708 erwachsenen Kindern aus 274 Familien waren Geschwister einander weniger nah, wenn sie fanden, dass die Mutter jemanden bevorzugt. Und zwar **egal, wer das Lieblingskind war.** Für Spannungen zählte die Erinnerung an die Kindheit sogar mehr als das, was heute passiert.[^liebling]
-
-Der Streit um die Uhr handelt also vielleicht von 1983.
-
-**Daran erkennst du es:** an den Wörtern „immer“, „nie“ und „du durftest ja“.
-
-**Was hilft:** Rechne nicht nach, wer mehr bekommen hat. Sag, was du siehst: „Ich glaub, du bist da oft zu kurz gekommen.“ Oder: „Stimmt, bei manchem hab ich's leichter gehabt.“ Vielleicht wartet jemand seit vierzig Jahren darauf. Sag es nur, wenn du es ehrlich meinst. Und warst du selbst das Kind, das zu kurz kam, musst du hier niemanden trösten.
-
-**Falls du selbst Mutter oder Vater bist:** Vergleiche deine Kinder nicht, auch nicht die erwachsenen, auch nicht lobend. „Deine Schwester ruft jeden Sonntag an“ bringt dir keinen zweiten Anruf, sondern zwei Rivalinnen.
-
-## 4. Die Rangordnung: Wer ist hier der Chef?
-
-Vierzig Jahre lang hat Vater den Braten angeschnitten. Jetzt steht der Schwiegersohn mit dem elektrischen Messer da und meint es gut.
-
-Familien sortieren sich um: Kinder werden Chefs, Eltern werden alt, neue Leute kommen dazu. Jede Veränderung stellt dieselbe leise Frage: *Bin ich hier noch wichtig?*
-
-Jeder Mensch muss irgendwo dazugehören.[^dazu] Wer fürchtet, seinen Platz zu verlieren, verteidigt ihn. Zur Not mit einem Vortrag über den richtigen Winkel beim Tranchieren.
-
-**Was hilft:** Gib ihm einen Platz, bevor er sich einen nimmt. „Schneidest du an? Keiner kann das wie du.“
-
-## 5. Der Trotz: „Jetzt erst recht!“
-
-Sag einem Menschen, dass er etwas nicht darf, und er will es. Psychologen nennen das Reaktanz: Wir wehren uns, wenn wir das Gefühl haben, jemand nimmt uns die Freiheit.[^trotz] Bei Dreijährigen heißt es Trotzphase, bei Onkeln Charakter.
-
-Darum macht „Hör endlich auf mit der Politik!“ oft alles schlimmer.
-
-**Was hilft:** Lass eine Wahl. „Reden wir nach dem Kaffee zu zweit darüber, oder lassen wir es heute ganz?“ Dir ist beides recht, und er hat entschieden.
+Nur eines sag nie: „Du bist ja nur neidisch.“ Vor allem dann nicht, wenn es stimmt.
 
 ## Das Vorstellungsgespräch, das nie stattgefunden hat
 
@@ -105,6 +78,32 @@ Ich hätte ihm freundlich abgesagt. Er wäre trotzdem gekommen, um halb drei.
 
 Aber wer viele solche Gespräche führt, achtet irgendwann auf die Stelle, an der einer nichts mehr sagt. Bei Peter ist das der Mantel.
 
+## Das Lieblingskind: „Dich hatten sie immer lieber“
+
+Zwei Geschwister, beide über fünfzig, streiten um eine Kuckucksuhr. Keiner von beiden mag Kuckucksuhren.
+
+In einer amerikanischen Studie mit 708 erwachsenen Kindern aus 274 Familien waren Geschwister einander weniger nah, wenn sie fanden, dass die Mutter jemanden bevorzugt. Und zwar **egal, wer das Lieblingskind war.** Für Spannungen zählte die Erinnerung an die Kindheit sogar mehr als das, was heute passiert.[^liebling]
+
+Der Streit um die Uhr handelt also vielleicht von 1983. Man hört es an den Wörtern: „immer“, „nie“ und „du durftest ja“.
+
+Rechne nicht nach, wer mehr bekommen hat. Sag, was du siehst: „Ich glaub, du bist da oft zu kurz gekommen.“ Oder: „Stimmt, bei manchem hab ich's leichter gehabt.“ Vielleicht wartet jemand seit vierzig Jahren darauf. Sag es nur, wenn du es ehrlich meinst. Und warst du selbst das Kind, das zu kurz kam, musst du hier niemanden trösten.
+
+**Falls du selbst Mutter oder Vater bist:** Vergleiche deine Kinder nicht, auch nicht die erwachsenen, auch nicht lobend. „Deine Schwester ruft jeden Sonntag an“ bringt dir keinen zweiten Anruf, sondern zwei Rivalinnen.
+
+## Die Rangordnung und der Trotz: ein Braten, zwei Messer
+
+Vierzig Jahre lang hat Vater den Braten angeschnitten. Jetzt steht der Schwiegersohn mit dem elektrischen Messer da und meint es gut.
+
+„Lass mal, Papa“, ruft die Tochter. „Setz dich doch endlich hin!“
+
+Vater setzt sich nicht hin. Vater wird sich heute überhaupt nicht mehr hinsetzen.
+
+Da sind zwei Dinge auf einmal passiert. Das erste: Jeder Mensch muss irgendwo dazugehören,[^dazu] und Familien sortieren sich um. Kinder werden Chefs, Eltern werden alt, neue Leute bringen ihr eigenes Messer mit. Dahinter steckt immer dieselbe leise Frage: *Bin ich hier noch wichtig?*
+
+Das zweite ist der Trotz. Psychologen nennen ihn Reaktanz: Wir wehren uns, wenn wir das Gefühl haben, jemand nimmt uns die Freiheit.[^trotz] Bei Dreijährigen heißt es Trotzphase, bei Onkeln Charakter. Darum macht auch „Hör endlich auf mit der Politik!“ oft alles schlimmer.
+
+Zwei Sätze hätten den Braten gerettet. Vorher: „Schneidest du an? Keiner kann das wie du.“ Und wenn der Trotz schon da ist, eine echte Wahl: „Willst du schneiden oder den Wein aufmachen?“ Dir ist beides recht, und er hat entschieden.
+
 ## Das kleine Übersetzungsbüro
 
 Keine Garantie, aber oft einen Versuch wert:
@@ -121,4 +120,4 @@ Manchmal steckt auch nichts dahinter, und jemand hat sich einfach nur schlecht b
 
 ## Und dein eigener Neid?
 
-Erwischt. Vielleicht erzählt deine Schwester gar nicht zu viel von ihrem Urlaub. Vielleicht hattest du nur seit drei Jahren keinen. Buch einen.
+Erwischt. Vielleicht erzählt deine Schwester gar nicht zu viel von ihrem Urlaub. Vielleicht hattest du nur seit drei Jahren keinen.

@@ -32,7 +32,7 @@ Damit ist nicht alles gleich verteilt. Peter hat angefangen, und sein Spruch war
 
 Der Spruch ist nur das, was oben herausschaut. Darunter liegt zu wenig Schlaf, zu wenig im Magen und zu viel im Glas.[^schlaf]^,^[^hunger]^,^[^tunnel]
 
-Ganz unten liegt **Scham.** Wer sich bloßgestellt fühlt, will verschwinden. Und wenn das nicht geht, sollen die anderen verschwinden.[^scham] Du hörst einen Satz über Mayonnaise. Er hört etwas ganz anderes, und er sagt dir nicht, was.
+Ganz unten liegt **Scham.** Wer sich bloßgestellt fühlt, will verschwinden. Und wenn das nicht geht, sollen manchmal die anderen verschwinden.[^scham] Du hörst einen Satz über Mayonnaise. Er hört etwas ganz anderes, und er sagt dir nicht, was.
 
 **Wenn die Reaktion größer ist als der Anlass, geht es selten um den Anlass.**
 
@@ -46,14 +46,12 @@ Alarm steckt an. In einem Versuch sahen Menschen nur dabei zu, wie jemand anders
 
 Meistens springt eines von vier Programmen an:
 
-| Programm | Wie es sich anfühlt | Wie es am Tisch aussieht |
-|---|---|---|
-| **Angreifen** | Hitze, Kiefer fest, der perfekte böse Satz liegt bereit | „Ach ja? Und was war 2011?“ |
-| **Flüchten** | Kribbeln in den Beinen, Blick zur Tür | Du musst dringend nach dem Auto sehen |
-| **Erstarren** | Kopf leer, Stimme weg, alles wie durch Watte | Du sagst nichts und ärgerst dich drei Tage |
-| **Beschwichtigen** | Lächeln, obwohl dir zum Heulen ist | „Ist ja nicht so schlimm. Noch Soße?“ |
+- **Angreifen:** „Ach ja? Und was war 2011?“
+- **Flüchten:** Du musst dringend nach dem Auto sehen.
+- **Erstarren:** Du sagst nichts und ärgerst dich drei Tage.
+- **Beschwichtigen:** „Ist ja nicht so schlimm. Noch Soße?“ Dabei ist dir zum Heulen.
 
-Feige ist keines davon. Du suchst es dir nicht aus. Gerade das **Erstarren** nehmen sich viele übel: „Warum hab ich nichts gesagt?“ Weil dein Körper auf der Bremse stand.[^starre]
+Du suchst es dir nicht aus. Gerade das **Erstarren** nehmen sich viele übel: „Warum hab ich nichts gesagt?“ Weil dein Körper auf der Bremse stand.[^starre]
 
 Der gute Satz fällt dir deshalb erst unter der Dusche ein. Da hat die Professorin den Schlüssel gefunden.
 
@@ -69,7 +67,7 @@ Der gute Satz fällt dir deshalb erst unter der Dusche ein. Da hat die Professor
 4. **Platz lassen.** Nicht in den Weg stellen, nicht am Arm nehmen, nicht nachlaufen. (Hat er getrunken und den Autoschlüssel in der Hand, bietet ihm jemand, den er mag, ein Taxi oder das Sofa an. Fährt er trotzdem, ruft ihr die Polizei.)
 5. **Nie sagen:** „Beruhig dich!“ Darauf hat noch nie jemand geantwortet: „Stimmt, danke.“
 
-**Bei dir** reichen drei Dinge: beide Füße auf den Boden, dreimal länger aus- als einatmen und die Frage, ob es wirklich brennt oder nur laut ist. Liegt der böse Satz schon auf der Zunge, geh aufs Klo. Das ist der einzige Raum, in den dir keiner nachkommt, es sei denn, du hast Kinder.
+**Bei dir** reichen drei Dinge: beide Füße auf den Boden, drei Atemzüge, bei denen du länger aus- als einatmest, und die Frage, ob es wirklich brennt oder nur laut ist. Liegt der böse Satz schon auf der Zunge, geh aufs Klo. Das ist der einzige Raum, in den dir keiner nachkommt, es sei denn, du hast Kinder.
 
 Und wenn es doch brennt, wenn also jemand droht, wirft, schlägt, dir den Weg versperrt oder du Angst vor ihm hast: Dann gilt dein Alarm. Bring dich und die Kinder in Sicherheit und hol Hilfe. Kapitel 14 und die Nummern am Ende sind dafür da.
 
@@ -81,7 +79,7 @@ Für Esstische fehlte so eine Skala bisher.
 
 | Stärke | Heißt | Woran du es merkst |
 |---|---|---|
-| **0** | Windstille | Alle kauen. Jemand lobt das Rotkraut. |
+| **0** | Windstille | Alle kauen. Jemand lobt den Rotkohl. |
 | **2** | Leichte Brise | „Interessant, wie ihr das macht.“ |
 | **4** | Mäßige Brise | „Ich sag ja nur.“ |
 | **5** | Frische Brise | Eine Jahreszahl fällt. |
@@ -96,7 +94,7 @@ Das geht auch zu zweit. Einer murmelt „sieben“, der andere holt die Mäntel.
 
 (Peters Stuhl ist umgekippt. Wer einen wirft, wer droht oder schlägt, steht nicht auf der Skala. Das ist kein Wetter. Das macht jemand.)
 
-Und wann ist der Sturm vorbei? Später, als alle glauben. Nach fünf Minuten reden beide schon wieder nett, und beide sind noch geladen. Zehn Minuten frische Luft reichen, um wieder am Tisch zu sitzen. Zum Aussprechen braucht es eine halbe Stunde, besser den ganzen Abend. Niemand muss um 20.05 Uhr eine Aussprache führen. Um 20.05 Uhr muss man höchstens den Stuhl aufheben.
+Und wann ist der Sturm vorbei? Später, als alle glauben. Zehn Minuten frische Luft reichen, um wieder am Tisch zu sitzen. Zum Aussprechen reichen sie nicht. Um 20.05 Uhr muss man höchstens den Stuhl aufheben.
 
 ## Nachts um drei: Das Kopfkino
 

@@ -4,13 +4,13 @@ You know the moment. The remark lands, everybody studies their plate, and your e
 
 The sociologist Erving Goffman described this "face" back in 1955: the image of ourselves we try to keep up in front of others. Sitting around a table together means everyone is constantly protecting their own face, and usually other people's, too.[^face]
 
-My most important rule for this chapter: **People who are about to lose face rarely back down. Mostly, they double down.** That goes for Pete and for you.
+If you keep one thing from this chapter, keep this: **People who are about to lose face rarely back down. Mostly, they double down.** That goes for Pete and for you.
 
 ## Your Face: Seven Ways to Keep Your Dignity
 
 **1. Get slower, not louder.** If you can sit through a pause, you look confident.
 
-**2. Say less.** By the third sentence, you're defending yourself. At the quiche, I could have stopped after "I think that one's for me." Six words, and I was winning.
+**2. Say less.** By the third sentence, you're defending yourself. With the quiche, I could have stopped after "I think that one's for me." Six words, and I was winning.
 
 **3. Admit the true part.** "It's true, I'm always late." That takes the air right out of it. Nobody can trip you with something you already said yourself.
 
@@ -65,7 +65,7 @@ It sounds unfair. *They* were mean, and *you're* supposed to go easy on them? No
 
 ![Two brothers stand on either side of a red car.](bilder/{L}/brueder.png)
 
-Josh has a new car. His older brother, Greg, walks around it in the driveway like a TSA agent.
+Josh, Megan's husband, has a new car. His older brother, Greg, walks around it in the driveway like a TSA agent.
 
 **Greg** *(later, at the table, loudly)*: "Joshy needs something to show off with. The guy couldn't even fix a bike."
 

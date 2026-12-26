@@ -6,66 +6,39 @@ So why do they do what they do? Usually it isn't malice so much as something the
 
 **Two warnings before you read on:** You can't see inside anyone's head. These are possibilities, not diagnoses. And: understanding isn't excusing. You understand why a wasp stings.
 
-## 1. Ego: Big and Thin-Skinned
+## Ego: Big and Thin-Skinned
 
 Someone who constantly brags, lectures, and has to be right looks like a person with too much confidence. Often it's the wobbly kind.
 
-Back in the nineties, researchers went through the studies on aggression and came to a surprising conclusion: the touchy case isn't so much low self-esteem as **inflated self-esteem that somebody just poked**.[^ego] They were looking at real violence, not dinner conversation. But the pattern sounds familiar: the loudest person in the room is often the one a small correction hurts the most.
+Back in the nineties, researchers went through the studies on aggression and came to a surprising conclusion: the touchy case isn't so much low self-esteem as **inflated self-esteem that somebody just poked**.[^ego] They were looking at real violence, not dinner conversation. But the pattern sounds familiar. He can laugh at anything except himself.
 
-**How to spot it:** He can laugh at anything except himself.
+You don't have to flatter him. You just have to stop proving him wrong in front of everyone.
 
-**What helps:** Don't poke it in front of an audience. You don't have to flatter him. You just have to stop proving him wrong in front of everyone.
+## Envy: The Boat
 
-## 2. Envy: It Starts Close to Home
+Your brother bought a boat. He's mentioned it. Now you're all standing in his side yard, looking at it.
 
-Hardly anyone is truly envious of the billionaire on TV. The brother with the new kitchen is another story.
+> **Him:** "Twenty-two feet."
+>
+> **You:** "Wow."
+>
+> **Him:** "Sleeps four."
+>
+> **You:** "Four what?"
+>
+> **Him:** "You should come out with us sometime."
+>
+> **You:** "Sure. Hey, what does insurance run on something like that?"
 
-The psychologist Abraham Tesser explained this well: somebody else's success stings most when that person is **close to us** and happens to be good at exactly the thing **that matters to us.**[^closeness] And who's closer than your sister? If she's a better cook and you don't care about cooking, you're proud of her. If cooking was always *your* thing, it gets quiet around the stove.
+And there it is. You don't care about insurance. You have never once asked anybody about insurance.
 
-Envy also comes in two varieties.[^envy] One says, *I want to get there, too.* The other says, *They shouldn't have that.* The first one buys a cookbook. The second one says at dinner, "Well, must be nice to have that kind of money."
+Hardly anyone is truly envious of the billionaire on TV, and he has a boat that carries a smaller boat. The psychologist Abraham Tesser explained this well: somebody else's success stings most when that person is **close to us** and happens to be good at exactly the thing **that matters to us.**[^closeness] If you never wanted a boat, you're happy for your brother. If you've had a picture of one on your fridge since college, you're asking about insurance.
 
-**How to spot it:** Good news isn't met with "Congratulations" but with "but." "Beautiful house. But so much to clean."
+Envy also comes in two varieties.[^envy] One says, *I want to get there, too.* The other says, *They shouldn't have that.* The first one opens a savings account. The second one says at dinner, "Well, must be nice to have that kind of money."
 
-**What helps:**
+What if it's your boat? Then don't shrink. You don't have to apologize for things going well. But three sentences about it will do, and after that, ask him about something he's good at, because you want to know.
 
-- **Don't shrink.** You don't have to apologize for things going well.
-- **Don't rub it in.** Three sentences about the new kitchen will do. The range hood doesn't need its own tour.
-- **Show the price, too.** "I'm happy about the promotion. I don't see my kids enough, though." But only if it's true.
-- **Ask about what they're good at.** For real, not as a consolation prize.
-
-**And what you should never say:** "You're just jealous." Especially if it's true.
-
-## 3. The Favorite: "They Always Liked You Better"
-
-Two siblings, both over fifty, are fighting over Grandma's gravy boat. Neither of them makes gravy.
-
-In a study of 708 adult children from 274 American families, siblings were less close when they felt their mother played favorites. And that was true **no matter who the favorite was.** When it came to tension, memories of childhood mattered even more than what was going on now.[^favorite]
-
-So the fight about the gravy boat may really be about 1983.
-
-**How to spot it:** the words "always," "never," and "you got to."
-
-**What helps:** Don't audit who got more. Say what you see: "I think you got the short end of the stick a lot." Or: "You're right, I had it easier sometimes." Somebody may have been waiting since 1983 to hear it. Only say it if you mean it. And if you were the kid who got shortchanged, it's not your job to comfort anyone here.
-
-**If you're the parent:** Don't compare your kids, not even the grown ones, not even as a compliment. "Your sister calls every Sunday" won't get you a second caller, just two rivals.
-
-## 4. The Pecking Order: Who's in Charge Here?
-
-For forty years, Dad carved the turkey. Now his son-in-law is standing there with an electric knife, trying to be nice.
-
-Families rearrange themselves: kids become bosses, parents get old, new people join. Every change asks the same quiet question: *Do I still matter here?*
-
-Everybody needs to belong somewhere.[^belong] People who are afraid of losing their place defend it. Some do it by fussing over everyone, some by giving orders, and some with a lecture on the correct carving angle.
-
-**What helps:** Give him a place before he takes one. "Would you carve? Nobody does it like you."
-
-## 5. Defiance: "Oh Yeah? Watch Me."
-
-Tell people they can't, and they want to. Psychologists call it reactance: we push back when we feel somebody's taking away our freedom.[^reactance] Three-year-olds do it on the floor of a Target, and uncles do it at the head of the table.
-
-That's why "Would you shut up about politics!" so often makes everything worse.
-
-**What helps:** Leave them a choice. "Do you want to talk about it after coffee, just us, or skip it today?" You're fine with either one.
+Just never say, "You're just jealous." Especially if it's true.
 
 ## The Reference Check
 
@@ -102,6 +75,32 @@ Before you hire somebody, you call a reference. Uncle Pete got his seat without 
 > **Linda:** "I didn't say that."
 
 On paper, I'd have to pass. But any recruiter will tell you: the reference is in the pause.
+
+## The Favorite: "They Always Liked You Better"
+
+Two siblings, both over fifty, are fighting over Grandma's gravy boat. Neither of them makes gravy.
+
+In a study of 708 adult children from 274 American families, siblings were less close when they felt their mother played favorites. And that was true **no matter who the favorite was.** When it came to tension, memories of childhood mattered even more than what was going on now.[^favorite]
+
+So the fight about the gravy boat may really be about 1983. You can hear it in the words: "always," "never," and "you got to."
+
+Don't audit who got more. Say what you see: "I think you got the short end of the stick a lot." Or: "You're right, I had it easier sometimes." Somebody may have been waiting forty years to hear it. Only say it if you mean it. And if you were the kid who got shortchanged, it's not your job to comfort anyone here.
+
+**If you're the parent:** Don't compare your kids, not even the grown ones, not even as a compliment. "Your sister calls every Sunday" won't get you a second caller, just two rivals.
+
+## The Pecking Order, and "Oh Yeah? Watch Me"
+
+For forty years, Dad has run the grill. This year his son-in-law brought a meat thermometer that talks to his phone.
+
+"Dad, sit down," says his daughter. "Relax. Let Kevin do it."
+
+Dad does not sit down. Dad is now going to stand next to that grill until Labor Day.
+
+Two things just happened at once. First, everybody needs to belong somewhere,[^belong] and families rearrange themselves. Kids become bosses, parents get old, new people show up with their own equipment. Under all of it is the same quiet question: *Do I still matter here?*
+
+Second, somebody told him what to do. Psychologists call it reactance: we push back when we feel somebody's taking away our freedom.[^reactance] It's also why "Would you shut up about politics!" gets you forty more minutes of politics.
+
+Two lines would have saved the burgers. Beforehand: "Dad, would you show Kevin how you do it?" And if he's already dug in, a real choice: "You want the grill or the cooler?" You're fine with either one, and it was his call.
 
 ## The Family Phrasebook
 

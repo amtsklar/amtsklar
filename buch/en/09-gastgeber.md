@@ -92,7 +92,7 @@ If someone ignores that, it works like any office. First the private talk ("Hey,
 
 ## The Driveway: The Morning After
 
-Friday, nine o'clock. Half of America is standing in line at a mall. Linda's in her bathrobe, up to her elbows in the roasting pan, when there's a knock at the back door.
+Friday, nine o'clock. Half of America is shopping in its pajamas. Linda's in her bathrobe, up to her elbows in the roasting pan, when there's a knock at the back door.
 
 "Forgot my jumper cables," says Pete.
 

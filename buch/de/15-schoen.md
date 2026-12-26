@@ -100,7 +100,7 @@ Neun Leute schauen auf ihre Teller.
 
 Lena steht auf und drückt ihm die Grillzange in die Hand.
 
-Neben dem Grill stehen zwei Schüsseln Kartoffelsalat. Peter nimmt sich aus der linken. Dann schaut er, ob jemand schaut, und nimmt noch einen Löffel aus der rechten.
+Neben dem Grill stehen zwei Schüsseln Kartoffelsalat, links mit Brühe, rechts mit Mayonnaise. Beide hat Lena gemacht. Peter nimmt sich aus der linken. Dann schaut er, ob jemand schaut, und nimmt noch einen Löffel aus der rechten.
 
 ![Der Kaktus aus dem Titelbild lächelt und trägt eine Blume.](bilder/{L}/kaktus.png)
 

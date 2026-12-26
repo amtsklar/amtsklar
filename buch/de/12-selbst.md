@@ -25,7 +25,7 @@ Für alle anderen: Zähl, wie oft du „Ja, eigentlich schon“ denkst. Das ist 
 
 **7 bis 10:** Das war jetzt unangenehm, und du hast trotzdem ehrlich gezählt. Respekt. Fang mit einem einzigen Punkt an, am besten mit dem, bei dem du gerade gedacht hast: „Moment, das ist bei mir was anderes.“
 
-Ich habe bei Nummer 10 übrigens auch nicht an mich gedacht. Ich habe an zwei gedacht. Das zählt vermutlich doppelt.
+Ich habe bei Nummer 10 übrigens auch nicht an mich gedacht. Ich habe an zwei gedacht.
 
 ## Art Nummer 11: Du
 
@@ -83,8 +83,6 @@ Und noch etwas: Man verschenkt so ein Buch selten an Leute, die einem egal sind.
 Eine Ausnahme gibt es: Kommt es von jemandem, der dich seit Jahren kleinmacht, dann ist es kein Wink, sondern der nächste Stich. Leg es weg oder lies Kapitel 14.
 
 ## Der Stuhl: Im Januar
-
-*(Neu hier? Die Geschichte beginnt auf der ersten Seite.)*
 
 Im Januar klingelt bei Lena das Telefon. Kein Fernseher im Hintergrund.
 

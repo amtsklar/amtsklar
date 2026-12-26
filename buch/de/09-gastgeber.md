@@ -100,7 +100,7 @@ Hält sich jemand nicht daran, geht es zu wie im Betrieb. Zuerst kommt das Gespr
 
 ## Der Stuhl: Am Morgen danach
 
-Erster Feiertag, zehn Uhr. Gerda steht im Bademantel zwischen den Gläsern, da klingelt es.
+Erster Feiertag, zehn Uhr. Gerda steht im Bademantel zwischen den Gläsern und kaut an einer Scheibe von Peters Stollen. Das dauert. Da klingelt es.
 
 „Ich wollte nach dem Leim sehen“, sagt Peter.
 
@@ -114,7 +114,7 @@ Er schaut. Der Stuhl steht da wie ein Stuhl. Dann nimmt Peter ein Geschirrtuch v
 
 „Ich hab ihn nach Renates Zettel gemacht. Der steckte in deinem Mantel.“
 
-„Hab ich geschmeckt.“
+„Ich weiß“, sagt Peter. Nach einer Weile sagt er: „Hab ich geschmeckt.“
 
 Drei Jahre sind es im März. Gerda nimmt den Zettel vom Kühlschrank und legt ihn neben die Gläser. Ein Briefumschlag vom Finanzamt, hinten beschrieben. *Brühe heiß drüber, nicht warm. HEISS, Peter.*
 

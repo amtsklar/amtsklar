@@ -1,6 +1,6 @@
 # At the Table: Eight Minefields and How to Cross Them
 
-The topics barely change. Here are the eight classics, with lines you can steal.
+You could type up the agenda in October. It's the same eight items every year. Here they are, with lines you can steal.
 
 ## 1. Politics
 
@@ -94,7 +94,7 @@ These three travel in a pack. A main course takes twenty-two minutes, which is p
 >
 > **You:** "That question can really hurt. Please don't ask me again."
 >
-> **5:35.** Silence. Somebody compliments the rolls.
+> **5:35.** Silence. Everybody discovers the cranberry sauce.
 >
 > **5:39.** "We never let our kids eat with their fingers."
 >

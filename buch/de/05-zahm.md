@@ -67,7 +67,13 @@ Nach deinem Satz entsteht ein Loch. Lass es nicht offen, sonst fällt jemand hin
 
 ## Der Stuhl: Dieses Jahr, 19.40 Uhr
 
-Spulen wir vor. Dieses Jahr, Heiligabend, wieder bei Gerda. Um Viertel vor fünf hat es geklingelt, und da stand Peter, ohne ein Wort, mit einem Christstollen. Selbst gebacken. Man sah es ihm an. Jetzt ist es 19.40 Uhr, und er sagt quer über den Tisch zu Lena: „Vom Schreiben kann man doch nicht leben. Such dir was Richtiges.“
+Spulen wir vor. Dieses Jahr, Heiligabend, wieder bei Gerda. Um Viertel vor fünf klingelt es, und im Wohnzimmer wird es still. Lena geht aufmachen. Vor der Tür steht Peter mit einem Christstollen. Selbst gebacken. Man sieht es ihm an.
+
+„Kalt heute“, sagt Lena.
+
+„Geht“, sagt Peter. „Ich hab ja einen Mantel.“ Es ist ein neuer.
+
+Mehr reden die zwei nicht, drei Stunden lang. Dann ist es 19.40 Uhr, und er sagt quer über den Tisch zu Lena: „Vom Schreiben kann man doch nicht leben. Such dir was Richtiges.“
 
 **Z:** *Wasser. Füße. Okay, Lena, du bist sauer.*
 

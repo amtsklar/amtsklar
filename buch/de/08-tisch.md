@@ -6,7 +6,7 @@ Die Themen wechseln erstaunlich wenig. Hier sind die acht Klassiker, jeweils mit
 
 Du wirst heute niemanden überzeugen. Ihr habt schon beim letzten Mal niemanden überzeugt. Trotzdem steigen jedes Jahr zwei Leute in denselben Ring, und alle anderen halten sich an der Soße fest.
 
-Viele machen deshalb vorher einen Bogen: In einer Umfrage von 2023 wollten 30 Prozent nicht über aktuelle Kriege reden, 27 Prozent ließen Klimaschutz und Energiewende weg. Ebenfalls 27 Prozent sagten: „In meiner Familie können wir über alles reden.“[^chrismon] Man wüsste gern, was der Rest dieser Familien dazu sagt.
+Viele machen deshalb vorher einen Bogen: In einer Umfrage von 2023 wollten 30 Prozent nicht über aktuelle Kriege reden, 27 Prozent ließen Klimaschutz und Energiewende weg. Ebenfalls 27 Prozent sagten: „In meiner Familie können wir über alles reden.“[^chrismon]
 
 **Vorher:** „Bei uns ist der Tisch heute politikfreie Zone. Wer diskutieren will: Der Balkon hat drei Grad und Nieselregen und ist frei.“
 
@@ -19,7 +19,7 @@ Viele machen deshalb vorher einen Bogen: In einer Umfrage von 2023 wollten 30 Pr
 - *Das Video im Familienchat:* Stumm schalten. Kein Kommentar, kein Daumen nach unten.
 - *„Und, wen hast du gewählt?“:* „Das ist geheim. Steht im Grundgesetz. Noch Rotkohl?“
 
-**Wenn die Formel nicht reicht.** Dafür brauchen wir einen anderen Onkel, sagen wir Dieter. Neben Dieter ist Peter ein Kurkonzert:
+**Wenn die Formel nicht reicht.** Dafür brauchen wir einen anderen Onkel, sagen wir Dieter. Neben Dieter ist Peter Windstärke zwei:
 
 > **Dieter:** „Leute wie du machen dieses Land kaputt.“
 >

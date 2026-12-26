@@ -4,7 +4,7 @@
 
 > **Z – Zeit nehmen.** Wasser trinken. Füße auf den Boden. Länger aus- als einatmen.
 >
-> **A – Anerkennen.** „Kann ich verstehen.“
+> **A – Anerkennen.** „Kann ich verstehen.“ (War es einfach nur gemein, lass das weg.)
 >
 > **H – Haltung zeigen.** „Darüber rede ich heute nicht.“ Notfalls dreimal, gleiche Worte.
 >

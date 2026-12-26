@@ -6,7 +6,7 @@ You're allowed. No law says grown adults have to spend holidays with people who 
 
 ## From My Own Family: After the Quiche
 
-After the Christmas with the quiche, I told my wife, "I don't need them. I don't depend on them. I'm done with this crap."
+After the quiche Christmas, I told my wife, "I don't need them. I don't depend on them. I'm done with this crap."
 
 At the very front of this book, it says I'd like to keep getting invited to Christmas. That's still true, just not next to everybody.
 
@@ -31,7 +31,7 @@ Early, short, friendly, no novel:
 
 > "We're staying home this year. We hope you have a wonderful holiday, and we'll call you Thanksgiving morning."
 
-Don't invent a flu. Somebody will show up with soup, and now you're having Thanksgiving in a bathrobe with the very person you were avoiding.
+Don't fake the flu. Somebody will show up with soup, and now you're having Thanksgiving in a bathrobe with the very person you were avoiding.
 
 **When the pressure comes:**
 
@@ -91,7 +91,7 @@ If you're celebrating alone, plan it like a visit with someone you like: a good 
 
 ## The Driveway: In March
 
-On a Tuesday in March, Pete's phone rings. He hasn't talked to anybody yet today.
+On a Tuesday in March, Pete's phone rings. He picks up on the first ring.
 
 "I'm in the kitchen," says Megan. "How long does it go if I do it at 325?"
 
@@ -103,7 +103,7 @@ On a Tuesday in March, Pete's phone rings. He hasn't talked to anybody yet today
 
 "I know it's March."
 
-For a while there's nothing. Then she hears a chair scrape.
+For a while there's nothing. Then a chair scrapes.
 
 "How many pounds?"
 

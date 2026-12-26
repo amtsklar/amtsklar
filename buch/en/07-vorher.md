@@ -70,8 +70,6 @@ Agree on three things:
 - **Who steps in** when you're the target. It's much easier to defend someone else than yourself.
 - **Which bait you both ignore,** no matter what.
 
-Important: this is a rescue squad, not a war council. If you spend two hours trashing Aunt Linda, you'll arrive angrier than you started.
-
 ## And the Difficult One? Call Him.
 
 Almost everybody forgets this: the whole family talks **about** Uncle Pete, and nobody talks **to** him. Yet a phone call beforehand is so much easier than a line in front of an audience:
@@ -143,7 +141,7 @@ If you're hosting, don't try to change the people. Change the setup. That sounds
 
 Have the kids make the place cards. Nobody argues with a place card that has a unicorn on it.
 
-The other four fixes are quicker. **The time:** lunch instead of dinner. **The alcohol:** slow it down, don't ban it. Food from the start, good nonalcoholic drinks on the table, hard liquor out of sight. Alcohol can fuel aggression, and not just at your house: it's been tested.[^alc] **The activity:** cookies, cards, old photos, a walk around the block. **The end:** It goes on the invitation. For many guests, "noon to five" is a relief.
+The other four fixes are quicker. **The time:** lunch instead of dinner. **The alcohol:** slow it down, don't ban it. Food from the start, good nonalcoholic drinks on the table, hard liquor out of sight.[^alc] **The activity:** cookies, cards, old photos, a walk around the block. **The end:** It goes on the invitation. For many guests, "noon to five" is a relief.
 
 ## The Day Of
 

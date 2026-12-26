@@ -45,7 +45,7 @@ It's not your fault. But you happen to be sitting at one of the spots where the 
 | Not up to you | Up to you |
 |---|---|
 | What Uncle Pete says | Whether you bite |
-| How much he drinks | What time you leave |
+| How much anybody drinks | What time you leave |
 | Whether Mom gets it | Whether you've told her clearly |
 | Whether everyone gets along | Who you sit next to |
 | The last thirty years | The next thirty seconds |
@@ -64,7 +64,7 @@ In early November, Linda texts the family group: *Thanksgiving at my place, same
 
 For four hours, nobody answers. This is a group that once produced sixty-one messages about a lost Tupperware lid.
 
-Pete's reading glasses are still on Linda's windowsill, next to the African violets, where he left them that day. He went to Walgreens and bought another pair rather than ask. Megan is his niece. Her dad, the third sibling, moved to Arizona and sends a fruit basket. Smart man. Niece and uncle haven't spoken since. She texted him on his birthday. He sent back a thumbs-up.
+Pete's reading glasses are still on Linda's windowsill, next to the African violets, where he left them that day. He went to Walgreens and bought another pair rather than ask. Megan is his niece, and Eli, the one who asked about the driveway, is her son. Megan's dad, the third sibling, moved to Arizona and sends a fruit basket. Smart man. Niece and uncle haven't spoken since. She texted him on his birthday. He sent back a thumbs-up.
 
 At 5:40, Greg answers. He's Megan's brother-in-law, and he's come along every year since his divorce. *I'm in. I'll park on the lawn.*
 

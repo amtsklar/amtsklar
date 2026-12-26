@@ -32,7 +32,7 @@ That doesn't make it fifty-fifty. Pete started it, and his crack was mean. But i
 
 The remark is just the last straw. The pile was there before anybody sat down: not enough sleep, not enough lunch, and in plenty of families, too much bourbon.[^sleep]^,^[^hunger]^,^[^myopia] (Pete, for the record, was on coffee. Greg wouldn't have moved the cars otherwise.) A two o'clock dinner that's served at five is a safety hazard.
 
-At the very bottom there's **shame.** People who feel exposed want to disappear. If they can't, they'd like everybody else to.[^shame] You hear a remark about a turkey. He hears one from 1983.
+At the very bottom there's **shame.** People who feel exposed want to disappear. If they can't, some of them would like everybody else to.[^shame] You hear a remark about a turkey. He hears one from 1983.
 
 **When the reaction is bigger than the reason, it's rarely about the reason.**
 
@@ -46,14 +46,12 @@ Alarm is contagious. In one experiment, people simply watched somebody else bein
 
 Usually one of four programs starts running:
 
-| Program | How it feels | How it looks at the table |
-|---|---|---|
-| **Fight** | Heat, tight jaw, the perfect mean comeback locked and loaded | "Oh yeah? And what about 2011?" |
-| **Flight** | Tingling legs, eyes on the door | You suddenly need to check on the car |
-| **Freeze** | Blank mind, no voice, everything behind glass | You say nothing and stew for three days |
-| **Appease** | Smiling when you feel like crying | "Oh, it's fine. More gravy?" |
+- **Fight:** "Oh yeah? And what about 2011?"
+- **Flight:** You suddenly need to check on the car.
+- **Freeze:** You say nothing and stew for three days.
+- **Appease:** "Oh, it's fine. More gravy?" And you feel like crying.
 
-None of them makes you a coward. You don't get to pick. **Freezing** is the one people hold against themselves: "Why didn't I say anything?" Because your body was standing on the brake.[^freeze]
+You don't get to pick. **Freezing** is the one people hold against themselves: "Why didn't I say anything?" Because your body was standing on the brake.[^freeze]
 
 That's why the good line comes to you in the shower. The professor's back on duty.
 
@@ -98,7 +96,7 @@ It works for couples, too. One of you mumbles "two," and the other one gets the 
 
 (Threatening, hitting, and throwing things aren't on the scale. That's not weather. That's somebody doing it.)
 
-And when is the storm over? Later than anybody thinks. After five minutes you're both talking nicely again, and you're both still loaded. You can be back in your chair in ten minutes. Give the topic a good half hour, or better yet, the whole evening. The heart-to-heart can wait. At 5:05, the most anybody has to do is move a car.
+And when is the storm over? Later than anybody thinks. Ten minutes of fresh air will get you back in your chair. It won't get you through a heart-to-heart. At 5:05, the most anybody has to do is move a car.
 
 ## Three in the Morning: The Replay
 
