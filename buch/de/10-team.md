@@ -8,6 +8,8 @@ Wenn deine Mutter stichelt, redest **du** mit ihr. Nicht dein Partner. Aus dem M
 
 Der Satz dafür: „Mama, wenn du Jana kritisierst, kritisierst du mich. Bitte lass das.“
 
+In meiner Quiche-Geschichte aus Kapitel 5 war es meine Frau, die als Erste etwas gesagt hat. Zu ihrer eigenen Verwandtschaft, vor allen. Danach konnte mir der Rest des Tisches ziemlich egal sein. Das ist überhaupt der Vorteil am Einheiraten: Du musst nur mit einer davon leben.
+
 Und der Satz, der **nicht** geht: „Du kennst sie ja, sie meint es nicht so.“ Übersetzt heißt das: Ich habe es gesehen, und du stehst allein.
 
 **Und wenn dein Partner das Problem nicht sieht?** Lass den Charakter seiner Eltern weg. Eine Szene, eine Bitte: „Letztes Jahr hat dein Vater mich vor allen aufgezogen. Du hast nichts gesagt, und das war schlimmer als der Spruch. Ruf ihn bitte vorher an.“

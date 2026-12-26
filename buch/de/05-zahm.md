@@ -95,6 +95,39 @@ Schön wär's, wenn alle nach zwei Sätzen Ruhe gäben. Es hätte auch so weiter
 
 Dreimal reicht. Danach redest du nicht mehr, du **bewegst** dich. Wer weitermacht, macht es ohne dich. Und wenn es nach dem Kaffee von vorn losgeht: Jacke, danke, tschüss. Will dein Partner noch bleiben? Dann fährt einer, und der andere kommt nach. Das macht ihr vorher aus. Lass Peter das letzte Wort. Du hast den Autoschlüssel. (Darum hast du nichts getrunken. Oder jemand anders fährt.)
 
+## Aus meiner Familie: Die Quiche
+
+Damit du nicht glaubst, hier schreibt ein Heiliger. Diese Geschichte ist passiert. Verkleidet habe ich nur das Essen und die Beteiligten.
+
+Weihnachten bei der Familie meiner Frau. Auf dem Tisch stehen zwei Quiches, eine mit Speck, eine mit Schafskäse und Oliven. Speck esse ich nicht. Die mit Schafskäse steht genau vor mir. Es gibt also doch einen Gott.
+
+Da kommt eine Verwandte, nimmt sie und trägt sie ans andere Ende vom Tisch.
+
+„Die ist doch für mich gedacht“, sage ich. „Die andere ess ich ja nicht.“
+
+„Du bist hier nicht allein!“, fährt sie mich an. „Andere essen das auch nicht!“
+
+Meine Frau sagt, das gehe auch in einem anderen Ton. Wir seien ja keine Schuljungen.
+
+Und dann ich, künftiger Verfasser der ZAHM-Formel:
+
+„Hör auf mit dem Scheiß.“
+
+Jetzt meldet sich ihr Mann. Das sei ja so was von primitiv, sagt er, und mit Arschlöchern wolle er nichts zu tun haben.
+
+Er hat es bei dem einen Satz belassen. Ich habe ein Buch daraus gemacht.
+
+Hier meine Auswertung:
+
+- **Z:** ausgelassen.
+- **A:** auch ausgelassen. Dabei hatte sie in einem Punkt recht: Es gab noch jemanden ohne Speck.
+- **H:** vorhanden. Im Ton noch Luft nach oben.
+- **M:** hat ihr Mann übernommen.
+
+Mit Formel hätte es so geklungen: „Stimmt, wir sind zu zweit. Stell sie doch in die Mitte. Und red bitte normal mit mir.“ Drei Sätze, und wir hätten beide Quiche gehabt.
+
+Bereue ich meinen Satz? Nein. Empfehle ich ihn? Auch nicht.
+
 ## Und wenn es nicht klappt?
 
 Dann hat die Formel trotzdem etwas gebracht: Du hast nichts gesagt, was du am 27. Dezember zurücknehmen musst.

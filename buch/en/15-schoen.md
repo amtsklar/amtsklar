@@ -38,6 +38,8 @@ He won't be around forever. That's no reason to put up with everything, and none
 
 Maybe he'll be a man who talks too loud right to the end. But maybe he's also the only one left who knows how your grandfather laughed. Ask him before dessert. He gets loud after.
 
+And if none of that ever happens at your house: it hasn't at mine, either. I made Pete up. My real relatives, the ones with the quiche, have yet to pleasantly surprise me even once. Some people you don't change. Then again, you don't have to live with them. You just have to know where you parked.
+
 ## The Driveway: The Fourth of July
 
 Ninety-one degrees, and Megan's late. Linda's street is parked solid on both sides, all the way down to the stop sign. The driveway is a used-car lot. The Kia is back, at the same angle. It has learned nothing.

@@ -10,11 +10,13 @@ Beruflich habe ich mit Menschen zu tun, genauer gesagt mit Personal. Dort geht e
 
 In der Familie gibt es kein Vorstellungsgespräch. Niemand hat Onkel Peter gefragt, wo er sich in fünf Jahren sieht. Er sieht sich an deinem Tisch, am Kopfende.
 
+Ich weiß, wovon ich rede. Ich habe eingeheiratet. Seitdem sitze ich an Feiertagen mit Leuten am Tisch, die studiert haben und das auch erwähnen. Sie halten sich für hochintelligent. Das ärgert mich vor allem deshalb, weil ich es bin.
+
 In der Freizeit segle ich gern. Auf einem Boot lernt man zwei Dinge, die auch unterm Weihnachtsbaum gelten. Erstens: Wer den Sturm anschreit, hat trotzdem Sturm. Zweitens: Es ist eng, keiner kann weg, und irgendwer weiß immer besser, wie man anlegt.
 
 Aus dem Beruf und vom Wasser kommt meine Überzeugung, dass die meisten Menschen nicht böse sind. Sie sind müde, gekränkt, neidisch, unsicher oder hungrig. Das macht sie nicht angenehmer. Aber es macht sie berechenbarer.
 
-Dieses Buch ist kein Fachbuch und keine Therapie. Wo ich mich auf Forschung stütze, steht hinten, auf welche. Und die Geschichten von Peter, Lena, Jürgen und Tante Gerda sind erfunden. Das muss ich so schreiben. Es stimmt aber auch.
+Dieses Buch ist kein Fachbuch und keine Therapie. Wo ich mich auf Forschung stütze, steht hinten, auf welche. Und die Geschichten von Peter, Lena, Jürgen und Tante Gerda sind erfunden. Die mit der Quiche in Kapitel 5 ist echt. Leider.
 
 Falls du trotzdem jemanden erkennst: Mir geht es genauso.
 

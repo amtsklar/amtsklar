@@ -10,11 +10,13 @@ I work with people for a living. In hiring, to be exact. That job keeps coming b
 
 Families skip the interview. Nobody ever asked Uncle Pete where he sees himself in five years. He sees himself at your table, at the head of it.
 
+I know what I'm talking about. I married in. Ever since, I've spent the holidays at a table with people who went to college and bring it up. They think they're highly intelligent. It bothers me mostly because I am.
+
 In my free time, I like to sail. A boat teaches you two things that also apply around a Christmas tree. One: yelling at the wind does nothing. Two: it's cramped, nobody can leave, and somebody always knows a better way to dock.
 
 Between the job and the water, I've come to believe that most people aren't mean. They're tired, hurt, envious, insecure, or hungry. That doesn't make them any more pleasant. But it does make them more predictable.
 
-This isn't a textbook, and it isn't therapy. Where I lean on research, the notes in the back tell you which. And the stories about Pete, Megan, Greg, and Aunt Linda are made up. I have to say that. It also happens to be true.
+This isn't a textbook, and it isn't therapy. Where I lean on research, the notes in the back tell you which. And the stories about Pete, Megan, Greg, and Aunt Linda are made up. The one about the quiche, in Chapter 5, is real. Unfortunately.
 
 If you recognize somebody anyway: so do I.
 

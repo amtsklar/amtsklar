@@ -8,6 +8,8 @@ If your mother is the one needling, **you** talk to her. Not your partner. Comin
 
 The line for this: "Mom, when you criticize Jenna, you're criticizing me. Please stop."
 
+In my quiche story from Chapter 5, my wife was the first one to say something. To her own relatives, in front of everybody. After that, I could pretty much stop caring about the rest of the table. That's the beauty of marrying in: you only have to live with one of them.
+
 And the line that does **not** work: "You know how she is, she doesn't mean it." Translated: I saw it, and you're on your own.
 
 **What if your partner doesn't see the problem?** Leave their parents' character out of it. One scene, one request: "Last year your dad made fun of me in front of everyone. You didn't say anything, and that was worse than the joke. Please call him before we go."

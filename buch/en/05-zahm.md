@@ -95,6 +95,39 @@ It would be nice if everyone gave up after two sentences. It could also have gon
 
 Three times is enough. After that you don't talk anymore, you **move**. If he keeps going, he keeps going without you. And if it starts all over after coffee: coat, thank you, home. Your partner wants to stay? Then one of you goes now and the other one follows. Work that out beforehand. Let Pete have the last word. You have the car keys. (That's why you didn't drink. Or picked a driver.)
 
+## From My Own Family: The Quiche
+
+In case you think a saint is writing this. This one really happened. All I've disguised is the food and the people.
+
+Christmas with my wife's family. There are two quiches on the table, one with bacon, one with feta and olives. I don't eat bacon. The feta one is sitting right in front of me. There is a God.
+
+Then one of the relatives comes along, picks it up, and carries it to the far end of the table.
+
+"I think that one's meant for me," I say. "I don't eat the other one."
+
+"You're not the only one here!" she snaps. "Other people don't eat it, either!"
+
+My wife says there's a nicer way to say that. We're not in grade school.
+
+And then me, future author of the TAME formula:
+
+"Cut the crap."
+
+Now her husband weighs in. This is just primitive, he says, and he wants nothing to do with assholes.
+
+He left it at one sentence. I got a book out of it.
+
+Here's my scorecard:
+
+- **T:** skipped.
+- **A:** also skipped. And she had a point, too: there was somebody else at the table who didn't eat bacon.
+- **M:** present. Tone needs work.
+- **E:** handled by her husband.
+
+With the formula, it would have gone like this: "Right, that makes two of us. Let's put it in the middle. And please talk to me like a normal person." Three sentences, and we both would've had quiche.
+
+Do I regret what I said? No. Do I recommend it? Also no.
+
 ## What If It Doesn't Work?
 
 Then the formula still did something: you didn't say anything you'll have to take back tomorrow. It won't change the other person.

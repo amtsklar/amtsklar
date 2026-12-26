@@ -14,7 +14,7 @@ Das ist eine Testfassung für ausgewählte Leserinnen und Leser. Bitte nicht wei
 
 Lies es, wie du ein gekauftes Buch lesen würdest. Wo du aufhörst oder blätterst, mach dir ein Zeichen. Genau das wollen wir wissen. Die Fragen stehen ganz hinten.
 
-Text, Karikaturen und Covergestaltung wurden mit Unterstützung von KI (Claude von Anthropic) erstellt. Alle Szenen und Personen sind erfunden.
+Text, Karikaturen und Covergestaltung wurden mit Unterstützung von KI (Claude von Anthropic) erstellt. Szenen und Personen sind erfunden, bis auf die Geschichte mit der Quiche. Sie ist passiert, aber verfremdet.
 ''')
 elif TEST:
     print(f'''# Review Copy {{.unlisted}}
@@ -25,7 +25,7 @@ This is a test version for a small group of readers. Please don't share it or po
 
 Read it the way you'd read a book you bought. Wherever you stop or start skipping, make a note. That's exactly what we want to know. The questions are at the very end.
 
-Text, cartoons, and cover design were created with the help of AI (Claude by Anthropic). All scenes and characters are fictional.
+Text, cartoons, and cover design were created with the help of AI (Claude by Anthropic). Scenes and characters are fictional, except for the quiche story. It happened, but details have been changed.
 ''')
 elif L=='de':
     print(f'''# Impressum {{.unlisted}}
@@ -41,7 +41,7 @@ Kontakt: {m}
 
 Text, Karikaturen und Covergestaltung wurden mit Unterstützung von KI (Claude von Anthropic) erstellt.
 
-Alle Szenen und Personen sind erfunden. Ähnlichkeiten mit deinem Schwager sind zufällig.
+Szenen und Personen sind erfunden, bis auf die Geschichte mit der Quiche. Sie ist passiert, aber verfremdet. Ähnlichkeiten mit deinem Schwager sind zufällig.
 ''')
 else:
     print(f'''# Copyright {{.unlisted}}
@@ -56,7 +56,7 @@ Contact: {m}
 
 Text, cartoons, and cover design were created with the help of AI (Claude by Anthropic).
 
-All scenes and characters are fictional. Any resemblance to your brother-in-law is a coincidence.
+Scenes and characters are fictional, except for the quiche story. It happened, but details have been changed. Any resemblance to your brother-in-law is a coincidence.
 ''')
 for f in sorted(glob.glob(f'{L}/*.md')):
     s=open(f).read().replace('{L}',L); k=int(re.search(r'/(\d+)',f)[1])
