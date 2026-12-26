@@ -14,7 +14,7 @@ Ein Fest besteht nicht nur aus Kochen. Jemand hat daran gedacht, dass Emil Rosin
 >
 > **Arbeitszeit:** 23. bis 27. Dezember, durchgehend
 >
-> **Ihr Profil:** Sie kochen für zehn und wissen, wer von den zehn gerade nicht mit wem redet. Kritik an der Soße nehmen Sie sportlich.
+> **Ihr Profil:** Sie kochen für zehn und wissen, wer von den zehn gerade nicht mit wem redet. Sie selbst essen später, im Stehen.
 >
 > **Wir bieten:** ein familiäres Umfeld. Sieben Flaschen Rotwein und eine Amaryllis.
 >
@@ -84,7 +84,7 @@ Du darfst nach zehn, zwanzig oder dreißig Jahren aufhören. Sag es im Sommer, w
 >
 > **Du:** „Das weiß ich nicht. Ich bin ja Gast.“
 >
-> *(Man hört den Grill.)*
+> *(Papa wendet eine Wurst, die er gerade erst gewendet hat.)*
 >
 > **Jürgen:** „Also, ich hab nur zwei Stühle.“
 >
@@ -120,7 +120,7 @@ Er schaut. Der Stuhl steht da wie ein Stuhl. Dann nimmt Peter ein Geschirrtuch v
 
 „Ich weiß“, sagt Peter. „Fragen wollt ich nicht.“ Nach einer Weile sagt er: „Hab ich geschmeckt.“
 
-Im März ist es drei Jahre her, dass Renate gestorben ist, am neunten. Den Ring trägt er noch. Gerda nimmt den Zettel vom Kühlschrank und legt ihn neben die Gläser. Ein Briefumschlag vom Finanzamt, hinten beschrieben. *Brühe heiß drüber, nicht warm. HEISS, Peter.*
+Am neunten März ist es drei Jahre her, dass Renate gestorben ist. Den Ehering trägt er noch. Gerda nimmt den Zettel vom Kühlschrank und legt ihn neben die Gläser. Ein Briefumschlag vom Finanzamt, hinten beschrieben. *Brühe heiß drüber, nicht warm. HEISS, Peter.*
 
 Gerda spült. Peter trocknet ab.
 

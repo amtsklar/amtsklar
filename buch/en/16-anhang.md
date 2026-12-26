@@ -63,7 +63,7 @@
 - **Aunt Linda:** has hosted since 1994.
 - **Uncle Pete:** her brother. Always early. Owns jumper cables.
 - **Megan:** Pete's niece. Her dad is the one who got away.
-- **Josh, Eli, Greg:** Megan's husband, their son, and Josh's divorced brother.
+- **Josh, Eli, Greg:** Megan's husband, their son, and Josh's divorced brother. Greg also turns up at tables in this book where he has no relatives. He heard there was food.
 - **Cousin Barb:** makes the marshmallow thing.
 
 # Where to Get Help

@@ -6,8 +6,6 @@
 
 **Februar.** Nächstes Jahr fahren wir weg. Du schaust dir Teneriffa an.
 
-**Ostern.** Ist ja nur Kaffee und Kuchen.
-
 **Juni.** So schlimm war es eigentlich gar nicht.
 
 **September.** Im Supermarkt liegen die Lebkuchen. Du gehst schneller.

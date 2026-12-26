@@ -53,7 +53,7 @@ It even helps your case: people who show they're taking the other side seriously
 
 Two things don't belong here: sarcasm ("Oh, poor you") and the word "but." "I hear you, but" translates to: I don't hear you. Stop at the period.
 
-And if there's nothing to acknowledge, because the comment was plain mean? Skip the A. You don't have to honor an insult.
+And if there's nothing to acknowledge, because the comment was plain mean? Skip the A. You don't have to honor an insult. But if you can hear a worry underneath it, the way Megan does in a minute, answer the worry.
 
 ## M: Make Your Line Clear
 
@@ -65,7 +65,7 @@ Now comes your line. One. It's about you, contains no diagnosis of the other per
 
 Don't give reasons. Every reason is something to argue with. "Because I'm on a diet right now" leads to forty minutes of diet advice. "I don't discuss that" leads to silence.
 
-If they keep digging, say **the same line again.** Same words, same volume. After the third time it gets boring for everyone, and bored people go look for pie.
+If they keep digging, say **the same line again.** Same words, same volume. After the third time, it gets boring for everyone.
 
 **A boundary is not a demand.** "Stop it!" is a demand, and whether it's met is up to the other person. "If this topic keeps going, I'm taking a walk" is a boundary, because it describes what **you** will do. Only announce what you'll really do. Most of the time, your line is enough by itself. Save the boundary for whoever still isn't listening the third time.
 
@@ -103,6 +103,8 @@ That's it for almost three hours. At 4:40 the food finally hits the table, late 
 
 It's true. It's a very good story. Uncle Pete tells it better than Grandma, and he knows it. He holds out for about two sentences, then he takes over.
 
+A minute ago he was the critic. Now he's the entertainment. He didn't even notice the transfer.
+
 ## What If Pete Won't Quit?
 
 Not everybody gives up after two sentences. It could just as easily have gone like this:
@@ -136,6 +138,6 @@ You don't get to pick who else is invited. You do get to pick whether you show u
 
 ## What If It Doesn't Work?
 
-It won't change the other person. But you didn't say anything you'll have to take back tomorrow.
+The formula won't change the other person. But at least you didn't say anything you'll have to take back tomorrow.
 
 Practice your line out loud beforehand. In the car, in the shower, to the cat. A line your mouth already knows will come out even when your head is on fire.

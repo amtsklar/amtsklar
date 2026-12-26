@@ -66,23 +66,15 @@ And see each other when it's not a holiday. If you only meet on holidays, the wh
 
 Then he never changes. But he won't be around forever, either. That's no reason to put up with everything, and none of this applies to anyone who truly harmed you.
 
-Maybe he'll be a man who talks too loud right to the end. But maybe he's also the only one left who knows how your grandfather laughed. Ask him about it.
+Maybe he'll talk too loud right to the end. But maybe he's also the only one left who knows how your grandfather laughed. Ask him about it.
 
 And maybe nothing happens at all. The two from the quiche story have never once pleasantly surprised me. Some people don't change.
 
-On the drive home, I think: Man, those two have a lot to learn. It's a wonderful feeling, being above it all. You can check it on the speedometer. People who are truly above it all don't do ninety-five.
+On the drive home, I think: Man, those two have a lot to learn. It's a wonderful feeling, being above it all. There's a test for it, too. People who are truly above it all don't do ninety-five.
 
 ## Your Goals for Next Year
 
-If you only remember five things from this whole book, make it these:
-
-1. **Call ahead, and hand out a job.** People with something to do have less to say.
-2. **Take a sip of water** before you answer. The funniest line can wait.
-3. **One line, no footnotes.** Then go back to your potatoes. You've stopped catering, remember?
-4. **Ask somebody a question they never get asked.** Then listen to the answer, even if it's a long one.
-5. **Leave while it's still nice.**
-
-Now fill this out. Use a pen. By October you'll want to erase it.
+Every company makes you fill out one of these. This one's shorter, and you might actually do it. Use a pen. By October you'll want to erase it.
 
 > At the next holiday, I will not say "______________" to ______________.
 >
@@ -108,7 +100,7 @@ You don't have to get it all done in one holiday. Give it five years. There's a 
 
 **Year three.** The two jealous ones leave at seven, too.
 
-**Year four.** Your own Uncle Pete makes his crack and looks over at you. You pass the rolls. He seems a little let down.
+**Year four.** Your own Uncle Pete makes his crack and looks over at you. You pass the rolls. You've stopped catering. He seems a little let down.
 
 **Year five.** Your cousin's new boyfriend is at the table. He's pale. He corners you by the coats and whispers, "How do you *do* this?"
 
@@ -119,6 +111,8 @@ Ask him where he parked.
 Ninety-one degrees, and Megan's late. Linda's street is parked solid on both sides, all the way down to the stop sign. The driveway is a used-car lot. The Kia is back, at the same angle. It has learned nothing.
 
 Right in front of the house, there's one empty space. There's a lawn chair in it. Next to the lawn chair stands Uncle Pete with his arms crossed, like a man guarding a bank.
+
+It was Megan's idea. "Put Pete on parking," she told Linda in June. "All of it. And nobody helps him."
 
 "He's been out there since noon," Linda calls from the porch. "He made an ice cream truck go around."
 

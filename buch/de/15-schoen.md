@@ -74,15 +74,7 @@ Auf der Heimfahrt denke ich mir dann: Mensch. Die haben noch viel zu lernen im L
 
 ## Deine Zielvereinbarung
 
-Wenn du dir aus dem ganzen Buch nur fünf Dinge merkst, dann diese:
-
-1. **Ruf vorher an, und vergib eine Stelle.** Wer etwas zu tun hat, hat weniger zu sagen.
-2. **Trink einen Schluck Wasser,** bevor du antwortest. Der lustigste Satz kann warten.
-3. **Ein Satz, eine Grenze.** Dann iss weiter. Gefüttert wird heute nur, wer Hunger hat.
-4. **Frag einen, den sonst keiner fragt.** Und hör dir die Antwort an, auch wenn sie lang ist.
-5. **Fahr, solange es noch schön ist.**
-
-Und jetzt bitte ausfüllen:
+Am Jahresende vereinbart man in meinem Beruf Ziele. Meistens stehen sie im Januar im Ordner und im Dezember noch immer. Dieses Formular ist kürzer. Bitte ausfüllen:
 
 > Beim nächsten Fest sage ich zu ______________ nicht mehr: „______________“
 >
@@ -108,7 +100,7 @@ Du musst nicht alles auf einmal schaffen. Rechne mit fünf Jahren, hinten ist ei
 
 **Drittes Jahr.** Die zwei Neidischen fahren auch um neun.
 
-**Viertes Jahr.** Dein Peter macht seinen Spruch und schaut zu dir. Du kaust. Er wirkt fast ein bisschen enttäuscht.
+**Viertes Jahr.** Dein Peter macht seinen Spruch und schaut zu dir. Du kaust. Gefüttert wird heute nur, wer Hunger hat. Er wirkt fast ein bisschen enttäuscht.
 
 **Fünftes Jahr.** Am Tisch sitzt der neue Freund der Cousine. Er ist blass. In der Küche fragt er dich leise, wie du das aushältst.
 
@@ -132,7 +124,9 @@ Dann schaut er zum Grill. „Viel zu heiß“, sagt er.
 
 Neun Leute schauen auf ihre Teller.
 
-Lena steht auf und drückt ihm die Grillzange in die Hand.
+Lena steht auf und drückt ihm die Grillzange in die Hand. „Deins“, sagt sie. „Alles.“
+
+Peter schaut die Zange an. Er wartet auf den Haken. Dann stellt er sich an den Grill, und eine halbe Stunde lang hört man von ihm nur einen einzigen Satz, und den sagt er zu Jürgen: „Da redet man nicht hinein.“
 
 Neben dem Grill stehen zwei Schüsseln Kartoffelsalat, links mit Brühe, rechts mit Mayonnaise. Beide hat Lena gemacht. Peter nimmt sich aus der linken. Dann schaut er, ob jemand schaut, und nimmt noch einen Löffel aus der rechten.
 

@@ -1,10 +1,10 @@
 # Gebrauchsanweisung
 
-Irgendwo in deiner Familie sitzt jemand, bei dessen Namen auf dem Handydisplay dein linkes Augenlid zuckt.
+Irgendwo in deiner Familie sitzt jemand, dessen Anruf du klingeln lässt, bis er aufhört. Dann wartest du zehn Minuten und schreibst: „Oh, gerade erst gesehen!“
 
 Vielleicht ist es der Onkel, der nach dem zweiten Bier die Welt erklärt. Vielleicht der Bruder, der seit 1998 beleidigt ist und bis heute nicht verraten hat, weshalb.
 
-Oder die Schwiegermutter. Sie fährt mit dem Finger über dein Regal und schaut dann den Finger an. Sie sagt nichts. Sie holt ein Taschentuch heraus, wischt den Finger ab, faltet das Taschentuch zusammen und steckt es wieder ein. Du fragst dich, was sie damit vorhat. Du siehst es vor dir: eine Schublade bei ihr zu Hause, lauter gefaltete Taschentücher, beschriftet nach Jahrgang. Und eines Tages, wenn du sagst, bei euch sei es doch immer sauber gewesen, macht sie die Schublade auf.
+Oder die Schwiegermutter. Sie fährt mit dem Finger über dein Regal und schaut dann den Finger an. Sie sagt nichts. Sie holt ein Taschentuch heraus, wischt den Finger ab, faltet das Taschentuch zusammen und steckt es wieder ein. Du fragst dich, was sie damit vorhat. Vermutlich gibt es bei ihr zu Hause eine Schublade, sortiert nach Jahrgang.
 
 Den Rest des Jahres geht das gut, denn ihr seht euch nicht. Dann kommt ein Feiertag, und plötzlich sitzt ihr zu elft um einen Tisch für acht, das Fleisch ist trocken, das Zimmer ist zu heiß, und jemand sagt: „Man wird ja wohl noch fragen dürfen.“
 
@@ -32,9 +32,7 @@ Ein Verhalten kann aufhören. Und es kann jedem passieren. Auch mir, siehe Quich
 
 ## Wo du anfängst
 
-Hast du noch Wochen Zeit, dann lies von vorn. Die Geschichte von Peter, Lena und dem Stuhl läuft mit, immer unter der Überschrift „Der Stuhl“. Wer da mit wem verwandt ist, steht zur Sicherheit im Anhang.
-
-Sonst gibt es drei Abkürzungen:
+Hast du noch Wochen Zeit, dann lies von vorn. Peter, Lena und der Stuhl kommen mit. (Wer mit wem verwandt ist, steht im Anhang.) Sonst gibt es drei Abkürzungen:
 
 - **Es ist morgen?** Kapitel 5 und der passende Kandidat aus Kapitel 4.
 - **Dir hat jemand dieses Buch geschenkt, und du bist nicht sicher, wie das gemeint war?** Kapitel 12, „Falls dir jemand dieses Buch geschenkt hat“.

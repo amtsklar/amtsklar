@@ -70,7 +70,7 @@ It wobbles, it's in another room, and it's the best seat in the house. Nobody th
 
 ## Teenagers
 
-Don't demand enthusiasm from a teenager. Negotiate the hours. "Two hours at the table with us, no phone. Then you're free."
+Don't demand enthusiasm from a teenager. Negotiate the hours. "Two hours at the table with us, no phone. Then you're free." And keep your end of the deal. "Free" doesn't mean "right after you say goodbye to everybody."
 
 ## The Driveway: Mail
 

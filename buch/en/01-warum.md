@@ -74,7 +74,7 @@ The left column is what we talk about for the entire drive there. The right colu
 
 "I just need to let it out!" sounds healthy. The research says otherwise: things that **calm** the body, like breathing and relaxation, bring anger down. Things that rev it up, on average, don't.[^steam]
 
-Punch a pillow for an hour, and you don't come out calm. You come out sweaty and mad, and the pillow still hasn't apologized.
+Punch a pillow for an hour, and you don't come out calm. You come out sweaty, mad, and in the market for a pillow.
 
 ## The Driveway: Eleven Months Later
 

@@ -92,7 +92,7 @@ Then the family chat will go quiet. Everybody has seen it. After two hours the f
 
 ## House Rules for Grown-Ups
 
-If you do the inviting, you get to set the frame. Say it ahead of time, kindly, and the same for everyone:
+If you do the inviting, you get to make the rules. Announce them ahead of time, kindly, and make them the same for everyone:
 
 > "We're so glad you're coming. Two requests: politics stays outside, and smoking's on the patio. We'll wrap up around five. At five fifteen, I start vacuuming."
 
@@ -116,7 +116,7 @@ They're on the counter, coiled up, with a twist tie around them. He looks at the
 
 He dries the glass some more. It's been dry for a while.
 
-On March 9, it'll be three years since she died. There's still an index card on his refrigerator, in her handwriting. *325. Do NOT keep opening the oven, Pete.*
+On March 9, it'll be three years since his wife died. There's still an index card on his refrigerator, in her handwriting. *325. Do NOT keep opening the oven, Pete.*
 
 "Does Megan know that?" asks Linda.
 

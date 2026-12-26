@@ -66,7 +66,7 @@ Stille. Jürgen hat mit einem Gegenschlag gerechnet und steht jetzt mit erhobene
 
 Hat er. Eine halbe Stunde später sitzen zwei erwachsene Männer in der Einfahrt im Auto, fahren nirgendwohin und vergleichen Stufe zwei mit Stufe drei.
 
-Tom hat zuerst den wahren Teil zugegeben. Dann hat er den Spruch getroffen und nicht den Bruder. Und dann hat er ihm einen Ausgang gebaut, mit vier Rädern. Nur „Na also!“ hat er sich verkniffen.
+Tom hat zuerst den wahren Teil zugegeben, dann den Spruch getroffen und nicht den Bruder, und am Ende hat er ihm einen Ausgang gebaut. Nur „Na also!“ hat er sich verkniffen.
 
 Hast du gerade kein Auto da, geht auch: „Vielleicht hast du es anders gemeint.“ Schau, wie schnell er zugreift: „Nein, nein, ich mein ja nur die *Farbe*.“ Du musst es nicht glauben. Kommt derselbe Spruch wieder, ist die Tür zu.
 

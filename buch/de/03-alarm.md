@@ -32,9 +32,9 @@ Besonders schnell ist er, wenn man **vor anderen beurteilt wird** und nichts dag
 
 Seinen Chef hat Peter übrigens nie angeschrien. Den Wachmann kann man also erziehen. Merk dir das für den Moment, in dem jemand sagt: „Ich bin halt so.“
 
-## Und die anderen acht?
+## Und alle, die nur dabeisitzen?
 
-Du hast nichts geworfen und niemanden angeschrien. Trotzdem klopft dein Herz bis in die Ohren. Alarm steckt an, sogar beim Zuschauen.[^mitstress] An Gerdas Tisch hatte jeder einen Wachmann, und jeder machte etwas anderes: Lena griff an. Peter flüchtete, ohne Mantel. Gerda bot Würstchen an. Der Rest erstarrte und sah eine Garderobe an.
+Du hast nichts geworfen und niemanden angeschrien. Trotzdem klopft dein Herz bis in die Ohren. Alarm steckt an, sogar beim Zuschauen.[^mitstress] An Gerdas Tisch hatte jeder einen Wachmann. Der von Lena griff an, der von Peter flüchtete, ohne Mantel. Und die anderen acht? Gerda bot Würstchen an. Der Rest erstarrte und sah eine Garderobe an.
 
 Das Erstarren nehmen sich viele übel: „Warum hab ich nichts gesagt?“ Du hast das nicht beschlossen. Dein Körper stand auf der Bremse.[^starre]
 

@@ -2,7 +2,7 @@
 
 Your own family is weird, but you know the weirdness. Your partner's family didn't come with a manual. Nobody tells you that at the Millers' you never take the last roll. You find out by taking it.
 
-## Rule One: Everyone Tames Their Own Relatives
+## Everyone Tames Their Own Relatives
 
 If your mother is the one needling, **you** talk to her. Not your partner. Coming from her own child, it's a family conversation. Coming from the daughter-in-law, it's an act of war the grandchildren will still be talking about.
 

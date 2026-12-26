@@ -2,7 +2,7 @@
 
 Die eigene Familie ist seltsam, aber man kennt die Seltsamkeiten. Bei der Familie des Partners fehlt dir die Bedienungsanleitung. Du weißt nicht, dass man bei Schröders niemals das letzte Würstchen nimmt. Bis du es nimmst.
 
-## Regel eins: Jeder zähmt die eigene Verwandtschaft
+## Jeder zähmt die eigene Verwandtschaft
 
 Wenn deine Mutter stichelt, redest **du** mit ihr. Nicht dein Partner. Aus dem Mund des eigenen Kindes ist es ein Familiengespräch. Aus dem Mund der Schwiegertochter ist es ein Kriegsgrund, von dem noch die Enkel erzählen.
 

@@ -103,6 +103,8 @@ Mehr reden die zwei erst einmal nicht. Es geht gut bis 19.40 Uhr. Da sagt er que
 
 Es stimmt. Es ist eine sehr gute Geschichte. Onkel Peter erzählt sie besser als Oma, und das weiß er auch. Er hält es ungefähr zwei Sätze lang aus, dann übernimmt er.
 
+Eben war er noch Kritiker. Jetzt ist er Erzähler. Er hat nicht einmal gemerkt, dass er versetzt worden ist.
+
 ## Und wenn Peter nicht aufhört?
 
 Schön wär's, wenn alle nach zwei Sätzen Ruhe gäben. Es hätte auch so weitergehen können:

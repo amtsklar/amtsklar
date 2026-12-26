@@ -1,6 +1,6 @@
 # How to Use This Book
 
-Somewhere in your family there is a person whose name on your phone screen makes your left eyelid twitch.
+Somewhere in your family there's a person whose call you let ring until it stops. Then you wait ten minutes and text, "Sorry, just saw this!"
 
 Maybe it's the uncle who has the whole world figured out by his second beer. Maybe it's the mother-in-law who runs a finger along your shelf and then looks at the finger.
 
@@ -32,9 +32,7 @@ A behavior can stop. And it can happen to anyone. It happened to me, over quiche
 
 ## Where to Start
 
-If you still have weeks, start at the beginning. The story of Pete, Megan, and the parking situation comes along for the ride. Look for the heading "The Driveway." Who's related to whom is in the back, in case you feel like somebody's new boyfriend.
-
-Otherwise, there are three shortcuts:
+If you still have weeks, start at the beginning. Pete, Megan, and the parking situation come along for the ride. (Who's related to whom is in the back, in case you feel like somebody's new boyfriend.) Otherwise, there are three shortcuts:
 
 - **It's tomorrow?** Chapter 5, plus your suspect from Chapter 4.
 - **Somebody gave you this book, and you're not sure how they meant it?** Chapter 12, "If Somebody Gave You This Book."

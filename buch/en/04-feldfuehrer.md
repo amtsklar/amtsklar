@@ -12,7 +12,7 @@ The first five come with three things: its **food** (what makes the behavior big
 
 **Habitat:** the head of the table, the grill, the comments section.
 
-He watched a video, and now he has a lecture. He can fix the climate, the traffic, and your furnace. Do not let him near the furnace.
+He watched a video, and now he has a lecture. He can fix the climate, the traffic, and your furnace. He starts with the furnace, because he's standing next to it.
 
 **What may be behind it:** Maybe people used to line up at his desk for advice. Then he retired, and the phone went quiet. Being right is the replacement. So he doesn't hear disagreement as another opinion. He hears, "We don't need you anymore."
 
@@ -80,7 +80,7 @@ Let him think. Nobody's asked him in years.
 
 **Taming line:** "If there's news, you'll hear it. What about you?" From there on, you're running the interview.
 
-**New job:** Sit him next to Grandma, and if they're both fine with it, let a phone record. Finally somebody's asking her everything, and she's got dates.
+**New job:** Sit him next to Grandma, and if they're both fine with it, set a phone on the table and hit record. Finally somebody's asking her everything, and she's got dates.
 
 ## 4. The Martyr
 
@@ -120,7 +120,7 @@ She tosses a topic into the room the way other people toss a match, leans back, 
 
 **Taming line:** "Not today." Smile. "Who needs a refill?"
 
-**New job:** the fireplace. She can throw on all the fuel she wants.
+**New job:** game night. Put her in charge of a round of Mafia. For an hour everybody accuses everybody, and then there's dessert.
 
 That's all I'm going to say about her. She'd enjoy it too much.
 
@@ -130,7 +130,42 @@ Five down, five to go. This is usually where they start to blur.
 
 So, a quick check: If every species so far has made you think of the same person, book a hotel. If one of them made you think of yourself for a second, don't tell anybody. We'll deal with it in Chapter 12, just the two of us.
 
-I'm dropping the forms from here on. By now you know what to look for: What feeds it, what slows it down, and where would it do less damage?
+## Field Notes
+
+Pick **one** person. Not four. If you haven't met yours yet, keep reading and come back. Write down:
+
+1. What exactly do they do? (Not "she's impossible," but "she comments on what I eat.")
+2. When does it happen? (Time, place, blood alcohol level, audience.)
+3. What makes it bigger, and which part of that is mine?
+4. Which taming line will I try?
+
+About number 3: **food is not fault.** The person responsible for a mean remark is the person who makes it. You're only looking for the part you control.
+
+## The Driveway: Megan's Field Notes
+
+One evening in November, Megan writes *Pete* at the top of a page and fills in the four lines.
+
+*He runs down my work.*
+
+*Right when the food finally hits the table. Always when everyone's listening. Never when it's just us.*
+
+She gets stuck on that last part. When was it last just them?
+
+She was sixteen, and it was the church parking lot, Sunday afternoons, in his old truck. Her dad had given up after one lesson. Pete set up two trash cans and taught her to parallel park between them. It took five Sundays. On the third one she flattened a trash can. He got out, looked at it for a while, and got back in.
+
+"Again," he said. That was all. He never raised his voice once.
+
+It doesn't make the crack any better.
+
+*What makes it bigger? Me explaining that it's a real job.*
+
+There's one sentence that would shut him up for good. It's been on the tip of her tongue for more than two years. She doesn't write it down.
+
+*Taming line: I'm not discussing my job today.*
+
+## Back to Work
+
+I'm cutting back on the forms from here on. By now you know what to look for: What feeds it, what slows it down, and where would it do less damage?
 
 The next one brought his own paperwork, anyway. All of it, back to 2003.
 
@@ -244,11 +279,11 @@ He's got four jokes. You're in three of them. He's in none.
 >
 > **You:** "I don't think that's funny."
 >
-> *(You can hear the refrigerator.)*
+> *(Somebody salts something that was already salted.)*
 >
 > **Grandma:** "I didn't get it last year, either."
 
-Getting laughs was probably his ticket in once, and the guy who picks the target never has to be it. If you've always laughed along even though it hurt, so does practically everybody. You were getting through dinner.
+Getting laughs was probably his ticket in once, and the guy who picks the target never has to be it. If you've always laughed along even though it hurt, so has practically everybody. You were getting through dinner.
 
 He runs on applause, and polite laughter counts. "I don't think that's funny" is all you need. Your voice is allowed to shake. Just skip the lecture. If the target is someone else, even better: "Leave her alone, Pete."
 
@@ -256,44 +291,11 @@ If he's good with kids, give him the kids' table, within earshot, on one conditi
 
 ## What If He Never Used to Be Like This?
 
-Sometimes none of the species fits. Somebody was easygoing all their life, and for the past year they've been suspicious, or rude, or they tell the same story three times in one evening. Skip the taming line and help them get to a doctor. If the change is sudden, within hours, call 911. A change like that can be an illness, and finding out early saves everybody a lot of fighting about meanness that never was.
-
-## Field Notes
-
-Now pick **one** person. Not four. Write down:
-
-1. What exactly do they do? (Not "she's impossible," but "she comments on what I eat.")
-2. When does it happen? (Time, place, blood alcohol level, audience.)
-3. What makes it bigger, and which part of that is mine?
-4. Which taming line will I try?
-
-About number 3: **food is not fault.** The person responsible for a mean remark is the person who makes it. You're only looking for the part you control.
-
-## The Driveway: Megan's Field Notes
-
-One evening in November, Megan writes *Pete* at the top of a page and fills in the four lines.
-
-*He runs down my work.*
-
-*Right when the food finally hits the table. Always when everyone's listening. Never when it's just us.*
-
-She gets stuck on that last part. When was it last just them?
-
-She was sixteen, and it was the church parking lot, Sunday afternoons, in his old truck. Her dad had given up after one lesson. Pete set up two trash cans and taught her to parallel park between them. It took five Sundays. On the third one she flattened a trash can. He got out, looked at it for a while, and got back in.
-
-"Again," he said. That was all. He never raised his voice once.
-
-It doesn't make the crack any better.
-
-*What makes it bigger? Me explaining that it's a real job.*
-
-There's one sentence that would shut him up for good. It's been on the tip of her tongue for more than two years. She doesn't write it down.
-
-*Taming line: I'm not discussing my job today.*
+Sometimes none of the species fits. Somebody was easygoing all their life, and for the past year they've been suspicious, or rude, or they tell the same story three times in one evening. Skip the taming line and help them get to a doctor. If the change is sudden, within hours, call 911. A change like that can be an illness, and finding out early saves everybody a lot of fights over something he couldn't help.
 
 ## The Driveway: Two Minutes and Thirty-Eight Seconds
 
-The next evening, she calls him. He picks up on the third try.
+The evening after she fills out that page, Megan calls him. He picks up on the third try.
 
 "Yeah?"
 

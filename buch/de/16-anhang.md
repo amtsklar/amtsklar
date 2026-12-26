@@ -63,7 +63,7 @@
 - **Tante Gerda:** Gastgeberin seit 1994.
 - **Onkel Peter:** ihr Bruder. Zwanzig Minuten zu Fuß.
 - **Lena:** Peters Nichte. Ihr Vater ist auf Teneriffa.
-- **Tom, Emil, Jürgen:** Lenas Mann, ihr Sohn und Toms geschiedener Bruder.
+- **Tom, Emil, Jürgen:** Lenas Mann, ihr Sohn und Toms geschiedener Bruder. Jürgen sitzt in diesem Buch auch an Tischen, an die er nicht gehört. Er kommt halt immer mit.
 - **Cousine Birgit:** macht den Schichtsalat. Wessen Cousine sie ist, weiß keiner mehr genau.
 
 # Hier bekommst du Hilfe

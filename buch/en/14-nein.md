@@ -71,7 +71,7 @@ And they'll send messengers. Your brother, your aunt, your dad: "She doesn't mea
 
 ## When It's Not About Manners Anymore
 
-With violence, threats, assault, or fear, the tips in this book do **not** apply. Then leaving and getting help is right, even on Christmas Eve, even in the middle of dinner. If you're afraid of what happens when you leave, call a hotline first if you can. They'll help you plan a safe way out. In immediate danger, call 911.
+If there's violence, if there are threats, or if you're afraid, the tips in this book do **not** apply. Leave and get help, even on Christmas Eve, even in the middle of dinner. If you're afraid of what happens when you leave, call a hotline first if you can. They'll help you plan a safe way out. In immediate danger, call 911.
 
 **Words count, too.** If someone puts you down for years, shames you, or convinces you that you imagined it all, that's emotional abuse. It doesn't leave bruises, which is why so many people spend years wondering if they're overreacting. You didn't cause it by reacting the wrong way, and you don't have to prove it was bad enough. "I'll be in touch when I'm ready. Until then, please don't call" will do.
 
@@ -97,7 +97,7 @@ On March 9, a Tuesday, Pete's phone rings. He picks up on the first ring.
 
 "I know it's March."
 
-For a while there's nothing. Then a chair scrapes.
+The kitchen clock. Then a chair scrapes.
 
 "How many pounds?"
 

@@ -14,7 +14,7 @@ Zu Frage 1: Das Recht, etwas zu tun, ohne die Pflicht dazu, heißt an der Börse
 
 Und zu Frage 3: Kürzer ist oft besser. Niemand hat je gesagt: „Schön war's, aber wir hätten uns ruhig noch einen Tag länger anschweigen können.“
 
-Und falls eine alte Sache im Raum steht, das Erbe, die Pflege der Eltern, der Kredit: Zieh sie aus dem Fest heraus. „Ich möchte mit dir über das Haus reden, aber nicht zu Weihnachten. Passt dir der 10. Januar?“
+Steht eine alte Sache im Raum, das Erbe, die Pflege der Eltern, der Kredit, dann zieh sie aus dem Fest heraus. „Ich möchte mit dir über das Haus reden, aber nicht zu Weihnachten. Passt dir der 10. Januar?“
 
 ## Drei Wochen vorher: Fakten verschicken
 
@@ -54,7 +54,7 @@ Ein Hotelzimmer kostet Geld. Um Mitternacht auf der Luftmatratze neben dem Heizu
 
 Du hast dich nicht entschuldigt, du hast nichts begründet, und du hast niemandem erzählt, wie die Luftmatratze riecht. Am zweiten Feiertag um halb neun winkt dir dein Vater vom Rührei aus zu.
 
-## Währenddessen im Familienchat
+## Aus dem Familienchat, ein paar Jahre früher
 
 **Gerda:** Wer bringt was mit? 🎄
 
@@ -94,7 +94,7 @@ Einundvierzig Nachrichten, und keiner ist für die Getränke zuständig. Frag al
 
 > „Peter, ich freu mich auf dich. Eine Bitte: Politik halt ich dieses Jahr nicht aus. Bringst du dafür den Kindern Pokern bei?“
 
-Eine Freude, eine Bitte, eine Aufgabe. Die Aufgabe ist das Wichtigste, denn das ist die Versetzung aus Kapitel 2, und zwar noch vor Dienstantritt. So hat es auch Lena in Kapitel 4 gemacht. Gestichelt hat er trotzdem, aber sie hatte ihren Satz schon fertig. Und am Telefon verliert keiner das Gesicht, es schaut ja keiner zu. Und wenn nur ein „Aha“ kommt: Das reicht. Er hat es gehört. (Wer dir Angst macht, bekommt keinen Anruf.)
+Eine Freude, eine Bitte, eine Aufgabe. Die Aufgabe ist das Wichtigste, denn das ist die Versetzung aus Kapitel 2, und zwar noch vor Dienstantritt. So hat es auch Lena in Kapitel 4 gemacht. Gestichelt hat er trotzdem, aber sie hatte ihren Satz schon fertig. Am Telefon verliert keiner das Gesicht, es schaut ja niemand zu. Kommt nur ein „Aha“, reicht das. Er hat es gehört. (Wer dir Angst macht, bekommt keinen Anruf.)
 
 ## Eine Woche vorher: ein Zettel
 

@@ -36,73 +36,69 @@ And now your cousin's in the ring, and somebody's new boyfriend says his first w
 
 You did nothing wrong. Take the kids, the dog, and the pie, and move the party one room over. Fifteen minutes later, Ray and your cousin will turn up in the doorway, still red in the face, and finally agreed on something: they'd like to know if there's any pie left.
 
-**But never skip the line about Dana.** When someone gets put down for where they come from, their religion, their gender, or who they love, it's no longer a difference of opinion. To the person it's aimed at, your silence is louder than the remark.
+**But never skip the line about Dana.** When someone gets put down for where they come from, their religion, their gender, or who they love, it's no longer a difference of opinion. To the person it's aimed at, your silence is louder than the remark. And if it's your house and he says it again, he doesn't get pie. He gets his coat.
 
 **And religion?** Same rules. If you don't pray, sit quietly while others do; it takes thirty seconds and costs you nothing. If you do pray, keep grace a blessing and not a sermon aimed at the third chair on the left. And if someone won't come because your son is bringing his boyfriend: "He's invited. So are you. We eat at one."
 
 ## 2 and 3. Your Plate and Your Paycheck
 
-These two usually come from the same person, the one doing the pouring. Let's say it's your father-in-law.
+Brian came prepared. He has a line, he practiced it in the car, and now he's sitting next to his father-in-law, who's doing the pouring.
 
-> **Him:** "Well, somebody's hungry!"
->
-> **You:** "I came for the food, not the review. Could you pass the salt?"
->
-> *(Two minutes later.)*
->
-> **Him:** "That's all you're having? Oh, come on, one more helping!"
->
-> **You:** "It was delicious, and I'm full." *(The "delicious" matters. Often somebody just wants to know if anyone noticed the work.)*
->
-> **Him:** "A real drink, then."
->
-> **You:** "No thanks, none for me." *(That's all you owe anyone. Pregnancy, medication, recovery, not in the mood: nobody's business.)*
->
-> **Him:** "So, are you making any money yet?"
->
-> **You:** "Enough to bring the pie."
->
-> **Him:** "That's not a number!"
->
-> **You:** "Nope. I'm getting more rolls."
+"Well, somebody's hungry!"
 
-Five answers, zero information. And next year, somebody calls him beforehand, ideally his own kid. Chapter 10 covers how.
+"I came for the food, not the review," says Brian. Calm. Friendly. It's perfect. He looks across the table to see if his wife caught it.
+
+"What, are you on one of those shots?"
+
+"No, no. My doctor just said—"
+
+"What doctor?"
+
+Ten minutes later, the whole table knows Brian's cholesterol, both numbers. After fifteen, he's got a second plate, because at this point why not, and a bourbon he didn't want. After twenty, he's telling them what he makes. Nobody had asked.
+
+"Before taxes?" says his father-in-law.
+
+On the drive home, his wife says, "That first line was really good."
+
+It was. All Brian had to do after that was chew. A good line almost always gets one more question, and that question is the real test. A few answers that leave nothing to grab:
+
+- **Seconds:** "It was delicious, and I'm full." The "delicious" matters. Often somebody just wants to know if anyone noticed the work.
+- **A drink:** "No thanks, none for me." That's all you owe anyone. Pregnancy, medication, recovery, not in the mood: nobody's business.
+- **Your salary:** "Why, are you hiring?" I ask people what they make for a living. But I do it by appointment, with the door closed, and I have a job to offer.
 
 **For everybody else at the table:** If you see someone being pushed, slide the water over and change the subject. And if you know what somebody eats, put it in front of them, and leave it there. I have my reasons for bringing this up.
 
-## 4 to 6. Babies, Parenting, Money: Minutes of a Main Course
+## 4 to 6. Babies, Parenting, Money
 
-These three travel in a pack. Thanksgiving dinner takes two days to cook and twenty-two minutes to eat, which is plenty.
+"So when's baby number two?" asks Uncle Jim. He asks it reaching for a roll, the way you'd ask if it's still raining.
 
-> **5:31.** "So when's baby number two?"
->
-> **You:** "We're not done with the first one."
->
-> **5:34.** "Well, you're not getting any younger."
->
-> **You:** "That question can really hurt. Please don't ask me again."
->
-> **5:35.** Silence. Everybody discovers the cranberry sauce.
->
-> **5:39.** "We never let our kids eat with their fingers."
->
-> **You:** "That's how we do it at our house." *(Not: "But the pediatrician says." Or it's the pediatrician until dessert.)*
->
-> **5:44.** "We just closed on a little place at the lake."
->
-> **You:** "Good for you." *(Then stop. Every follow-up question adds a room to the house.)*
->
-> **5:48.** "Speaking of houses, who's getting Grandma's?" *(Grandma is sitting right there. Grandma hears just fine.)*
->
-> **You:** "Let's pick another day for that and get everybody together who needs to be there."
->
-> **Grandma:** "I'd like to be at that one."
->
-> **5:53.** Pie. No casualties.
+Erin has tried two answers this year, a funny one and a fake one.
 
-**Re: 5:31.** It's meant as small talk, and it can still land right in the middle of a miscarriage or a breakup. If you like to ask things, try "What are you watching these days?"
+"That question's a hard one for me," she says this time. "Please don't ask me again."
 
-**Re: 5:39.** If somebody scolds your child, get down on their level and talk to your child first. Then, to the adult: "If there's a problem, tell me. I'll handle it."
+Jim puts the roll back. Everybody discovers the cranberry sauce.
+
+Later, at the sink, Aunt Peggy hands her a wet platter. Peggy's seventy-one. She has three kids.
+
+"It was five," says Peggy.
+
+Erin turns off the water.
+
+"They always asked me, too. I had a joke I used to tell." Peggy looks for a dry spot on the towel. "It was a pretty good joke. Yours is better, and it isn't even funny."
+
+When they get back to the table, there's a slice of pie at Erin's place. It's the size of a phone book. Jim is looking very hard at the football game.
+
+If you like to ask things, try "What are you watching these days?"
+
+**Parenting** sounds like this: "We never let our kids eat with their fingers." You say, "We do." Don't say, "But the pediatrician says," or it's the pediatrician until dessert. If somebody scolds your child directly, get down on their level and talk to your child first. Then, to the adult: "If there's a problem, tell me. I'll handle it."
+
+**Money** sounds like this: "We just closed on a little place at the lake." You say, "Good for you." Then stop. Every follow-up question adds a room to the house.
+
+**And then there's Grandma's house.** "Speaking of houses, who's getting this one?" Grandma is sitting right there. Grandma hears just fine.
+
+"Let's pick another day for that," you say, "and get everybody together who needs to be there."
+
+"I'd like to be at that one," says Grandma.
 
 ## 7 and 8. "Remember When You…?" and the Fight About Nothing
 
@@ -168,7 +164,7 @@ Pete's ears are red. He has an answer ready. Everybody watches him not use it.
 
 "Yeah," he says. "That's why I parked on the street."
 
-For a while it's very quiet.
+In the kitchen, a timer goes off. Nobody gets up.
 
 "Haven't needed it, though," says Pete. He looks at his watch. "So far."
 

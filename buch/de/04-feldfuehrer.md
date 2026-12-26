@@ -120,7 +120,7 @@ Sie wirft ein Thema in die Runde, lehnt sich zurück und schaut, wer zuerst rot 
 
 **Zähmsatz:** „Heute nicht.“ Lächeln. „Wer möchte noch Würstchen?“
 
-**Neue Stelle:** Der Kamin. Da darf sie nachlegen, so viel sie will.
+**Neue Stelle:** Spielleiterin bei „Werwolf“. Eine Stunde lang verdächtigt jeder jeden, und danach gibt es Nachtisch.
 
 Mehr gibt es zu ihr nicht zu sagen. Sonst freut sie sich.
 
@@ -130,7 +130,42 @@ Fünf Bewerber hatten wir, fünf sitzen noch auf dem Flur.
 
 Zwischenstand: Hast du bisher bei jeder Art an dieselbe Person gedacht, dann buch ein Hotel. Hast du bei einer Art kurz an dich gedacht, dann sag es keinem. Das klären wir in Kapitel 12, unter uns.
 
-Die Formulare lasse ich ab jetzt weg. Du weißt inzwischen, worauf man schaut: Was füttert ihn, was bremst ihn, und wo wäre er besser aufgehoben?
+## Feldnotiz
+
+Such dir **eine** Person aus. Nicht vier. War sie noch nicht dabei, lies erst weiter und komm dann hierher zurück. Schreib auf:
+
+1. Was tut sie genau? (Nicht „sie ist unmöglich“, sondern „sie kommentiert meinen Teller“.)
+2. Wann passiert es? (Uhrzeit, Ort, Pegel, Publikum.)
+3. Was macht es größer, und was davon liegt bei mir?
+4. Welchen Zähmsatz probiere ich?
+
+Wichtig bei Punkt 3: **Futter ist nicht Schuld.** Verantwortlich für eine Gemeinheit ist, wer sie sagt. Du suchst nur den Hebel, der dir gehört.
+
+## Der Stuhl: Lenas Feldnotiz
+
+Anfang Dezember schreibt Lena *Peter* oben auf ein Blatt und füllt die vier Zeilen aus.
+
+*Er macht meine Arbeit klein.*
+
+*Nach dem zweiten Glas. Immer wenn alle zuhören. Nie, wenn wir allein sind.*
+
+Beim letzten Satz bleibt sie hängen. Wann waren sie eigentlich zuletzt allein?
+
+Da war sie elf, und es war in seiner Werkstatt. Er hat ihr einen Schreibtisch gebaut, aus einer alten Tür. „Weil du so viel schreibst“, hat er gesagt. Damals klang das wie etwas Gutes.
+
+Lena schaut auf das Holz unter ihrem Zettel. Links ist noch das Loch von der Türklinke. Von unten hat er ein Brettchen dagegengeschraubt, damit ihr die Stifte nicht durchfallen.
+
+Den Spruch macht das nicht besser.
+
+*Was macht es größer? Dass ich ihm erkläre, dass das ein richtiger Beruf ist. Was ich da schreibe, hat er noch nie gefragt.*
+
+Einen Satz gäbe es, der ihn sofort zum Schweigen bringen würde. Sie hat ihn seit mehr als zwei Jahren auf der Zunge. Sie schreibt ihn nicht auf.
+
+*Zähmsatz: Meine Arbeit ist heute kein Thema.*
+
+## Und weiter, im Stehen
+
+Formulare gibt es ab jetzt kaum noch. Du weißt inzwischen, worauf man schaut: Was füttert ihn, was bremst ihn, und wo wäre er besser aufgehoben?
 
 Der Nächste hat ohnehin eigene Unterlagen dabei. Alle, seit 2003.
 
@@ -244,44 +279,11 @@ Mag er Kinder, dann gib ihm den Kindertisch, in Hörweite und mit einer Bedingun
 
 ## Und wenn er früher ganz anders war?
 
-Manchmal passt keine Art. Jemand war immer friedlich und ist seit einem Jahr misstrauisch, grob oder erzählt dieselbe Geschichte dreimal am Abend. Dann such keinen Zähmsatz, sondern einen Arzttermin. Kommt die Veränderung plötzlich, innerhalb von Stunden, ruf die 112. Hinter so einer Veränderung kann eine Krankheit stecken, und wer das früh weiß, erspart allen eine Menge Streit über Bosheit, die keine war.
-
-## Feldnotiz
-
-Such dir jetzt **eine** Person aus. Nicht vier. Schreib auf:
-
-1. Was tut sie genau? (Nicht „sie ist unmöglich“, sondern „sie kommentiert meinen Teller“.)
-2. Wann passiert es? (Uhrzeit, Ort, Pegel, Publikum.)
-3. Was macht es größer, und was davon liegt bei mir?
-4. Welchen Zähmsatz probiere ich?
-
-Wichtig bei Punkt 3: **Futter ist nicht Schuld.** Verantwortlich für eine Gemeinheit ist, wer sie sagt. Du suchst nur den Hebel, der dir gehört.
-
-## Der Stuhl: Lenas Feldnotiz
-
-Anfang Dezember schreibt Lena *Peter* oben auf ein Blatt und füllt die vier Zeilen aus.
-
-*Er macht meine Arbeit klein.*
-
-*Nach dem zweiten Glas. Immer wenn alle zuhören. Nie, wenn wir allein sind.*
-
-Beim letzten Satz bleibt sie hängen. Wann waren sie eigentlich zuletzt allein?
-
-Da war sie elf, und es war in seiner Werkstatt. Er hat ihr einen Schreibtisch gebaut, aus einer alten Tür. „Weil du so viel schreibst“, hat er gesagt. Damals klang das wie etwas Gutes.
-
-Lena schaut auf das Holz unter ihrem Zettel. Links ist noch das Loch von der Türklinke. Von unten hat er ein Brettchen dagegengeschraubt, damit ihr die Stifte nicht durchfallen.
-
-Den Spruch macht das nicht besser.
-
-*Was macht es größer? Dass ich ihm erkläre, dass das ein richtiger Beruf ist.*
-
-Einen Satz gäbe es, der ihn sofort zum Schweigen bringen würde. Sie hat ihn seit mehr als zwei Jahren auf der Zunge. Sie schreibt ihn nicht auf.
-
-*Zähmsatz: Meine Arbeit ist heute kein Thema.*
+Manchmal passt keine Art. Jemand war immer friedlich und ist seit einem Jahr misstrauisch, grob oder erzählt dieselbe Geschichte dreimal am Abend. Dann such keinen Zähmsatz, sondern einen Arzttermin. Kommt die Veränderung plötzlich, innerhalb von Stunden, ruf die 112. Hinter so einer Veränderung kann eine Krankheit stecken, und wer das früh weiß, erspart allen eine Menge Streit über etwas, wofür er nichts kann.
 
 ## Der Stuhl: Zwei Minuten achtunddreißig
 
-Am nächsten Abend ruft sie ihn an. Sie braucht drei Anläufe. Beim dritten lässt sie es klingeln.
+Am Abend nach der Feldnotiz ruft Lena ihn an. Sie braucht drei Anläufe. Beim dritten lässt sie es klingeln.
 
 „Ja?“
 

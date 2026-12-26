@@ -58,7 +58,7 @@ Und wenn du dich danach mit Peter verträgst, lass das Kind das ruhig sehen. Str
 
 ## Teenager
 
-Behandle einen Teenager wie eine Fachkraft, die jederzeit woanders unterkommt: Verlang keine Begeisterung, verhandle die Arbeitszeit. „Zwei Stunden mit uns am Tisch, ohne Handy. Danach bist du frei.“
+Behandle einen Teenager wie eine Fachkraft, die jederzeit woanders unterkommt: Verlang keine Begeisterung, verhandle die Arbeitszeit. „Zwei Stunden mit uns am Tisch, ohne Handy. Danach bist du frei.“ Und dann halt dich daran. „Frei“ heißt nicht: noch schnell der Oma den Drucker einrichten.
 
 ## Der Stuhl: Zwischen den Jahren
 

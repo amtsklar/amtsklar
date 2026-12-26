@@ -10,8 +10,6 @@ In einer Umfrage von 2023 sagten 27 Prozent: „In meiner Familie können wir ü
 
 Sag es deshalb vorher: „Bei uns ist der Tisch heute politikfreie Zone. Wer diskutieren will: Der Balkon hat drei Grad und Nieselregen und ist frei.“
 
-Und wenn doch einer fragt, wen du gewählt hast: „Das ist geheim. Darum die Kabine.“
-
 Peter versteht irgendwann einen Wink. Dieter nicht. Einen Dieter gibt es in vielen Familien, er heißt nur überall anders:
 
 > **Dieter:** „Leute wie du machen dieses Land kaputt.“
@@ -36,71 +34,67 @@ Und schon steht Jürgen im Ring, und der neue Freund der Cousine sagt zum ersten
 
 Du hast nichts falsch gemacht. Nimm die Kinder, den Hund und den Nachtisch und verleg das Fest ins Nebenzimmer. Eine Viertelstunde später stehen Dieter und Jürgen in der Tür, noch rot im Gesicht, und wollen gemeinsam etwas wissen: ob vom Kuchen noch was da ist.
 
-**Den Satz über Dana lass aber nie aus.** Wird jemand wegen Herkunft, Religion, Geschlecht oder Liebe heruntergemacht, ist das keine Meinungsverschiedenheit mehr. Wer gemeint war, hört das Schweigen lauter als den Spruch.
+**Den Satz über Dana lass aber nie aus.** Wird jemand wegen Herkunft, Religion, Geschlecht oder Liebe heruntergemacht, ist das keine Meinungsverschiedenheit mehr. Wer gemeint war, hört das Schweigen lauter als den Spruch. Und wenn es dein Fest ist und er sagt es noch einmal, dann holst du ihm nicht den Kuchen, sondern die Jacke.
 
 ## 2 und 3. Dein Teller und dein Gehalt
 
-Diese zwei kommen gern vom selben Menschen, nämlich von dem, der gerade nachschenkt. Nehmen wir den Schwiegervater.
+Florian hat sich vorbereitet. Er hat einen Satz, er hat ihn im Auto geübt, und jetzt sitzt er neben seinem Schwiegervater, der gerade nachschenkt.
 
-> **Er:** „Na, dir schmeckt's aber.“
->
-> **Du:** „Über meinen Körper reden wir nicht. Gibst du mir das Salz?“
->
-> *(Zwei Minuten später.)*
->
-> **Er:** „Was, du isst nichts mehr? Eine Portion geht doch noch!“
->
-> **Du:** „Es war sehr gut, und ich bin satt.“ *(Das „sehr gut“ ist wichtig. Oft will jemand nur wissen, ob man die Arbeit gesehen hat.)*
->
-> **Er:** „Aber ein Schnäpschen!“
->
-> **Du:** „Nein danke, für mich nicht.“ *(Mehr nicht. Schwangerschaft, Medikamente, Entzug, keine Lust: geht niemanden etwas an.)*
->
-> **Er:** „Und, verdienst du inzwischen was?“
->
-> **Du:** „Reicht für die Würstchen.“
->
-> **Er:** „Das ist doch keine Zahl!“
->
-> **Du:** „Stimmt. Ich hol noch Brot.“
+„Na, dir schmeckt's aber.“
 
-Fünf Antworten, null Auskünfte. Und nächstes Jahr ruft ihn vorher jemand an, am besten sein eigenes Kind. Wie das geht, steht in Kapitel 10.
+„Über meinen Teller rede ich nicht“, sagt Florian. Ruhig. Freundlich. Es ist perfekt. Er schaut zu seiner Frau hinüber, ob sie es auch gehört hat.
+
+„Wieso, bist du auf Diät?“
+
+„Nein, nein. Die Ärztin hat nur gesagt …“
+
+„Welche Ärztin?“
+
+Nach zehn Minuten kennt der ganze Tisch Florians Cholesterin, beide Werte. Nach fünfzehn hat er eine zweite Portion vor sich, weil es darauf jetzt auch nicht mehr ankommt, und einen Schnaps, den er nicht wollte. Nach zwanzig nennt er sein Gehalt. Gefragt hatte keiner.
+
+„Brutto?“, sagt der Schwiegervater.
+
+Auf der Heimfahrt sagt seine Frau: „Der Satz am Anfang war super.“
+
+War er auch. Florian hätte danach nur kauen müssen. Nach einem guten Satz kommt fast immer noch eine Frage, und die ist die eigentliche Prüfung. Ein paar Antworten, an denen nichts mehr hängt:
+
+- **Nachschlag:** „Es war sehr gut, und ich bin satt.“ Das „sehr gut“ ist wichtig. Oft will jemand nur wissen, ob man die Arbeit gesehen hat.
+- **Schnaps:** „Nein danke, für mich nicht.“ Mehr nicht. Schwangerschaft, Medikamente, Entzug, keine Lust: geht niemanden etwas an.
+- **Gehalt:** „Wieso, hast du eine Stelle frei?“ Ich frage beruflich auch nach dem Gehalt. Aber ich habe dafür einen Termin, eine Tür und eine Stelle.
 
 **Für alle anderen am Tisch:** Wird jemand bedrängt, schieb das Wasser rüber und wechsle das Thema. Und wenn du weißt, was jemand isst, dann stell es ihm hin und lass es dort stehen. Ich schreibe das aus gegebenem Anlass.
 
-## 4 bis 6. Kinderwunsch, Erziehung, Geld: Protokoll eines Hauptgangs
+## 4 bis 6. Kinderwunsch, Erziehung, Geld
 
-Diese drei kommen im Rudel. Ein Hauptgang dauert zweiundzwanzig Minuten, das reicht ihnen locker.
+„Und, wann kommt das zweite?“, fragt Onkel Heinz. Er fragt es mit der Gabel in der Luft, so wie man fragt, ob es noch schneit.
 
-> **12.31 Uhr.** „Und, wann kommt das zweite?“
->
-> **Du:** „Das erste ist noch nicht fertig.“
->
-> **12.34 Uhr.** „Ihr werdet ja auch nicht jünger.“
->
-> **Du:** „Die Frage kann wehtun. Bitte frag mich das nicht mehr.“
->
-> **12.35 Uhr.** Stille. Jemand lobt den Rotkohl.
->
-> **12.39 Uhr.** „Bei uns hätte es das nicht gegeben, dass ein Kind mit den Fingern isst.“
->
-> **Du:** „Bei uns machen wir das so.“ *(Nicht: „Aber die Kinderärztin sagt.“ Sonst geht es bis zum Nachtisch um die Kinderärztin.)*
->
-> **12.44 Uhr.** „Wir haben uns jetzt was Kleines am Gardasee geholt.“
->
-> **Du:** „Freut mich für euch.“ *(Und Schluss. Jede Nachfrage baut ein Zimmer an.)*
->
-> **12.48 Uhr.** „Apropos. Wer kriegt eigentlich mal das Haus?“ *(Oma sitzt daneben. Oma hört ausgezeichnet.)*
->
-> **Du:** „Das besprechen wir an einem eigenen Termin, mit allen, die es betrifft.“
->
-> **Oma:** „Da komm ich auch.“
->
-> **12.53 Uhr.** Nachtisch. Keine Verletzten.
+Julia hat in diesem Jahr zwei Antworten darauf ausprobiert, eine lustige und eine gelogene.
 
-**Zu 12.31 Uhr:** Die Frage ist als Smalltalk gemeint und kann trotzdem mitten in eine Fehlgeburt oder eine Trennung treffen. Wer gern fragt, nimmt lieber: „Was schaust du gerade für eine Serie?“
+„Die Frage tut mir weh“, sagt sie diesmal. „Bitte frag mich das nicht mehr.“
 
-**Zu 12.39 Uhr:** Schimpft jemand mit deinem Kind, geh in die Knie und sprich zuerst mit dem Kind. Danach zum Erwachsenen: „Wenn was ist, sag es mir. Ich regle das.“
+Heinz lässt die Gabel sinken. Jemand lobt den Rotkohl. Dann loben ihn noch zwei.
+
+Später, in der Küche, steht Tante Marianne neben ihr und trocknet einen Topfdeckel ab. Marianne ist einundsiebzig und hat drei Kinder.
+
+„Es waren fünf“, sagt sie.
+
+Julia dreht das Wasser ab.
+
+„Mich haben sie auch immer gefragt. Ich hab dann einen Witz gemacht.“ Marianne schaut in den Topfdeckel. „Dein Satz ist besser.“
+
+Als die beiden zurückkommen, steht auf Julias Platz ein zweites Eis. Es ist das von Heinz.
+
+Wer gern fragt, nimmt lieber: „Was schaust du gerade für eine Serie?“ Da ist noch nie jemand in die Küche gegangen.
+
+**Bei der Erziehung** heißt es: „Bei uns hätte es das nicht gegeben, dass ein Kind mit den Fingern isst.“ Du sagst: „Bei uns schon.“ Sag nicht: „Aber die Kinderärztin sagt“, sonst geht es bis zum Nachtisch um die Kinderärztin. Schimpft jemand direkt mit deinem Kind, geh in die Knie und sprich zuerst mit dem Kind. Danach zum Erwachsenen: „Wenn was ist, sag es mir. Ich regle das.“
+
+**Beim Geld** heißt es: „Wir haben uns jetzt was Kleines am Gardasee geholt.“ Du sagst: „Freut mich für euch.“ Und Schluss. Jede Nachfrage baut ein Zimmer an.
+
+**Und dann das Haus.** „Apropos, wer kriegt das hier eigentlich mal?“ Oma sitzt daneben. Oma hört ausgezeichnet.
+
+„Das besprechen wir an einem eigenen Termin“, sagst du. „Mit allen, die es betrifft.“
+
+„Da komm ich auch“, sagt Oma.
 
 ## 7 und 8. „Weißt du noch?“ und der Streit um nichts
 

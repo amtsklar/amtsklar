@@ -30,7 +30,7 @@ People with shirts do the same thing. Corner a man in front of an audience, and 
 
 With the quiche, I could have stopped after "I think that one's for me." Six words, and I was winning. If you can sit through a pause, you look confident. By the third sentence, you're defending yourself.
 
-And if it shows, because you turned red or you're tearing up, say so: "Wow, that one got me. I'm going to get some water." People lower their voices after that. Leave before you have to, too. Before the yelling, and before anybody parks behind you.
+And if it shows, because you turned red or you're tearing up, say so: "Wow, that one got me. I'm going to get some water." People lower their voices after that. And leave while it's still your idea: before the yelling, and before anybody parks behind you.
 
 **The next-year test:** Imagine your line being retold at next year's dinner. Do you want to be the one who said it? If yes, let it fly. If no: mashed potatoes.
 
@@ -74,4 +74,4 @@ If you don't have a car handy, try "Maybe you didn't mean it that way." Watch ho
 
 You don't have to smile while somebody cuts you down. Saying "No, not like this" and leaving is plenty.
 
-And you don't owe a bridge to someone who humiliates you systematically.
+And if somebody humiliates you every chance they get, you don't owe them a bridge.
