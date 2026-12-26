@@ -18,4 +18,4 @@ build(){ L=$1; TITEL=$2; UNTER=$3; DATEI=$4; ISBN=$5; TOC=$6; NOTES=$7
 build de "Alle Arschlöcher wieder" "Schwierige Verwandte zähmen leicht gemacht. Das Überlebensbuch für Weihnachten, Ostern und jeden anderen Feiertag" Alle-Arschloecher-wieder "$ISBN_DE" Inhalt Anmerkungen & A=$!
 build en "Home for the Assholes" "How to Tame Difficult Relatives, Survive Every Holiday, and Still Get Dessert" Home-for-the-Assholes "$ISBN_EN" Contents Notes & B=$!
 wait $A; wait $B
-rm -rf .tmp; ls -la $OUT
+[ -n "${KEEP:-}" ] || rm -rf .tmp; ls -la $OUT
