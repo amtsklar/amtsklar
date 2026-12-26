@@ -12,7 +12,7 @@ Schreib die Liste einmal vollständig auf. Alles, auch „daran denken, dass“.
 
 ## Aufgaben verteilen, ohne zu betteln
 
-„Könnte vielleicht irgendwer irgendwann ein bisschen helfen?“ ist an niemanden gerichtet, und so fühlt sich dann auch niemand gemeint.
+„Könnte vielleicht irgendwer irgendwann ein bisschen helfen?“ ist eine Stellenanzeige ohne Firma, ohne Ort und ohne Gehalt. Von Berufs wegen kann ich dir sagen: Darauf bewirbt sich keiner.
 
 Besser: **ein Name, eine Aufgabe, eine Uhrzeit.**
 
@@ -46,7 +46,7 @@ Erlaubt sind ausdrücklich:
 
 (Oder der Märtyrer. Es gibt mehr von euch, als man denkt.)
 
-Du sagst seit Jahren, was du brauchst. Keiner hört es. Also machst du es selbst, weil es sonst nicht passiert, und weil es passiert, glaubt jeder, es geht von allein.
+Du sagst seit Jahren, was du brauchst. Keiner hört es. Also machst du es selbst, weil es sonst nicht passiert, und weil es passiert, glaubt jeder, es geht von allein. In jeder Firma gibt es so jemanden. Wer es ist, merken die anderen an seinem ersten Urlaubstag.
 
 Der Kreis reißt nur an einer Stelle: **Es muss einmal etwas wirklich nicht passieren.**
 

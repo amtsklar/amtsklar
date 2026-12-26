@@ -20,7 +20,7 @@ Also kauf dir Zeit. Trink einen Schluck Wasser. Stell beide Füße auf den Boden
 
 Klingt albern, kostet nichts: Sprich dich dabei mit deinem Namen an. Nicht „Warum trifft mich das immer?“, sondern „Ruhig, Markus.“ Oder: „Okay, Sabine, was ist jetzt klug?“ Du redest dann mit dir wie mit einem Freund, und zu Freunden ist man meistens klüger.
 
-Beides ist im Labor untersucht: Gefühle zu benennen und sich selbst beim Namen zu nennen kann den inneren Alarm leiser stellen.[^label]^,^[^name] Das Labor war zwar kein Weihnachtstisch. Aber der Versuch kostet dich zwei Sekunden.
+Beides ist im Labor untersucht: Gefühle zu benennen und sich selbst beim Namen zu nennen kann den inneren Alarm leiser stellen.[^label]^,^[^name] Im Labor saß zwar kein Onkel Peter. Aber der Versuch kostet dich zwei Sekunden.
 
 ## A: Anerkennen
 

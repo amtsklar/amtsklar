@@ -38,7 +38,7 @@ It sounds unfair. *They* were mean, and *you're* supposed to go easy on them? No
 
 - **Leave them an exit.** "Maybe you didn't mean it that way." Watch how fast he takes it. "No, no, I just meant the *color*." You don't have to believe it. You're just leaving the door open. If the same crack comes back, the door's closed.
 - **Go after the remark, not the person.** People can swallow "That comment was out of line." They can't swallow "You're impossible."
-- **In private.** The same criticism is a heads-up in the hallway and a public execution at the table.
+- **In private.** The same criticism is a heads-up in the hallway and a public execution at the table. At work, you praise in public and criticize behind a closed door. Families tend to do it the other way around.
 - **No victory lap.** If they back off, say "Thanks" and pass the salad. Not: "There, was that so hard?"
 
 ## Two Brothers and a Car

@@ -158,7 +158,7 @@ Und du? Zählst Gläser und hörst auf die Tonlage, während du so tust, als wü
 
 **Zähmsatz:** Den sagst du, bevor er trinkt: „Wir essen um eins und fahren um fünf.“ Um 21.15 Uhr sitzt du dann schon auf deinem eigenen Sofa.
 
-Will er noch selbst fahren, wird nicht diskutiert: Taxi oder Sofa. Setzt er sich trotzdem ans Steuer, ruf die Polizei. Er darf morgen sauer auf dich sein. Genau darum geht's.
+Will er noch selbst fahren, wird nicht diskutiert: Taxi oder Sofa. Setzt er sich trotzdem ans Steuer, ruf die Polizei. Er darf morgen sauer auf dich sein. Hauptsache, morgen sind noch alle da.
 
 Wenn das Trinken jedes Jahr den Abend bestimmt, hilft kein Satz mehr. Suchtberatungsstellen beraten auch Angehörige. Und wenn er betrunken bedrohlich wird, lies Kapitel 14.
 
@@ -188,7 +188,7 @@ Sie hat ein perfektes Fest im Kopf, mit echter Blockflöte, und ihr seid alle fa
 
 **Lebensraum:** Sofa, hinter einem Handy. Der Platz ist seit 16 Uhr reserviert, wie die Liege am Pool.
 
-Kommt, liegt, hilft nicht, sagt nichts, geht früh. Kein Arschloch durch Tat, sondern durch Unterlassung. Oder jemand, dem das alles gerade viel zu viel ist. Von außen sieht beides gleich aus.
+Kommt, liegt, hilft nicht, sagt nichts, geht früh. Kein Arschloch durch Tat, sondern durch Unterlassung. So sieht es jedenfalls von außen aus.
 
 **Was dahinterstecken kann:** Manche machen zu, wenn es zu viel wird: zu laut, zu eng, zu viele Fragen. Was wie Gleichgültigkeit aussieht, ist oft Selbstschutz. Und manchmal, ganz ehrlich, ist es Bequemlichkeit.
 
@@ -251,7 +251,7 @@ Lena schaut auf das Holz unter ihrem Zettel. Links ist noch das Loch von der Tü
 
 Den Spruch macht das nicht besser.
 
-*Was macht es größer? Dass ich vorrechne, was ich verdiene.*
+*Was macht es größer? Dass ich ihm erkläre, dass das ein richtiger Beruf ist.*
 
 Einen Satz gäbe es, der ihn sofort zum Schweigen bringen würde. Sie hat ihn seit zwei Jahren auf der Zunge. Sie schreibt ihn nicht auf.
 

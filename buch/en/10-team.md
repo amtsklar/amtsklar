@@ -88,6 +88,6 @@ The holiday belongs to the kid, not to the score between the two of you. (This i
 
 ## New to the Pack
 
-When someone new joins, whether a new partner, a stepchild, or your daughter's girlfriend, give them three pieces of information up front (who's who, what's the touchy subject, where's the bathroom) and one job. Nobody feels like a stranger while they're in charge of the ice.
+When someone new joins, whether a new partner, a stepchild, or your daughter's girlfriend, give them three pieces of information up front (who's who, what's the touchy subject, where's the bathroom) and one job. In hiring, that's called onboarding. Most families skip it and just wait to see who cracks. But it's hard to feel like a stranger while you're in charge of the ice.
 
 And please, no interrogation at the door. That'll come soon enough. See species number 3.

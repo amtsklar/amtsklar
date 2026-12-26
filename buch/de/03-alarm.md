@@ -12,7 +12,7 @@ Normalerweise hat die Professorin das Sagen. Unter Stress ändert sich das. Scho
 
 ![Im Kopf übernimmt der Alarmwächter das Steuer, die Vernunft sitzt gefesselt daneben.](bilder/{L}/zentrale.png)
 
-Und was der Wachmann für Gefahr hält, muss keine Zähne haben. Der Körper reagiert in Versuchen dann besonders stark, wenn zwei Dinge zusammenkommen: Man wird **von anderen beurteilt** und man hat es **nicht unter Kontrolle.**[^bewertung] Lies das noch einmal und denk dabei an einen Esstisch mit elf Verwandten.
+Und was der Wachmann für Gefahr hält, muss keine Zähne haben. Der Körper reagiert in Versuchen dann besonders stark, wenn zwei Dinge zusammenkommen: Man wird **von anderen beurteilt** und man hat es **nicht unter Kontrolle.**[^bewertung] In meinem Beruf heißt das Vorstellungsgespräch. Bei dir heißt es Heiligabend. Der Unterschied: Im Vorstellungsgespräch darf keiner fragen, wann ihr Kinder bekommt.
 
 ## Was unter dem Kartoffelsalat liegt
 

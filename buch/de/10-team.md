@@ -58,7 +58,7 @@ Vielleicht redet sie nie mit ihm. Deine Aufgabe wird es dadurch nicht.
 
 ## Das Fünf-Minuten-Briefing
 
-Bevor ihr losfahrt, klärt im Auto oder besser am Vorabend:
+Klärt am Vorabend, notfalls noch im Auto vor der Haustür:
 
 1. Was macht dir heute am meisten Bauchweh?
 2. Woran merke ich, dass du Hilfe brauchst?
@@ -72,8 +72,8 @@ Punkt 3 ist Gold wert. Viele Paare streiten auf der Heimfahrt nicht über die Sc
 Gerecht wird es nie. Drei Modelle, die trotzdem funktionieren:
 
 - **Abwechseln:** gerade Jahre dort, ungerade Jahre hier. Der Vorteil: Man muss nie wieder verhandeln.
-- **Aufteilen:** Heiligabend hier, am zweiten Feiertag dort. Nur wenn die Strecke kurz ist. Weihnachten auf der Autobahn ist keine Tradition, sondern eine Verkehrsmeldung.
-- **Selbst einladen:** Eingeladen sind alle. Vorgeladen ist keiner.
+- **Aufteilen:** Heiligabend hier, am zweiten Feiertag dort. Nur wenn die Strecke kurz ist. Sonst habt ihr am Ende das Kamener Kreuz länger gesehen als beide Mütter.
+- **Selbst einladen:** Dann fahren die anderen. Wie du danach die Küche überlebst, steht in Kapitel 9.
 
 Entscheidet zuerst zu zweit, dann teilt es mit. „Wir haben entschieden“ ist ein kompletter Satz. „Stefan will nicht“ ist Verrat.
 
@@ -88,6 +88,6 @@ Der Feiertag gehört dem Kind, nicht der Rechnung zwischen euch. (Das gilt für 
 
 ## Neue im Rudel
 
-Wenn jemand neu dazukommt, ob als neuer Partner, Stiefkind oder Freundin der Tochter: Gib ihm vorab drei Informationen (wer ist wer, was ist das heikle Thema, wo ist das Klo) und eine Aufgabe. Wer etwas zu tun hat, steht nicht herum wie ein vergessener Regenschirm.
+Wenn jemand neu dazukommt, ob als neuer Partner, Stiefkind oder Freundin der Tochter: Gib ihm vorab drei Informationen (wer ist wer, was ist das heikle Thema, wo ist das Klo) und eine Aufgabe. Das ist wie am ersten Arbeitstag: Alle sind nett, und keiner sagt dir, wo du sitzt. Mit einem Stapel Teller in der Hand gehörst du sofort dazu.
 
 Und bitte kein Verhör zur Begrüßung. Das kommt früh genug. Siehe Art Nummer 3.

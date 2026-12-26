@@ -192,7 +192,7 @@ Last year it was leggings. The year before that, essential oils. Her brother has
 
 **Food:** buying one to be nice. You're not a customer now. You're a downline.
 
-**Taming line:** "I don't mix family and money. But how are *you* doing?" Then wait. The second half is the real question, and it may be the first time all year anyone's asked it.
+**Taming line:** "I don't mix family and money. But how are *you* doing?" Then wait. The second half is the real question.
 
 ## 10. The Comedian at Your Expense
 
@@ -245,7 +245,7 @@ She was sixteen, and it was the church parking lot, Sunday afternoons, in his ol
 
 It doesn't make the crack any better.
 
-*What makes it bigger? Me explaining how much I earn.*
+*What makes it bigger? Me explaining that it's a real job.*
 
 There's one sentence that would shut him up for good. It's been on the tip of her tongue for two years. She doesn't write it down.
 

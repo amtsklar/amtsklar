@@ -14,7 +14,7 @@ Pete was blocked in. Behind his pickup was Greg's Subaru. Behind the Subaru was 
 
 So he sat there with the headlights on. They shone straight into the dining room, where nine people held their forks and squinted. Nobody got up. Getting up meant having the keys, and having the keys meant going out there.
 
-"Does anybody want more stuffing?" asked Linda. It was her house, and Pete was her brother, so she'd had practice.
+"Does anybody want stuffing?" asked Linda. It was her house, and Pete was her brother, so she'd had practice.
 
 Eli, the youngest, was five, and he asked the only sensible question of the day.
 

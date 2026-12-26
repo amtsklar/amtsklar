@@ -33,7 +33,7 @@ Diese hier funktionieren **nicht:**
 - „Tut mir leid, **aber** du hast angefangen.“ (Alles vor dem „aber“ ist gestrichen.)
 - „Ich hab mich doch schon entschuldigt!“ (Offenbar nicht erfolgreich.)
 
-Und dann musst du aushalten, dass der andere nicht sofort sagt: „Schon gut.“ Eine Entschuldigung ist ein Geschenk. Man steht nicht daneben und wartet auf das Gegengeschenk.
+Und dann musst du aushalten, dass der andere nicht sofort sagt: „Schon gut.“ Eine Entschuldigung ist kein Pfandautomat. Man wirft sie nicht ein und wartet auf den Bon.
 
 Aus der Quiche-Geschichte kann ich an dieser Stelle leider nichts beisteuern. Nimm Katrin.
 
@@ -89,7 +89,7 @@ In meinem Beruf darf man über niemanden schreiben, dass er unerträglich war. M
 >
 > Er verfügt über Fachwissen auf allen Gebieten und stellte es auch ungefragt zur Verfügung.
 >
-> Seine Meinung vertrat er jederzeit klar und bis in die Nachbarwohnung.
+> Seine Meinung vertrat er jederzeit klar und bis über das Gartentor hinaus.
 >
 > Mit seiner geselligen Art trug er zur Leerung der Bestände bei.
 >

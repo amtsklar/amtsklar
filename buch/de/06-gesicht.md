@@ -14,7 +14,7 @@ Meine wichtigste Regel für dieses Kapitel: **Wer sein Gesicht zu verlieren droh
 
 **3. Gib den wahren Teil zu.** „Stimmt, ich komm immer zu spät.“ Damit ist die Luft raus. Über etwas, das du selbst schon gesagt hast, kann dich keiner mehr stolpern lassen.
 
-**4. Lach über dich, nicht über ihn.** „Kochen kann ich wirklich nicht. Mein bestes Gericht hat eine Telefonnummer.“ Aber nur bei Dingen, die dir nicht wehtun. Du musst nicht der Hofnarr sein.
+**4. Lach über dich, nicht über ihn.** „Kochen kann ich wirklich nicht. Aber ihr habt es bisher alle überlebt.“ Aber nur bei Dingen, die dir nicht wehtun. Du musst nicht der Hofnarr sein.
 
 **5. Benenn es, wenn man es dir ansieht.** Rot geworden? Tränen? „Das hat mich jetzt erwischt. Ich hol mir ein Wasser.“ Du verlierst dein Gesicht nicht, weil du etwas fühlst.
 
@@ -38,7 +38,7 @@ Das klingt ungerecht. *Er* war gemein, und *du* sollst ihn schonen? Nicht ihm zu
 
 - **Lass ihm einen Ausgang.** „Vielleicht hast du es anders gemeint.“ Schau, wie schnell er zugreift: „Nein, nein, ich mein ja nur die *Farbe*.“ Du musst es nicht glauben. Du lässt ihm nur die Tür offen. Kommt derselbe Spruch wieder, ist die Tür zu.
 - **Triff den Satz, nicht den Menschen.** „Der Spruch war daneben“ kann man schlucken. „Du bist unmöglich“ nicht.
-- **Unter vier Augen.** Dieselbe Kritik ist im Flur ein Hinweis und am Tisch eine Hinrichtung.
+- **Unter vier Augen.** Dieselbe Kritik ist im Flur ein Hinweis und am Tisch eine Hinrichtung. Im Beruf lernt man: loben vor allen, kritisieren hinter geschlossener Tür. In Familien macht man es gern umgekehrt.
 - **Kein Triumph.** Wenn er einlenkt, sag „Danke“ und reich ihm den Salat. Nicht: „Na also!“
 
 ## Zwei Brüder und ein Auto

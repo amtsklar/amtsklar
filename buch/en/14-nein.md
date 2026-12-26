@@ -31,7 +31,7 @@ Early, short, friendly, no novel:
 
 > "We're staying home this year. We hope you have a wonderful holiday, and we'll call you Thanksgiving morning."
 
-Don't invent a flu. For one thing, you'll have to fake the cough. For another, you'll need a new disease next year.
+Don't invent a flu. Somebody will show up with soup, and now you're having Thanksgiving in a bathrobe with the very person you were avoiding.
 
 **When the pressure comes:**
 

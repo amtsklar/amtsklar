@@ -8,7 +8,7 @@ If you know this scene, this chapter is for you. If you're the one in the living
 
 A holiday is more than cooking. Somebody remembered that Emma can't have nuts, that the tree stand is at the neighbor's, that Grandma needs a ride from the airport, and that there are batteries in the house. That remembering is work, and one person usually does it.
 
-Write the list down once, completely. Everything, including "remember that." Then hang it where everyone can see it.
+Write the list down once, completely. Everything, including "remember that." Then read it like a job posting: seven days a week, no pay, no backup, must enjoy criticism. I couldn't fill that job. Hang it where everyone can see it.
 
 ## Handing Out Jobs Without Begging
 
@@ -40,7 +40,7 @@ You officially have permission for:
 
 (Women don't have a monopoly on this.)
 
-You've been saying what you need for years. Nobody hears it. So you do it yourself, because otherwise it doesn't happen, and because it always happens, everyone thinks it happens by itself.
+You've been saying what you need for years. Nobody hears it. So you do it yourself, because otherwise it doesn't happen, and because it always happens, everyone thinks it happens by itself. Every company has somebody like that. Everybody finds out who it is on that person's first day of vacation.
 
 The cycle only breaks in one place: **just once, something has to actually not get done.**
 

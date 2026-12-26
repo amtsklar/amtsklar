@@ -69,7 +69,7 @@ And now Greg's in the ring, somebody's crying, and somebody else says "Constitut
 
 **Clear:** "That question can really hurt. Please don't ask me again."
 
-**For everyone who likes to ask:** Ask what someone's enjoying these days.
+**For everyone who likes to ask:** Try "What are you watching these days?" Everybody's watching something, and everybody thinks you should be, too. That's twenty minutes.
 
 ## 4. Your Job and Your Paycheck
 
@@ -111,7 +111,7 @@ Everyone who has kids did it differently. Everyone who doesn't knows exactly how
 
 ## 6. Money, Gifts, Inheritance
 
-In families, money is rarely just money. It's also: who was loved more?
+In families, money is rarely just money. It's love, with receipts.
 
 **Gifts:** Settle it beforehand (Secret Santa, a spending limit, kids only). For a misfire, "Thank you for thinking of me" is enough. It's true even when it's your third air fryer.
 
@@ -123,7 +123,7 @@ In families, money is rarely just money. It's also: who was loved more?
 
 ## 7. "Remember When You…?"
 
-In every family you stay who you were at twelve: the lazy one, the good one, the sensitive one. You run a department now, but at this table you're the kid who fell in the pond.
+In every family you stay who you were at twelve: the lazy one, the good one, the sensitive one. You run a department now, but at this table you're the kid who fell in the pond. No employer on earth would judge you by your second-grade report card. In your family, it's the only one on file.
 
 **Line:** "That's an old one. Want to hear a new one?" And then have one ready.
 
@@ -203,4 +203,4 @@ When the Subaru's running, Linda comes down the steps with his old reading glass
 
 "It was good."
 
-It isn't until they're on the interstate that Megan realizes she spent the whole day waiting to hear something else.
+It isn't until they're on the interstate that Megan notices he only meant the turkey.

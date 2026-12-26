@@ -33,7 +33,7 @@ These do **not** work:
 - "I'm sorry, **but** you started it." (Everything before the "but" is deleted.)
 - "I already said I was sorry!" (Apparently it didn't take.)
 
-And then you have to live with the fact that the other person doesn't say "It's fine" right away. An apology is a gift. You don't stand there waiting to get one back.
+And then you have to live with the fact that the other person doesn't say "It's fine" right away. An apology isn't a vending machine. You don't get to put in your dollar and start kicking.
 
 I'm a bad role model for this chapter. I don't regret a thing, as you know from Chapter 5. Go with Rachel instead.
 

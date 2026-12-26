@@ -45,4 +45,4 @@ Und wenn du dich danach mit Peter verträgst, lass das Kind das ruhig sehen. Str
 
 ## Teenager
 
-Ein Teenager, der zum Essen kommt, ist ein Geschenk. Verlang nicht auch noch Begeisterung. Verhandelt vorher: „Zwei Stunden mit uns am Tisch, ohne Handy. Danach bist du frei.“ Zwei echte Stunden sind mehr, als mancher Erwachsene liefert.
+Behandle einen Teenager wie eine Fachkraft, die jederzeit woanders unterkommt: Verlang keine Begeisterung, verhandle die Arbeitszeit. „Zwei Stunden mit uns am Tisch, ohne Handy. Danach bist du frei.“ Zwei echte Stunden sind mehr, als mancher Erwachsene liefert.

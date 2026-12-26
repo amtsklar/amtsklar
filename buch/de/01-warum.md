@@ -24,7 +24,7 @@ Man kann das auch umgekehrt lesen: Bei der Mehrheit kracht es nicht jedes Jahr.
 
 **6. Seltenheit.** Wer sich nur zwei-, dreimal im Jahr sieht, kennt den anderen in einer veralteten Version. Tante Gerda redet mit der Person, die du 2014 warst. Und du mit der Gerda von damals.
 
-Keine dieser Zutaten ist für sich schlimm. Alle sechs zusammen in einem Raum mit Fußbodenheizung, und es fehlt nur noch jemand, der „Ich sag ja nur“ sagt.
+Jede dieser Zutaten ist für sich harmlos. Alle sechs zusammen heißen Heiligabend.
 
 ## Der Teufelskreis mit Soße
 

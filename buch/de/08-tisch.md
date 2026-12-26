@@ -120,7 +120,7 @@ Geld ist in Familien selten nur Geld. Es ist auch: Wer wurde mehr geliebt?
 
 ## 7. „Weißt du noch, damals?“
 
-In jeder Familie bleibt man das, was man mit zwölf war: der Faule, die Brave, das Sensibelchen. Du leitest eine Abteilung, aber am Tisch bist du der, der in den Gartenteich gefallen ist.
+In jeder Familie bleibt man das, was man mit zwölf war: der Faule, die Brave, das Sensibelchen. Du leitest eine Abteilung, aber am Tisch bist du der, der in den Gartenteich gefallen ist. Keine Firma der Welt würde dich nach dem Zeugnis der zweiten Klasse beurteilen. In der Familie ist es das einzige, das vorliegt.
 
 **Satz:** „Die Geschichte ist alt. Willst du eine neue hören?“ Und dann hab eine parat.
 
@@ -202,4 +202,4 @@ Als er geht, hält Gerda ihm den alten Mantel hin. Er zieht ihn über den neuen.
 
 „Gut war er.“
 
-Erst im Auto merkt Lena, dass sie den ganzen Abend auf einen anderen Satz gewartet hat.
+Erst im Auto merkt Lena, dass er nur den Salat gemeint hat.

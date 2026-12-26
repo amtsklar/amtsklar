@@ -12,7 +12,7 @@ Normally the professor runs the place. Under stress, that changes. Even mild str
 
 ![Inside the head, the security guard has taken the controls while reason sits tied up next to him.](bilder/{L}/zentrale.png)
 
-And what the guard considers danger doesn't have to have teeth. In experiments, the body reacts especially strongly when two things come together: you're being **judged by other people**, and it's **out of your control.**[^judged] Read that again and picture a dining table with eleven relatives.
+And what the guard considers danger doesn't have to have teeth. In experiments, the body reacts especially strongly when two things come together: you're being **judged by other people**, and it's **out of your control.**[^judged] In my business, that's called a job interview. In yours, it's called Thanksgiving. The difference is that in a job interview, nobody's allowed to ask when you're having kids.
 
 ## What Was Already Piled Up
 

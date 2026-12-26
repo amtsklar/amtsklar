@@ -12,7 +12,7 @@ Auf dem Boot bespricht man das Anlegen, bevor man im Hafen ist. Wer welche Leine
 
 Zu Frage 3: Kürzer ist oft besser. Vier gute Stunden schlagen drei zähe Tage. Niemand hat je gesagt: „Schön war's, aber wir hätten uns ruhig noch einen Tag länger anschweigen können.“
 
-Zu Frage 1 noch ein Wort von der Börse. Eine Option ist das Recht, etwas zu tun, aber nicht die Pflicht. Eine Einladung ist genau das. Nur in Familien wird sie gehandelt, als hättest du schon unterschrieben. Und noch etwas haben die beiden gemeinsam: Sie verlieren mit jeder Stunde an Wert. Um drei ist so ein Fest am meisten wert. Um elf Uhr nachts hältst du nur noch, weil du auf eine Erholung hoffst. Steig vorher aus.
+Zu Frage 1 noch ein Wort von der Börse. Eine Option ist das Recht, etwas zu tun, aber nicht die Pflicht. Eine Einladung ist genau das. Nur in Familien wird sie gehandelt, als hättest du schon unterschrieben. Und noch etwas haben die beiden gemeinsam: Sie verlieren mit jeder Stunde an Wert. Um elf Uhr nachts hältst du nur noch, weil du auf eine Erholung hoffst. Es kommt keine. Es kommt Onkel Peter mit dem Eierlikör. Steig vorher aus.
 
 ## Drei Wochen vorher: Fakten verschicken
 
@@ -92,7 +92,7 @@ Nimm höchstens drei. Schreib sie auf und steck den Zettel ein.
 
 In Amerika ist Weihnachten nach einem Tag vorbei. Wir haben zweieinhalb, und jeder ist auf seine Art gefährlich.
 
-- **Heiligabend:** höchste Erwartung, dünnste Nerven. Am Vormittag war noch jemand im Supermarkt. Klärt vorher eine einzige Frage: erst essen oder erst Bescherung? Daran sind schon Ehen gereift.
+- **Heiligabend:** höchste Erwartung, dünnste Nerven. Am Vormittag war noch jemand im Supermarkt. Klärt vorher eine einzige Frage: erst essen oder erst Bescherung? Am Tisch sitzen zwei Familien, und jede hält ihre Reihenfolge für ein Naturgesetz.
 - **Erster Feiertag:** Gans, Rotkohl, gute Bluse. Viel Sitzen. Plant den Spaziergang fest ein, und zwar bevor es dunkel wird, also ungefähr um elf.
 - **Zweiter Feiertag:** die Rundreise zur anderen Familie. Alle sind satt, keiner will noch. Hier reicht Kaffee und Kuchen, von drei bis fünf.
 

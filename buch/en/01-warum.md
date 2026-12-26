@@ -56,7 +56,7 @@ The left column is what we talk about for the entire drive there. The right colu
 
 "I just need to let it out!" sounds healthy. The research says otherwise: things that **calm** the body, like breathing and relaxation, bring anger down. Things that rev it up, on average, don't.[^steam]
 
-Anger is less of a pressure cooker and more of a campfire. Stop feeding it.
+Anger isn't a pressure cooker. It's a stray cat. Feed it once, and it's on the porch again tomorrow.
 
 ## The Driveway: Eleven Months Later
 
