@@ -24,7 +24,7 @@ Er hat ein Video gesehen, und jetzt hat er einen Vortrag. Er kennt die Lösung f
 
 **Warum das wirkt:** Er bekommt Beachtung für etwas, das er wirklich kann. Stell die Frage nur, wenn du die Antwort hören willst. Gespieltes Interesse merkt er.
 
-Ein Geständnis: Ich handle in meiner Freizeit mit Kryptos und Optionen. Ich weiß also, wie sich ein Vortrag von innen anfühlt. Wer am Tisch „Optionen“ sagt und danach Luft holt, sollte sie einfach wieder ausatmen.
+Ein Geständnis: Ich handle in meiner Freizeit mit Optionen. Ich weiß also, wie sich ein Vortrag von innen anfühlt. Wer am Tisch „Optionen“ sagt und danach Luft holt, sollte sie einfach wieder ausatmen.
 
 ## 2. Die Stichlerin
 
