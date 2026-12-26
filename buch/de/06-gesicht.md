@@ -26,20 +26,6 @@ Ich führe solche Gespräche seit vielen Jahren, und es war das schrägste von a
 
 Wer vor Publikum gefragt wird, was das für eine Art ist, zieht sich nicht um. Er geht. Das gilt auch für Leute mit Hemd.
 
-## Dein Gesicht: Sag weniger
-
-Bei der Quiche waren meine ersten zwei Sätze in Ordnung. Danach kamen noch drei, und dann ein Buch. Wer eine Pause aushält, wirkt sicher. Ab dem dritten Satz verteidigst du dich.
-
-Und wenn man es dir ansieht, weil du rot wirst oder dir die Tränen kommen, dann sag es dazu: „Das hat mich jetzt erwischt. Ich hol mir ein Wasser.“ Dann muss keiner raten, und du hast einen Grund, aufzustehen. Geh, bevor du musst. Wer erst nach dem Brüllen geht, vergisst den Mantel.
-
-**Der Nächstes-Jahr-Test:** Stell dir vor, dein Satz wird beim nächsten Fest nacherzählt. Willst du dann der sein, der ihn gesagt hat? Falls ja: raus damit. Falls nein: weiterkauen.
-
-## Falls du der bist, der laut wird
-
-Dann such dir dein **Frühzeichen.** Fast jeder hat eines: der Kiefer, die heißen Ohren, die Stimme, die eine Stufe höher rutscht. Da hast du noch die Wahl, zehn Sekunden später kaum mehr. Sag also: „Ich merk, ich werd laut. Ich geh kurz raus und komm wieder.“ Der zweite Teil ist wichtig. Wer nur geht, lässt die anderen mit dem umgefallenen Stuhl allein.
-
-Wenn das öfter passiert, wenn andere Angst vor dir haben oder du über dich selbst erschrickst: Hol dir Hilfe. Mit Wut umgehen kann man lernen, und Beratungsstellen helfen dabei.
-
 ## Sein Gesicht: Bau ihm eine Brücke
 
 Das klingt ungerecht. *Er* war gemein, und *du* sollst ihn schonen? Nicht ihm zuliebe. Dir zuliebe. Ein Mensch, der aus einer Sache noch halbwegs elegant herauskommt, geht heraus. Einer in der Ecke beißt.
@@ -69,6 +55,20 @@ Hat er. Eine halbe Stunde später sitzen zwei erwachsene Männer in der Einfahrt
 Erst der wahre Teil, dann die Grenze, dann ein Ausgang. Nur „Na also!“ hat er sich verkniffen.
 
 Hast du gerade kein Auto da, geht auch: „Vielleicht hast du es anders gemeint.“ Schau, wie schnell er zugreift: „Nein, nein, ich mein ja nur die *Farbe*.“ Du musst es nicht glauben. Kommt derselbe Spruch wieder, ist die Tür zu.
+
+## Dein Gesicht: Sag weniger
+
+Bei der Quiche waren meine ersten zwei Sätze in Ordnung. Danach kamen noch drei, und dann ein Buch. Wer eine Pause aushält, wirkt sicher. Ab dem dritten Satz verteidigst du dich.
+
+Und wenn man es dir ansieht, weil du rot wirst oder dir die Tränen kommen, dann sag es dazu: „Das hat mich jetzt erwischt. Ich hol mir ein Wasser.“ Dann muss keiner raten, und du hast einen Grund, aufzustehen. Geh, bevor du musst. Wer erst nach dem Brüllen geht, vergisst den Mantel.
+
+**Der Nächstes-Jahr-Test:** Stell dir vor, dein Satz wird beim nächsten Fest nacherzählt. Willst du dann der sein, der ihn gesagt hat? Falls ja: raus damit. Falls nein: weiterkauen.
+
+## Falls du der bist, der laut wird
+
+Dann such dir dein **Frühzeichen.** Fast jeder hat eines: der Kiefer, die heißen Ohren, die Stimme, die eine Stufe höher rutscht. Da hast du noch die Wahl, zehn Sekunden später kaum mehr. Sag also: „Ich merk, ich werd laut. Ich geh kurz raus und komm wieder.“ Der zweite Teil ist wichtig. Wer nur geht, lässt die anderen mit dem umgefallenen Stuhl allein.
+
+Wenn das öfter passiert, wenn andere Angst vor dir haben oder du über dich selbst erschrickst: Hol dir Hilfe. Mit Wut umgehen kann man lernen, und Beratungsstellen helfen dabei.
 
 ## Gesicht wahren heißt nicht, alles zu schlucken
 

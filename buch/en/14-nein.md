@@ -87,9 +87,9 @@ If you're celebrating alone, plan it like a visit with someone you like: a good 
 
 On March 9, a Tuesday, Pete's phone rings. He picks up on the first ring.
 
-"I'm in the kitchen," says Megan. "How long does it go if I do it at 325?"
+"I'm in the kitchen," says Megan. "How long does it take if I do it at 325?"
 
-"How long does what go?"
+"How long does what take?"
 
 "I'm making a turkey."
 

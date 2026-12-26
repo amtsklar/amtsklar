@@ -2,11 +2,11 @@
 
 Zurück in Gerdas Esszimmer, letztes Jahr, 19.52 Uhr. Eben ging es noch um die Frage, ob in den Kartoffelsalat Brühe gehört. Jetzt liegt ein Stuhl am Boden.
 
-Wegen Mayonnaise steht niemand so auf. Da sind zwei Alarmanlagen losgegangen: eine in Peter und eine in Lena.
+Da sind zwei Alarmanlagen losgegangen: eine in Peter und eine in Lena.
 
 ## Dieselben vierzig Sekunden, zweimal erzählt
 
-So ging es letztes Jahr zu, kurz bevor der Stuhl fiel. Lena bringt den Kartoffelsalat. Peter sagt: „Mit Brühe wär's einer. Aber zwischen deinen Gedichten kommt man halt nicht zum Kochen.“ Lena stellt die Schüssel ab, etwas zu fest, und sagt: „Du hast doch überhaupt keine Ahnung.“ Peter steht auf. Der Stuhl fällt um. „Dann macht euren Mist doch allein!“
+Lena bringt den Kartoffelsalat. Peter sagt: „Mit Brühe wär's einer. Aber zwischen deinen Gedichten kommt man halt nicht zum Kochen.“ Lena stellt die Schüssel ab, etwas zu fest, und sagt: „Du hast doch überhaupt keine Ahnung.“ Peter steht auf. Der Stuhl fällt um. „Dann macht euren Mist doch allein!“
 
 **In Lena:** *Schon wieder. Vor allen. Ich bin vierunddreißig und muss mich rechtfertigen wie mit vierzehn. Gerda schaut weg. Natürlich schaut sie weg. Meine Hände zittern, hoffentlich sieht das keiner. Sag was. Sag irgendwas. „Du hast doch überhaupt keine Ahnung.“ Jetzt steht er auf. Jetzt bin ich wieder schuld.*
 

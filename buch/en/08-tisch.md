@@ -156,7 +156,7 @@ Then Eli, who's six now, looks out the window, at the driveway, at all the cars,
 
 "Uncle Pete? Did you park on the street so you can leave when you get mad?"
 
-Nobody's chewing anymore. Linda takes a breath, probably for stuffing. Greg studies the ceiling. Megan feels her mouth opening to cover it up with something nice, quick. She closes it again. *Feet. Breathe out.*
+Nobody's chewing anymore. Linda takes a breath, probably for stuffing. Greg feels for his car keys. Megan feels her mouth opening to cover it up with something nice, quick. She closes it again. *Feet. Breathe out.*
 
 Pete's ears are red. He has an answer ready. Everybody watches him not use it.
 

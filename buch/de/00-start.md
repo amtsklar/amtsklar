@@ -4,7 +4,7 @@ Irgendwo in deiner Familie sitzt jemand, dessen Anruf du klingeln lässt, bis er
 
 Vielleicht ist es der Onkel, der nach dem zweiten Bier die Welt erklärt. Vielleicht der Bruder, der seit 1998 beleidigt ist und bis heute nicht verraten hat, weshalb.
 
-Oder die Schwiegermutter. Sie fährt mit dem Finger über dein Regal und schaut dann den Finger an. Sie sagt nichts. Sie holt ein Taschentuch heraus, wischt den Finger ab, faltet das Taschentuch zusammen und steckt es wieder ein. Du fragst dich, was sie damit vorhat. Vermutlich gibt es bei ihr zu Hause eine Schublade, sortiert nach Jahrgang.
+Oder die Schwiegermutter. Sie fährt mit dem Finger über dein Regal und schaut dann den Finger an. Sie sagt nichts. Sie holt ein Taschentuch heraus, wischt den Finger ab, faltet das Taschentuch zusammen und steckt es wieder ein. Du fragst dich, was sie damit vorhat.
 
 Den Rest des Jahres geht das gut, denn ihr seht euch nicht. Dann kommt ein Feiertag, und plötzlich sitzt ihr zu elft um einen Tisch für acht, das Fleisch ist trocken, das Zimmer ist zu heiß, und jemand sagt: „Man wird ja wohl noch fragen dürfen.“
 

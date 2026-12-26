@@ -38,6 +38,26 @@ Und jetzt der schwere Teil: **Lass sie es auf ihre Art machen.** Wenn du hinter 
 
 Falls du Gast bist und dir etwas aussuchen darfst: Nimm die Getränke. Ich mache das zu Ostern. Alle freuen sich, wenn du kommst, keiner hält dich lange auf, und bei jedem heiklen Thema ist irgendwo ein Glas leer.
 
+## Wenn die Versetzung schiefgeht
+
+Anjas Schwager Bernd benotet seit Jahren jede Soße. Also soll er sie dieses Jahr machen.
+
+„Machst du die Soße, Bernd?“
+
+„Ich bin zum Essen hier.“
+
+Anja wartet zehn Minuten. Dann fragt sie nicht mehr, ob. Sie fragt, was. „Soße oder Wein?“
+
+Bernd nimmt die Soße.
+
+Um eins ist der Braten fertig. Um halb zwei steht Bernd immer noch am Herd, hat vier Töpfe in Gebrauch und lässt keinen probieren. Um zwei essen elf Leute kalten Braten mit einer hervorragenden Soße.
+
+Und zum ersten Mal seit Jahren gibt Bernd keine Note. Er hat keine Zeit. Er muss schauen, ob bei jemandem etwas auf dem Teller bleibt.
+
+Nächstes Jahr bekommt er wieder die Soße. Und eine Uhrzeit.
+
+Lehnt deiner auch beim zweiten Mal ab, dann lass es gut sein. Dann ist er Gast, und für Gäste gilt Kapitel 5.
+
 ## Weniger Fest
 
 Frag jeden: „Wenn wir dieses Jahr nur drei Dinge machen, welche sind dir wichtig?“ Vielleicht hängt niemand an den sieben Beilagen. Vielleicht hängt jeder an einer anderen. Dann bringt sie eben jeder selbst mit.

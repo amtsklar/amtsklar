@@ -1,6 +1,6 @@
 # Saving Face: Yours and Theirs
 
-You know the moment. The remark lands, everybody studies their plate, and your ears get hot. Now it's not about the topic anymore, it's about how you look.
+You know the moment. The remark lands, the forks stop, and your ears get hot. Now it's not about the topic anymore, it's about how you look.
 
 Back in 1955, the sociologist Erving Goffman called this "face": the image of ourselves we try to keep up in front of others. So eleven people at a table means eleven faces at risk. Everybody's guarding their own, and usually everybody else's, too.[^face]
 
@@ -26,20 +26,6 @@ I've done this job for a lot of years, and that's still the strangest interview 
 
 People with shirts do the same thing. Corner a man in front of an audience, and he won't go home and change. He'll just go.
 
-## Your Face: Say Less
-
-With the quiche, I could have stopped after "I think that one's for me." Six words, and I was winning. If you can sit through a pause, you look confident. By the third sentence, you're defending yourself.
-
-And if it shows, because you turned red or you're tearing up, say so: "Wow, that one got me. I'm going to get some water." People lower their voices after that. And leave while it's still your idea: before the yelling, and before anybody parks behind you.
-
-**The next-year test:** Imagine your line being retold at next year's dinner. Do you want to be the one who said it? If yes, let it fly. If no: mashed potatoes.
-
-## What If You're the One Who Loses It?
-
-Then find your **early sign.** Almost everyone has one: the jaw, the hot ears, the voice that slides up a notch. At that point you still have a choice, and ten seconds later you barely do. So say it: "I can tell I'm getting loud. I'm going to step out for a minute, and I'll be back." The second part matters. If you just leave, everybody else is still sitting there in your headlights.
-
-If it happens a lot, if people are afraid of you, or if you scare yourself: get help now, not after the next holiday. A counselor can teach you to handle anger.
-
 ## Their Face: Build Them a Bridge
 
 It sounds unfair. *They* were mean, and *you're* supposed to go easy on them? Not for their sake. For yours. A person who can still get out of something semi-gracefully will get out. A person in a corner bites.
@@ -50,7 +36,7 @@ Here's what a bridge like that looks like, built by two guys who'd never call it
 
 ![Two brothers stand on either side of a red car.](bilder/{L}/brueder.png)
 
-Easter Sunday. Josh, Megan's husband, has a new car. His older brother, Greg, walks around it in the driveway like a TSA agent.
+Easter Sunday. Josh, Megan's husband, has a new car. His older brother, Greg, walks around it in the driveway like it's a rental and he's looking for the scratch.
 
 **Greg** *(later, at the table, loudly)*: "Joshy's gotta have something to show off. The guy couldn't even fix a bike."
 
@@ -69,6 +55,20 @@ It does. Half an hour later, two grown men are sitting in a parked car in the dr
 The true part first, then the line, then somewhere to go. The one thing he kept to himself was "There, was that so hard?"
 
 If you don't have a car handy, try "Maybe you didn't mean it that way." Watch how fast he takes it. "No, no, I just meant the *color*." You don't have to believe it. If the same crack comes back, the door's closed.
+
+## Your Face: Say Less
+
+With the quiche, I could have stopped after "I think that one's for me." Six words, and I was winning. If you can sit through a pause, you look confident. By the third sentence, you're defending yourself.
+
+And if it shows, because you turned red or you're tearing up, say so: "Wow, that one got me. I'm going to get some water." People lower their voices after that. And leave while it's still your idea: before the yelling, and before anybody parks behind you.
+
+**The next-year test:** Imagine your line being retold at next year's dinner. Do you want to be the one who said it? If yes, let it fly. If no: mashed potatoes.
+
+## What If You're the One Who Loses It?
+
+Then find your **early sign.** Almost everyone has one: the jaw, the hot ears, the voice that slides up a notch. At that point you still have a choice, and ten seconds later you barely do. So say it: "I can tell I'm getting loud. I'm going to step out for a minute, and I'll be back." The second part matters. If you just leave, everybody else is still sitting there in your headlights.
+
+If it happens a lot, if people are afraid of you, or if you scare yourself: get help now, not after the next holiday. A counselor can teach you to handle anger.
 
 ## Saving Face Doesn't Mean Swallowing Everything
 

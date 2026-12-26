@@ -175,7 +175,7 @@ Deine erste Idee ist die Gegenrechnung. Die Getränke 2011 hast nämlich *du* be
 
 Zahl lieber die letzte Zeile, falls sie stimmt: „Ich hätte dich damals im Krankenhaus besuchen sollen.“ Das hat er nie verlangt. Er wird nicht wissen, wo er es eintragen soll.
 
-Und dann mach ihn zum Kassenwart für das gemeinsame Geschenk. Keiner in der Familie hat je so pünktlich überwiesen.
+Und dann mach ihn zum Kassenwart für das gemeinsame Geschenk.
 
 ## 6. Der Trinker auf Betriebstemperatur
 
@@ -207,7 +207,7 @@ Seit vier liegt auf dem Sofa ein Neffe, neunzehn Jahre, eins fünfundachtzig, da
 
 Vielleicht sind wir ihm alle egal. Vielleicht ist es ihm nur zu laut. Mit neunzehn weiß man das oft selbst nicht, also frag ihn, bevor du es glaubst.
 
-Sag nur nicht: „Schau, der Herr Sohn ist auch noch da!“ Sonst war er das die längste Zeit.
+Sag nur nicht: „Schau, der Herr Sohn ist auch noch da!“ Sonst ist er es gleich nicht mehr.
 
 Bring ihm Omas Handy. „Bei ihr geht WhatsApp nicht mehr, kannst du mal?“ Er braucht elf Minuten. Um sieben sitzt er immer noch neben ihr, sie zeigt ihm Fotos von Leuten, die alle tot sind, und er fragt, wer das mit dem Moped ist.
 

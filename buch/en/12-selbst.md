@@ -6,7 +6,7 @@ So far, you've had somebody specific in mind on every page. Now for a short, unp
 
 **First things first:** If you're the one who gets blamed for everything in your family anyway, skip this test. Setting boundaries, keeping your distance, and being hurt don't make anyone an asshole.
 
-For everybody else: Count every one that makes you think, "Okay, guilty." This isn't a scientific test. It's a gas station bathroom mirror: bad light, no mercy.
+For everybody else: Count every one that makes you think, "Okay, guilty." This isn't a scientific test. It's a gas station bathroom mirror: you can blame the lighting, but that's you.
 
 1. I've said "It was just a joke" while the other person wasn't laughing.
 2. I know exactly what at least two relatives are doing wrong, and I tell them.

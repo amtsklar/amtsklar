@@ -78,7 +78,7 @@ In a performance review, nobody ever writes that a person was unbearable. You wr
 
 > **Annual Review: Uncle Pete**
 >
-> **Period covered:** The Turkey Thing, 1:50 p.m. to 4:52 p.m.
+> **Period covered:** The Turkey Thing, 11:30 a.m. to 4:52 p.m.
 >
 > **Expertise:** All subjects. Shares it proactively.
 >

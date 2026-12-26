@@ -130,7 +130,7 @@ Du erinnerst dich: zwei Quiches, ein Grinsen, ein Wort, das jetzt auf einem Umsc
 
 Und merk dir den Trick mit dem Bewirten. Eben ging es noch um ihren Ton. Einen Satz später geht es darum, ob ich faul bin. Der Spieß ist umgedreht, und wer jetzt seine Weingläser aufzählt, hat schon verloren. (Ich weiß. Du hast die Liste ja gelesen.) Besser: „Darüber können wir gern reden. Gerade ging es um den Ton.“
 
-Mit Formel hätte schon der Anfang anders geklungen: „Stimmt, wir sind zwei ohne Speck. Stell sie doch in die Mitte. Und red bitte normal mit mir.“ Und jeder von uns hätte sein Stück gehabt.
+Mit Formel hätte schon der Anfang anders geklungen: „Stimmt, wir sind zwei ohne Speck. Stell sie doch in die Mitte. Und in dem Ton rede ich nicht weiter.“ Und jeder von uns hätte sein Stück gehabt.
 
 Bereue ich meine Sätze? Nein. Empfehle ich sie? Auch nicht.
 

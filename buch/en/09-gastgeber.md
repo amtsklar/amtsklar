@@ -38,6 +38,26 @@ And now the hard part: **let them do it their way.** If you follow Greg around b
 
 If you're a guest and you get to pick: take the drinks. I do it at Easter. Everybody's happy to see you coming, nobody keeps you long, and whenever things get touchy, there's an empty glass somewhere.
 
+## When the Transfer Goes Wrong
+
+Denise's brother-in-law Gary has been grading the gravy for years. So this year, he's making it.
+
+"Gary, would you do the gravy?"
+
+"I'm a guest."
+
+Denise gives it ten minutes. Then she stops asking whether and starts asking which. "Gravy or wine?"
+
+Gary takes the gravy.
+
+At one, the turkey's done. At one thirty, Gary's still at the stove. He's got four pans going and he won't let anyone taste. At two, eleven people sit down to cold turkey and the best gravy of their lives.
+
+And for the first time in years, Gary doesn't give it a grade. He's too busy checking everybody's plate to see if they're leaving any.
+
+Next year he gets the gravy again. And a deadline.
+
+If yours says no the second time, too, let it go. Then he's a guest, and guests get Chapter 5.
+
 ## Do Less
 
 Ask everyone: "If we only did three things this year, which ones matter to you?" Maybe the seven side dishes don't have a single fan. Maybe everyone is attached to a different one.

@@ -60,7 +60,7 @@ And if there's nothing to acknowledge, because the comment was plain mean? Skip 
 Now comes your line. One. It's about you, contains no diagnosis of the other person, and fits on a cocktail napkin.
 
 - "I don't discuss my weight."
-- "I don't want you talking to the kids like that."
+- "I don't let anyone talk to the kids like that."
 - "I see it differently, and I'm leaving it there."
 
 Don't give reasons. Every reason is something to argue with. "Because I'm on a diet right now" leads to forty minutes of diet advice. "I don't discuss that" leads to silence.
@@ -138,6 +138,6 @@ You don't get to pick who else is invited. You do get to pick whether you show u
 
 ## What If It Doesn't Work?
 
-The formula won't change the other person. But at least you didn't say anything you'll have to take back tomorrow.
+The formula won't change the other person. Some nights it won't even change the evening. Count it as a win anyway if you said your line, stayed out of the ring, and have nothing to take back tomorrow.
 
 Practice your line out loud beforehand. In the car, in the shower, to the cat. A line your mouth already knows will come out even when your head is on fire.

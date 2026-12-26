@@ -100,7 +100,7 @@ Du musst nicht alles auf einmal schaffen. Rechne mit fünf Jahren, hinten ist ei
 
 **Drittes Jahr.** Die zwei Neidischen fahren auch um neun.
 
-**Viertes Jahr.** Dein Peter macht seinen Spruch und schaut zu dir. Du kaust. Gefüttert wird heute nur, wer Hunger hat. Er wirkt fast ein bisschen enttäuscht.
+**Viertes Jahr.** Dein Peter macht seinen Spruch und schaut zu dir. Du kaust. Er wirkt fast ein bisschen enttäuscht.
 
 **Fünftes Jahr.** Am Tisch sitzt der neue Freund der Cousine. Er ist blass. In der Küche fragt er dich leise, wie du das aushältst.
 

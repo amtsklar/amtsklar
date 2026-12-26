@@ -38,7 +38,7 @@ You didn't throw anything, and you didn't yell at anyone. Your heart is pounding
 
 Freezing is the one people hold against themselves: "Why didn't I say anything?" You didn't decide not to. Your body hit the brakes without asking.[^freeze]
 
-Then the good line shows up in the shower. The professor's loose, and now she won't stop. At three in the morning you're giving the perfect speech, Pete is speechless, and even Grandma nods. And at breakfast you yell at somebody who bought the wrong coffee creamer.[^brooding] Better to tell one person once than the ceiling seven times.
+Then the good line shows up in the shower. The professor's loose, and now she won't stop. At three in the morning you're giving the perfect speech, Pete is speechless, and even Grandma nods. And at breakfast you yell at somebody who bought the wrong coffee creamer.[^brooding] Tell one person, once. The ceiling has heard it.
 
 ## The Same Forty Seconds, Take Three
 

@@ -80,7 +80,7 @@ Vier Stunden lang antwortet niemand. Man sieht nur, wer es gelesen hat. Alle hab
 
 Peters Mantel hängt noch immer in Gerdas Garderobe. Er hat sich im Januar lieber einen neuen gekauft, eine Nummer zu klein. Es war keiner dabei, der etwas gesagt hätte. Der Stuhl steht in der Ecke des Esszimmers, weil er seit damals wackelt, und Gerda stapelt Zeitungen darauf, damit sich keiner hinsetzt. Mit seiner Nichte Lena hat Peter seither nicht gesprochen. Zu seinem Geburtstag hat sie ihm geschrieben. Er hat einen Daumen geschickt. Vermitteln könnte Lenas Vater, der dritte von den Geschwistern. Aber der hat wie jedes Jahr schon im Februar Teneriffa gebucht, über Weihnachten. Der Mann weiß, was er tut.
 
-Um 17.40 Uhr schreibt Jürgen: *Passt.* Er ist der Bruder von Lenas Mann und kommt seit seiner Scheidung immer mit.
+Um 17.40 Uhr schreibt Jürgen: *Passt.* Er ist der Bruder von Lenas Mann Tom und kommt seit seiner Scheidung immer mit.
 
 Um 17.41 Uhr schreibt Peter: *Mal sehen.*
 

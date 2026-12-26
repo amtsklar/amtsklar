@@ -24,7 +24,7 @@ Peter versteht irgendwann einen Wink. Dieter nicht. Einen Dieter gibt es in viel
 >
 > **Du:** *(nimmst dir Salat)*
 >
-> **Dieter** *(dreht sich zum Rest des Tisches)*: „Leute wie deine Freundin Dana sind doch das Problem.“
+> **Dieter** *(dreht sich zum Rest des Tisches)*: „Leute wie diese Dana sind doch das Problem.“
 >
 > **Du:** „Dana ist meine Freundin. So reden wir hier nicht über Menschen.“
 >
@@ -72,7 +72,7 @@ Julia hat in diesem Jahr zwei Antworten darauf ausprobiert, eine lustige und ein
 
 „Die Frage tut mir weh“, sagt sie diesmal. „Bitte frag mich das nicht mehr.“
 
-Heinz lässt die Gabel sinken. Jemand lobt den Rotkohl. Dann loben ihn noch zwei.
+Heinz lässt die Gabel sinken. Jemand lobt die Klöße. Dann loben sie noch zwei.
 
 Später, in der Küche, steht Tante Marianne neben ihr und trocknet einen Topfdeckel ab. Marianne ist einundsiebzig und hat drei Kinder.
 
