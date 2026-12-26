@@ -99,7 +99,7 @@ Three times is enough. After that you don't talk anymore, you **move**. If he ke
 
 In case you think a saint is writing this. This one really happened. All I've disguised is the food and the people.
 
-In our family, the holidays rotate. Every time, it's somebody else's turn to host. The Christmas in question, we're at an aunt's house. Also invited: the two who think they're better than everybody else. There are two quiches on the table, one with bacon, one with feta and olives. I don't eat bacon. People know that, so somebody puts the feta one right in front of me. There is a God.
+In our family, the holidays rotate. Every time, it's somebody else's turn to host. The Christmas in question, we're at an aunt's house. Also invited: the two who think they're better than everybody else. There are two quiches on the table, one with bacon, one with feta and olives. I don't eat bacon. People know that, so somebody puts the feta one right in front of me. The holiday should have ended right there.
 
 Then one of the two comes along, picks it up, and puts it somewhere else.
 
@@ -121,7 +121,7 @@ For the record: at Easter, at my in-laws', I volunteered to handle all the drink
 
 And grinning in my face. There's a kind of grin that makes you understand why boxing is a sport.
 
-"You two are so primitive," I say. "I want nothing to do with assholes."
+"You two are downright primitive," I say. "I want nothing to do with assholes."
 
 Then I went and wrote a whole book about them.
 

@@ -30,7 +30,7 @@ The last one may make people cry. Usually the good kind of crying.
 - **Leftovers day:** Sweatpants, no decorations, no expectations. In a lot of families, secretly the best day of all.
 - **The Fourth of July:** Same people, hot dogs, zero pressure. Once you've seen each other in July, December doesn't have to carry everything.
 
-That last one may be the most important in this book. If you only meet on holidays, the whole year has to fit on one table, and there's already a turkey on it. Call in March, too.
+If you only meet on holidays, the whole year has to fit on one table, and there's already a turkey on it. Call in March, too.
 
 ## One Last Word About Uncle Pete
 
@@ -41,8 +41,6 @@ Maybe he'll be a man who talks too loud right to the end. But maybe he's also th
 And if none of that ever happens at your house: it hasn't at mine, either. The two from the quiche story have yet to pleasantly surprise me even once. I'd settle for quiche. But some people you don't change.
 
 And then, on the drive home, you think: Man. Those two still have a lot to learn in life. It's a wonderful feeling, being above it all. While you're up there, take a quick look at the speedometer. People who are truly above it all don't do ninety-five.
-
-And in the car behind you, those two are probably saying the exact same thing about you.
 
 ## The Driveway: The Fourth of July
 

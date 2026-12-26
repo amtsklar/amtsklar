@@ -67,6 +67,42 @@ That's why "Would you shut up about politics!" so often makes everything worse.
 
 **What helps:** Leave them a choice. "Do you want to talk about it after coffee, just us, or skip it today?" You're fine with either one. He gets to be captain. You picked the harbor.
 
+## The Reference Check
+
+Before you hire somebody, you call a reference. Nobody ever did that with Uncle Pete. I can't leave it like that, professionally. So let's call his sister.
+
+> **Me:** "How long have you known the candidate?"
+>
+> **Linda:** "My whole life. What did he do?"
+>
+> **Me:** "Would you call him a team player?"
+>
+> **Linda:** "He's more of a team."
+>
+> **Me:** "How does he handle feedback?"
+>
+> **Linda:** "In the truck."
+>
+> **Me:** "Is he punctual?"
+>
+> **Linda:** "He's early. He's always early. I've done my hair in front of that man for thirty years."
+>
+> **Me:** "Any gaps in his employment?"
+>
+> **Linda:** "Eleven minutes. Last Thanksgiving."
+>
+> **Me:** "Would you hire him again?"
+>
+> **Linda:** "…"
+>
+> **Linda:** "When it snows, my driveway's shoveled before I'm up. He thinks I think it's the neighbor."
+>
+> **Me:** "So that's a yes?"
+>
+> **Linda:** "I didn't say that."
+
+On paper, I'd have to pass. But any recruiter will tell you to listen for the pause. That's where the reference is.
+
 ## The Family Phrasebook
 
 No guarantees, but often worth a try:

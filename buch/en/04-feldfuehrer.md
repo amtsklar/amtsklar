@@ -253,7 +253,7 @@ There's one sentence that would shut him up for good. It's been on the tip of he
 
 ## The Driveway: Two Minutes and Thirty-Eight Seconds
 
-The next evening, she calls him. It takes three tries. On the third one, he picks up.
+The next evening, she calls him. He picks up on the third try.
 
 "Yeah?"
 

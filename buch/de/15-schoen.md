@@ -15,7 +15,7 @@ Schreib sie auf Zettel, leg sie in eine Schüssel, jeder zieht eine:
 - Was war dein erster Job, und was hast du mit dem ersten Geld gemacht?
 - Welches Essen schmeckt für dich nach Kindheit?
 - Wann hast du dieses Jahr am meisten gelacht?
-- Was hast du als Kind angestellt, das niemand weiß? (Verjährung garantiert.)
+- Was hast du als Kind angestellt, das niemand weiß? (Vielleicht antwortet Oma. Halt dich fest.)
 - Welche Entscheidung würdest du wieder genauso treffen?
 - Was kannst du richtig gut, und keiner weiß es?
 - Welche Person, die heute nicht mehr da ist, sollten die Jungen gekannt haben?
@@ -41,8 +41,6 @@ Vielleicht bleibt er bis zum Schluss ein Mann, der zu laut redet. Vielleicht ist
 Und falls bei dir nichts davon passiert: Bei mir auch nicht. Die zwei von der Quiche haben mich bis heute kein einziges Mal positiv überrascht. Eine Quiche würde mir schon reichen. Aber manche Leute änderst du nicht.
 
 Und auf der Heimfahrt denkst du dir dann: Mensch. Die haben noch viel zu lernen im Leben. Das ist ein herrliches Gefühl, so ganz über den Dingen. Schau dabei kurz auf den Tacho. Wer wirklich drübersteht, fährt nicht hundertsechzig.
-
-Und im Auto hinter dir sitzen die zwei und sagen vermutlich genau dasselbe über dich.
 
 ## Der Stuhl: Im Juli
 

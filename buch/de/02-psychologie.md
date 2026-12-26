@@ -69,6 +69,42 @@ Darum macht „Hör endlich auf mit der Politik!“ oft alles schlimmer.
 
 **Was hilft:** Lass eine Wahl. „Reden wir nach dem Kaffee zu zweit darüber, oder lassen wir es heute ganz?“ Beides ist dir recht. Entschieden hat er.
 
+## Das Vorstellungsgespräch, das nie stattgefunden hat
+
+Von Berufs wegen kann ich das nicht so stehen lassen. Wir holen es hiermit nach.
+
+> **Ich:** „Herr Peter, warum möchten Sie in unserer Familie arbeiten?“
+>
+> **Peter:** „Ich bin schon da.“
+>
+> **Ich:** „Wo sehen Sie Ihre Stärken?“
+>
+> **Peter:** „Wo nicht?“
+>
+> **Ich:** „Und Ihre Schwächen?“
+>
+> **Peter:** „Die anderen.“
+>
+> **Ich:** „Wie gehen Sie mit Kritik um?“
+>
+> **Peter:** „Was heißt hier Kritik?“
+>
+> **Ich:** „In Ihrem Lebenslauf ist eine Lücke. 24. Dezember, ab 19.52 Uhr.“
+>
+> **Peter:** „Da war ich spazieren.“
+>
+> **Ich:** „Bei minus vier Grad. Ohne Mantel.“
+>
+> **Peter:** „…“
+>
+> **Ich:** „Haben Sie noch Fragen an uns?“
+>
+> **Peter:** „Wann gibt's Essen?“
+
+Ich hätte ihm freundlich abgesagt. Er wäre trotzdem gekommen, um halb drei.
+
+Aber wer viele solche Gespräche führt, achtet irgendwann auf die Stelle, an der einer nichts mehr sagt. Bei Peter ist das der Mantel.
+
 ## Das kleine Übersetzungsbüro
 
 Keine Garantie, aber oft einen Versuch wert:
