@@ -29,6 +29,7 @@ He watched a video, and now he has a lecture. He knows how to fix the climate, t
 ![A smiling woman with cactus hair and a pin in her hand.](bilder/{L}/stichlerin.png)
 
 **BraveOfYouToWearThat® (20 mg)**
+
 *Ask your doctor if Aunt Diane is right for you.*
 
 **What it is:** A compliment with an active ingredient. Administered in doorways, always just out of earshot of witnesses.
@@ -216,6 +217,7 @@ She may be in for more money than she's told anyone, with a garage full of inven
 ![A man in a jester's hat laughs loudly and points his finger at someone.](bilder/{L}/witzbold.png)
 
 **Theater review: "It Was Just a Joke!"**
+
 *Live from the living room. Unchanged since 2006.*
 
 The artist performs in the middle of the room and has a repertoire of four jokes. You appear in three of them. The target rotates from time to time but is never the artist himself. The audience laughs politely, which he has mistaken for a hit. No closing date has been announced.

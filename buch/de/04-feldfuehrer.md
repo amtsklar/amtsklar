@@ -31,6 +31,7 @@ Ein Geständnis: Ich handle in meiner Freizeit mit Optionen. Falls du dazu eine 
 ![Eine lächelnde Frau mit Kaktusfrisur und einer Stecknadel in der Hand.](bilder/{L}/stichlerin.png)
 
 **Mutig, dass du das anziehst® 20 mg**
+
 *Gebrauchsinformation. Bitte vor dem Kaffee sorgfältig lesen.*
 
 **Was ist das?** Ein Kompliment mit Wirkstoff. Es wird im Türrahmen verabreicht, immer knapp außerhalb der Hörweite von Zeugen.
@@ -205,7 +206,7 @@ Du willst aus reinem Trotz die Serviette falsch falten. Schau vorher noch einmal
 >
 > Er reagiert auf seinen Namen nicht, auf „WLAN ist weg“ sofort. Sachdienliche Hinweise bitte an die Küche, dort wird jemand zum Abtrocknen gesucht.
 
-Von außen sieht es aus, als wären wir ihm alle egal. Frag ihn, bevor du es glaubst. Manche machen zu, wenn es zu laut wird, zu eng und zu viele Fragen auf einmal kommen. Manche sind auch einfach bequem, und bei einem Neunzehnjährigen weiß er es vielleicht selbst nicht so genau.
+Von außen sieht es aus, als wären wir ihm alle egal. Frag ihn, bevor du es glaubst. Manche machen zu, wenn es zu laut wird, zu eng und zu viele Fragen auf einmal kommen. Manche sind auch einfach bequem, und mit neunzehn weiß man oft selbst nicht, was von beidem es gerade ist.
 
 **Futter:** Öffentliche Kommentare. „Schau, der Herr Sohn ist auch noch da!“
 
@@ -216,6 +217,7 @@ Von außen sieht es aus, als wären wir ihm alle egal. Frag ihn, bevor du es gla
 ![Ein Mann mit Narrenkappe lacht laut und zeigt mit dem Finger auf jemanden.](bilder/{L}/witzbold.png)
 
 **Theaterkritik: „War doch nur Spaß!“**
+
 *Gastspiel im Wohnzimmer, seit 2006 unverändert im Programm*
 
 Der Künstler tritt in der Mitte des Raumes auf und beherrscht vier Witze. In dreien kommst du vor. Die Zielscheibe wechselt gelegentlich, aber sie ist nie er selbst. Das Publikum lacht höflich, was er für einen Erfolg hält. Ein Ende der Spielzeit ist nicht bekannt.
