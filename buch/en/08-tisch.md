@@ -74,7 +74,7 @@ It was. All Brian had to do after that was chew. A good line almost always gets 
 
 Erin has tried two answers this year, a funny one and a fake one.
 
-"That question's a hard one for me," she says this time. "Please don't ask me again."
+"That's a hard one for me," she says this time. "Please don't ask me again."
 
 Jim puts the roll back. Everybody discovers the cranberry sauce.
 
@@ -87,8 +87,6 @@ Erin turns off the water.
 "They always asked me, too. I had a joke I used to tell." Peggy looks for a dry spot on the towel. "It was a pretty good joke. Yours is better, and it isn't even funny."
 
 When they get back to the table, there's a slice of pie at Erin's place. It's the size of a phone book. Jim is looking very hard at the football game.
-
-If you like to ask things, try "What are you watching these days?"
 
 **Parenting** sounds like this: "We never let our kids eat with their fingers." You say, "We do." Don't say, "But the pediatrician says," or it's the pediatrician until dessert. If somebody scolds your child directly, get down on their level and talk to your child first. Then, to the adult: "If there's a problem, tell me. I'll handle it."
 

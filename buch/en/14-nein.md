@@ -27,7 +27,7 @@ Often the answer isn't "never again" but "shorter" or "different."
 
 ## How to Say No
 
-Turning people down is part of my job, and the rule's the same here: early, short, friendly, no novel.
+Turning people down is part of my job, and the rule's the same here: early, short, friendly, no essay.
 
 > "We're staying home this year. We hope you have a wonderful holiday, and we'll call you Thanksgiving morning."
 
@@ -61,7 +61,7 @@ This is more common than anyone admits at the holidays. In a US survey of more t
 
 Sometimes going no-contact is the healthiest way out, and sometimes it's a door you wish you'd left open a crack. Often you don't find out which until later. If you're thinking about it, talk first with someone outside the family: a friend, a counselor, a therapist.
 
-If you ever want to get back in touch, start small. A card. One coffee on neutral ground, for one hour. Not Christmas dinner with thirteen people.
+If you ever want to get back in touch, start small. Coffee, somewhere neutral, for an hour. Not Christmas dinner with thirteen people.
 
 And if you're the one somebody cut off: one short message without blame beats ten with it. "I'm thinking of you. You don't have to answer. If you want to talk, I'll listen." Then stick to it. If the person has asked you not to write at all, even that message is one too many.
 

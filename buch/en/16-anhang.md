@@ -24,7 +24,7 @@
 
 **When someone knows better:** "That's how we do it at our house." Or: "Tell me about it later. Right now I want to eat."
 
-**When it gets loud:** "I want to hear this. Just not at this volume." Or: "We don't talk about people that way here."
+**When it gets loud:** "I want to hear this. Just not at this volume." Or: "Let's take ten minutes and try this again."
 
 **When you want to leave:** "We're heading out. It was good to see you." Or: "I'd love to take some of that pie with me."
 

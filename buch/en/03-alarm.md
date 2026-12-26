@@ -24,7 +24,7 @@ On a quiet day, the professor runs the place. Under stress, the part of the brai
 
 ![Inside the head, the security guard has taken the controls while reason sits tied up next to him.](bilder/{L}/zentrale.png)
 
-You've met mine. He had the line about the assholes in the foreword. The professor had prepared some remarks about wineglasses.
+You've met mine. He had the line about the assholes back at the quiche. The professor had prepared some remarks about wineglasses.
 
 He's quickest when you're being **judged in front of other people** and can't do a thing about it.[^judged] In my business, that's called a job interview. In Pete's case, it's called a turkey. He doesn't hear "no idea about turkey." He hears "no idea," and so does the whole table. That's shame, and in a lot of people, shame comes out as a grudge.[^shame]
 
@@ -95,7 +95,7 @@ Up to a storm warning, keep eating. At Category 1, change the subject. At Catego
 
 And don't wait till everybody agrees it's a storm. By then you're the guy on the Weather Channel, in a rain jacket, holding on to a stop sign.
 
-It works for couples, too. One of you mumbles "two," and the other one gets the coats.
+It works for couples, too. One of you mumbles "three," and the other one gets the coats.
 
 (Threatening, hitting, and throwing things aren't on the scale. That's not weather. That's somebody doing it.)
 

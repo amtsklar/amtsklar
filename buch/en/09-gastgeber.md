@@ -42,13 +42,7 @@ If you're a guest and you get to pick: take the drinks. I do it at Easter. Every
 
 Ask everyone: "If we only did three things this year, which ones matter to you?" Maybe the seven side dishes don't have a single fan. Maybe everyone is attached to a different one.
 
-You officially have permission for:
-
-- soup and bread
-- store-bought pie on a nice plate
-- a holiday at a restaurant, where nobody does the dishes
-- somewhere else every other year
-- celebrating the Saturday after, when everyone's calmer (void in Ohio and Michigan, where that's the day of The Game)
+Soup and bread is a holiday. Store-bought pie on a nice plate is homemade. And you're allowed to celebrate on Saturday, when everyone's calmer. (Void in Ohio and Michigan, where that's the day of The Game.)
 
 ## If You're the Martyr
 

@@ -42,13 +42,7 @@ Falls du Gast bist und dir etwas aussuchen darfst: Nimm die Getränke. Ich mache
 
 Frag jeden: „Wenn wir dieses Jahr nur drei Dinge machen, welche sind dir wichtig?“ Vielleicht hängt niemand an den sieben Beilagen. Vielleicht hängt jeder an einer anderen. Dann bringt sie eben jeder selbst mit.
 
-Erlaubt sind ausdrücklich:
-
-- Suppe und Brot
-- gekaufte Plätzchen auf Omas gutem Teller (die Packung kommt in die Gelbe Tonne, ganz nach unten)
-- ein Essen im Restaurant, bei dem niemand abwäscht
-- jedes zweite Jahr woanders
-- ein Fest am 28., gleiche Leute, Lebkuchen zum halben Preis
+Suppe und Brot sind auch ein Fest. Gekaufte Plätzchen auf Omas gutem Teller sind erlaubt, solange die Packung in der Gelben Tonne ganz unten liegt. Und am 28. sind es dieselben Leute, nur ausgeschlafen, und die Lebkuchen kosten die Hälfte.
 
 ## Falls du die Märtyrerin bist
 
@@ -68,7 +62,7 @@ Such dir dafür etwas, das man überlebt. Zum Beispiel Jürgens Getränke. Du er
 >
 > *(Es gibt Leitungswasser. Zehn Leute stoßen damit an. Oma sagt, nach dem Krieg war das auch so.)*
 
-Kein Seufzen, kein Vortrag. Im Jahr darauf kommt Jürgen mit sieben Kisten.
+Kein Seufzen, kein Vortrag. Im Jahr darauf kommt Jürgen mit neun Kisten. Acht davon sind Wasser.
 
 **Mit dem Menschen, der mit dir wohnt,** redest du Anfang Dezember, im Sitzen: „Du übernimmst Einkauf und Abwasch, komplett, auch das Drandenken. Wenn dir das zu viel ist, machen wir ein kleineres Fest. Allein mach ich es nicht mehr.“ Kommt darauf nur „Ja, ja“, dann gibt es Suppe und Brot.
 
@@ -120,7 +114,7 @@ Er schaut. Der Stuhl steht da wie ein Stuhl. Dann nimmt Peter ein Geschirrtuch v
 
 „Ich weiß“, sagt Peter. „Fragen wollt ich nicht.“ Nach einer Weile sagt er: „Hab ich geschmeckt.“
 
-Am neunten März ist es drei Jahre her, dass Renate gestorben ist. Den Ehering trägt er noch. Gerda nimmt den Zettel vom Kühlschrank und legt ihn neben die Gläser. Ein Briefumschlag vom Finanzamt, hinten beschrieben. *Brühe heiß drüber, nicht warm. HEISS, Peter.*
+Am neunten März werden es drei Jahre, dass Renate gestorben ist. Den Ehering trägt er noch. Gerda nimmt den Zettel vom Kühlschrank und legt ihn neben die Gläser. Ein Briefumschlag vom Finanzamt, hinten beschrieben. *Brühe heiß drüber, nicht warm. HEISS, Peter.*
 
 Gerda spült. Peter trocknet ab.
 

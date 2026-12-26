@@ -56,7 +56,7 @@ Weihnachten 2026 ist vorbei. Sinnvoll: jetzt hochladen und mit echten Lesern tes
 >
 > Du siehst deine Familie nur an den Feiertagen, und genau dann kracht es? Dieses Buch hilft dir, ruhiger hinzufahren, klarer zu antworten und früher heimzukommen. Ohne Psychogeschwafel, dafür mit Sätzen, die du wörtlich benutzen kannst.
 >
-> - Der Feldführer: zehn Arten schwieriger Verwandter, mit Karikaturen, Hintergründen und Zähmsätzen
+> - Der Feldführer: acht Arten schwieriger Verwandter, mit Karikaturen, Hintergründen und Zähmsätzen
 > - Warum sie so ticken: Ego, Neid, Lieblingskinder und die alte Rangordnung
 > - Wenn einer ausflippt: was in ihm passiert, was in dir passiert und was dann hilft
 > - Die ZAHM-Formel: vier Schritte in zwanzig Sekunden
@@ -73,7 +73,7 @@ Weihnachten 2026 ist vorbei. Sinnvoll: jetzt hochladen und mit echten Lesern tes
 >
 > You only see your family on the holidays, and that's exactly when it blows up? This book helps you show up calmer, answer more clearly, and get home earlier. No psychobabble, just lines you can use word for word.
 >
-> - The field guide: ten species of difficult relatives, with cartoons, what's behind them, and taming lines
+> - The field guide: eight species of difficult relatives, with cartoons, what's behind them, and taming lines
 > - Why they're like that: ego, envy, favorites, and the old pecking order
 > - When somebody blows up: what happens in them, what happens in you, and what helps
 > - The TAME formula: four steps, twenty seconds

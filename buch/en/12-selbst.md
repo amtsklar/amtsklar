@@ -43,7 +43,7 @@ You should know that my wife is the quiet one. She can go a whole evening withou
 
 The thing is, I loved it. We've been together sixteen years. So only try this with people who love you, and only if you can laugh when it comes back.
 
-## Species Number 11: You
+## Species Number 9: You
 
 Somebody's missing from the field guide. Imagine Uncle Pete had written it.
 
@@ -75,7 +75,7 @@ Flip it around for once. Assume Greg hit traffic, too. And with yourself, skip h
 
 - **Ask one person you trust:** "What do I do at family get-togethers that drives you nuts?" Then say only, "Thank you." Not "But." Write it down and keep quiet until the next day.
 - **Talk half as much.** When you've just told a story, ask two questions.
-- **Hold the advice.** Ask first: "Do you want a suggestion, or should I just listen?" Most people want you to listen.
+- **Hold the advice.** Ask first: "Do you want advice, or should I just listen?" Most people want you to listen.
 - **Do the dishes.** Unprompted, unannounced, with no photographic evidence.
 
 ## "That's Just Who I Am"

@@ -1,8 +1,8 @@
-# Der Feldführer: Zehn Arten und wie man sie nicht füttert
+# Der Feldführer: Acht Arten und wie man sie nicht füttert
 
 Kein Mensch ist nur eine Art. Die meisten sind Mischformen, und viele sind den Rest des Jahres ganz in Ordnung. Der Feldführer hilft dir beim Wichtigsten: das Muster zu erkennen, **bevor** du drinsteckst.
 
-Drei Dinge stehen bei den ersten fünf: das **Futter** (was das Verhalten größer macht), der **Zähmsatz** (was es kleiner macht) und die **neue Stelle** (wo dieselbe Eigenschaft nützlich wäre). Den Zähmsatz sagst du ruhig, ohne Begründung, und dann nimmst du dir Kartoffelsalat. Was hinter dem Verhalten steckt, ist geraten.
+Drei Dinge stehen bei den ersten vier: das **Futter** (was das Verhalten größer macht), der **Zähmsatz** (was es kleiner macht) und die **neue Stelle** (wo dieselbe Eigenschaft nützlich wäre). Den Zähmsatz sagst du ruhig, ohne Begründung, und dann nimmst du dir Kartoffelsalat. Was hinter dem Verhalten steckt, ist geraten.
 
 ## 1. Der Welterklärer
 
@@ -108,27 +108,11 @@ Du sitzt inzwischen mit deinem Kaffee da und fühlst dich wie ein Dieb. Aus der 
 
 **Neue Stelle:** Beförderung in die Leitung. Sie sagt an, was wohin gehört, und fasst selbst nichts an. Die erste halbe Stunde wird für sie furchtbar.
 
-## 5. Die Brandstifterin
-
-![Eine Frau mit Popcorn schnippt vergnügt ein brennendes Streichholz.](bilder/{L}/brandstifterin.png)
-
-**Ruf:** „Ich sag ja nur.“
-
-Sie wirft ein Thema in die Runde, lehnt sich zurück und schaut, wer zuerst rot wird. Impfen, Gendern, wer den Schmuck von Oma bekommt: völlig egal. Ihr war langweilig, und wenn alle brennen, ist sie die Einzige, die ruhig bleibt.
-
-**Futter:** Dein roter Kopf.
-
-**Zähmsatz:** „Heute nicht.“ Lächeln. „Wer möchte noch Würstchen?“
-
-**Neue Stelle:** Spielleiterin bei „Werwolf“. Eine Stunde lang verdächtigt jeder jeden, und danach gibt es Nachtisch.
-
-Mehr gibt es zu ihr nicht zu sagen. Sonst freut sie sich.
-
 ## Kurze Kaffeepause
 
-Fünf Bewerber hatten wir, fünf sitzen noch auf dem Flur.
+Vier hast du geschafft, vier kommen noch.
 
-Zwischenstand: Hast du bisher bei jeder Art an dieselbe Person gedacht, dann buch ein Hotel. Hast du bei einer Art kurz an dich gedacht, dann sag es keinem. Das klären wir in Kapitel 12, unter uns.
+Hast du bisher bei jeder Art an dieselbe Person gedacht, dann buch ein Hotel. Hast du bei einer Art kurz an dich gedacht, dann sag es keinem. Das klären wir in Kapitel 12, unter uns.
 
 ## Feldnotiz
 
@@ -169,7 +153,7 @@ Formulare gibt es ab jetzt kaum noch. Du weißt inzwischen, worauf man schaut: W
 
 Der Nächste hat ohnehin eigene Unterlagen dabei. Alle, seit 2003.
 
-## 6. Der Buchhalter
+## 5. Der Buchhalter
 
 ![Ein Mann mit Rechenmaschine hält eine Liste, die bis über den Boden rollt.](bilder/{L}/buchhalter.png)
 
@@ -193,7 +177,7 @@ Zahl lieber die letzte Zeile, falls sie stimmt: „Ich hätte dich damals im Kra
 
 Und dann mach ihn zum Kassenwart für das gemeinsame Geschenk. Keiner in der Familie hat je so pünktlich überwiesen.
 
-## 7. Der Trinker auf Betriebstemperatur
+## 6. Der Trinker auf Betriebstemperatur
 
 ![Ein Mann mit roter Nase, neben ihm ein Thermometer kurz vor dem Anschlag.](bilder/{L}/trinker.png)
 
@@ -215,29 +199,7 @@ Will er noch selbst fahren: Taxi oder Sofa. Setzt er sich trotzdem ans Steuer, r
 
 Eine neue Stelle habe ich für ihn nicht. Wenn das Trinken jedes Jahr den Abend bestimmt, hilft kein Satz und keine Aufgabe. Suchtberatungsstellen beraten auch Angehörige. Und wenn er betrunken bedrohlich wird, lies Kapitel 14.
 
-## 8. Die Regisseurin
-
-![Eine Frau ruft durch ein Megafon und hält eine meterlange Checkliste.](bilder/{L}/regisseurin.png)
-
-> **DREHPLAN „Heiligabend“, 38. Verfilmung**
->
-> **16.00** Alle in heller Kleidung am Baum. Jürgen bitte hinten.
->
-> **16.10** Familienfoto. Bitte natürlich schauen.
->
-> **16.12** Familienfoto, zweiter Versuch. *Natürlich*, Jürgen.
->
-> **16.30** Spontane Freude der Kinder (geprobt am 23.).
->
-> **17.45** Besinnlichkeit. Pünktlich!
-
-Sie hat ein perfektes Fest im Kopf, und ihr seid alle falsch besetzt. Du willst jetzt aus reinem Trotz die Serviette falsch falten.
-
-Warte noch. Oft will sie ein Fest von früher nachdrehen, und jemand aus der Originalbesetzung sitzt nicht mehr am Tisch. Frag sie: „Welche Szene ist dir die wichtigste?“ Die bekommt sie, ganz, mit Probe und Licht. Und Jürgen lächelt. *Natürlich.*
-
-Den übrigen Abend hat sie frei.
-
-## 9. Das Handtuch
+## 7. Das Handtuch
 
 ![Ein junger Mann hängt wie ein Handtuch über der Sofalehne und starrt aufs Telefon.](bilder/{L}/handtuch.png)
 
@@ -249,7 +211,7 @@ Sag nur nicht: „Schau, der Herr Sohn ist auch noch da!“ Sonst war er das die
 
 Bring ihm Omas Handy. „Bei ihr geht WhatsApp nicht mehr, kannst du mal?“ Er braucht elf Minuten. Um sieben sitzt er immer noch neben ihr, sie zeigt ihm Fotos von Leuten, die alle tot sind, und er fragt, wer das mit dem Moped ist.
 
-## 10. Der Witzbold auf fremde Kosten
+## 8. Der Witzbold auf fremde Kosten
 
 ![Ein Mann mit Narrenkappe lacht laut und zeigt mit dem Finger auf jemanden.](bilder/{L}/witzbold.png)
 
@@ -271,7 +233,7 @@ Er hat vier Witze. In dreien kommst du vor, in keinem er.
 >
 > **Oma:** „Ich hab den letztes Jahr schon nicht verstanden.“
 
-Vermutlich war Lachen einmal seine Eintrittskarte. Wer witzig ist, darf dableiben, und wer das Ziel aussucht, wird selbst keines. Falls du bisher immer mitgelacht hast, obwohl es wehtat: Das machen fast alle so, man will ja heil durch den Abend.
+Lachen war wohl einmal seine Eintrittskarte. Wer witzig ist, darf dableiben, und wer das Ziel aussucht, wird selbst keines. Falls du bisher immer mitgelacht hast, obwohl es wehtat: Das machen fast alle so, man will ja heil durch den Abend.
 
 Er lebt von Applaus, und dazu zählt auch höfliches Mitlachen. Mehr als „Ich find's nicht lustig“ brauchst du nicht, ohne Zittern, ohne Vortrag. Trifft es jemand anderen, noch besser: „Lass sie in Ruhe, Peter.“
 

@@ -40,7 +40,7 @@
 | Eine alte Kränkung mit Jahreszahl | „Wann ist es bei euch so weit?“ | Jemand schläft im Sitzen |
 | Jemand räumt die Spülmaschine noch mal um | „Esst doch noch was!“ | Alle lachen gleichzeitig |
 
-*Das letzte Feld zählt doppelt.*
+*Das letzte Feld kann man nicht planen. Es kommt trotzdem öfter vor, als man denkt.*
 
 # Das Logbuch
 

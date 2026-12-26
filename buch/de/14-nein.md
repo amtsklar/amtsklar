@@ -61,7 +61,7 @@ Das ist häufiger, als an Festtagen zugegeben wird. In einer deutschen Langzeits
 
 Ein Kontaktabbruch ist manchmal der gesündeste Weg und manchmal eine Tür, die man lieber angelehnt hätte. Wenn du darüber nachdenkst, sprich vorher mit jemandem, der nicht zur Familie gehört: einer Freundin, einer Beratungsstelle, einer Therapeutin.
 
-Falls du den Kontakt irgendwann wieder aufnehmen willst, fang klein an. Eine Karte. Ein Kaffee an einem neutralen Ort, eine Stunde lang. Nicht gleich Heiligabend mit dreizehn Leuten.
+Und falls du irgendwann zurückwillst: ein Kaffee, eine Stunde. Nicht gleich Heiligabend mit dreizehn Leuten.
 
 Und falls du die Person bist, zu der jemand den Kontakt abgebrochen hat: Eine kurze Nachricht ohne Vorwurf ist besser als zehn mit. „Ich denke an dich. Du musst nicht antworten. Wenn du reden magst, höre ich zu.“ Und dann hältst du dich daran. Hat die Person dich gebeten, gar nicht zu schreiben, dann ist auch diese Nachricht eine zu viel.
 
@@ -97,13 +97,13 @@ Am 9. März, einem Dienstag, klingelt bei Peter das Telefon. Er hat heute noch m
 
 „Im März.“
 
-Lange nichts. Dann wird ein Stuhl gerückt.
+Am anderen Ende wird ein Stuhl gerückt.
 
 „Hast du sie schon geschnitten?“
 
 „Ja.“
 
-„Dann bist du zu spät dran. Die muss sofort drüber. Kochst du die gerade? Ich hör nichts kochen.“
+„Dann bist du zu spät dran. Die Brühe muss sofort drüber. Kocht sie? Ich hör nichts.“
 
 Sie hält das Telefon über den Topf.
 

@@ -22,7 +22,7 @@ This book is for that exact moment, and for the four weeks before it. It can't f
 
 **One to three:** You have a family.
 
-**None:** Next time, notice who keeps volunteering to walk the cat. It could be you they're getting away from.
+**None:** Next time, notice who keeps volunteering to walk the cat, and what you were saying right before.
 
 ## So What's an Asshole, Exactly?
 

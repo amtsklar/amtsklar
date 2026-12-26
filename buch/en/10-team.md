@@ -62,7 +62,7 @@ Mark puts down his fork.
 
 His father reaches for the potatoes.
 
-**You can borrow that minute in the car,** with or without a vegetable: What are you dreading? How will I know you need help? What should I do then: step in, distract, or go outside with you? And when are we leaving? On the drive home, a lot of couples aren't fighting about the mother-in-law. They're fighting because one of them said nothing, or the wrong thing.
+**You can borrow that minute in the car,** with or without a vegetable: What are you dreading? How will I know you need help? What should I do then: step in, distract, or go outside with you? And when are we leaving? On the drive home, a lot of couples aren't fighting about the mother-in-law. They're fighting about the potatoes.
 
 ## "Honey, Just Let It Go"
 

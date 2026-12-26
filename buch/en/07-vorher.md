@@ -92,13 +92,13 @@ Forty-one messages, and the potatoes are still an open position. So don't ask th
 
 ## Two Weeks Out: Two Phone Calls
 
-**The easy one.** Every family has at least one person who rolls their eyes at the same moment you do. Call them, and agree on who steps in for whom. You'll need a **code phrase** for "rescue me." "Have you seen my keys?" is good. "Mayday" is not. Neither is "Have you seen my keys?" while you're holding them.
+**The easy one.** Every family has at least one person who rolls their eyes at the same moment you do. Call them, and agree on who steps in for whom. You'll need a **code phrase** for "rescue me." "Have you seen my keys?" is good. "Mayday" is not.
 
 **The hard one.** The whole family talks **about** Uncle Pete, and hardly anyone talks **to** him. Yet a phone call beforehand is so much easier than a line in front of an audience:
 
 > "Pete, I'm looking forward to seeing you. One favor: I can't do politics this year. Would you teach the kids poker instead?"
 
-One nice thing, one request, one job. The job matters most, because that's the transfer from Chapter 2, and it goes through before he's even clocked in. That's how Megan did it, too, back in Chapter 4. As you've read, it didn't stop the crack. It got him to the door with a pie, and it meant she had her line ready. (Someone who scares you doesn't get a call.)
+One nice thing, one request, one job. The job matters most, because that's the transfer from Chapter 2, and it goes through before he's even clocked in. That's the call Megan made in Chapter 4. It didn't stop the crack. But it got him to the door with a pie, and she had her line ready. (Someone who scares you doesn't get a call.)
 
 ## One Week Out: One Note
 

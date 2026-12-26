@@ -66,7 +66,7 @@ Silence. Greg was braced for a counterpunch, and now he's sitting there with his
 
 It does. Half an hour later, two grown men are sitting in a parked car in the driveway, going nowhere, comparing level two to level three.
 
-Josh admitted the true part first, and that took the air right out of it. Then he went after the remark, not the brother: "Lay off the car," not "You're impossible." And then he gave him somewhere to go. The one thing he kept to himself was "There, was that so hard?"
+The true part first, then the line, then somewhere to go. The one thing he kept to himself was "There, was that so hard?"
 
 If you don't have a car handy, try "Maybe you didn't mean it that way." Watch how fast he takes it. "No, no, I just meant the *color*." You don't have to believe it. If the same crack comes back, the door's closed.
 

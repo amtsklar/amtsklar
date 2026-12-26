@@ -103,7 +103,7 @@ That's it for almost three hours. At 4:40 the food finally hits the table, late 
 
 It's true. It's a very good story. Uncle Pete tells it better than Grandma, and he knows it. He holds out for about two sentences, then he takes over.
 
-A minute ago he was the critic. Now he's the entertainment. He didn't even notice the transfer.
+A minute ago he was the critic. Now he's the entertainment.
 
 ## What If Pete Won't Quit?
 

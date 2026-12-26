@@ -48,7 +48,7 @@ Spielen wir die Szene noch einmal. Peter steht, der Stuhl liegt, und diesmal wol
 
 > **Jürgen:** „Jetzt beruhig dich doch mal!“
 >
-> *(Stopp. Das hat noch nie jemanden beruhigt. Noch mal.)*
+> *(Stopp. Jetzt brüllt er, dass er ruhig ist. Noch mal.)*
 >
 > **Tom:** „Rein sachlich hat Lena ja gar nicht behauptet, dass …“
 >
@@ -70,7 +70,7 @@ Die erste Reaktion sucht sich keiner aus. Die zweite schon, Peter genauso wie du
 
 Vielleicht geht er trotzdem. Aber er geht langsamer, und er nimmt den Mantel mit.
 
-Und du? Frag dich, ob es wirklich brennt oder nur laut ist. Liegt der böse Satz schon auf der Zunge, geh aufs Klo. Auf dem Klo hat noch nie jemand etwas gesagt, das er an Ostern zurücknehmen musste.
+Und du? Frag dich, ob es wirklich brennt oder nur laut ist. Liegt der böse Satz schon auf der Zunge, geh aufs Klo.
 
 Und wenn es doch brennt, weil jemand droht, schlägt oder dir Angst macht, gilt dein Alarm. Bring dich und die Kinder in Sicherheit und hol Hilfe. Die Nummern stehen am Ende.
 
@@ -93,7 +93,7 @@ Für Esstische fehlte so eine Skala bisher.
 
 Bis 4 isst du weiter. Ab 5 wechselst du das Thema. Ab 7 keine Witze mehr, nur kurze Sätze. Ab 9 gehst du an die Luft.
 
-Das geht auch zu zweit. Einer murmelt „sieben“, der andere holt die Mäntel.
+Das geht auch zu zweit. Einer murmelt „neun“, der andere holt die Mäntel.
 
 (Peters Stuhl ist umgekippt. Wer einen wirft, wer droht oder schlägt, steht nicht auf der Skala. Das ist kein Wetter. Das macht jemand.)
 

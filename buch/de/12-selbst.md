@@ -43,7 +43,7 @@ Man muss dazu wissen: Meine Frau ist die Ruhigere von uns beiden. Sie sagt lange
 
 Gefallen hat es mir trotzdem, sogar sehr. Wir sind seit sechzehn Jahren zusammen. Nachmachen bitte nur bei Leuten, die dich gernhaben.
 
-## Art Nummer 11: Du
+## Art Nummer 9: Du
 
 Im Feldführer fehlt noch jemand. Stell dir vor, Onkel Peter hätte diesen Eintrag geschrieben.
 

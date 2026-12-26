@@ -84,7 +84,7 @@ Julia dreht das Wasser ab.
 
 Als die beiden zurückkommen, steht auf Julias Platz ein zweites Eis. Es ist das von Heinz.
 
-Wer gern fragt, nimmt lieber: „Was schaust du gerade für eine Serie?“ Da ist noch nie jemand in die Küche gegangen.
+Wer gern fragt, nimmt lieber: „Was schaust du gerade für eine Serie?“
 
 **Bei der Erziehung** heißt es: „Bei uns hätte es das nicht gegeben, dass ein Kind mit den Fingern isst.“ Du sagst: „Bei uns schon.“ Sag nicht: „Aber die Kinderärztin sagt“, sonst geht es bis zum Nachtisch um die Kinderärztin. Schimpft jemand direkt mit deinem Kind, geh in die Knie und sprich zuerst mit dem Kind. Danach zum Erwachsenen: „Wenn was ist, sag es mir. Ich regle das.“
 

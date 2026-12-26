@@ -30,7 +30,7 @@ Nimm die Hausschuhe.
 
 ## Der Kamerablick
 
-Wenn du dich beruhigt hast, probier Folgendes: Stell dir den Streit so vor, wie ihn eine neutrale Person gesehen hätte, die allen Beteiligten das Beste wünscht. Was hätte sie gesehen? Was hätte sie an dir verstanden, was an deinem Gegenüber?
+Wenn du dich beruhigt hast, probier Folgendes: Stell dir den Streit so vor, wie ihn eine neutrale Person gesehen hätte, die allen Beteiligten das Beste wünscht. Was hätte sie an dir verstanden, was an deinem Gegenüber?
 
 Ich mache das auch. (Am Abend der Quiche war ich verhindert.) Ich gehe innerlich einen Schritt hinaus, schaue mir das Ganze von außen an und frage mich: Ist es das wert? Meistens nicht. Dann lasse ich es bleiben. Es ist schade um die Lebenszeit.
 

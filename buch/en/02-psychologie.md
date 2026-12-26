@@ -38,7 +38,7 @@ Envy also comes in two varieties.[^envy] One says, *I want to get there, too.* T
 
 What if it's your boat? Then don't shrink. You don't have to apologize for things going well. But three sentences about it will do, and after that, ask him about something he's good at, because you want to know.
 
-Just never say, "You're just jealous." Especially if it's true.
+But never say, "You're just jealous." Nobody has ever answered, "You know what? I am."
 
 **What about your own envy?**
 
@@ -116,7 +116,7 @@ She'd been waiting almost forty years for that. (Only say it if you mean it. And
 
 The gravy boat went to Goodwill. They drove it over there together. She drove.
 
-**If you've got kids yourself:** "Your sister calls every Sunday" won't get you a second caller, just two rivals.
+**If you've got kids yourself:** "Your sister calls every Sunday" won't get you a second phone call. It'll get you another gravy boat.
 
 ## The Pecking Order, and "Oh Yeah? Watch Me"
 

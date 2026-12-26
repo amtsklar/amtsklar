@@ -1,8 +1,8 @@
-# The Field Guide: Ten Species and How Not to Feed Them
+# The Field Guide: Eight Species and How Not to Feed Them
 
 Purebreds are rare. Most people are mutts, and many of them are perfectly fine the rest of the year. The field guide helps with the part that matters most: spotting the pattern **before** you're in it.
 
-The first five come with three things: its **food** (what makes the behavior bigger), a **taming line** (what makes it smaller), and a **new job** (where the same trait would come in handy). You say the taming line calmly, you don't explain it, and then you help yourself to some mashed potatoes. What's behind the behavior is, as always, my best guess.
+The first four come with three things: its **food** (what makes the behavior bigger), a **taming line** (what makes it smaller), and a **new job** (where the same trait would come in handy). You say the taming line calmly, you don't explain it, and then you help yourself to some mashed potatoes. What's behind the behavior is, as always, my best guess.
 
 ## 1. The Explainer
 
@@ -108,27 +108,9 @@ Meanwhile you're sitting there with your coffee, feeling like a thief. Guilt tur
 
 **New job:** management. She says what goes where, and she doesn't touch a thing. The first half hour will be agony for her.
 
-## 5. The Arsonist
-
-![A woman with popcorn cheerfully flicks a burning match.](bilder/{L}/brandstifterin.png)
-
-**Call:** "I'm just saying."
-
-She tosses a topic into the room the way other people toss a match, leans back, and reaches for the popcorn. Vaccines, tipping, who gets Grandma's ring: she doesn't care which. She was bored, and when everybody else is on fire, she's the calm one.
-
-**Food:** your red face.
-
-**Taming line:** "Not today." Smile. "Who needs a refill?"
-
-**New job:** game night. Put her in charge of a round of Mafia. For an hour everybody accuses everybody, and then there's dessert.
-
-That's all I'm going to say about her. She'd enjoy it too much.
-
 ## Coffee Break
 
-Five down, five to go. This is usually where they start to blur.
-
-So, a quick check: If every species so far has made you think of the same person, book a hotel. If one of them made you think of yourself for a second, don't tell anybody. We'll deal with it in Chapter 12, just the two of us.
+Four down, four to go. A quick check: If every species so far has made you think of the same person, book a hotel. If one of them made you think of yourself for a second, don't tell anybody. We'll deal with it in Chapter 12, just the two of us.
 
 ## Field Notes
 
@@ -169,7 +151,7 @@ I'm cutting back on the forms from here on. By now you know what to look for: Wh
 
 The next one brought his own paperwork, anyway. All of it, back to 2003.
 
-## 6. The Accountant
+## 5. The Accountant
 
 ![A man with an adding machine holds a list that rolls out across the floor.](bilder/{L}/buchhalter.png)
 
@@ -193,7 +175,7 @@ Pay the last line instead, if it's true: "I should have come to see you in the h
 
 Then make him treasurer for the group gift. Nobody in this family has ever been paid back so fast.
 
-## 7. The Drinker at Cruising Altitude
+## 6. The Drinker at Cruising Altitude
 
 ![A man with a red nose next to a thermometer that's about to max out.](bilder/{L}/trinker.png)
 
@@ -213,33 +195,7 @@ Don't argue after six. Say your line early, while he's still sober: "We're eatin
 
 I don't have another job for him. If the drinking runs the show every single year, no line will fix it, and no job will, either. There's support for families, too. It's called Al-Anon, and it's listed in the back. And if he gets threatening when he drinks, go to Chapter 14.
 
-## 8. The Director
-
-![A woman shouts through a megaphone and holds a checklist several feet long.](bilder/{L}/regisseurin.png)
-
-> **CALL SHEET: "Christmas Eve," 38th remake**
->
-> **4:00** Everyone in matching pajamas. Greg in the back, please.
->
-> **4:10** Family photo. Natural smiles.
->
-> **4:12** Family photo, take two. *Natural,* Greg.
->
-> **4:30** The children are spontaneously delighted (rehearsed on the 23rd).
->
-> **5:00** Presents. Gasp, unwrap, gasp again for the video.
->
-> **5:45** Peace on earth. Do not be late for this.
-
-She has a perfect holiday in her head, and none of you got the script. There's an Uncle Director, too. He's out front in a reflective vest he bought for this, waving in cars that were already parking.
-
-Out of pure spite, you want to fold the napkin wrong. Hold off a second. Often it's a holiday from long ago that she's trying to reshoot, and somebody from the original cast isn't at the table anymore.
-
-Ask her, "Which scene matters most to you?" That one she gets, all of it, with a rehearsal and lighting. Greg will smile if it kills him.
-
-Then she's off for the night.
-
-## 9. The Side Hustler
+## 7. The Side Hustler
 
 ![A beaming woman presents a table full of little bottles and a chart shaped like a pyramid.](bilder/{L}/neun.png)
 
@@ -261,7 +217,7 @@ Don't buy one to be nice. You won't close the sale. You'll open an account. Try 
 
 And next year, put her in charge of getting eleven relatives to commit to a date. If anybody can close that, it's Tammy.
 
-## 10. The Comedian at Your Expense
+## 8. The Comedian at Your Expense
 
 ![A man in a jester's hat laughs loudly and points his finger at someone.](bilder/{L}/witzbold.png)
 
@@ -309,7 +265,7 @@ There's a game on in the background. Then there isn't.
 
 "Huh."
 
-She has a note in front of her that says: nice thing, request, job. "I'd be happy if you came," she says. It's about seventy percent true. "And I have one favor to ask. Let's leave my work out of it this year."
+She has a note in front of her that says: nice thing, request, job. "I'd really like you to be there," she says. It's about seventy percent true. "And I have one favor to ask. Let's leave my work out of it this year."
 
 Nothing. She can hear him breathing.
 
