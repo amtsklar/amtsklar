@@ -8,7 +8,7 @@ It's rarely about the casserole.
 
 In late November 2024, 72 percent of American adults in a national poll said they hoped to avoid discussing politics with family over the holidays. Thirty-eight percent said they were avoiding relatives they disagree with.[^politics]
 
-Then again, when pollsters asked in November 2026, only 10 percent of the people planning to celebrate expected an actual political argument at their Thanksgiving.[^yougov] Different polls, different years, but it looks like a lot of us are ducking a punch that hardly any of us expect.
+Then again, when pollsters asked in November 2026, only 10 percent of the people planning to celebrate expected an actual political argument at their Thanksgiving.[^yougov] Different polls, different years. But it looks like a lot of us are ducking, and hardly anybody's expecting the punch.
 
 Which leaves the fights the pollsters don't ask about. Who's hosting. Who hosted last time. What "I'll bring something" means. Whether two o'clock means two o'clock.
 
@@ -26,7 +26,7 @@ There are ten people in the house and one bathroom. There's also a thermostat, i
 
 **2:30.** Aunt Judy asks how school's going. He tells her he graduated in 2005. "Good for you, honey," she says. "So what's next?"
 
-**3:00.** Dan has been up since four, with a toddler and a connection in Charlotte. On the stereo, somebody's chestnuts are roasting. So is Dan.
+**3:00.** Dan has been up since four, with a toddler and a connection in Charlotte.
 
 **3:30.** His brother-in-law is eating pie on the back steps in a T-shirt. It's twenty-six degrees out. Dan joins him. They have a beer. They don't discuss it.
 

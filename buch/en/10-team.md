@@ -78,7 +78,7 @@ Maybe she never talks to him. That still doesn't make it your job.
 
 You can't be perfectly fair, but you can be clear. Thanksgiving there, Christmas here, and swap next year: now you never have to negotiate again. Doing both in one day only works if it's a short drive. Otherwise your kids will remember a rest stop off I-71.
 
-Decide as a couple first, then announce it. "We've decided" is a complete sentence. "Josh doesn't want to" is throwing Josh under the bus.
+Decide as a couple first, then announce it. "We've decided" is a complete sentence. "Josh doesn't want to" is how Josh ends up on the menu.
 
 ## Handoff, 2 p.m., in the Driveway
 
@@ -86,14 +86,14 @@ There's your ex, there's your kid, and there's the backpack. It would be such a 
 
 Say, "Hi, here's the backpack, happy holidays." You settled the time and the place in writing back in October, when December was far away and you were both still generous. And when your kid comes home, ask, "Did you have fun?" That's plenty. "So, was he on his phone all day again?" turns a kid into a witness.
 
-Beforehand, tell them it's okay to look forward to seeing the other parent. They'll remember you said it.
+Beforehand, tell them it's okay to look forward to seeing the other parent.
 
 (This is for exes who are merely annoying. If you or your child is afraid of yours, get advice from a hotline or a lawyer before any handoff.)
 
 ## New to the Pack
 
-When someone new joins, whether a new partner, a stepchild, or your daughter's girlfriend, give them three pieces of information up front (who's who, what's the touchy subject, where's the bathroom) and one job. In hiring, that's called onboarding. Most families skip it and just wait to see who cracks.
+When someone new joins, whether a new partner, a stepchild, or your daughter's girlfriend, give them three pieces of information up front (who's who, what's the touchy subject, where's the bathroom) and one job. It's like a first day at work: everybody's nice, and nobody tells you where to sit. Hand somebody a stack of plates, and they belong.
 
-Just don't overdo it right away. We once had a new hire who signed the contract and picked up a full set of gear: work clothes, brand-new shoes, a hard hat, a cap, an umbrella, sunglasses. The next day he was gone. Phone dead. The bed in the company housing hadn't been slept in. Our best guess is that he was on a train home that same night, ready for any weather. We never saw him again. Or the umbrella.
+It's no guarantee. We once had a new hire who signed the contract and picked up a full set of gear: work clothes, brand-new shoes, a hard hat, a cap, an umbrella, sunglasses. The next day he was gone. Phone dead. We'd given him a place to stay, too, and the bed hadn't been slept in. Our best guess is that he was on a train home that same night. We never saw him again. Or the umbrella.
 
 

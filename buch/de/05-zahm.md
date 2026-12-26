@@ -36,7 +36,7 @@ Auf dem Boot heißt das Beidrehen. Man stellt das Vorsegel absichtlich falsch he
 
 Klingt albern, hört aber keiner: Sprich dich dabei im Kopf mit deinem Namen an. Nicht „Warum trifft mich das immer?“, sondern „Ruhig, Markus.“ Oder: „Okay, Sabine, was ist jetzt klug?“ Du redest dann mit dir wie mit einem Freund, und zu Freunden ist man meistens klüger.
 
-Beides ist im Labor untersucht: Gefühle zu benennen und sich selbst beim Namen zu nennen kann den inneren Alarm leiser stellen.[^label]^,^[^name] Der Versuch kostet dich zwei Sekunden.
+Beides ist im Labor untersucht: Gefühle zu benennen und sich selbst beim Namen zu nennen kann den inneren Alarm leiser stellen.[^label]^,^[^name]
 
 ## A: Anerkennen
 
@@ -76,7 +76,7 @@ Wird trotzdem nachgebohrt, sag **denselben Satz noch einmal.** Gleiche Worte, gl
 Nach deinem Satz entsteht ein Loch. Lass es nicht offen, sonst fällt jemand hinein. Du hast drei Möglichkeiten:
 
 1. **Thema wechseln.** Mit einer echten Frage an eine andere Person: „Mama, wie habt ihr eigentlich als Kinder gefeiert?“
-2. **Etwas tun.** Teller abräumen, mit dem Hund raus, Flaschen in den Keller bringen. Bewegung ist der eleganteste Themenwechsel.
+2. **Etwas tun.** Teller abräumen, mit dem Hund raus, Flaschen in den Keller bringen.
 3. **Gehen.** Für zehn Minuten oder für heute. Ohne Türenknallen.
 
 ## Der Stuhl: Dieses Jahr, 19.40 Uhr
@@ -128,7 +128,7 @@ Du erinnerst dich: zwei Quiches, ein Grinsen, ein Wort, das jetzt auf einem Umsc
 
 Und merk dir den Trick mit dem Bewirten. Eben ging es noch um ihren Ton. Einen Satz später geht es darum, ob ich faul bin. Der Spieß ist umgedreht, und wer jetzt seine Weingläser aufzählt, hat schon verloren. (Ich weiß. Du hast die Liste ja gelesen.) Besser: „Darüber können wir gern reden. Gerade ging es um den Ton.“
 
-Mit Formel hätte schon der Anfang anders geklungen: „Stimmt, wir sind zwei ohne Speck. Stell sie doch in die Mitte. Und red bitte normal mit mir.“ Drei Sätze, und jeder von uns hätte sein Stück gehabt.
+Mit Formel hätte schon der Anfang anders geklungen: „Stimmt, wir sind zwei ohne Speck. Stell sie doch in die Mitte. Und red bitte normal mit mir.“ Und jeder von uns hätte sein Stück gehabt.
 
 Bereue ich meine Sätze? Nein. Empfehle ich sie? Auch nicht.
 

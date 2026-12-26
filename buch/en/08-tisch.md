@@ -160,7 +160,7 @@ For half the table, this is the nicest part of the day. For the other half, it's
 
 ## When Other People Fight
 
-You're not the fire department. You can help, but you don't have to. Three things that work:
+You can help, but you don't have to. Three things that work:
 
 - **Separate:** "Dad, can you give me a hand with the car for a second?"
 - **Name it:** "This is getting pretty loud. The kids are in the next room."
@@ -192,7 +192,7 @@ Then Eli, who's six now, looks out the window, at the driveway, at all the cars,
 
 Nobody's chewing anymore. Linda takes a breath, probably for stuffing. Greg studies the ceiling. Megan feels her mouth opening to cover it up with something nice, quick. She closes it again. *Feet. Breathe out.*
 
-Pete's ears are red. You can tell his first answer is a different one.
+Pete's ears are red. He has an answer ready. Everybody watches him not use it.
 
 "Yeah," he says. "That's why I parked on the street."
 
@@ -208,7 +208,7 @@ One person can leave. Pete, who's been on ginger ale all day and has made sure e
 
 Of course he has jumper cables.
 
-"Red on the dead one," he tells Eli, who gets to hold the flashlight from three steps back. "Red on the good one. Black on the good one. And the last one on Greg's engine block. Not on the battery! Bare metal!" He explains it four times, and for the first time in years, somebody wants to know.
+"Red on the dead one," he tells Eli, who gets to hold the flashlight from three steps back. "Red on the good one. Black on the good one. And the last one on Greg's engine block. Not on the battery! Bare metal!" He explains it four times. Eli asks a fifth.
 
 When the Subaru's running, Linda comes down the steps with his old reading glasses. He sticks them on his cap, next to the new ones. Then he turns around to Megan.
 

@@ -1,6 +1,6 @@
 # Für Gastgeber: Du bist nicht das Hotel
 
-Es ist 23 Uhr. Die Küche sieht aus wie nach einer Hausdurchsuchung, und mittendrin stehst du mit einem Geschirrtuch. Im Wohnzimmer sagt jemand: „Schön war's wieder.“
+Es ist 23 Uhr. In der Küche stehen Teller auf Tellern, die auf Töpfen stehen, und mittendrin stehst du mit einem Geschirrtuch. Im Wohnzimmer sagt jemand: „Schön war's wieder.“
 
 Falls du das kennst: Dieses Kapitel ist für dich. Falls du derjenige im Wohnzimmer bist: für dich erst recht.
 
@@ -37,12 +37,6 @@ Besser: **ein Name, eine Aufgabe, eine Uhrzeit.**
 Und jetzt der schwere Teil: **Lass sie es auf ihre Art machen.** Wenn du hinter Jürgen herräumst, weil er die falschen Servietten gekauft hat, hast du die Aufgabe zurück und ihn nie wieder.
 
 Falls du Gast bist und dir etwas aussuchen darfst: Nimm die Getränke. Ich mache das zu Ostern. Alle freuen sich, wenn du kommst, keiner hält dich lange auf, und bei jedem heiklen Thema ist irgendwo ein Glas leer.
-
-## „Ihr müsst nichts mitbringen“
-
-Diesen Satz sagst du jedes Jahr, und jedes Jahr meinst du ihn ungefähr zur Hälfte. Deine Gäste wissen das auch, nur nicht, welche Hälfte.
-
-Sag stattdessen, was fehlt: „Bringt bitte Brot mit. Zwei Stück, vom Bäcker.“ Dann hast du zwei Brote und keine Amaryllis.
 
 ## Weniger Fest
 
@@ -108,7 +102,7 @@ Hält sich jemand nicht daran, sagst du es ihm zuerst unter vier Augen: „Du, d
 
 ## Der Stuhl: Am Morgen danach
 
-Erster Feiertag, zehn Uhr. Gerda steht im Bademantel zwischen den Gläsern und kaut an einer Scheibe von Peters Stollen. Das dauert. Da klingelt es.
+Erster Feiertag, zehn Uhr. Gerda steht im Bademantel zwischen den Gläsern und kaut seit einer ganzen Weile an einer Scheibe von Peters Stollen. Da klingelt es.
 
 „Ich wollte nach dem Leim sehen“, sagt Peter.
 
@@ -122,7 +116,7 @@ Er schaut. Der Stuhl steht da wie ein Stuhl. Dann nimmt Peter ein Geschirrtuch v
 
 „Ich hab ihn nach Renates Zettel gemacht. Der steckte in deinem Mantel.“
 
-„Ich weiß“, sagt Peter. Nach einer Weile sagt er: „Hab ich geschmeckt.“
+„Ich weiß“, sagt Peter. „Fragen wollt ich nicht.“ Nach einer Weile sagt er: „Hab ich geschmeckt.“
 
 Am 9. März ist Renate drei Jahre tot. Den Ring trägt er noch. Gerda nimmt den Zettel vom Kühlschrank und legt ihn neben die Gläser. Ein Briefumschlag vom Finanzamt, hinten beschrieben. *Brühe heiß drüber, nicht warm. HEISS, Peter.*
 

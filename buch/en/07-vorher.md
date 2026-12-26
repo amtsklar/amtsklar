@@ -10,15 +10,15 @@ On a boat, you talk through the docking before you're in the harbor. Who takes w
 2. **What would make this a good holiday for me?** One sentence. "Take a walk with Dad and not fight with Greg" is a good goal. "Everybody finally loves each other" is not. You've met everybody.
 3. **How many hours can I do before I become unbearable?** That number is the length of your visit.
 
-About question 3: shorter is often better. Four good hours beat three grim days. Nobody has ever said, "That was lovely, but I wish we'd had one more day of not speaking to each other."
+About question 1, a word from the stock market. An option is the right to do something, not the obligation. So is an invitation. And both lose value by the hour. By eleven at night, you're only holding on because you're hoping for a rebound. There is no rebound. There's cold coffee and somebody saying, "While I've got you all here."
 
-One more word on question 1, from the stock market. An option is the right to do something, not the obligation. So is an invitation. And both lose value by the hour. By eleven at night, you're only holding on because you're hoping for a rebound. There is no rebound. There's cold coffee and somebody saying, "While I've got you all here."
+Which brings us to question 3: shorter is often better. Nobody has ever said, "That was lovely, but I wish we'd had one more day of not speaking to each other."
 
 And if there's something old in the room, the inheritance, caring for Mom and Dad, the loan, take it out of the holiday: "I want to talk with you about the house, just not on Christmas. Does January 10 work?"
 
 ## Three Weeks Out: Send the Facts
 
-Fuzzy expectations are the best fuel for a fight. So send a short message while everyone is still sober:
+A lot of holiday fights start with two people who each thought it was obvious. So send a short message while everyone is still sober:
 
 > Looking forward to Thanksgiving! We'll get there at noon and head out at five. We're bringing dessert and drinks. For Christmas, how about gifts for the kids only, one per kid?
 
@@ -126,8 +126,6 @@ If you're hosting, don't try to change the people. Change the setup. Then it's t
 >
 > **You:** "He did say he wanted to get to know us."
 
-Have the kids make the place cards. Nobody argues with a place card that has a unicorn on it.
-
 Serve at one instead of five, put out snacks and good nonalcoholic drinks from the start, and keep the hard liquor out of sight.[^alc] And put an end time on the invitation. For many guests, "noon to five" is a relief.
 
 ## The Day Of
@@ -137,3 +135,31 @@ Serve at one instead of five, put out snacks and good nonalcoholic drinks from t
 - Sit in the car for two minutes. Read your note. Then go in and hug the people you like first.
 
 **If the party's at your place:** Ten minutes before the doorbell rings, apron off, sit down, door closed. Whatever isn't done by then goes to the first person who asks if they can help.
+
+## The Driveway: Same Day, 11:30 a.m.
+
+Linda said two. It's eleven thirty, and Pete is four minutes from her house, in the Kroger parking lot, with the engine off.
+
+The pie is in the passenger seat. It's wearing the seat belt. It's his third. The first two are out behind his garage, for the raccoons. The raccoons have passed.
+
+"Happy Thanksgiving," Pete says to the windshield. It comes out like a complaint. He tries it again, a little higher.
+
+A kid in a store vest knocks on the window. "Sir? You okay?"
+
+"I'm early," says Pete.
+
+The kid goes back in. Pete listens to a parade on the radio. It's mostly brass. Around one, the kid comes out again to round up the carts.
+
+"Still early?"
+
+"Yep."
+
+The kid looks past him. "Is that a pie?"
+
+They both consider it.
+
+"My grandma says it's all about showing up," says the kid.
+
+At a quarter to two, Pete drives down Linda's street, slowly. He sees the porch. He sees the garage, and something blue on the driveway that might have been writing once. All that's left is an arrow. It's pointing at the street.
+
+He goes around the block to think about that. Then he parks where the arrow says.

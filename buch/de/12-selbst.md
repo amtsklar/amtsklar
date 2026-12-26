@@ -11,7 +11,7 @@ Für alle anderen: Zähl, wie oft du „Ja, eigentlich schon“ denkst. Das ist 
 1. Ich habe schon „War doch nur Spaß“ gesagt, während der andere nicht gelacht hat.
 2. Ich weiß bei mindestens zwei Verwandten genau, was sie falsch machen, und sage es ihnen auch.
 3. Ich kann mich nicht erinnern, wann ich bei einem Fest zuletzt den Abwasch gemacht habe.
-4. Ich halte Vorträge, und die anderen schauen auf ihre Teller.
+4. Wenn ich zu erzählen anfange, muss immer jemand dringend nach dem Braten sehen.
 5. Ich sage „Lass nur, ich mach das schon“ und bin dann beleidigt, dass keiner hilft.
 6. Ich sage oft: „So bin ich halt.“
 7. Nach zwei Gläsern werde ich „ehrlich“.
@@ -68,7 +68,7 @@ Nein. So **machst** du halt.
 
 Das war vermutlich als Witz gemeint. Ein bisschen wehgetan hat es trotzdem.
 
-Vielleicht bist du der Peter in deiner Familie. Der, bei dem alle die Augen verdrehen, sich vorher absprechen und hinterher aufatmen. Das ist kein schönes Gefühl, und in den meisten Ratgebern steht dazu nichts, weil sie nur für die anderen geschrieben sind.
+Vielleicht bist du der Peter in deiner Familie. Der, bei dem alle die Augen verdrehen, sich vorher absprechen und hinterher aufatmen. Das ist kein schönes Gefühl. Und auch dieses Buch hat bis hierher vor allem mit den anderen geredet.
 
 Vielleicht hat es sich so eingeschlichen. Früher hat man dich gefragt. Jetzt fragt keiner mehr, also sagst du es ungefragt. Vielleicht hörst du am großen Tisch nicht mehr alles und redest deshalb lieber selbst. Vielleicht ist es zu Hause die meiste Zeit sehr still, und an drei Tagen im Jahr muss alles heraus.
 

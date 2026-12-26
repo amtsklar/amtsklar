@@ -42,13 +42,13 @@ Schau dir noch einmal an, was Katrin in Socken gesagt hat. Was sie getan hat, vo
 
 Bei „Tut mir leid, **wenn** du dich verletzt fühlst“ entschuldigst du dich für die Gefühle des anderen. Bei „Tut mir leid, **aber** du hast angefangen“ gar nicht.
 
-Und dann musst du aushalten, dass vielleicht keiner Hausschuhe holt. Eine Entschuldigung ist kein Pfandautomat. Manchmal kommt kein Bon.
+Und dann musst du aushalten, dass vielleicht keiner Hausschuhe holt. Dann stehst du eben noch eine Weile in Socken da. Richtig war es trotzdem.
 
 ## Wenn du auf eine Entschuldigung wartest
 
-Du kannst sehr lange warten. Manche Menschen entschuldigen sich mit Worten, manche mit einem Teller Suppe und manche nie.
+Manche Menschen entschuldigen sich mit Worten, manche mit einem Teller Suppe und manche nie.
 
-Du kannst einmal klar sagen, was du brauchst: „Was du am Tisch gesagt hast, hat mich verletzt. Ich wünsche mir, dass du das nicht mehr machst.“ Danach hast du deinen Teil getan. Ob und wann du verzeihst, entscheidest du, und niemand darf dich drängen, weil „doch Weihnachten ist“. Verzeihen heißt auch nicht, dass alles wird wie vorher. Man kann jemandem verzeihen und trotzdem nicht mehr neben ihm sitzen.
+Sag einmal klar, was du brauchst: „Was du am Tisch gesagt hast, hat mich verletzt. Mach das bitte nicht mehr.“ Mehr kannst du nicht tun. Ob und wann du verzeihst, entscheidest du, auch wenn „doch Weihnachten ist“. Und man kann jemandem verzeihen und trotzdem nicht mehr neben ihm sitzen.
 
 ## Der Donnerstagsanruf
 
@@ -68,7 +68,7 @@ Die zweite Frage wäre gewesen, was das Schlimmste war. Katrin streicht sie durc
 
 „Wir bauen eine normale Tür ein.“
 
-Am Ende einigen sie sich auf ein Wort. Wer merkt, dass er laut wird, sagt „Hausschuhe“ und geht raus. Sonst vereinbaren sie nichts. Dreißig Jahre arbeitet man nicht in einem Telefonat auf.
+Am Ende einigen sie sich auf ein Wort. Wer merkt, dass er laut wird, sagt „Hausschuhe“ und geht raus. Sonst vereinbaren sie nichts.
 
 Such dir auch so einen ruhigen Tag, und ruf an, statt zu schreiben. Danach trag das Fest hinten ins Logbuch ein, solange du noch weißt, an welcher Stelle es gekippt ist.
 

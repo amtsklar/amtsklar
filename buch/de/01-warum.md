@@ -32,7 +32,7 @@ Er bekommt den Platz ganz hinten auf der Eckbank. Den hatte er schon mit vierzeh
 
 „Der ist eingeschnappt“, sagt sein Vater. „Das war er schon immer schnell.“
 
-**15.41 Uhr.** Jetzt sagt Thomas etwas. Einen Satz lang geht es um das Kamener Kreuz. Dann geht es um 1994 und darum, wer damals vergessen hat, den Hamster zu füttern. Er kommt sehr weit. Er wird sehr laut. Dann will er hinausstürmen.
+**15.41 Uhr.** Jetzt sagt Thomas etwas. Einen Satz lang geht es um das Kamener Kreuz. Dann geht es um 1997 und darum, wer damals vergessen hat, den Hamster zu füttern. Er kommt sehr weit. Er wird sehr laut. Dann will er hinausstürmen.
 
 „Darf ich mal?“, sagt er.
 
@@ -40,7 +40,7 @@ Oma steht auf. Das dauert. Tante Gisela steht auf und sucht ihren zweiten Schuh.
 
 „Wo kam *das* denn jetzt her?“, fragt seine Mutter.
 
-Von der Eckbank. Da saß nämlich nicht nur Thomas. Da saßen auch die Erwartung, dass es schön zu werden hat, die Enge, die Müdigkeit und der Schnaps. Und ein Vierzehnjähriger, den er seit fast dreißig Jahren nicht mehr gesehen hat. An einem Dienstag im Februar wird er mit jedem davon fertig. Am 25. Dezember rutschen sie alle auf dieselbe Bank.
+Von der Eckbank. Da saßen nämlich auch die Müdigkeit, der Schnaps, die Erwartung, dass es schön zu werden hat, und ein Vierzehnjähriger, den Thomas seit fast dreißig Jahren nicht mehr gesehen hat. An einem Dienstag im Februar wird er mit jedem davon fertig. Am 25. Dezember rutschen sie alle auf dieselbe Bank.
 
 ## Der Teufelskreis mit Soße
 
@@ -78,7 +78,7 @@ Im November schreibt Gerda in den Familienchat: *Heiligabend wie immer bei mir?*
 
 Vier Stunden lang antwortet niemand. Man sieht nur, wer es gelesen hat. Alle haben es gelesen.
 
-Peters Mantel hängt noch immer in Gerdas Garderobe. Er hat sich im Januar lieber einen neuen gekauft. Der Stuhl steht in der Ecke des Esszimmers, weil er seit damals wackelt, und Gerda stapelt Zeitungen darauf, damit sich keiner hinsetzt. Mit seiner Nichte Lena hat Peter seither nicht gesprochen. Zu seinem Geburtstag hat sie ihm geschrieben. Er hat einen Daumen geschickt. Vermitteln könnte Lenas Vater, der dritte von den Geschwistern. Aber der verbringt Weihnachten auf Teneriffa. Der Mann weiß, was er tut.
+Peters Mantel hängt noch immer in Gerdas Garderobe. Er hat sich im Januar lieber einen neuen gekauft, eine Nummer zu klein. Es war keiner dabei, der etwas gesagt hätte. Der Stuhl steht in der Ecke des Esszimmers, weil er seit damals wackelt, und Gerda stapelt Zeitungen darauf, damit sich keiner hinsetzt. Mit seiner Nichte Lena hat Peter seither nicht gesprochen. Zu seinem Geburtstag hat sie ihm geschrieben. Er hat einen Daumen geschickt. Vermitteln könnte Lenas Vater, der dritte von den Geschwistern. Aber der verbringt Weihnachten auf Teneriffa. Der Mann weiß, was er tut.
 
 Um 17.40 Uhr schreibt Jürgen: *Passt.* Er ist der Bruder von Lenas Mann und kommt seit seiner Scheidung immer mit.
 

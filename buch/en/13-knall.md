@@ -46,9 +46,9 @@ And then you have to live with it if nobody goes to get the slippers. An apology
 
 ## If You're Waiting for an Apology
 
-You can wait a very long time. Some people apologize with words, some with a casserole, and some never.
+Some people apologize with words, some with a casserole, and some never.
 
-You can say once, clearly, what you need: "What you said at the table hurt me. I'd like you not to do that again." After that, you've done your part. Whether and when you forgive is up to you, and nobody gets to rush you because "it's Christmas." Forgiving also doesn't mean everything goes back to how it was. You can forgive someone and still not sit next to them anymore.
+Say once, clearly, what you need: "What you said at the table hurt me. Please don't do that again." That's all you can do. Whether and when you forgive is up to you, even if "it's Christmas." And you can forgive someone and still not sit next to them anymore.
 
 ## The Sunday Call
 
@@ -68,7 +68,7 @@ The second question was going to be what the worst part was. Rachel crosses it o
 
 "We put in a real door."
 
-In the end they settle on one word. Whoever notices she's getting loud says "slippers" and goes outside. That's the whole agreement. Thirty years won't fit into one phone call.
+In the end they settle on one word. Whoever notices she's getting loud says "slippers" and goes outside. That's the whole agreement.
 
 Pick a quiet day of your own, and call. Don't text. Then put the holiday in the logbook in the back, while you still remember where it tipped.
 

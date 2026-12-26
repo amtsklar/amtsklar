@@ -16,6 +16,6 @@
 
 **The fourth Thursday in November.** You're on the porch, holding a pie. Inside, somebody's laughing too loud, and you know exactly who. "We could still make a run for it," says your spouse, and rings the bell.
 
-There's a movie about this. A man wakes up to the same day over and over, and it stays the same day until he does something different. He got a groundhog. You got Uncle Pete.
+There's a movie about this. A man wakes up to the same day over and over, and it stays the same day until he does something different.
 
 Pete will be there next year, too, and he'll have his lines down cold. The only open question is whether you'll say yours again.

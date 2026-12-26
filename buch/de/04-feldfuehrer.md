@@ -30,19 +30,15 @@ Ein Geständnis: Ich handle in meiner Freizeit mit Optionen. Falls du dazu eine 
 
 ![Eine lächelnde Frau mit Kaktusfrisur und einer Stecknadel in der Hand.](bilder/{L}/stichlerin.png)
 
-**Mutig, dass du das anziehst® 20 mg**
+**Ruf:** „Mutig, dass du das anziehst.“
 
-*Gebrauchsinformation. Bitte vor dem Kaffee sorgfältig lesen.*
+Sie lobt, wie andere Leute Mücken erschlagen: kurz und aus dem Handgelenk, und du schaust erst danach, ob etwas kleben geblieben ist. Sie macht es im Türrahmen, knapp außer Hörweite der Zeugen. Auf der Heimfahrt suchst du dann die Nadel. *War das jetzt gemein, oder bin ich komisch?*
 
-**Was ist das?** Ein Kompliment mit Wirkstoff. Es wird im Türrahmen verabreicht, immer knapp außerhalb der Hörweite von Zeugen.
+Vermutlich hat sie nie gelernt, offen zu sagen, was sie stört, oder es hat nie etwas gebracht. Deshalb kommt es seitlich heraus.
 
-**Zusammensetzung:** Ein Teil Lob, drei Teile Vergleich. Vermutlich hat die Herstellerin nie gelernt, offen zu sagen, was sie stört, oder es hat nie etwas gebracht, und deshalb kommt es seitlich heraus.
+**Futter:** Lange Rechtfertigungen. Du schuldest niemandem eine Erklärung für deine Bluse.
 
-**Nebenwirkungen:** *Sehr häufig:* ein kleiner Stich. *Häufig:* Zweifel („War das jetzt gemein, oder bin ich komisch?“). *Gelegentlich:* Man sucht die Nadel noch auf der Heimfahrt.
-
-**Wechselwirkung (Futter):** Nicht zusammen mit langen Rechtfertigungen einnehmen. Du schuldest niemandem eine Erklärung für deine Bluse.
-
-**Gegenmittel (Zähmsatz):** „Wie meinst du das?“ Freundlich und neugierig sagen, danach still sein, bis die Wirkung eintritt:
+**Zähmsatz:** „Wie meinst du das?“ Freundlich und neugierig sagen, danach still sein:
 
 > **Sie:** „Mutig, dass du das anziehst.“
 >
@@ -56,7 +52,7 @@ Ein Geständnis: Ich handle in meiner Freizeit mit Optionen. Falls du dazu eine 
 
 Eine Stichelei lebt davon, dass niemand sie ausspricht. Wer sie erklären muss, steht entweder dazu oder rudert zurück.
 
-**Bei Überdosierung** („Sei doch nicht so empfindlich!“): „Doch, bei dem Thema schon. Lass es bitte.“ Verletzt zu sein ist kein Fehler, den du begründen musst.
+**Und wenn sie sagt „Sei doch nicht so empfindlich!“:** „Doch, bei dem Thema schon. Lass es bitte.“ Verletzt zu sein ist kein Fehler, den du begründen musst.
 
 ## 3. Der Verhörspezialist
 
@@ -106,7 +102,7 @@ Du sitzt inzwischen mit deinem Kaffee da und fühlst dich wie ein Dieb. Aus der 
 
 **Futter:** „Jetzt setz dich doch endlich mal hin!“ Von Leuten, die seit dem Mittagessen sitzen.
 
-**Zähmsatz:** Nicht „Kann ich helfen?“, denn eine Frage kann man ablehnen. Sag „Ich mach jetzt den Abwasch, du bekommst einen Kaffee“, und dreh dabei schon das Wasser auf. Dafür hat ihr Stundenzettel keine Zeile.
+**Zähmsatz:** Nicht „Kann ich helfen?“, denn eine Frage kann man ablehnen. Sag „Ich mach jetzt den Abwasch, du bekommst einen Kaffee“, und dreh dabei schon das Wasser auf.
 
 ## 5. Die Brandstifterin
 
@@ -118,7 +114,7 @@ Sie wirft ein Thema in die Runde, lehnt sich zurück und schaut, wer zuerst rot 
 
 **Futter:** Dein roter Kopf.
 
-**Zähmsatz:** „Netter Versuch.“ Lächeln. „Wer möchte noch Würstchen?“
+**Zähmsatz:** „Heute nicht.“ Lächeln. „Wer möchte noch Würstchen?“
 
 Mehr gibt es zu ihr nicht zu sagen. Sonst freut sie sich.
 
@@ -194,7 +190,7 @@ Wenn das Trinken jedes Jahr den Abend bestimmt, hilft kein Satz mehr. Suchtberat
 >
 > **17.45** Besinnlichkeit. Pünktlich!
 
-Sie hat ein perfektes Fest im Kopf, und ihr seid alle falsch besetzt. (Den Onkel Regisseur gibt es übrigens auch. Er dirigiert die Autos in der Einfahrt.)
+Sie hat ein perfektes Fest im Kopf, und ihr seid alle falsch besetzt.
 
 Du willst aus reinem Trotz die Serviette falsch falten. Warte noch. Oft will sie ein Fest von früher nachdrehen, und jemand aus der Originalbesetzung sitzt nicht mehr am Tisch.
 
@@ -220,7 +216,7 @@ Vielleicht sind wir ihm alle egal. Vielleicht ist es ihm nur zu laut. Mit neunze
 
 **Futter:** Öffentliche Kommentare. „Schau, der Herr Sohn ist auch noch da!“
 
-**Zähmsatz:** Unter vier Augen und mit klarem Auftrag: „Ich brauch dich zehn Minuten. Holst du mit mir die Getränke aus dem Keller?“ Nebeneinander tragen ist leichter als gegenüber sitzen, und die besten Familiengespräche finden sowieso im Keller statt.
+**Zähmsatz:** Unter vier Augen und mit klarem Auftrag: „Ich brauch dich zehn Minuten. Holst du mit mir die Getränke aus dem Keller?“ Nebeneinander tragen ist leichter als gegenüber sitzen.
 
 ## 10. Der Witzbold auf fremde Kosten
 
@@ -234,7 +230,7 @@ Der Künstler tritt in der Mitte des Raumes auf und beherrscht vier Witze. In dr
 
 *Hinter den Kulissen:* Lachen war vermutlich einmal seine Eintrittskarte. Wer witzig ist, darf dableiben, und wer das Ziel aussucht, wird selbst keines.
 
-*Aus der ersten Reihe:* Du hast mitgelacht, obwohl es wehtat, und schämst dich jetzt für beides. Das war kein Verrat an dir selbst, sondern dein Beschwichtigungsprogramm. Bei der nächsten Vorstellung reicht es, wenn du einfach nicht lachst.
+*Aus der ersten Reihe:* Du hast mitgelacht, obwohl es wehtat, und schämst dich jetzt für beides. Du wolltest nur heil durch den Abend. Bei der nächsten Vorstellung reicht es, wenn du einfach nicht lachst.
 
 **Futter:** Applaus. Dazu zählt auch höfliches Mitlachen.
 

@@ -1,6 +1,6 @@
 # When Somebody Blows Up: What Happens in Them, and What Happens in You
 
-Back to Linda's dining room, last year, 4:52 p.m. A minute ago the question was whether you roast a turkey at 325 or 350. Now there's a man in the driveway with his brights on.
+Back to Linda's dining room, last year, 4:52 p.m. A minute ago the question was whether you roast a turkey at 325 or 350. Now there's a man in the driveway with his headlights on.
 
 Nobody leaves like that over twenty-five degrees. Two alarm systems went off: one in Pete and one in Megan.
 
@@ -26,13 +26,11 @@ Two people, one turkey, and each of them is sure the other one's winning.
 
 That doesn't make it fifty-fifty. Pete started it, and his crack was mean. But if you know there may be an embarrassed person inside the loud one, you've got a half-second head start.
 
-## What Was Already Under There
+## What Was Already There
 
-![A small casserole floats above the waterline, with a gigantic iceberg hanging below it.](bilder/{L}/eisberg.png)
+Not enough sleep, not enough lunch, and in plenty of families, too much bourbon.[^sleep]^,^[^hunger]^,^[^myopia] (Pete, for the record, was on coffee. Greg wouldn't have moved the cars otherwise.) A two o'clock dinner that's served at five is a safety hazard.
 
-The remark is just the tip. The rest was there before anybody sat down: not enough sleep, not enough lunch, and in plenty of families, too much bourbon.[^sleep]^,^[^hunger]^,^[^myopia] (Pete, for the record, was on coffee. Greg wouldn't have moved the cars otherwise.) A two o'clock dinner that's served at five is a safety hazard.
-
-At the very bottom there's **shame.** People who feel exposed want to disappear. If they can't, the shame easily turns into a grudge against whoever was watching.[^shame] You hear a remark about a turkey. He hears something else entirely, and he's not going to tell you what.
+And then there's **shame.** People who feel exposed want to disappear. If they can't, the shame easily turns into a grudge against whoever was watching.[^shame] You hear a remark about a turkey. He hears something else entirely, and he's not going to tell you what.
 
 **When the reaction is bigger than the reason, it's rarely about the reason.**
 
@@ -44,7 +42,7 @@ Now for you. You didn't throw anything, and you didn't yell at anyone. Your hear
 
 Alarm is contagious. In one experiment, people simply watched somebody else being put under pressure. In about a quarter of them, the stress hormone went up measurably, too. When it was their own partner, it was 40 percent.[^contagion] If other people's fights make you sick to your stomach, you're not oversensitive. You're related.
 
-Usually one of four programs starts running. At Linda's last year, you could see all four at once. Megan went with **fight.** Pete went with **flight,** as far as Greg's Subaru. Linda tried to **appease** everybody with stuffing. And the rest of the table **froze,** forks in the air, in the headlights. Literally.
+Usually one of four programs starts running. At Linda's last year, you could see all four at once. Megan went with **fight.** Pete went with **flight,** as far as Greg's Subaru. Linda tried to **appease** everybody with stuffing. And the rest of the table **froze,** forks in the air, in the headlights.
 
 You don't get to pick. Freezing is the one people hold against themselves: "Why didn't I say anything?" Because your body was standing on the brake.[^freeze]
 
@@ -86,7 +84,7 @@ And if somebody threatens, hits, or scares you, your alarm is right. Get yoursel
 
 Hurricanes get a number, so people know when to board up the windows. They even get a name. At Linda's, it's "the Turkey Thing."
 
-But dining rooms never had a scale. Until now.
+Dining rooms never had a scale.
 
 | Level | What you'll notice |
 |---|---|
@@ -107,4 +105,4 @@ It works for couples, too. One of you mumbles "two," and the other one gets the 
 
 (Threatening, hitting, and throwing things aren't on the scale. That's not weather. That's somebody doing it.)
 
-And when is the storm over? Later than anybody thinks. Ten minutes of fresh air will get you back in your chair. It won't get you through a heart-to-heart. Until then, the most anybody has to do is move a car.
+And when is the storm over? Later than anybody thinks. Ten minutes of fresh air will get you back in your chair. It won't get you through a heart-to-heart.

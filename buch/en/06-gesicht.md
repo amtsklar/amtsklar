@@ -4,7 +4,7 @@ You know the moment. The remark lands, everybody studies their plate, and your e
 
 The sociologist Erving Goffman described this "face" back in 1955: the image of ourselves we try to keep up in front of others. Sitting around a table together means everyone is constantly protecting their own face, and usually other people's, too.[^face]
 
-If you keep one thing from this chapter, keep this: **People who are about to lose face rarely back down. Mostly, they double down.** That goes for Pete and for you.
+If you keep one thing from this chapter, keep this: **People who are about to lose face rarely back down. Mostly, they double down.**
 
 ## From My Day Job: The Man in the Swim Trunks
 
@@ -42,7 +42,7 @@ If it happens a lot, if people are afraid of you, or if you scare yourself: get 
 
 ## What If You Already Blew Up?
 
-Then you didn't lose face. You lost your temper for a minute. What counts is what you do next.
+Then you lost your temper for a minute. Your face is still there. What counts is what you do next.
 
 > "That was too loud. I'm sorry about my tone. I stand by what I said."
 
@@ -76,7 +76,7 @@ Silence. Greg was braced for a counterpunch, and now he's sitting there with his
 
 It does. Half an hour later, two grown men are sitting in a parked car in the driveway, going nowhere, comparing level two to level three.
 
-Josh admitted the true part first, and that took the air right out of it. Then he went after the remark, not the brother: "Lay off the car," not "You're impossible." And then he built him an exit, on four wheels. There's one thing he kept to himself, and that's "There, was that so hard?"
+Josh admitted the true part first, and that took the air right out of it. Then he went after the remark, not the brother: "Lay off the car," not "You're impossible." And then he gave him somewhere to go. The one thing he kept to himself was "There, was that so hard?"
 
 If you don't have a car handy, try "Maybe you didn't mean it that way." Watch how fast he takes it. "No, no, I just meant the *color*." You don't have to believe it. If the same crack comes back, the door's closed.
 
@@ -84,4 +84,4 @@ If you don't have a car handy, try "Maybe you didn't mean it that way." Watch ho
 
 You don't have to smile while somebody cuts you down. Saying "No, not like this" and leaving is plenty.
 
-And you don't owe a bridge to someone who humiliates you systematically. That's one bridge you're allowed to burn.
+And you don't owe a bridge to someone who humiliates you systematically.

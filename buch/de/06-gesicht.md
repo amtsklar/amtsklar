@@ -1,10 +1,10 @@
 # Das Gesicht wahren: deines und das der anderen
 
-Du kennst den Moment. Der Spruch sitzt, alle schauen auf ihre Teller, und deine Ohren werden heiß. Jetzt geht es nicht mehr um die Sache. Jetzt geht es darum, wie du dastehst.
+Du kennst den Moment. Der Spruch sitzt, alle kauen plötzlich sehr gründlich, und deine Ohren werden heiß. Jetzt geht es nicht mehr um die Sache. Jetzt geht es darum, wie du dastehst.
 
 Der Soziologe Erving Goffman hat dieses „Gesicht“ schon 1955 beschrieben: das Bild von uns, das wir vor anderen aufrechterhalten wollen. Zusammen am Tisch zu sitzen heißt, dass jeder ständig sein eigenes Gesicht schützt und meistens auch das der anderen.[^gesicht]
 
-Die wichtigste Regel dazu: **Wer sein Gesicht zu verlieren droht, gibt selten nach. Meistens legt er nach.** Das gilt für Peter genauso wie für dich.
+Die wichtigste Regel dazu: **Wer sein Gesicht zu verlieren droht, gibt selten nach. Meistens legt er nach.**
 
 ## Aus meinem Beruf: Der Mann in der Badehose
 
@@ -60,7 +60,7 @@ Wie so eine Brücke aussieht, zeigen zwei, die es selbst nicht so nennen würden
 
 ![Zwei Brüder stehen links und rechts von einem roten Auto.](bilder/{L}/brueder.png)
 
-Ostern. Tom hat ein neues Auto. Jürgen, sein älterer Bruder, umrundet es in der Einfahrt wie der TÜV.
+Ostern. Tom hat ein neues Auto. Jürgen, sein älterer Bruder, umrundet es in der Einfahrt zweimal und tritt gegen einen Reifen. Warum, weiß er selbst nicht.
 
 **Jürgen** *(später, bei Tisch, laut)*: „Unser Tom braucht halt was zum Angeben. Früher konnte er nicht mal ein Fahrrad flicken.“
 
@@ -76,7 +76,7 @@ Stille. Jürgen hat mit einem Gegenschlag gerechnet und steht jetzt mit erhobene
 
 Hat er. Eine halbe Stunde später sitzen zwei erwachsene Männer in der Einfahrt im Auto, fahren nirgendwohin und vergleichen Stufe zwei mit Stufe drei.
 
-Tom hat zuerst den wahren Teil zugegeben. Damit war die Luft raus. Dann hat er den Spruch getroffen und nicht den Bruder: „Lass das“ statt „Du bist unmöglich“. Und dann hat er ihm einen Ausgang gebaut, mit vier Rädern. Eine Sache hat er sich verkniffen, und zwar „Na also!“.
+Tom hat zuerst den wahren Teil zugegeben. Dann hat er den Spruch getroffen und nicht den Bruder. Und dann hat er ihm einen Ausgang gebaut, mit vier Rädern. Nur „Na also!“ hat er sich verkniffen.
 
 Hast du gerade kein Auto da, geht auch: „Vielleicht hast du es anders gemeint.“ Schau, wie schnell er zugreift: „Nein, nein, ich mein ja nur die *Farbe*.“ Du musst es nicht glauben. Kommt derselbe Spruch wieder, ist die Tür zu.
 

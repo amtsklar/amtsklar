@@ -91,7 +91,3 @@ Josh gets the cooler out of the trunk. Eli's already around the back of the hous
 She stays for the fireworks.
 
 ![The cactus from the cover is smiling and wearing a flower.](bilder/{L}/kaktus.png)
-
-Happy holidays.
-
-And park where nobody can block you in.

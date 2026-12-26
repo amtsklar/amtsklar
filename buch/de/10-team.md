@@ -86,7 +86,7 @@ Der Ex steht da, das Kind steht da, und der Rucksack steht auch da. Jetzt wäre 
 
 Sag: „Hallo, hier ist der Rucksack, schöne Feiertage.“ Zeit und Ort habt ihr im Oktober schriftlich geklärt, da war Dezember noch weit weg und ihr wart großzügiger. Und wenn dein Kind zurückkommt, frag: „War's schön?“ Mehr nicht. „Und, hat er wieder den ganzen Tag telefoniert?“ macht aus einem Kind einen Zeugen.
 
-Sag ihm vorher, dass es sich auf den anderen Elternteil freuen darf. Das merkt es sich.
+Sag ihm vorher, dass es sich auf den anderen Elternteil freuen darf.
 
 (Das gilt für Ex-Partner, die nur anstrengend sind. Wenn du oder dein Kind Angst habt, dann mach keine Übergabe allein. Beratungsstellen wissen, wie es sicher geht.)
 
@@ -94,4 +94,4 @@ Sag ihm vorher, dass es sich auf den anderen Elternteil freuen darf. Das merkt e
 
 Wenn jemand neu dazukommt, ob als neuer Partner, Stiefkind oder Freundin der Tochter: Gib ihm vorab drei Informationen (wer ist wer, was ist das heikle Thema, wo ist das Klo) und eine Aufgabe. Das ist wie am ersten Arbeitstag: Alle sind nett, und keiner sagt dir, wo du sitzt. Mit einem Stapel Teller in der Hand gehörst du sofort dazu.
 
-Übertreib es aber nicht gleich. Wir hatten einmal einen, der hat den Arbeitsvertrag unterschrieben und die komplette Ausstattung bekommen: Arbeitskleidung, nagelneue Schuhe, Helm, Kappe, Regenschirm, Sonnenbrille. Am nächsten Tag war er weg. Handy tot, das Bett in der Unterkunft unberührt. Vermutlich saß er noch am selben Abend im Zug nach Hause, für jedes Wetter gerüstet. Wir haben ihn nie wieder gesehen. Den Regenschirm auch nicht.
+Eine Garantie ist das nicht. Wir hatten einmal einen, der hat den Arbeitsvertrag unterschrieben und die komplette Ausstattung bekommen: Arbeitskleidung, nagelneue Schuhe, Helm, Kappe, Regenschirm, Sonnenbrille. Am nächsten Tag war er weg. Handy tot, das Bett in der Unterkunft unberührt. Vermutlich saß er noch am selben Abend im Zug nach Hause. Wir haben ihn nie wieder gesehen. Den Regenschirm auch nicht.

@@ -88,7 +88,7 @@ You're allowed to stop after ten, twenty, or thirty years. Do it in writing, do 
 >
 > I'm happy to train my replacement on the gravy.
 
-Then the family chat will go quiet. Eleven people have seen it. After two hours the first reply comes in, and it says, "So who's making the stuffing?" Don't answer.
+Then the family chat will go quiet. Everybody has seen it. After two hours the first reply comes in, and it says, "So who's making the stuffing?" Don't answer.
 
 ## House Rules for Grown-Ups
 

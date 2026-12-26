@@ -8,7 +8,7 @@
 >
 > **H – Haltung zeigen.** „Darüber rede ich heute nicht.“ Notfalls dreimal, gleiche Worte.
 >
-> **M – Mach weiter.** Frage an jemand anderen. Teller tragen. Oder gehen.
+> **M – Mach weiter.** Frage an jemand anderen. Teller abräumen. Oder gehen.
 
 **Wenn gar nichts mehr geht:** „Ich brauch frische Luft. Ich bin in zehn Minuten wieder da.“
 

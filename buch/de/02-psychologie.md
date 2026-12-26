@@ -106,7 +106,7 @@ In einer amerikanischen Studie mit 708 erwachsenen Kindern waren Geschwister ein
 >
 > **Er:** „Du bist da oft zu kurz gekommen.“
 
-Darauf hat sie über vierzig Jahre gewartet. Er hat nicht nachgerechnet, wer mehr bekommen hat. Er hat gesagt, was er gesehen hat. (Sag so etwas nur, wenn du es ehrlich meinst. Und warst du selbst das Kind, das zu kurz kam, musst du hier niemanden trösten.)
+Darauf hat sie über vierzig Jahre gewartet. (Sag so etwas nur, wenn du es ehrlich meinst. Und warst du selbst das Kind, das zu kurz kam, musst du hier niemanden trösten.)
 
 Die Uhr wollte am Ende immer noch keiner. Sie hängt jetzt in Mamas neuer Wohnung und geht falsch.
 
@@ -124,7 +124,7 @@ Da sind zwei Dinge auf einmal passiert. Das erste: Jeder Mensch muss irgendwo da
 
 Das zweite ist der Trotz. Psychologen nennen ihn Reaktanz: Wir wehren uns, wenn wir das Gefühl haben, jemand nimmt uns die Freiheit.[^trotz] Darum macht auch „Hör endlich auf mit der Politik!“ oft alles schlimmer.
 
-Zwei Sätze hätten den Braten gerettet. Vorher: „Schneidest du an? Keiner kann das wie du.“ Und wenn der Trotz schon da ist, eine echte Wahl: „Willst du schneiden oder den Wein aufmachen?“ Dir ist beides recht, und er hat entschieden.
+Zwei Sätze hätten den Braten gerettet. Vorher: „Schneidest du an? Keiner kann das wie du.“ Und wenn der Trotz schon da ist, eine echte Wahl: „Willst du schneiden oder den Wein aufmachen?“
 
 ## Das kleine Übersetzungsbüro
 

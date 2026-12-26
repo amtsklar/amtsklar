@@ -30,7 +30,7 @@ The first comeback that pops into your head is almost always the wrong one and, 
 
 So buy yourself some time. Take a sip of water. Put both feet on the floor. Breathe out slowly, longer than you breathe in. And tell yourself, silently, what's going on: *I'm angry.* Or: *That hurt.*
 
-Sailors call this heaving to. You back the jib, meaning you set the front sail on the wrong side on purpose, you turn the rudder against it, and the boat all but stops, right in the middle of the storm. You can think. You can have a sandwich. I've also done it wrong. Then you don't stop. You've still got the storm, and now you've got no sandwich. It's the same at the table: practice before the weather turns.
+Sailors call this heaving to. You set the front sail on the wrong side, on purpose, and turn the rudder against it. The boat all but stops, right in the middle of the storm. You can think. You can have a sandwich. I've also done it wrong. Then you don't stop. You've still got the storm, and now you've got no sandwich. It's the same at the table: practice before the weather turns.
 
 This next part sounds silly, but nobody can hear it: use your own name. Not "Why does this always get to me?" but "Easy, Mark." Or: "Okay, Sarah, what's the smart move here?" Now you're talking to yourself the way you'd talk to a friend, and most of us are wiser with our friends.
 
@@ -65,7 +65,7 @@ Now comes your line. One. It's about you, contains no diagnosis of the other per
 
 Don't give reasons. Every reason is something to argue with. "Because I'm on a diet right now" leads to forty minutes of diet advice. "I don't discuss that" leads to silence.
 
-If they keep digging, say **the same line again.** Same words, same volume. After the third time it gets boring for everyone, and boredom is your ally.
+If they keep digging, say **the same line again.** Same words, same volume. After the third time it gets boring for everyone, and bored people go look for pie.
 
 **A boundary is not a demand.** "Stop it!" is a demand, and whether it's met is up to the other person. "If this topic keeps going, I'm taking a walk" is a boundary, because it describes what **you** will do. Only announce what you'll really do.
 
@@ -74,7 +74,7 @@ If they keep digging, say **the same line again.** Same words, same volume. Afte
 Your line leaves a hole in the conversation. Don't leave it open, or someone will fall in. You have three options:
 
 1. **Change the subject.** With a real question to a different person: "Mom, how did you guys celebrate when you were little?"
-2. **Do something.** Clear plates, walk the dog, get more ice. Moving is the most elegant way to change the subject.
+2. **Do something.** Clear plates, walk the dog, get more ice.
 3. **Leave.** For ten minutes or for the day. Without slamming a door.
 
 ## The Driveway: This Year, 4:40 p.m.
@@ -128,7 +128,7 @@ You remember: two quiches, one grin, and a word that's now on a book cover. Here
 
 And watch out for the move her husband made. One second we're talking about her tone. The next, we're talking about whether I'm lazy. She was on trial, and now I am. The minute you start listing your wineglasses, you've lost. (I know. You've read the list.) Better: "Happy to talk about that later. Right now we're talking about how she said it."
 
-With the formula, even the beginning would have sounded different: "Oh, so there are two of us who don't eat bacon. Let's put it in the middle. And next time, just ask me." Three sentences, and we both would've had quiche.
+With the formula, even the beginning would have sounded different: "Oh, so there are two of us who don't eat bacon. Let's put it in the middle. And next time, just ask me." And we both would've had quiche.
 
 Do I regret what I said? No. Do I recommend it? Also no.
 

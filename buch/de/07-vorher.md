@@ -7,18 +7,18 @@ Auf dem Boot bespricht man das Anlegen, bevor man im Hafen ist. Wer welche Leine
 ## Vier Wochen vorher: drei ehrliche Fragen
 
 1. **Will ich da hin?** Nicht: Muss ich? Die Antwort darf „teilweise“ lauten.
-2. **Was wäre für mich ein gutes Fest?** Ein Satz. „Mit Papa spazieren gehen und keinen Streit mit Jürgen“ ist ein gutes Ziel. „Alle haben sich endlich lieb“ läuft um 20.15 Uhr im Fernsehen.
+2. **Was wäre für mich ein gutes Fest?** Ein Satz. „Mit Papa spazieren gehen und keinen Streit mit Jürgen“ ist ein gutes Ziel. „Harmonie“ ist keines, da müssten zehn andere mitmachen.
 3. **Wie viele Stunden schaffe ich, ohne unausstehlich zu werden?** Diese Zahl ist deine Aufenthaltsdauer.
 
-Zu Frage 3: Kürzer ist oft besser. Vier gute Stunden schlagen drei zähe Tage. Niemand hat je gesagt: „Schön war's, aber wir hätten uns ruhig noch einen Tag länger anschweigen können.“
+Zu Frage 1 ein Wort von der Börse. Eine Option ist das Recht, etwas zu tun, aber nicht die Pflicht. Eine Einladung ist genau das. Und beide verlieren mit jeder Stunde an Wert. Um elf Uhr nachts hältst du nur noch, weil du auf eine Erholung hoffst. Es kommt keine. Es kommt Onkel Peter mit dem Eierlikör.
 
-Zu Frage 1 noch ein Wort von der Börse. Eine Option ist das Recht, etwas zu tun, aber nicht die Pflicht. Eine Einladung ist genau das. Nur in Familien wird sie gehandelt, als hättest du schon unterschrieben. Und noch etwas haben die beiden gemeinsam: Sie verlieren mit jeder Stunde an Wert. Um elf Uhr nachts hältst du nur noch, weil du auf eine Erholung hoffst. Es kommt keine. Es kommt Onkel Peter mit dem Eierlikör.
+Womit wir bei Frage 3 wären: Kürzer ist oft besser. Niemand hat je gesagt: „Schön war's, aber wir hätten uns ruhig noch einen Tag länger anschweigen können.“
 
 Und falls eine alte Sache im Raum steht, das Erbe, die Pflege der Eltern, der Kredit: Zieh sie aus dem Fest heraus. „Ich möchte mit dir über das Haus reden, aber nicht zu Weihnachten. Passt dir der 10. Januar?“
 
 ## Drei Wochen vorher: Fakten verschicken
 
-Unklare Erwartungen sind das beste Futter für Streit. Schreib deshalb eine kurze Nachricht, solange noch alle nüchtern sind:
+Viele Feiertagsstreite fangen damit an, dass zwei Leute etwas für selbstverständlich hielten, und zwar nicht dasselbe. Schreib deshalb eine kurze Nachricht, solange noch alle nüchtern sind:
 
 > Wir freuen uns auf den 25.! Wir kommen um 12 und fahren um 17 Uhr. Wir bringen Nachtisch und Getränke mit. Geschenke nur für die Kinder, eins pro Kind, was meint ihr?
 
@@ -100,8 +100,6 @@ Eine Freude, eine Bitte, eine Aufgabe. So hat es auch Lena in Kapitel 4 gemacht.
 
 „Dieses Jahr bleib ich ruhig“ hält ungefähr bis zur Vorspeise. Besser ist ein Plan mit Auslöser: **Wenn** Onkel Peter von der Politik anfängt, **dann** frag ich ihn nach unserem Dach. **Wenn** meine Stimme lauter wird, **dann** geh ich zehn Minuten raus. Diese Bauart ist gut untersucht und schlägt den bloßen Vorsatz deutlich.[^wenndann] Zwei, höchstens drei davon passen auf einen Zettel, und der Zettel passt in die Hosentasche.
 
-Und klärt noch, ob ihr zuerst esst oder zuerst beschert, denn am Tisch sitzen zwei Familien, und jede hält ihre Reihenfolge für ein Naturgesetz. Wer einlädt, entscheidet. Außer es sind kleine Kinder da. Dann entscheiden die.
-
 ## Die Sitzordnung: Ein Küchendrama
 
 Wenn du Gastgeber bist, versuch nicht, die Menschen zu ändern. Ändere den Rahmen. Dafür sitzen dann zwei Leute abends mit zehn Zetteln am Küchentisch.
@@ -122,9 +120,7 @@ Wenn du Gastgeber bist, versuch nicht, die Menschen zu ändern. Ändere den Rahm
 >
 > **Du:** „Er wollte uns doch kennenlernen.“
 
-Lass die Kärtchen von den Kindern malen. Mit einem Einhorn diskutiert niemand.
-
-Feiert mittags statt abends, stellt von Anfang an Essen und gutes Alkoholfreies auf den Tisch und den Schnaps in den Schrank.[^alk] Und schreibt das Ende auf die Einladung. „Von 12 bis 17 Uhr“ ist für viele eine Erlösung.
+Feiert mittags statt abends, stellt früh Essen hin und den Schnaps in den Schrank.[^alk] Und schreibt das Ende auf die Einladung. „Von 12 bis 17 Uhr“ ist für viele eine Erlösung.
 
 ## Am Tag selbst
 
@@ -133,3 +129,31 @@ Feiert mittags statt abends, stellt von Anfang an Essen und gutes Alkoholfreies 
 - Bleib zwei Minuten im Auto sitzen. Lies deinen Zettel. Dann geh rein und umarm die, die du magst, zuerst.
 
 **Und wenn das Fest bei dir ist:** Zehn Minuten, bevor es klingelt, Schürze runter, hinsetzen, Tür zu. Was bis dahin nicht fertig ist, macht der Erste, der fragt, ob er helfen kann.
+
+## Der Stuhl: Derselbe Tag, halb drei
+
+Abgemacht war drei. Peter steht um halb drei in Gerdas Straße, wie immer. Nur auf der anderen Seite.
+
+Unter dem Arm hat er den Stollen. Es ist sein dritter. Die ersten zwei liegen daheim auf dem Balkon, für die Vögel. Die Vögel waren noch nicht da.
+
+Hinter Gerdas Fenster trägt jemand eine Schüssel vorbei. Das ist Lena. Peter schaut sich den Stromkasten an.
+
+„Suchen Sie jemanden?“, fragt eine Frau mit Dackel.
+
+„Ich bin zu früh“, sagt Peter.
+
+Er geht einmal um den Block. Dann geht er in die andere Richtung um den Block, der Abwechslung halber. Vor einem geparkten Opel bleibt er stehen. „Frohe Weihnachten“, sagt er. Es klingt wie eine Beschwerde. Er probiert es noch einmal, etwas höher.
+
+Um vier kommt der Dackel wieder vorbei. Er begrüßt Peter wie einen alten Bekannten.
+
+„Immer noch zu früh?“, fragt die Frau.
+
+„Ja“, sagt Peter.
+
+Es wird dunkel. Der neue Mantel geht vorne nicht zu, darum hält er den Stollen davor. Drüben geht im Flur das Licht an, und durch die Scheibe sieht man die Garderobe. Da hängt etwas, das kennt er.
+
+Die Frau schaut hinüber. Dann schaut sie auf den Stollen.
+
+„Wissen Sie“, sagt sie, „der wird nicht mehr besser.“
+
+Um Viertel vor fünf klingelt Peter.

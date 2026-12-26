@@ -22,7 +22,7 @@ Er wird nicht ewig da sein. Das ist kein Grund, sich alles gefallen zu lassen, u
 
 Vielleicht bleibt er bis zum Schluss ein Mann, der zu laut redet. Vielleicht ist er auch der Einzige, der noch weiß, wie dein Großvater gelacht hat. Frag ihn danach.
 
-Meine zwei haben sich auch nicht geändert. Die von der Quiche haben mich bis heute kein einziges Mal positiv überrascht. Eine Quiche würde mir schon reichen.
+Meine zwei haben sich auch nicht geändert. Die von der Quiche haben mich bis heute kein einziges Mal positiv überrascht.
 
 Auf der Heimfahrt denke ich mir dann: Mensch. Die haben noch viel zu lernen im Leben. Das ist ein herrliches Gefühl, so ganz über den Dingen. Man erkennt es übrigens am Tacho: Wer wirklich drübersteht, fährt nicht hundertsechzig.
 
@@ -91,5 +91,3 @@ Neben dem Grill stehen zwei Schüsseln Kartoffelsalat, links mit Brühe, rechts 
 ![Der Kaktus aus dem Titelbild lächelt und trägt eine Blume.](bilder/{L}/kaktus.png)
 
 Frohes Fest.
-
-Und park so, dass du rauskommst.

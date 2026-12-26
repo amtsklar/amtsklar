@@ -68,7 +68,7 @@ No. That's just what you **do**.
 
 It was probably meant as a joke. And it probably stung a little, which is fine.
 
-Maybe you're the Pete in your family. The one who makes everyone roll their eyes, coordinate beforehand, and exhale afterward. That's not a nice feeling, and most advice books have nothing to say about it, because they're only written for the others.
+Maybe you're the Pete in your family. The one who makes everyone roll their eyes, coordinate beforehand, and exhale afterward. That's not a nice feeling. And so far, this book has mostly been talking to the others, too.
 
 Maybe it crept up on you. People used to ask you things. Now they don't ask, so you tell them anyway. Maybe you can't hear everything at the big table anymore, so you'd rather do the talking. Maybe it's very quiet at home most of the time, and three days a year it all has to come out.
 

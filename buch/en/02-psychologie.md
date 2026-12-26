@@ -108,7 +108,7 @@ In a study of 708 adult children from 274 American families, siblings were less 
 >
 > **Him:** "You got the short end of the stick a lot."
 
-She'd been waiting almost forty years for that. He didn't audit who got more. He said what he saw. (Only say it if you mean it. And if you were the kid who got shortchanged, it's not your job to comfort anyone here.)
+She'd been waiting almost forty years for that. (Only say it if you mean it. And if you were the kid who got shortchanged, it's not your job to comfort anyone here.)
 
 The gravy boat went to Goodwill. They drove it over there together. She drove.
 
@@ -126,7 +126,7 @@ Two things just happened at once. First, everybody needs to belong somewhere,[^b
 
 Second, somebody told him what to do. Psychologists call it reactance: we push back when we feel somebody's taking away our freedom.[^reactance] It's also why "Would you shut up about politics!" gets you forty more minutes of politics.
 
-Two lines would have saved the burgers. Beforehand: "Dad, would you show Kevin how you do it?" And if he's already dug in, a real choice: "You want the grill or the cooler?" You're fine with either one, and it was his call.
+Two lines would have saved the burgers. Beforehand: "Dad, would you show Kevin how you do it?" And if he's already dug in, a real choice: "You want the grill or the cooler?"
 
 ## The Family Phrasebook
 
@@ -143,5 +143,3 @@ And sometimes there's nothing behind it, and somebody just behaved badly. Then y
 ## What About Your Own Envy?
 
 Caught you. Maybe what bugs you about your sister isn't *how* she talks about her vacation. Maybe it's that you haven't had one in three years.
-
-So stop griping about her vacation. Price one of your own. Even a long weekend counts.

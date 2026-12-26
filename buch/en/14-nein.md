@@ -43,6 +43,18 @@ Feeling guilty is normal. It shows up even when you're doing everything right.
 
 **If you're working the holiday:** Nurses, cooks, cops, and gas station clerks know this one. "I'm working" is all the explanation anyone needs, and you don't owe them guilt on top of it. Pick your own date: Thanksgiving on Saturday tastes exactly the same. And if you secretly volunteered for that shift, look at the sign-up sheet. You weren't the first.
 
+## Nicole Stays Home
+
+Christmas Eve, 4 p.m. This is usually when Nicole's standing in her mother's hallway, hearing, "You went out in that?" This year she's in her own kitchen, chopping onions.
+
+At four thirty, her brother texts. *Mom's crying. Happy now?*
+
+Nicole sits down. It stings, right where it always stings. She writes: *I know this is hard on you. I'm not coming today. Merry Christmas.* Then she puts her phone in the drawer with the dish towels.
+
+After that, she cries for ten minutes.
+
+At six, her neighbor rings the bell. She's alone tonight, too, and she's holding a cake that has collapsed in the middle. They eat it anyway. Nicole's sweater goes unreviewed. Around nine, Nicole notices that her shoulders are down. She'd never realized they were usually up.
+
 ## When Contact Ends Completely
 
 This is more common than anyone admits at the holidays. In a US survey of more than 1,300 adults, 27 percent said they had cut off contact with a relative.[^pillemer] And in another large American study, which also counted rifts short of total silence, most adult children who had been estranged from a parent later reconnected: 81 percent with their mothers, 69 percent with their fathers.[^reczek] So you're not alone in this, and it doesn't have to be forever, though it can be.
@@ -66,18 +78,6 @@ With violence, threats, assault, or fear, the tips in this book do **not** apply
 **Words count, too.** If someone puts you down for years, shames you, or convinces you that you imagined it all, that's emotional abuse. It doesn't leave bruises, which is why so many people spend years wondering if they're overreacting. You didn't cause it by reacting the wrong way, and you don't have to prove it was bad enough. "I'll be in touch when I'm ready. Until then, please don't call" will do.
 
 The numbers are in the back. They're there for both.
-
-## Nicole Stays Home
-
-Christmas Eve, 4 p.m. This is usually when Nicole's standing in her mother's hallway, hearing, "You went out in that?" This year she's in her own kitchen, chopping onions.
-
-At four thirty, her brother texts. *Mom's crying. Happy now?*
-
-Nicole sits down. It stings, right where it always stings. She writes: *I know this is hard on you. I'm not coming today. Merry Christmas.* Then she puts her phone in the drawer with the dish towels.
-
-After that, she cries for ten minutes.
-
-At six, her neighbor rings the bell. She's alone tonight, too, and she's holding a cake that has collapsed in the middle. They eat it anyway. Nicole's sweater goes unreviewed. Around nine, Nicole notices that her shoulders are down. She'd never realized they were usually up.
 
 ## Celebrating Alone
 

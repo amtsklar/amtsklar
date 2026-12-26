@@ -24,15 +24,13 @@ So ging es letztes Jahr zu, kurz bevor der Stuhl fiel. Lena bringt den Kartoffel
 
 Zwei Leute, die sich beide klein fühlen. Und beide sind sicher, dass der andere gerade der Große ist.
 
-Quitt sind sie deshalb nicht. Peter hat angefangen, und sein Spruch war gemein. Aber wer ahnt, dass in dem Lauten ein Beschämter sitzt, hat eine halbe Sekunde Vorsprung. Die reicht oft.
+Quitt sind sie deshalb nicht. Peter hat angefangen, und sein Spruch war gemein. Aber wer ahnt, dass in dem Lauten ein Beschämter sitzt, hat eine halbe Sekunde Vorsprung.
 
-## Was unter dem Kartoffelsalat liegt
+## Was schon vorher da war
 
-![Über dem Wasser schwimmt ein kleiner Kartoffelsalat, darunter hängt ein riesiger Eisberg.](bilder/{L}/eisberg.png)
+Zu wenig Schlaf, zu wenig im Magen und zu viel im Glas.[^schlaf]^,^[^hunger]^,^[^tunnel] Das bringen die meisten schon mit.
 
-Der Spruch ist nur das, was oben herausschaut. Darunter liegt zu wenig Schlaf, zu wenig im Magen und zu viel im Glas.[^schlaf]^,^[^hunger]^,^[^tunnel]
-
-Ganz unten liegt **Scham.** Wer sich bloßgestellt fühlt, will verschwinden. Und wenn das nicht geht, wird aus der Scham leicht Groll auf die, die zugeschaut haben.[^scham] Du hörst einen Satz über Mayonnaise. Er hört etwas ganz anderes, und er sagt dir nicht, was.
+Und dann ist da noch die **Scham.** Wer sich bloßgestellt fühlt, will verschwinden. Und wenn das nicht geht, kann aus der Scham Groll werden, oft ein stiller, auf die, die zugeschaut haben.[^scham] Du hörst einen Satz über Mayonnaise. Er hört etwas ganz anderes, und er sagt dir nicht, was.
 
 **Wenn die Reaktion größer ist als der Anlass, geht es selten um den Anlass.**
 
@@ -105,4 +103,4 @@ Das geht auch zu zweit. Einer murmelt „sieben“, der andere holt die Mäntel.
 
 (Peters Stuhl ist umgekippt. Wer einen wirft, wer droht oder schlägt, steht nicht auf der Skala. Das ist kein Wetter. Das macht jemand.)
 
-Und wann ist der Sturm vorbei? Später, als alle glauben. Zehn Minuten frische Luft reichen, um wieder am Tisch zu sitzen. Zum Aussprechen reichen sie nicht. Um 20.05 Uhr muss man höchstens den Stuhl aufheben.
+Und wann ist der Sturm vorbei? Später, als alle glauben. Zehn Minuten frische Luft reichen, um wieder am Tisch zu sitzen. Zum Aussprechen reichen sie nicht.

@@ -41,7 +41,19 @@ Erfinde keine Grippe. Sonst steht Tante Gerda mit Hühnersuppe vor der Tür, und
 
 Schuldgefühle sind dabei normal. Sie kommen auch, wenn du alles richtig machst.
 
-**Wenn du an Feiertagen arbeitest:** In der Pflege, in der Küche, bei der Polizei und an der Tankstelle kennt man das. „Ich hab Dienst“ reicht als Erklärung, und ein schlechtes Gewissen schuldest du niemandem obendrauf. Such dir ein eigenes Datum: Die Gans weiß nicht, welcher Tag ist. Und falls du dich heimlich freiwillig für den Dienst gemeldet hast: Schau auf die Liste. Du bist nicht der Einzige.
+**Wenn du an Feiertagen arbeitest:** In der Pflege, in der Küche, bei der Polizei und an der Tankstelle kennt man das. „Ich hab Dienst“ reicht als Erklärung, und ein schlechtes Gewissen schuldest du niemandem obendrauf. Such dir ein eigenes Datum. Und falls du dich heimlich freiwillig für den Dienst gemeldet hast: Schau auf die Liste. Du bist nicht der Einzige.
+
+## Nora fährt nicht hin
+
+Heiligabend, 16 Uhr. Um diese Zeit steht Nora sonst im Flur ihrer Mutter und hört: „So gehst du auf die Straße?“ Dieses Jahr steht sie in ihrer eigenen Küche und schneidet Zwiebeln.
+
+Um halb fünf kommt die Nachricht ihres Bruders. *Mama weint. Bist du jetzt zufrieden?*
+
+Nora setzt sich hin. Es sticht, genau da, wo es immer sticht. Sie schreibt: *Ich weiß, dass das für dich gerade schwer ist. Ich komme heute nicht. Frohe Weihnachten.* Dann legt sie das Handy in die Schublade mit den Geschirrtüchern.
+
+Danach weint sie zehn Minuten.
+
+Um sechs klingelt ihre Nachbarin, die auch allein ist, mit einem Kuchen, der in der Mitte eingefallen ist. Sie essen ihn trotzdem. Niemand sagt etwas über Noras Pullover. Um neun fällt Nora auf, dass ihre Schultern unten sind. Sie hatte gar nicht gewusst, dass sie sonst oben sind.
 
 ## Wenn der Kontakt ganz abbricht
 
@@ -66,18 +78,6 @@ Bei Gewalt, Drohungen, Übergriffen oder Angst gelten die Tipps in diesem Buch *
 **Worte zählen mit.** Wenn dich jemand über Jahre abwertet, beschämt oder dir einredet, du hättest dir alles nur eingebildet, dann ist das seelische Gewalt. Sie hinterlässt keine blauen Flecken, und deshalb fragen sich viele jahrelang, ob sie übertreiben. Du hast es nicht ausgelöst, indem du falsch reagiert hast, und du musst nicht beweisen, dass es schlimm genug war. „Ich melde mich, wenn ich so weit bin. Bis dahin bitte keine Anrufe“ reicht.
 
 Die Nummern stehen am Ende. Sie sind für beides da.
-
-## Nora fährt nicht hin
-
-Heiligabend, 16 Uhr. Um diese Zeit steht Nora sonst im Flur ihrer Mutter und hört: „So gehst du auf die Straße?“ Dieses Jahr steht sie in ihrer eigenen Küche und schneidet Zwiebeln.
-
-Um halb fünf kommt die Nachricht ihres Bruders. *Mama weint. Bist du jetzt zufrieden?*
-
-Nora setzt sich hin. Es sticht, genau da, wo es immer sticht. Sie schreibt: *Ich weiß, dass das für dich gerade schwer ist. Ich komme heute nicht. Frohe Weihnachten.* Dann legt sie das Handy in die Schublade mit den Geschirrtüchern.
-
-Danach weint sie zehn Minuten.
-
-Um sechs klingelt ihre Nachbarin, die auch allein ist, mit einem Kuchen, der in der Mitte eingefallen ist. Sie essen ihn trotzdem. Niemand sagt etwas über Noras Pullover. Um neun fällt Nora auf, dass ihre Schultern unten sind. Sie hatte gar nicht gewusst, dass sie sonst oben sind.
 
 ## Allein feiern
 

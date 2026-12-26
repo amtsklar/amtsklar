@@ -102,7 +102,7 @@ Meanwhile you're sitting there with your coffee, feeling like a thief. Guilt tur
 
 **Food:** "Would you just sit down for once!" From people who are sitting down.
 
-**Taming line:** Not "Can I help?" because a question can be turned down. Say "I'm doing the dishes, you're having some coffee," and have the water running before you finish the sentence. She has no form for a person with wet hands.
+**Taming line:** Not "Can I help?" because a question can be turned down. Say "I'm doing the dishes, you're having some coffee," and have the water running before you finish the sentence.
 
 ## 5. The Arsonist
 
@@ -114,7 +114,7 @@ She tosses a topic into the room the way other people toss a match, leans back, 
 
 **Food:** your red face.
 
-**Taming line:** "Nice try." Smile. "Who needs a refill?"
+**Taming line:** "Not today." Smile. "Who needs a refill?"
 
 That's all I'm going to say about her. She'd enjoy it too much.
 
@@ -166,7 +166,7 @@ And you? You're counting glasses and listening for the change in tone while you 
 
 **Food:** arguing after six.
 
-**Taming line:** You say it before he's had any: "We're eating at one and heading out at five." By 7:15 you're on your own couch. And line up his ride before dinner, not in the driveway. If he's been drinking and reaches for his keys anyway, forget the taming line. Offer the ride, offer the couch, lose the keys in a casserole dish. If he drives off, call 911. He can be mad at you tomorrow. That's the point.
+**Taming line:** You say it before he's had any: "We're eating at one and heading out at five." By 7:15 you're on your own couch. And line up his ride before dinner, not in the driveway. If he's been drinking and reaches for his keys anyway, forget the taming line. Offer the ride, offer the couch, lose the keys in a casserole dish. If he drives off, call 911. He can be mad at you tomorrow.
 
 If the drinking runs the show every single year, no line will fix it. There's support for families, too, not only for the person drinking. And if he gets threatening when he drinks, go to Chapter 14.
 

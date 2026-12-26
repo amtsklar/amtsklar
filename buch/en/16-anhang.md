@@ -8,7 +8,7 @@
 >
 > **M – Make your line clear.** "I'm not discussing that today." Three times if needed, same words.
 >
-> **E – Exit the topic (or the room).** Ask someone else a question. Carry plates. Or go.
+> **E – Exit the topic (or the room).** Ask someone else a question. Clear some plates. Or go.
 
 **When nothing works anymore:** "I need some air. I'll be back in ten minutes."
 

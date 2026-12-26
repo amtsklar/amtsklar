@@ -120,7 +120,7 @@ Diese drei kommen im Rudel. Ein Hauptgang dauert zweiundzwanzig Minuten, das rei
 
 **Zu 12.39 Uhr:** Schimpft jemand mit deinem Kind, geh in die Knie und sprich zuerst mit dem Kind. Danach zum Erwachsenen: „Wenn was ist, sag es mir. Ich regle das.“
 
-**Zu 12.48 Uhr:** Geld ist in Familien selten nur Geld. Meistens rechnet da jemand nach, wer lieber gemocht wurde. Darum gibt es fürs Erbe einen eigenen Termin, eine Tagesordnung und bei Bedarf einen Notar oder Mediator, niemals einen Dessertlöffel. Und bei Geschenken reicht „Danke, dass du an mich gedacht hast“.
+**Zu 12.48 Uhr:** Geld ist in Familien selten nur Geld. Meistens rechnet da jemand nach, wer lieber gemocht wurde. Darum bekommt das Erbe einen eigenen Termin, bei Bedarf mit Notar oder Mediator.
 
 ## 7 und 8. „Weißt du noch?“ und der Streit um nichts
 
@@ -158,7 +158,7 @@ Frag deshalb einmal nach: „Wirklich nichts? Auch keine Kleinigkeit?“ Lautet 
 
 ## Wenn andere streiten
 
-Du bist nicht die Feuerwehr. Du darfst helfen, du musst nicht. Drei Dinge, die gehen:
+Du darfst helfen, du musst nicht. Drei Dinge, die gehen:
 
 - **Trennen:** „Papa, hilfst du mir kurz mit dem Auto?“
 - **Benennen:** „Das wird grad ziemlich laut. Die Kinder sind nebenan.“
@@ -198,7 +198,7 @@ Peters Ohren sind rot. Er schaut auf den Stuhl mit den Zeitungen, und man sieht 
 
 Dann sagt er eine Weile nichts. Und dann: „Gerda, hast du Leim?“
 
-Um halb neun liegen Peter und Emil unter dem Stuhl, und Peter erklärt, dass man Leim dünn aufträgt. Dünn! Nicht wie Nutella! Er erklärt es viermal, und zum ersten Mal seit Jahren will es jemand wissen.
+Um halb neun liegen Peter und Emil unter dem Stuhl, und Peter erklärt, dass man Leim dünn aufträgt. Dünn! Nicht wie Nutella! Er erklärt es viermal. Emil fragt ein fünftes Mal.
 
 „Da setzt sich vierundzwanzig Stunden keiner drauf“, sagt er zum ganzen Tisch.
 
