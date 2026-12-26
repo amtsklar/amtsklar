@@ -8,7 +8,7 @@ Wenn deine Mutter stichelt, redest **du** mit ihr. Nicht dein Partner. Aus dem M
 
 Der Satz dafür: „Mama, wenn du Jana kritisierst, kritisierst du mich. Bitte lass das.“
 
-In meiner Quiche-Geschichte aus Kapitel 5 war es meine Frau, die als Erste etwas gegen den Ton gesagt hat. Zu ihrer eigenen Verwandtschaft, vor allen. Danach hätte mir der Rest egal sein können. Wie gut mir das gelungen ist, hast du gelesen. Das Gute am Einheiraten: Von der ganzen Verwandtschaft musst du nur mit einer leben. Und die sitzt neben dir.
+In meiner Quiche-Geschichte aus Kapitel 5 war es meine Frau, die als Erste etwas gegen den Ton gesagt hat. Zu ihrer eigenen Verwandtschaft, vor allen. Danach hätte mir der Rest egal sein können. Wie gut mir das gelungen ist, hast du gelesen. Sie hat es geregelt wie eine Erwachsene. Ich wie einer, dem man die Quiche weggenommen hat.
 
 Und der Satz, der **nicht** geht: „Du kennst sie ja, sie meint es nicht so.“ Übersetzt heißt das: Ich habe es gesehen, und du stehst allein.
 
@@ -90,6 +90,6 @@ Der Feiertag gehört dem Kind, nicht der Rechnung zwischen euch. (Das gilt für 
 
 Wenn jemand neu dazukommt, ob als neuer Partner, Stiefkind oder Freundin der Tochter: Gib ihm vorab drei Informationen (wer ist wer, was ist das heikle Thema, wo ist das Klo) und eine Aufgabe. Das ist wie am ersten Arbeitstag: Alle sind nett, und keiner sagt dir, wo du sitzt. Mit einem Stapel Teller in der Hand gehörst du sofort dazu.
 
-Übertreib es aber nicht gleich. Wir hatten einmal einen, der hat den Arbeitsvertrag unterschrieben und die komplette Ausstattung bekommen: Arbeitskleidung, Schutzkleidung, nagelneue Schuhe, Regenschirm, Sonnenbrille. Am nächsten Tag war er weg, zurück über die Grenze, und ward nie mehr gesehen. Aber für jedes Wetter gerüstet. Seitdem finde ich: Selbst gestrickte Socken mit Namen gibt es für den neuen Freund der Tochter erst im zweiten Jahr.
+Übertreib es aber nicht gleich. Wir hatten einmal einen, der hat den Arbeitsvertrag unterschrieben und die komplette Ausstattung bekommen: Arbeitskleidung, Schutzkleidung, nagelneue Schuhe, Regenschirm, Sonnenbrille. Am nächsten Tag war er weg, zurück über die Grenze, für jedes Wetter gerüstet. Wir haben ihn nie wieder gesehen. Den Regenschirm auch nicht. Seitdem finde ich: Selbst gestrickte Socken mit Namen gibt es für den neuen Freund der Tochter erst im zweiten Jahr.
 
 Und bitte kein Verhör zur Begrüßung. Das kommt früh genug. Siehe Art Nummer 3.

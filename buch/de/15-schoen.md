@@ -40,7 +40,7 @@ Vielleicht bleibt er bis zum Schluss ein Mann, der zu laut redet. Vielleicht ist
 
 Und falls bei dir nichts davon passiert: Bei mir auch nicht. Die zwei von der Quiche haben mich bis heute kein einziges Mal positiv überrascht. Eine Quiche würde mir schon reichen. Aber manche Leute änderst du nicht.
 
-Und auf der Heimfahrt denkst du dir dann: Mensch. Die haben noch viel zu lernen im Leben. Das ist ein herrliches Gefühl, so ganz über den Dingen. Schau dabei kurz auf den Tacho. Wer wirklich drübersteht, fährt nicht hundertsechzig.
+Auf der Heimfahrt denkst du dir dann: Mensch. Die haben noch viel zu lernen im Leben. Das ist ein herrliches Gefühl, so ganz über den Dingen. Schau dabei kurz auf den Tacho. Wer wirklich drübersteht, fährt nicht hundertsechzig.
 
 ## Deine Zielvereinbarung
 
@@ -92,7 +92,7 @@ Neben dem Grill stehen zwei Schüsseln Kartoffelsalat. Peter nimmt sich aus der 
 
 ## Und jetzt du
 
-Dein Peter fängt wieder an, vermutlich noch vor den Würstchen. Aber du kannst dich hinsetzen, ohne dass dein linkes Augenlid zuckt, und aufstehen, wann immer du willst.
+Dein Peter fängt wieder an, vermutlich noch vor den Würstchen. Dein linkes Augenlid darf ruhig zucken. Du weißt ja jetzt, wo die Tür ist.
 
 ![Der Kaktus aus dem Titelbild lächelt und trägt eine Blume.](bilder/{L}/kaktus.png)
 

@@ -61,17 +61,7 @@ And now Greg's in the ring, somebody's crying, and somebody else says "Constitut
 
 **When they push drinks:** "No thanks, none for me." You don't owe anyone more than that. Pregnancy, medication, recovery, not in the mood: nobody's business. And if you see someone else being pressured, slide the water over and change the subject.
 
-## 3. Kids, Weddings, Your Life Plan
-
-"So, when's the big day?" is meant as small talk and can still land right in the middle of a miscarriage, a breakup, or a layoff. The person asking usually has no idea.
-
-**Gentle:** "If there's an announcement, you'll be there for it."
-
-**Clear:** "That question can really hurt. Please don't ask me again."
-
-**For everyone who likes to ask:** Try "What are you watching these days?" Everybody's watching something, and everybody thinks you should be, too. That's twenty minutes.
-
-## 4. Your Job and Your Paycheck
+## 3. Your Job and Your Paycheck
 
 Your father-in-law tops off his glass. "So, are you making any money yet?"
 
@@ -101,25 +91,41 @@ And if he keeps going?
 
 He won't run out of cracks. Eventually you'll run out of rolls. Next year, a phone call beforehand helps: see Chapters 7 and 10.
 
-## 5. Parenting
+## 4 to 6. Babies, Parenting, Money: Minutes of a Main Course
 
-Everyone who has kids did it differently. Everyone who doesn't knows exactly how it's done.
+These three travel in a pack. A main course takes twenty-two minutes. That's all the time they need.
 
-**Line:** "That's how we do it at our house." Period. Not: "But the pediatrician says." Now you're debating the pediatrician.
+> **5:31.** "So when's baby number two?"
+>
+> **You:** "If there's an announcement, you're on the list."
+>
+> **5:34.** "Well, you're not getting any younger."
+>
+> **You:** "That question can really hurt. Please don't ask me again."
+>
+> **5:35.** Silence. Somebody compliments the rolls.
+>
+> **5:39.** "We never let our kids eat with their fingers."
+>
+> **You:** "That's how we do it at our house." *(Not: "But the pediatrician says." Or it's the pediatrician until dessert.)*
+>
+> **5:44.** "We just closed on a little place at the lake."
+>
+> **You:** "Good for you." *(Then stop. Every follow-up question adds a room to the house.)*
+>
+> **5:48.** "Speaking of houses, who's getting Grandma's?" *(Grandma is sitting right there. Grandma hears just fine.)*
+>
+> **You:** "Let's set a separate date for that, with everyone it affects."
+>
+> **Grandma:** "I'd like to be at that one."
+>
+> **5:53.** Pie. No casualties.
 
-**When someone scolds your child:** Walk over, get down on their level, talk to your child. Then, to the adult: "If there's a problem, tell me. I'll handle it."
+**Re: 5:31.** It's meant as small talk, and it can still land right in the middle of a miscarriage or a breakup. If you like to ask things, try "What are you watching these days?" Everybody's watching something, and everybody thinks you should be, too. That's twenty minutes.
 
-## 6. Money, Gifts, Inheritance
+**Re: 5:39.** If somebody scolds your child, get down on their level and talk to your child first. Then, to the adult: "If there's a problem, tell me. I'll handle it."
 
-In families, money is rarely just money. It's love, with receipts.
-
-**Gifts:** Settle it beforehand (Secret Santa, a spending limit, kids only). For a misfire, "Thank you for thinking of me" is enough. It's true even when it's your third air fryer.
-
-**Bragging:** "Good for you." Then stop. Every follow-up question adds a room to the house.
-
-**Inheritance:** "Let's sit down with everyone it affects and set a separate date." And then really do it, with its own date, its own agenda, and if needed a lawyer or a mediator. Never over pie.
-
-**The gift exchange:** Somebody will bring a candle, and somebody will bring a chain saw. That's White Elephant. Steal the chain saw.
+**Re: 5:48.** In families, money is rarely just money. It's love, with receipts. So the inheritance gets its own date, its own agenda, and if needed a lawyer or a mediator. Never pie. As for gifts, "Thank you for thinking of me" is enough. It's true even when it's your third air fryer. And if somebody brings a chain saw to the White Elephant, steal the chain saw.
 
 ## 7. "Remember When You…?"
 

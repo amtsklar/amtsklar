@@ -40,7 +40,7 @@ Maybe he'll be a man who talks too loud right to the end. But maybe he's also th
 
 And if none of that ever happens at your house: it hasn't at mine, either. The two from the quiche story have yet to pleasantly surprise me even once. I'd settle for quiche. But some people you don't change.
 
-And then, on the drive home, you think: Man. Those two still have a lot to learn in life. It's a wonderful feeling, being above it all. While you're up there, take a quick look at the speedometer. People who are truly above it all don't do ninety-five.
+On the drive home, you think: Man. Those two still have a lot to learn in life. It's a wonderful feeling, being above it all. While you're up there, take a quick look at the speedometer. People who are truly above it all don't do ninety-five.
 
 ## Your Goals for Next Year
 
@@ -94,7 +94,7 @@ She stays for the fireworks.
 
 ## Now It's Your Turn
 
-Your Pete will start in again, probably before the rolls. But you can sit down without your left eyelid twitching.
+Your Pete will start in again, probably before the rolls. Your left eyelid is allowed to twitch. You know where the door is now.
 
 ![The cactus from the cover is smiling and wearing a flower.](bilder/{L}/kaktus.png)
 

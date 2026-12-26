@@ -38,7 +38,7 @@ Ihre Spezialität ist das vergiftete Kompliment. Wehrst du dich, bist du empfind
 
 **Was dahinterstecken kann:** Offen zu sagen, was sie stört, hat sie vermutlich nie gelernt, oder es hat nie etwas gebracht. Also kommt es seitlich heraus. Oft steckt ein Vergleich dahinter, bei dem sie sich selbst zu kurz gekommen fühlt.
 
-**Was es in dir macht:** Erst ein kleiner Stich. Dann Zweifel: War das jetzt gemein, oder bin ich komisch? Genau dieses Grübeln macht so müde. Merke: Wenn es sticht, war da vermutlich eine Nadel.
+**Was es in dir macht:** Erst ein kleiner Stich. Dann Zweifel: War das jetzt gemein, oder bin ich komisch? Genau dieses Grübeln macht so müde. Du suchst die Nadel noch auf der Heimfahrt.
 
 **Futter:** Lange Rechtfertigungen. Du schuldest niemandem eine Erklärung für deine Bluse.
 

@@ -12,7 +12,7 @@ Schreib die Liste einmal vollständig auf. Alles, auch „daran denken, dass“.
 
 ## Aufgaben verteilen, ohne zu betteln
 
-„Könnte vielleicht irgendwer irgendwann ein bisschen helfen?“ ist eine Stellenanzeige ohne Firma, ohne Ort und ohne Gehalt. Von Berufs wegen kann ich dir sagen: Darauf bewirbt sich keiner.
+„Könnte vielleicht irgendwer irgendwann ein bisschen helfen?“ ist eine Stellenanzeige ohne Firma, ohne Ort und ohne Gehalt. Darauf meldet sich genau eine Person, und die steht schon in der Küche.
 
 Besser: **ein Name, eine Aufgabe, eine Uhrzeit.**
 

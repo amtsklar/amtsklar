@@ -4,7 +4,7 @@ Du kennst den Moment. Der Spruch sitzt, alle schauen auf ihre Teller, und deine 
 
 Der Soziologe Erving Goffman hat dieses „Gesicht“ schon 1955 beschrieben: das Bild von uns, das wir vor anderen aufrechterhalten wollen. Zusammen am Tisch zu sitzen heißt, dass jeder ständig sein eigenes Gesicht schützt und meistens auch das der anderen.[^gesicht]
 
-Meine wichtigste Regel für dieses Kapitel: **Wer sein Gesicht zu verlieren droht, gibt selten nach. Meistens legt er nach.** Das gilt für Peter. Und für dich.
+Die wichtigste Regel dazu: **Wer sein Gesicht zu verlieren droht, gibt selten nach. Meistens legt er nach.** Das gilt für Peter. Und für dich.
 
 ## Dein Gesicht: sieben Wege, würdevoll zu bleiben
 

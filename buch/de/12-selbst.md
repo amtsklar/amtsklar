@@ -57,7 +57,7 @@ Dreh es einmal um. Gib Jürgen einen Stau. Und frag dich bei dir selbst nicht, w
 
 - **Frag eine Person, der du vertraust:** „Was mache ich bei Familienfesten, das dich nervt?“ Dann sag nur: „Danke.“ Nicht: „Aber.“ Schreib es auf und schweig bis zum nächsten Tag.
 - **Rede die Hälfte.** Wenn du gerade etwas erzählt hast, stell danach zwei Fragen.
-- **Spar dir den Ratschlag.** Frag vorher: „Willst du einen Tipp oder soll ich nur zuhören?“ Diese eine Frage kann Beziehungen retten.
+- **Spar dir den Ratschlag.** Frag vorher: „Willst du einen Tipp oder soll ich nur zuhören?“ Meistens ist es Zuhören. Das geht auch mit vollem Mund.
 - **Mach den Abwasch.** Unaufgefordert, ohne Ansage, ohne Fotobeweis.
 
 ## „So bin ich halt“

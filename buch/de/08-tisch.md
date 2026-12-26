@@ -60,17 +60,7 @@ Und wenn du weißt, was jemand isst, dann stell es ihm hin und lass es dort steh
 
 **Bei Alkohol:** „Nein danke, für mich nicht.“ Mehr musst du nicht erklären. Schwangerschaft, Medikamente, Entzug, keine Lust: geht niemanden etwas an. Und wenn du siehst, dass jemand anders bedrängt wird, schieb das Wasser rüber und wechsle das Thema.
 
-## 3. Kinderwunsch, Hochzeit, Lebenslauf
-
-„Und, wann ist es so weit?“ ist als Smalltalk gemeint und kann trotzdem mitten in eine Fehlgeburt, eine Trennung oder eine Kündigung treffen. Der Fragende weiß das meistens nicht.
-
-**Sanft:** „Wenn es was zu verkünden gibt, bist du dabei.“
-
-**Deutlich:** „Das ist eine Frage, die wehtun kann. Bitte frag mich das nicht mehr.“
-
-**Für alle, die gern fragen:** Frag, was jemand gerade gern macht.
-
-## 4. Dein Beruf und dein Gehalt
+## 3. Dein Beruf und dein Gehalt
 
 Der Schwiegervater schenkt sich nach. „Und, verdienst du inzwischen was?“
 
@@ -100,23 +90,41 @@ Und wenn er nachlegt?
 
 Die Sprüche gehen ihm nicht aus. Dir geht nur irgendwann das Brot aus. Nächstes Jahr hilft ein Anruf vorher: siehe Kapitel 7 und 10.
 
-## 5. Erziehung
+## 4 bis 6. Kinderwunsch, Erziehung, Geld: Protokoll eines Hauptgangs
 
-Alle, die Kinder haben, haben es anders gemacht. Alle, die keine haben, wüssten, wie es geht.
+Diese drei kommen im Rudel. Ein Hauptgang dauert zweiundzwanzig Minuten, das reicht ihnen locker.
 
-**Satz:** „Bei uns machen wir das so.“ Punkt. Nicht: „Aber die Kinderärztin sagt.“ Sonst diskutiert ihr über die Kinderärztin.
+> **12.31 Uhr.** „Und, wann kommt das zweite?“
+>
+> **Du:** „Wenn es was zu verkünden gibt, stehst du auf dem Verteiler.“
+>
+> **12.34 Uhr.** „Ihr werdet ja auch nicht jünger.“
+>
+> **Du:** „Die Frage kann wehtun. Bitte frag mich das nicht mehr.“
+>
+> **12.35 Uhr.** Stille. Jemand lobt den Rotkohl.
+>
+> **12.39 Uhr.** „Bei uns hätte es das nicht gegeben, dass ein Kind mit den Fingern isst.“
+>
+> **Du:** „Bei uns machen wir das so.“ *(Nicht: „Aber die Kinderärztin sagt.“ Sonst geht es bis zum Nachtisch um die Kinderärztin.)*
+>
+> **12.44 Uhr.** „Wir haben uns jetzt was Kleines am Gardasee geholt.“
+>
+> **Du:** „Freut mich für euch.“ *(Und Schluss. Jede Nachfrage baut ein Zimmer an.)*
+>
+> **12.48 Uhr.** „Apropos. Wer kriegt eigentlich mal das Haus?“ *(Oma sitzt daneben. Oma hört ausgezeichnet.)*
+>
+> **Du:** „Das besprechen wir an einem eigenen Termin, mit allen, die es betrifft.“
+>
+> **Oma:** „Da komm ich auch.“
+>
+> **12.53 Uhr.** Nachtisch. Keine Verletzten.
 
-**Wenn jemand mit deinem Kind schimpft:** Geh hin, geh in die Knie, sprich mit dem Kind. Danach zum Erwachsenen: „Wenn was ist, sag es mir. Ich regle das.“
+**Zu 12.31 Uhr:** Die Frage ist als Smalltalk gemeint und kann trotzdem mitten in eine Fehlgeburt oder eine Trennung treffen. Wer gern fragt, nimmt lieber: „Was schaust du gerade für eine Serie?“ Das reicht für zwanzig Minuten.
 
-## 6. Geld, Geschenke, Erbe
+**Zu 12.39 Uhr:** Schimpft jemand mit deinem Kind, geh in die Knie und sprich zuerst mit dem Kind. Danach zum Erwachsenen: „Wenn was ist, sag es mir. Ich regle das.“
 
-Geld ist in Familien selten nur Geld. Es ist auch: Wer wurde mehr geliebt?
-
-**Geschenke:** Vorher regeln (Wichteln, Obergrenze, nur Kinder). Bei einem Missgriff reicht „Danke, dass du an mich gedacht hast“. Das ist auch dann wahr, wenn es das dritte Raclettegerät ist.
-
-**Protzen:** „Freut mich für dich.“ Danach fällt keinem mehr etwas ein. Das ist ja das Schöne.
-
-**Erbe:** „Das besprechen wir mit allen, die es betrifft, an einem eigenen Termin.“ Und dann wirklich mit eigenem Termin, eigener Tagesordnung und bei Bedarf mit Notar oder Mediator. Niemals mit Dessertlöffel in der Hand.
+**Zu 12.48 Uhr:** Geld ist in Familien selten nur Geld. Es ist Liebe mit Kassenbon. Darum gibt es fürs Erbe einen eigenen Termin, eine Tagesordnung und bei Bedarf einen Notar oder Mediator, niemals einen Dessertlöffel. Und bei Geschenken reicht „Danke, dass du an mich gedacht hast“. Das stimmt sogar beim dritten Raclettegerät.
 
 ## 7. „Weißt du noch, damals?“
 

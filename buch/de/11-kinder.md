@@ -16,7 +16,7 @@ Macht dein Kind um eine bestimmte Person plötzlich einen Bogen, frag später in
 
 Zwischen dem Kind und den Geschenken stehen elf Erwachsene und erwarten Blockflöte. Manche Kinder lieben das. Andere verstummen, und dann sagt jemand: „Gestern konnte er's noch.“
 
-Vorspielen ist ein Angebot und keine Maut. Frag vorher, unter vier Augen: „Willst du heute was vorspielen?“ Ein Nein gilt. Und wenn die Verwandtschaft unbedingt eine Darbietung braucht: Onkel Peter kann bestimmt auch ein Gedicht.
+Vorspielen ist ein Angebot, und Geschenke sind keine Gage. Frag vorher, unter vier Augen: „Willst du heute was vorspielen?“ Ein Nein gilt. Und wenn die Verwandtschaft unbedingt eine Darbietung braucht: Onkel Peter kann bestimmt auch ein Gedicht.
 
 ## Bedürfnisse vor Programm
 
