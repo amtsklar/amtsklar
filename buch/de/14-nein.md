@@ -4,6 +4,16 @@ Nein.
 
 Du darfst. Es steht in keinem Gesetz, dass erwachsene Menschen Feiertage mit Leuten verbringen müssen, nach denen sie drei Tage Kopfschmerzen haben.
 
+## Aus meiner Familie: Nach der Quiche
+
+Nach dem Weihnachten mit der Quiche habe ich zu meiner Frau gesagt: „Ich brauch die nicht. Ich bin nicht auf sie angewiesen. Den Scheiß mach ich nicht mehr mit.“
+
+Ganz vorne in diesem Buch steht, ich möchte zu Weihnachten weiterhin eingeladen werden. Das stimmt auch. Nur nicht neben jeden.
+
+Den Test, der jetzt gleich kommt, habe ich selbst gemacht. Habe ich klar gesagt, was mich stört? Das kann man so sagen. Hat sich etwas geändert? Er hat gegrinst.
+
+Was ich dabei gelernt habe: Es geht um zwei Leute. Die anderen am Tisch können nichts dafür. Meine Frau hat zu mir gehalten, und irgendwer hat mir extra die Quiche ohne Speck hingestellt. Solche Leute sagt man nicht mit ab. Mit denen trifft man sich eben an einem anderen Tag.
+
 ## Der Test vor dem Absagen
 
 Frag dich:
