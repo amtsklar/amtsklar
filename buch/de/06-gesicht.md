@@ -30,8 +30,6 @@ Wer vor Publikum gefragt wird, was das für eine Art ist, zieht sich nicht um. E
 
 Das klingt ungerecht. *Er* war gemein, und *du* sollst ihn schonen? Nicht ihm zuliebe. Dir zuliebe. Ein Mensch, der aus einer Sache noch halbwegs elegant herauskommt, geht heraus. Einer in der Ecke beißt.
 
-Wie so eine Brücke aussieht, zeigen zwei, die es selbst nicht so nennen würden.
-
 ## Zwei Brüder und ein Auto
 
 ![Zwei Brüder stehen links und rechts von einem roten Auto.](bilder/{L}/brueder.png)
@@ -58,7 +56,7 @@ Hast du gerade kein Auto da, geht auch: „Vielleicht hast du es anders gemeint.
 
 ## Dein Gesicht: Sag weniger
 
-Bei der Quiche waren meine ersten zwei Sätze in Ordnung. Danach kamen noch drei, und dann ein Buch. Wer eine Pause aushält, wirkt sicher. Ab dem dritten Satz verteidigst du dich.
+Bei der Quiche waren meine ersten zwei Sätze in Ordnung. Danach kamen noch drei. Wer eine Pause aushält, wirkt sicher. Ab dem dritten Satz verteidigst du dich.
 
 Und wenn man es dir ansieht, weil du rot wirst oder dir die Tränen kommen, dann sag es dazu: „Das hat mich jetzt erwischt. Ich hol mir ein Wasser.“ Dann muss keiner raten, und du hast einen Grund, aufzustehen. Geh, bevor du musst. Wer erst nach dem Brüllen geht, vergisst den Mantel.
 

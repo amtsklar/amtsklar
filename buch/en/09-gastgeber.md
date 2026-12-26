@@ -118,7 +118,7 @@ Friday, nine o'clock. Half of America is shopping in its pajamas. Linda's in her
 
 "Forgot my jumper cables," says Pete.
 
-They're on the counter, coiled up, with a twist tie around them. He looks at them. He doesn't pick them up. There's a dish towel hanging on the oven door, right next to his hand, so he takes it and dries a glass. Then another one. Linda doesn't say anything. She's learned not to startle him.
+They're on the counter, coiled up, with a twist tie around them. He leaves them there. There's a dish towel hanging on the oven door, right next to his hand, so he takes it and dries a glass. Then another one. Linda doesn't say anything. She's learned not to startle him.
 
 "She did it at 350," he says after a while, to the glass.
 

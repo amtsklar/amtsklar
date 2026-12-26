@@ -146,4 +146,4 @@ Also schreib etwas anderes aus. Wer den Braten schneidet, kann schlecht über de
 
 Das ist keine Belohnung für schlechtes Benehmen. Eine Gemeinheit bekommt eine Grenze, und die kommt in Kapitel 5. Aber bei erstaunlich vielen, die nerven, ist einfach die Stelle falsch.
 
-Im Feldführer steht deshalb bei fast jeder Art, wohin man sie versetzen könnte.
+Die freien Stellen stehen im Feldführer.

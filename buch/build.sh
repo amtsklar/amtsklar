@@ -11,10 +11,11 @@ build(){ L=$1; TITEL=$2; UNTER=$3; DATEI=$4; ISBN=$5; TOC=$6; NOTES=$7
   M=(--metadata title="$TITEL" --metadata subtitle="$UNTER" --metadata author="$AUTOR" --metadata lang="$([ $L = de ] && echo de || echo en-US)")
   [ -n "$ISBN" ] && M+=(--metadata identifier="urn:isbn:$ISBN")
   pandoc .tmp/$L.md -f markdown+smart-implicit_figures --resource-path=.tmp -t epub3 "${M[@]}" --epub-title-page=false --toc --toc-depth=1 --split-level=1 --css epub.css --epub-metadata=meta-$L.xml --epub-cover-image=$OUT/$DATEI-Cover.jpg -o $OUT/$DATEI.epub
-  printf '<section class="cover"><img alt="Cover" src="%s"></section>' "../$OUT/$DATEI-Cover.jpg" > .tmp/cv.html
-  pandoc .tmp/$L.md -s -f markdown-implicit_figures -t html5 "${M[@]}" --metadata toc-title="$TOC" --toc --toc-depth=1 --css ../print.css -B .tmp/cv.html -o .tmp/$L.html
+  printf '<section class="cover"><img alt="Cover" src="%s"></section>' "../$OUT/$DATEI-Cover.jpg" > .tmp/cv-$L.html
+  pandoc .tmp/$L.md -s -f markdown-implicit_figures -t html5 "${M[@]}" --metadata toc-title="$TOC" --toc --toc-depth=1 --css ../print.css -B .tmp/cv-$L.html -o .tmp/$L.html
   node shot.js pdf .tmp/$L.html $OUT/$DATEI.pdf
 }
-build de "Alle Arschlöcher wieder" "Schwierige Verwandte zähmen leicht gemacht. Das Überlebensbuch für Weihnachten, Ostern und jeden anderen Feiertag" Alle-Arschloecher-wieder "$ISBN_DE" Inhalt Anmerkungen
-build en "Home for the Assholes" "How to Tame Difficult Relatives, Survive Every Holiday, and Still Get Dessert" Home-for-the-Assholes "$ISBN_EN" Contents Notes
+build de "Alle Arschlöcher wieder" "Schwierige Verwandte zähmen leicht gemacht. Das Überlebensbuch für Weihnachten, Ostern und jeden anderen Feiertag" Alle-Arschloecher-wieder "$ISBN_DE" Inhalt Anmerkungen & A=$!
+build en "Home for the Assholes" "How to Tame Difficult Relatives, Survive Every Holiday, and Still Get Dessert" Home-for-the-Assholes "$ISBN_EN" Contents Notes & B=$!
+wait $A; wait $B
 rm -rf .tmp; ls -la $OUT

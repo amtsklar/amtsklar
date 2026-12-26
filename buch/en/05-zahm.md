@@ -130,7 +130,7 @@ With the formula, even the beginning would have sounded different: "Oh, so there
 
 Do I regret what I said? No. Do I recommend it? Also no.
 
-You don't get to pick who else is invited. You do get to pick whether you show up next time, and Chapter 14 covers how.
+Who else gets invited isn't up to me. Whether I show up is, and Chapter 14 covers that.
 
 ## What If It Doesn't Work?
 

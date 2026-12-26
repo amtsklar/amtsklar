@@ -42,7 +42,7 @@ Go back and look at what Rachel said in her socks. What she did, who was there, 
 
 With "I'm sorry **if** you feel hurt," you're apologizing for the other person's feelings. With "I'm sorry, **but** you started it," you're filing a countersuit.
 
-And sometimes nobody goes to get the slippers. You apologize anyway, and you go home in wet socks.
+And sometimes nobody goes to get the slippers. You apologize anyway, and you go home in your socks.
 
 ## If You're Waiting for an Apology
 

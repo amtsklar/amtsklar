@@ -12,7 +12,7 @@ Then one of the two comes along, picks it up, and puts it somewhere else.
 
 "You're not the only one here! Other people eat that, too!"
 
-She's not even wrong. But she says it like she's looking down from a balcony, and what it means is: Shut your mouth, you don't get a say here.
+She's not even wrong. But she says it like she's looking down from a balcony, and what it means is: Pipe down, nobody asked you.
 
 My wife tells her there's a nicer way to put that, and that we're not in grade school.
 

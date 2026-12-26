@@ -23,7 +23,7 @@ Für alle anderen: Zähl, wie oft du „Ja, eigentlich schon“ denkst. Das ist 
 
 **3 bis 6:** Willkommen bei den normalen Menschen. Such dir einen Punkt aus und lass ihn dieses Jahr sein.
 
-**7 bis 10:** Das war jetzt unangenehm, und du hast trotzdem ehrlich gezählt. Respekt. Fang mit einem einzigen Punkt an, am besten mit dem, bei dem du gerade gedacht hast: „Moment, das ist bei mir was anderes.“
+**7 bis 10:** Das war ehrlich. Deine Familie wird das Ergebnis nicht überraschen. Fang mit einem einzigen Punkt an, am besten mit dem, bei dem du gerade gedacht hast: „Moment, das ist bei mir was anderes.“
 
 Ich habe bei Nummer 10 übrigens auch nicht an mich gedacht. Ich habe an zwei gedacht.
 

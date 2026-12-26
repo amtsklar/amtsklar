@@ -90,7 +90,7 @@ Julia dreht das Wasser ab.
 
 Als die beiden zurückkommen, steht auf Julias Platz ein zweites Eis. Es ist das von Heinz.
 
-Wer gern fragt, nimmt lieber: „Was schaust du gerade für eine Serie?“
+**Falls du der mit der Gabel bist:** Frag lieber, welche Serie sie gerade schaut.
 
 **Bei der Erziehung** heißt es: „Bei uns hätte es das nicht gegeben, dass ein Kind mit den Fingern isst.“ Du sagst: „Bei uns schon.“ Sag nicht: „Aber die Kinderärztin sagt“, sonst geht es bis zum Nachtisch um die Kinderärztin. Schimpft jemand direkt mit deinem Kind, geh in die Knie und sprich zuerst mit dem Kind. Danach zum Erwachsenen: „Wenn was ist, sag es mir. Ich regle das.“
 
@@ -174,7 +174,7 @@ Dann sagt er eine Weile nichts. Und dann: „Gerda, hast du Leim?“
 
 Um halb neun liegen Peter und Emil unter dem Stuhl, und Peter erklärt, dass man Leim dünn aufträgt. Dünn! Nicht wie Nutella! Er erklärt es viermal. Beim fünften Mal erklärt es Emil.
 
-„Da setzt sich vierundzwanzig Stunden keiner drauf“, sagt er zum ganzen Tisch.
+„Da setzt sich vierundzwanzig Stunden keiner drauf“, sagt Peter zum ganzen Tisch.
 
 Als er geht, hält Gerda ihm den alten Mantel hin. Er zieht ihn über den neuen. In der Tür dreht er sich zu Lena um.
 

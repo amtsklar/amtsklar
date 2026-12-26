@@ -52,7 +52,7 @@ He nods. "How will I know you need me?"
 
 "Nobody just wants green beans, Mark."
 
-At dinner, his father raises his glass. He looks at Kim. He looks at Mark. "Good potatoes," he says.
+At dinner, his father raises his glass in Kim's direction. Then he notices Mark, who isn't studying anything. "Good potatoes," he says.
 
 Around eight, something slips out anyway, about daycare. Kim doesn't say a word. She passes Mark the green beans.
 

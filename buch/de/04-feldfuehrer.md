@@ -2,7 +2,7 @@
 
 Kein Mensch ist nur eine Art. Die meisten sind Mischformen, und viele sind den Rest des Jahres ganz in Ordnung. Der Feldführer hilft dir beim Wichtigsten: das Muster zu erkennen, **bevor** du drinsteckst.
 
-Drei Dinge stehen bei den ersten vier: das **Futter** (was das Verhalten größer macht), der **Zähmsatz** (was es kleiner macht) und die **neue Stelle** (wo dieselbe Eigenschaft nützlich wäre). Den Zähmsatz sagst du ruhig, ohne Begründung, und dann nimmst du dir Kartoffelsalat. Was hinter dem Verhalten steckt, ist geraten.
+Auf drei Dinge kommt es an: das **Futter** (was das Verhalten größer macht), der **Zähmsatz** (was es kleiner macht) und die **neue Stelle** (wo dieselbe Eigenschaft nützlich wäre). Bei den ersten vier steht es dabei, danach erkennst du es selbst. Den Zähmsatz sagst du ruhig, ohne Begründung, und dann nimmst du dir Kartoffelsalat. Was hinter dem Verhalten steckt, ist geraten.
 
 ## 1. Der Welterklärer
 
@@ -108,43 +108,6 @@ Du sitzt inzwischen mit deinem Kaffee da und fühlst dich wie ein Dieb. Aus der 
 
 **Neue Stelle:** Beförderung in die Leitung. Sie sagt an, was wohin gehört, und fasst selbst nichts an. Die erste halbe Stunde wird für sie furchtbar.
 
-## Kurze Kaffeepause
-
-Hast du bisher bei jeder Art an dieselbe Person gedacht, dann trink aus. Es kommen noch vier. Hast du bei einer Art kurz an dich gedacht, dann sag es keinem. Das klären wir in Kapitel 12, unter uns.
-
-## Feldnotiz
-
-Such dir **eine** Person aus. Nicht vier. War sie noch nicht dabei, lies erst weiter und komm dann hierher zurück. Schreib auf:
-
-1. Was tut sie genau? (Nicht „sie ist unmöglich“, sondern „sie kommentiert meinen Teller“.)
-2. Wann passiert es? (Uhrzeit, Ort, Pegel, Publikum.)
-3. Was macht es größer, und was davon liegt bei mir?
-4. Welchen Zähmsatz probiere ich?
-
-Wichtig bei Punkt 3: **Futter ist nicht Schuld.** Verantwortlich für eine Gemeinheit ist, wer sie sagt. Du suchst nur den Hebel, der dir gehört.
-
-## Der Stuhl: Lenas Feldnotiz
-
-Anfang Dezember schreibt Lena *Peter* oben auf ein Blatt und füllt die vier Zeilen aus.
-
-*Er macht meine Arbeit klein.*
-
-*Nach dem zweiten Glas. Immer wenn alle zuhören. Nie, wenn wir allein sind.*
-
-Beim letzten Satz bleibt sie hängen. Wann waren sie eigentlich zuletzt allein?
-
-Da war sie elf, und es war in seiner Werkstatt. Er hat ihr einen Schreibtisch gebaut, aus einer alten Tür. „Weil du so viel schreibst“, hat er gesagt. Damals klang das wie etwas Gutes.
-
-Lena schaut auf das Holz unter ihrem Zettel. Links ist noch das Loch von der Türklinke. Von unten hat er ein Brettchen dagegengeschraubt, damit ihr die Stifte nicht durchfallen.
-
-Den Spruch macht das nicht besser.
-
-*Was macht es größer? Dass ich ihm erkläre, dass das ein richtiger Beruf ist. Was ich da schreibe, hat er noch nie gefragt.*
-
-Einen Satz gäbe es, der ihn sofort zum Schweigen bringen würde. Sie hat ihn seit mehr als zwei Jahren auf der Zunge. Sie schreibt ihn nicht auf.
-
-*Zähmsatz: Meine Arbeit ist heute kein Thema.*
-
 ## 5. Der Buchhalter
 
 ![Ein Mann mit Rechenmaschine hält eine Liste, die bis über den Boden rollt.](bilder/{L}/buchhalter.png)
@@ -235,9 +198,37 @@ Mag er Kinder, dann gib ihm den Kindertisch, in Hörweite und mit einer Bedingun
 
 Manchmal passt keine Art. Jemand war immer friedlich und ist seit einem Jahr misstrauisch, grob oder erzählt dieselbe Geschichte dreimal am Abend. Dann such keinen Zähmsatz, sondern einen Arzttermin. Kommt die Veränderung plötzlich, innerhalb von Stunden, ruf die 112. Hinter so einer Veränderung kann eine Krankheit stecken, und wer das früh weiß, erspart allen eine Menge Streit über etwas, wofür der Kranke nichts kann.
 
-## Der Stuhl: Zwei Minuten achtunddreißig
+## Feldnotiz
 
-Am Abend nach der Feldnotiz ruft Lena ihn an. Sie braucht drei Anläufe. Beim dritten lässt sie es klingeln.
+Jetzt du. Such dir **eine** Person aus. Nicht acht. Wann legt sie los, was macht es größer, und welchen Satz probierst du?
+
+Und noch etwas: **Futter ist nicht Schuld.** Verantwortlich für eine Gemeinheit ist, wer sie sagt. Du suchst nur den Hebel, der dir gehört.
+
+(Hast du bei einer Art kurz an dich gedacht, dann sag es keinem. Das klären wir in Kapitel 12, unter uns.)
+
+## Der Stuhl: Lenas Feldnotiz
+
+Anfang Dezember schreibt Lena *Peter* oben auf ein Blatt.
+
+*Er macht meine Arbeit klein.*
+
+*Nach dem zweiten Glas. Immer wenn alle zuhören. Nie, wenn wir allein sind.*
+
+Beim letzten Satz bleibt sie hängen. Wann waren sie eigentlich zuletzt allein?
+
+Da war sie elf, und es war in seiner Werkstatt. Er hat ihr einen Schreibtisch gebaut, aus einer alten Tür. „Weil du so viel schreibst“, hat er gesagt. Damals klang das wie etwas Gutes.
+
+Lena schaut auf das Holz unter ihrem Zettel. Links ist noch das Loch von der Türklinke. Von unten hat er ein Brettchen dagegengeschraubt, damit ihr die Stifte nicht durchfallen.
+
+Den Spruch macht das nicht besser.
+
+*Was macht es größer? Dass ich ihm erkläre, dass das ein richtiger Beruf ist. Was ich da schreibe, hat er noch nie gefragt.*
+
+Einen Satz gäbe es, der ihn sofort zum Schweigen bringen würde. Sie hat ihn seit mehr als zwei Jahren auf der Zunge. Sie schreibt ihn nicht auf.
+
+*Zähmsatz: Meine Arbeit ist heute kein Thema.*
+
+Noch am selben Abend ruft sie ihn an. Sie braucht drei Anläufe. Beim dritten lässt sie es klingeln.
 
 „Ja?“
 

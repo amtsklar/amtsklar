@@ -156,7 +156,7 @@ There are two American ways to leave a family dinner, and one of them is Irish.
 
 Eli shrieks with laughter. Grandma says it was cider. She was there. Pete wasn't born yet.
 
-It's been twelve minutes since Pete made the crack about writing. Twelve minutes since Megan said her line, twice, and then asked about the turkey. Her heart is still pounding.
+It's been twelve minutes since the crack about writing. Megan said her line, twice, and it worked. Her heart is still pounding.
 
 Then Eli, who's six now, looks out the window, at the driveway, at all the cars, and does some thinking.
 

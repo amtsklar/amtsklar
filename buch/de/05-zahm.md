@@ -38,7 +38,7 @@ Auf dem Boot heißt das Beidrehen. Man stellt das Vorsegel absichtlich falsch he
 
 Klingt albern, hört aber keiner: Sprich dich dabei im Kopf mit deinem Namen an. Nicht „Warum trifft mich das immer?“, sondern „Ruhig, Martin.“ Oder: „Okay, Sabine, was ist jetzt klug?“ Du redest dann mit dir wie mit einem Freund, und zu Freunden ist man meistens klüger.
 
-Im Labor wird der Alarm davon leiser, von beidem.[^label]^,^[^name]
+Das Gefühl benennen und sich selbst mit Namen anreden: Beides macht den Alarm im Labor leiser.[^label]^,^[^name]
 
 ## A: Anerkennen
 
@@ -67,7 +67,7 @@ Begründe ihn nicht. Jede Begründung ist ein Haken, an dem der andere seine Geg
 
 Wird trotzdem nachgebohrt, sag **denselben Satz noch einmal.** Gleiche Worte, gleiche Lautstärke. Nach dem dritten Mal wird es für alle langweilig.
 
-**Eine Grenze ist keine Forderung.** „Hör auf damit!“ ist eine Forderung, und ob sie erfüllt wird, entscheidet der andere. „Wenn das Thema weitergeht, geh ich eine Runde raus“ ist eine Grenze, denn sie beschreibt, was **du** tust. Sag nur an, was du dann auch wirklich machst. Meistens reicht dein Satz allein. Den Zusatz hebst du dir für den auf, der beim dritten Mal immer noch nicht zuhört.
+**Eine Grenze ist keine Forderung.** „Hör auf damit!“ ist eine Forderung, und ob sie erfüllt wird, entscheidet der andere. „Wenn das Thema weitergeht, geh ich eine Runde raus“ ist eine Grenze, denn sie beschreibt, was **du** tust. Bitten darfst du trotzdem: „Lass das bitte.“ Du brauchst nur einen Plan für den Fall, dass er es nicht lässt. Meistens reicht dein Satz allein. Den Zusatz hebst du dir für den auf, der beim dritten Mal immer noch nicht zuhört.
 
 ## M: Mach weiter
 
@@ -124,7 +124,7 @@ Du erinnerst dich: zwei Quiches, ein Grinsen, ein Wort, das jetzt auf einem Umsc
 - **Z:** ausgelassen.
 - **A:** auch ausgelassen. Dabei stimmte es ja, es gab noch jemanden ohne Speck.
 - **H:** vorhanden, aber streng genommen eine Forderung und keine Grenze. Im Ton noch Luft nach oben. Und dass „Arschloch“ in diesem Buch ein Verhalten ist und keine Person, hätte ich dazusagen können.
-- **M:** Fehlanzeige. Ich bin in die Verlängerung gegangen.
+- **M:** Weitergemacht habe ich. So war das M nur nicht gemeint.
 
 Und merk dir den Trick mit dem Bewirten. Eben ging es noch um ihren Ton. Einen Satz später geht es darum, ob ich faul bin. Der Spieß ist umgedreht, und wer jetzt seine Weingläser aufzählt, hat schon verloren. (Ich weiß. Du hast die Liste ja gelesen.) Besser: „Darüber können wir gern reden. Gerade ging es um den Ton.“
 

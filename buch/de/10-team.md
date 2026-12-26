@@ -52,7 +52,7 @@ Er nickt. „Und woran merk ich, dass du mich brauchst?“
 
 „Dann nimm es dir vorher.“
 
-Drinnen hebt der Schwiegervater das Glas. Er schaut zu Sandra. Er schaut zu Markus. „Schmeckt gut, die Suppe“, sagt er.
+Drinnen hebt der Schwiegervater das Glas. Er schaut zu Sandra, dann zu Markus, der diesmal zurückschaut. „Schmeckt gut, die Suppe“, sagt er.
 
 Gegen neun rutscht ihm dann doch etwas raus, über Kitas. Sandra sagt nichts. Sie reicht Markus den Brotkorb.
 
@@ -108,4 +108,4 @@ Zeit und Ort hatten die beiden schon im Oktober schriftlich geklärt. Da war Dez
 
 Wenn jemand neu dazukommt, ob als neuer Partner, Stiefkind oder Freundin der Tochter: Gib ihm vorab drei Informationen (wer ist wer, was ist das heikle Thema, wo ist das Klo) und eine Aufgabe. Sonst ist es wie am ersten Arbeitstag: Alle sind nett, und keiner sagt dir, wo du sitzt. Wer einen Stapel Teller in der Hand hat, gehört sofort dazu.
 
-Eine Garantie ist das nicht. Wir hatten einmal einen, der hat den Arbeitsvertrag unterschrieben und die komplette Ausstattung bekommen: Arbeitskleidung, nagelneue Schuhe, Helm, Kappe, Regenschirm, Sonnenbrille. Am nächsten Tag war er weg. Handy tot, das Bett in der Unterkunft unberührt. Vermutlich saß er noch am selben Abend im Zug nach Hause. Wir haben ihn nie wieder gesehen. Den Regenschirm auch nicht.
+Eine Garantie ist das nicht. Bei uns in der Arbeit hatten wir einmal einen, der hat den Arbeitsvertrag unterschrieben und die komplette Ausstattung bekommen: Arbeitskleidung, nagelneue Schuhe, Helm, Kappe, Regenschirm, Sonnenbrille. Am nächsten Tag war er weg. Handy tot, das Bett in der Unterkunft unberührt. Vermutlich saß er noch am selben Abend im Zug nach Hause. Wir haben ihn nie wieder gesehen. Den Regenschirm auch nicht.

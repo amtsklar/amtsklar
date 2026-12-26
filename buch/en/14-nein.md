@@ -10,9 +10,9 @@ After the quiche Christmas, I told my wife, "I don't need them. I don't depend o
 
 And I am. I won't be seeing those two for at least two years. Next Christmas we won't even be home. We'll be traveling.
 
-They say there are eight or nine billion people in the world. I haven't counted. I like all of them. I just don't have to get along with every single one. With two of them, I tried. And if those two don't like it, that's their problem, not ours.
+And if those two don't like it, that's their problem, not ours. They say there are eight or nine billion people in the world. I haven't counted. I like all of them. I just don't have to get along with every single one. With two of them, I tried.
 
-At the start of this book, I said I'd like to keep getting invited to Christmas. That's still true. Invited. An invitation is an option, remember, and I'm letting the next couple expire.
+At the start of this book, I said I'd like to keep getting invited to Christmas. That's still true. Invited. An invitation is an option, remember, and I'm letting the next couple expire. It also says up there that you can't get rid of the asshole. True, too. But you don't have to eat with him.
 
 I've already taken the test you're about to take. Have I said clearly what bothers me? You could say that. Did anything change? He grinned.
 
@@ -113,6 +113,6 @@ The kitchen clock. Then a chair scrapes.
 
 Megan takes her hand off the oven door.
 
-He calls back at noon to check on it. He calls back at two. The third time, neither of them mentions the turkey for quite a while.
+He calls back at noon to check on it. He calls back at two. He calls back at four, and neither of them mentions the turkey for quite a while.
 
 He doesn't ask why today. She doesn't say.

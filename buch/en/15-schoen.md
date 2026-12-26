@@ -1,6 +1,6 @@
 # And Now the Good Part: A Holiday You Look Forward To
 
-So far we've been preventing the worst. That's necessary. But nobody irons a shirt for "Nobody cried."
+So far, this book has been damage control. Somebody has to do it. But nobody irons a shirt for "Nobody cried."
 
 ## The Rule of One
 
@@ -120,7 +120,7 @@ Pete folds up the chair and steps onto the curb. He raises one hand to wave her 
 
 Megan backs in. First try.
 
-He looks at the back tire. He looks at the front tire. "Little far from the curb," he says.
+He walks the whole length of the car, bent over, one hand on his back. "Little far from the curb," he says.
 
 She looks at him.
 

@@ -41,7 +41,7 @@ Fifteen people laughed. I looked for a comeback. I'm still looking.
 
 You should know that my wife is the quiet one. She can go a whole evening without saying much. She's not being shy. She's reloading.
 
-The thing is, I loved it. We've been together sixteen years. So only try this with people who love you, and only if you can laugh when it comes back.
+The joke's older than both of us, and she still won with it. The thing is, I loved it. We've been together sixteen years. So only try this with people who love you, and only if you can laugh when it comes back.
 
 ## Species Number 9: You
 
@@ -55,7 +55,7 @@ Somebody's missing from the field guide. Imagine Uncle Pete had written it.
 
 **What may be behind it:** It wanted one nice dinner.
 
-**What it does to me:** I say one thing, and it looks at me like I'm Chapter 4.
+**Caution:** Asks a question and then just waits. Doesn't blink.
 
 **Food:** "Did you get that out of a book?"
 
@@ -69,7 +69,7 @@ Pete would never say that last one, of course, so you'd have to go first.
 
 With other people, we see the behavior. With ourselves, we see the intention. When Greg is late, he's inconsiderate. When you're late, there was traffic. That's been studied, too: we give ourselves more credit for what we meant to do than we give other people, and so we come out ahead, at least in our own eyes.[^intent]
 
-Flip it around for once. Assume Greg hit traffic, too. And with yourself, skip how you meant it and ask how it landed.
+Try it the other way around. Assume Greg hit traffic, too. And with yourself, skip how you meant it and ask how it landed.
 
 ## How to Find Out
 
@@ -95,7 +95,7 @@ That explains it. It doesn't excuse hurting someone. But you can do something wi
 1. **Ask the person who gave you the book:** "Which page did you mean?" Then listen without defending yourself. After that, you get to pick a page, too.
 2. **Tell stories instead of explaining.** Everyone knows your opinion on the state of the world. Probably no one knows what your first day at work was like.
 3. **Say what you need.** "Call me more often." Somebody may be waiting to hear it.
-4. **Apply for an internal transfer.** "What can I take off your hands?" It'll get very quiet. Then you'll be on drinks.
+4. **Apply for an internal transfer.** "What can I take off your hands?" It'll get very quiet. Then somebody will hand you a corkscrew.
 
 And one more thing: people rarely give a book like this to someone they don't care about.
 

@@ -2,7 +2,7 @@
 
 Purebreds are rare. Most people are mutts, and many of them are perfectly fine the rest of the year. The field guide helps with the part that matters most: spotting the pattern **before** you're in it.
 
-The first four come with three things: its **food** (what makes the behavior bigger), a **taming line** (what makes it smaller), and a **new job** (where the same trait would come in handy). You say the taming line calmly, you don't explain it, and then you help yourself to some mashed potatoes. What's behind the behavior is, as always, my best guess.
+Three things matter: its **food** (what makes the behavior bigger), a **taming line** (what makes it smaller), and a **new job** (where the same trait would come in handy). The first four come with all three spelled out. After that, you'll see it yourself. You say the taming line calmly, you don't explain it, and then you help yourself to some mashed potatoes. What's behind the behavior is, as always, my best guess.
 
 ## 1. The Explainer
 
@@ -12,7 +12,7 @@ The first four come with three things: its **food** (what makes the behavior big
 
 **Habitat:** the head of the table, the grill, the comments section.
 
-He watched a video, and now he has a lecture. He can fix the climate, the traffic, and your furnace. He starts with the furnace, because he's standing next to it.
+He watched eleven minutes of a forty-minute video, and now you're getting the other twenty-nine. He can fix the climate, the traffic, and your furnace. He starts with the furnace, because he's standing next to it.
 
 **What may be behind it:** Maybe people used to line up at his desk for advice. Then he retired, and the phone went quiet. Being right is the replacement. So he doesn't hear disagreement as another opinion. He hears, "We don't need you anymore."
 
@@ -20,7 +20,7 @@ He watched a video, and now he has a lecture. He can fix the climate, the traffi
 
 **Taming line:** "No politics today. But I've got a question about our roof."
 
-**New job:** roof inspector. The inspection takes place on site, which is to say, outside.
+**New job:** roof inspector. The roof is outside. He can take as long as he likes.
 
 ## 2. The Needler
 
@@ -107,43 +107,6 @@ Meanwhile you're sitting there with your coffee, feeling like a thief. Guilt tur
 **Taming line:** Not "Can I help?" because a question can be turned down. Say "I'm doing the dishes, you're having some coffee," and have the water running before you finish the sentence.
 
 **New job:** management. She says what goes where, and she doesn't touch a thing. The first half hour will be agony for her.
-
-## Coffee Break
-
-A quick check: If every species so far has made you think of the same person, book a hotel. If one of them made you think of yourself for a second, don't tell anybody. We'll deal with it in Chapter 12, just the two of us.
-
-## Field Notes
-
-Pick **one** person. Not four. If you haven't met yours yet, keep reading and come back. Write down:
-
-1. What exactly do they do? (Not "she's impossible," but "she comments on what I eat.")
-2. When does it happen? (Time, place, blood alcohol level, audience.)
-3. What makes it bigger, and which part of that is mine?
-4. Which taming line will I try?
-
-About number 3: **food is not fault.** The person responsible for a mean remark is the person who makes it. You're only looking for the part you control.
-
-## The Driveway: Megan's Field Notes
-
-One evening in November, Megan writes *Pete* at the top of a page and fills in the four lines.
-
-*He runs down my work.*
-
-*Right when the food finally hits the table. Always when everyone's listening. Never when it's just us.*
-
-She gets stuck on that last part. When was it last just them?
-
-She was sixteen, and it was the church parking lot, Sunday afternoons, in his old truck. Her dad had given up after one lesson. Pete set up two trash cans and taught her to parallel park between them. It took five Sundays. On the third one she flattened a trash can. He got out, looked at it for a while, and got back in.
-
-"Again," he said. That was all. He never raised his voice once.
-
-It doesn't make the crack any better.
-
-*What makes it bigger? Me explaining that it's a real job.*
-
-There's one sentence that would shut him up for good. It's been on the tip of her tongue for more than two years. She doesn't write it down.
-
-*Taming line: I'm not discussing my job today.*
 
 ## 5. The Accountant
 
@@ -243,9 +206,37 @@ If he's good with kids, give him the kids' table, within earshot, on one conditi
 
 Sometimes none of the species fits. Somebody was easygoing all their life, and for the past year they've been suspicious, or rude, or they tell the same story three times in one evening. Skip the taming line and help them get to a doctor. If the change is sudden, within hours, call 911. A change like that can be an illness, and finding out early saves everybody a lot of fights over something the person couldn't help.
 
-## The Driveway: Two Minutes and Thirty-Eight Seconds
+## Field Notes
 
-The evening after she fills out that page, Megan calls him. He picks up on the third try.
+Your turn. Pick **one** person. Not eight. When do they start, what makes it bigger, and which line will you try?
+
+One more thing: **food is not fault.** The person responsible for a mean remark is the person who makes it. You're only looking for the part you control.
+
+(If one of the species made you think of yourself for a second, don't tell anybody. We'll deal with it in Chapter 12, just the two of us.)
+
+## The Driveway: Megan's Field Notes
+
+One evening in November, Megan writes *Pete* at the top of a page.
+
+*He runs down my work.*
+
+*Right when the food finally hits the table. Always when everyone's listening. Never when it's just us.*
+
+She gets stuck on that last part. When was it last just them?
+
+She was sixteen, and it was the church parking lot, Sunday afternoons, in his old truck. Her dad had given up after one lesson. Pete set up two trash cans and taught her to parallel park between them. It took five Sundays. On the third one she flattened a trash can. He got out, looked at it for a while, and got back in.
+
+"Again," he said. That was all. He never raised his voice once.
+
+It doesn't make the crack any better.
+
+*What makes it bigger? Me explaining that it's a real job.*
+
+There's one sentence that would shut him up for good. It's been on the tip of her tongue for more than two years. She doesn't write it down.
+
+*Taming line: I'm not discussing my job today.*
+
+That same night, she calls him. He picks up on the third try.
 
 "Yeah?"
 

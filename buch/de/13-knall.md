@@ -42,7 +42,7 @@ Schau dir noch einmal an, was Katrin in Socken gesagt hat. Was sie getan hat, vo
 
 Bei „Tut mir leid, **wenn** du dich verletzt fühlst“ entschuldigst du dich für die Gefühle des anderen. Bei „Tut mir leid, **aber** du hast angefangen“ gar nicht.
 
-Und dann musst du aushalten, dass vielleicht keiner Hausschuhe holt. Dann stehst du eben noch eine Weile in Socken da. Richtig war es trotzdem.
+Und dann musst du aushalten, dass vielleicht keiner Hausschuhe holt. Dann stehst du eben noch eine Weile in Socken da.
 
 ## Wenn du auf eine Entschuldigung wartest
 
