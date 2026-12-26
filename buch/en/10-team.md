@@ -30,7 +30,7 @@ Two people laugh. Mark, her husband, studies his mashed potatoes like there's go
 
 "I've got a job and two kids, Walt. That joke doesn't work for me." She passes the green beans. Her hand shakes a little.
 
-Nobody says anything until the turnpike. Then Mark says, "You know how he is."
+It's quiet until the turnpike. Then Mark says, "You know how he is."
 
 "I do," says Kim. "I thought I knew how you were."
 

@@ -16,7 +16,7 @@ At the start of this book, I said I'd like to keep getting invited to Christmas.
 
 I've already taken the test you're about to take. Have I said clearly what bothers me? You could say that. Did anything change? He grinned.
 
-But this is about two people. The rest of the table didn't do anything. My wife stuck up for me, and somebody made a point of putting the quiche without bacon in front of me. People like that, you can see on a different day. There are 364 that aren't Christmas.
+But this is about two people. The rest of the table didn't do anything. My wife stuck up for me, and somebody made a point of putting the no-bacon quiche in front of me. People like that, you can see on a different day. There are 364 that aren't Christmas.
 
 ## Before You Cancel
 
@@ -35,7 +35,7 @@ Turning people down is part of my job, and the rule's the same here: early, shor
 
 > "We're staying home this year. We hope you have a wonderful holiday, and we'll call you Thanksgiving morning."
 
-Don't fake the flu. Somebody will show up with soup, and now you're having Thanksgiving in a bathrobe with the very person you were avoiding.
+Don't fake the flu. Somebody will show up with soup, and now you have to cough.
 
 **When they push back:**
 
@@ -67,9 +67,9 @@ Sometimes going no-contact is the healthiest way out, and sometimes it's a door 
 
 And if you're the one somebody cut off: one short message without blame beats ten with it. "I'm thinking of you. You don't have to answer. If you want to talk, I'll listen." Then stick to it. If the person has asked you not to write at all, even that message is one too many.
 
-Almost nobody tells you beforehand that you'll grieve, even when the decision was right. Often you're grieving the mother or father you wish you'd had. Crying on Christmas doesn't mean you have to go back.
+Hardly anyone tells you beforehand that you'll grieve, even when the decision was right. Often you're grieving the mother or father you wish you'd had. Crying on Christmas doesn't mean you have to go back.
 
-And they'll send messengers. Your brother, your aunt, your dad: "She doesn't mean it. Just call her." The line for this: "I know you mean well. This is between her and me. I don't want to put you in the middle."
+And if they send a messenger ("Just call her"): "I know you mean well. This is between her and me."
 
 ## When It's Not About Manners Anymore
 
@@ -93,7 +93,7 @@ On March 9, a Tuesday, Pete's phone rings. He picks up on the first ring.
 
 "How long does what take?"
 
-"I'm making a turkey."
+"I've got a turkey in the oven."
 
 "It's March."
 

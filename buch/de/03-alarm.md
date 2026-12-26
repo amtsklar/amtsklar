@@ -12,7 +12,7 @@ Lena bringt den Kartoffelsalat. Peter sagt: „Mit Brühe wär's einer. Aber zwi
 
 **In Peter:** *Das war doch lustig. Warum lacht keiner? Früher haben sie gelacht. Und da gehört Brühe dran. Da war immer Brühe dran. „Überhaupt keine Ahnung.“ Vor dem Kleinen sagt sie das. Vierzig Jahre hab ich gearbeitet, und dann keine Ahnung. Alle schauen mich an. Ich muss hier raus. Warum ist der verdammte Stuhl so laut?*
 
-Zwei Leute, die sich beide klein fühlen. Und beide sind sicher, dass der andere gerade der Große ist.
+Zwei Leute fühlen sich klein, und jeder hält den anderen für den Großen.
 
 Quitt sind sie deshalb nicht. Peter hat angefangen, und sein Spruch war gemein. Aber wer ahnt, dass in dem Lauten ein Beschämter sitzt, hat eine halbe Sekunde Vorsprung.
 
@@ -32,13 +32,9 @@ Besonders schnell ist er, wenn man **vor anderen beurteilt wird** und nichts dag
 
 Seinen Chef hat Peter übrigens nie angeschrien. Den Wachmann kann man also erziehen. Merk dir das für den Moment, in dem jemand sagt: „Ich bin halt so.“
 
-## Und alle, die nur dabeisitzen?
+An Gerdas Tisch hatte jeder einen. Der von Lena griff an. Der von Peter flüchtete, ohne Mantel. Der von Gerda bot Würstchen an. Die anderen erstarrten und sahen eine Garderobe an, bis auf Emil, der war fünf und wollte etwas wissen.
 
-Du hast nichts geworfen und niemanden angeschrien. Trotzdem klopft dein Herz bis in die Ohren. Alarm steckt an, sogar beim Zuschauen.[^mitstress] An Gerdas Tisch hatte jeder einen Wachmann. Der von Lena griff an, der von Peter flüchtete, ohne Mantel. Und die anderen acht? Gerda bot Würstchen an. Der Rest erstarrte und sah eine Garderobe an.
-
-Das Erstarren nehmen sich viele übel: „Warum hab ich nichts gesagt?“ Du hast das nicht beschlossen. Dein Körper stand auf der Bremse.[^starre]
-
-Der gute Satz kommt dann unter der Dusche. Da ist die Professorin wieder frei, und sie hört nicht mehr auf. Nachts um drei hältst du die perfekte Rede, Peter ist sprachlos, und sogar Oma nickt. Am nächsten Morgen schreist du jemanden an, der die falschen Brötchen geholt hat.[^gruebeln] Erzähl die Sache lieber einmal einer Person statt siebenmal der Zimmerdecke.
+Bist du auch einmal erstarrt? Du hast das nicht beschlossen. Dein Körper stand auf der Bremse.[^starre] Der gute Satz kommt dann unter der Dusche, und nachts um drei hältst du die perfekte Rede. Peter ist sprachlos, und sogar Oma nickt.[^gruebeln]
 
 ## Dieselben vierzig Sekunden, dritter Versuch
 
@@ -78,7 +74,7 @@ Und wenn es doch brennt, weil jemand droht, schlägt oder dir Angst macht, gilt 
 
 Auf See misst man den Wind in Beaufort, von 0 bis 12. Denn „ganz schön windig“ ist keine Auskunft. Und an Bord gilt: Segel kleiner machen, sobald du zum ersten Mal daran denkst. Wer wartet, bis alle dafür sind, macht es im Sturm.
 
-Für Esstische fehlte so eine Skala bisher.
+Am Esstisch sagt man stattdessen: „Ist doch gemütlich.“
 
 | Stärke | Heißt | Woran du es merkst |
 |---|---|---|
@@ -95,6 +91,6 @@ Bis 4 isst du weiter. Ab 5 wechselst du das Thema. Ab 7 keine Witze mehr, nur ku
 
 Das geht auch zu zweit. Einer murmelt „neun“, der andere holt die Mäntel.
 
-(Peters Stuhl ist umgekippt. Wer einen wirft, wer droht oder schlägt, steht nicht auf der Skala. Das ist kein Wetter. Das macht jemand.)
+(Peters Stuhl ist umgekippt. Wer einen wirft, droht oder schlägt, steht nicht auf der Skala. Das ist kein Wetter. Das macht jemand.)
 
 Und wann ist der Sturm vorbei? Später, als alle glauben. Zehn Minuten frische Luft reichen, um wieder am Tisch zu sitzen. Zum Aussprechen reichen sie nicht.

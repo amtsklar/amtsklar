@@ -26,6 +26,8 @@ Du brauchst kein Dutzend Techniken. Du brauchst eine, die noch funktioniert, wen
 >
 > **M**ach weiter
 
+Ist dir das heute zu viel, dann nimm nur das H: ein Satz, notfalls dreimal derselbe. Alles andere in diesem Buch ist Zubehör.
+
 ## Z: Zeit nehmen
 
 Der erste Satz, der dir einfällt, ist fast immer der falsche und leider auch der lustigste.
@@ -36,7 +38,7 @@ Auf dem Boot heißt das Beidrehen. Man stellt das Vorsegel absichtlich falsch he
 
 Klingt albern, hört aber keiner: Sprich dich dabei im Kopf mit deinem Namen an. Nicht „Warum trifft mich das immer?“, sondern „Ruhig, Martin.“ Oder: „Okay, Sabine, was ist jetzt klug?“ Du redest dann mit dir wie mit einem Freund, und zu Freunden ist man meistens klüger.
 
-Beides ist im Labor untersucht: Gefühle zu benennen und sich selbst beim Namen zu nennen kann den inneren Alarm leiser stellen.[^label]^,^[^name]
+Im Labor wird der Alarm davon leiser, von beidem.[^label]^,^[^name]
 
 ## A: Anerkennen
 
@@ -47,11 +49,7 @@ Anerkennen heißt **nicht** zustimmen. Es heißt: zeigen, dass du gehört hast.
 - „Du machst dir Sorgen, oder?“
 - „Früher war das einfacher, stimmt.“
 
-Rede dabei wie du und nicht wie eine Fortbildung.
-
-Das fühlt sich falsch an, weil du gerade recht hast. Mach es trotzdem. Wer sich nicht gehört fühlt, wird lauter.
-
-Und es lohnt sich: Wer zeigt, dass er zugehört hat, gilt als angenehmer und überzeugt sogar eher.[^offen]
+Rede dabei wie du und nicht wie eine Fortbildung. Es fühlt sich falsch an, weil du gerade recht hast. Mach es trotzdem: Wer sich nicht gehört fühlt, wird lauter. Und wer zeigt, dass er zugehört hat, überzeugt sogar eher.[^offen]
 
 Zwei Dinge gehören hier nicht hin: Sarkasmus („Ja, du Armer“) und das Wort „aber“. „Ich versteh dich, aber“ heißt übersetzt: Ich versteh dich nicht. Mach einen Punkt.
 
@@ -103,7 +101,7 @@ Mehr reden die zwei erst einmal nicht. Es geht gut bis 19.40 Uhr. Da sagt er que
 
 Es stimmt. Es ist eine sehr gute Geschichte. Onkel Peter erzählt sie besser als Oma, und das weiß er auch. Er hält es ungefähr zwei Sätze lang aus, dann übernimmt er.
 
-Dass er gerade versetzt worden ist, merkt er gar nicht.
+Versetzung um 19.41 Uhr. Er hat nichts gemerkt.
 
 ## Und wenn Peter nicht aufhört?
 

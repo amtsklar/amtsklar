@@ -123,7 +123,7 @@ Megan doesn't say anything. She's afraid he'll stop.
 
 She can hear his kitchen clock.
 
-So here it is, the sentence. For almost three years, she would have said it to win. She waits until she wouldn't.
+For almost three years, she would have said it to win. She waits until she wouldn't.
 
 "I wrote Carol's. The one Linda read. Linda asked me to. We were going to tell you right after. And then after kept moving."
 

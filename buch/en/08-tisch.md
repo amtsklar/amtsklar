@@ -74,7 +74,7 @@ That was honest. It just wasn't a boundary. It was a health inspection.
 
 **For everybody else at the table:** If you see someone being pushed, slide the water over and change the subject. And if you know what somebody eats, put it in front of them, and leave it there. I have my reasons for bringing this up.
 
-## 4 to 6. Babies, Parenting, Money
+## 4 to 6. Babies, Parenting, Grandma's House
 
 "So when's baby number two?" asks Uncle Jim. He asks it reaching for a roll, the way you'd ask if it's still raining.
 
@@ -144,7 +144,7 @@ If it gets physical, don't step in between. Get the kids out and call 911.
 
 ## Getting Out the Door
 
-There are two American ways to leave a family dinner, and you should know both.
+There are two American ways to leave a family dinner, and one of them is Irish.
 
 **The Midwest goodbye.** You slap your knees and say "Welp." This starts a process. There's the goodbye in the living room, the goodbye in the hallway, the leftovers, the goodbye on the porch, and finally one through the car window, with the engine running. Allow forty-five minutes. A lot of fights start in the hallway, when everybody has their coat on and figures there's nothing left to lose. So hug the difficult one *first*, in the living room, while there are still witnesses and pie.
 
@@ -162,7 +162,7 @@ Then Eli, who's six now, looks out the window, at the driveway, at all the cars,
 
 "Uncle Pete? Did you park on the street so you can leave when you get mad?"
 
-Nobody's chewing anymore. Linda takes a breath, probably for stuffing. Greg feels for his car keys. Megan feels her mouth opening to cover it up with something nice, quick. She closes it again. *Feet. Breathe out.*
+The chewing has stopped. Linda takes a breath, probably for stuffing. Greg feels for his car keys. Megan feels her mouth opening to cover it up with something nice, quick. She closes it again. *Feet. Breathe out.*
 
 Pete's ears are red. He has an answer ready. Everybody watches him not use it.
 

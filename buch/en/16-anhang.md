@@ -108,6 +108,5 @@ One popular claim is missing on purpose, because it didn't hold up: that every e
 [^prefrontal]: Arnsten, A. F. T. (2009). Stress Signalling Pathways That Impair Prefrontal Cortex Structure and Function. *Nature Reviews Neuroscience* 10(6), 410–422.
 [^judged]: Dickerson, S. S., & Kemeny, M. E. (2004). Acute Stressors and Cortisol Responses. *Psychological Bulletin* 130(3), 355–391. A review of 208 lab studies.
 [^shame]: Tangney, J. P., et al. (1992). Shamed Into Anger? *Journal of Personality and Social Psychology* 62(4), 669–675. The participants were college students; the link was with indirect, not direct, hostility.
-[^contagion]: Engert, V., et al. (2014). Cortisol Increase in Empathic Stress. *Psychoneuroendocrinology* 45, 192–201. 211 observers; 40 percent among couples, 10 percent among strangers.
 [^freeze]: Roelofs, K. (2017). Freeze for Action. *Philosophical Transactions of the Royal Society B* 372, 20160206.
 [^brooding]: Bushman, B. J., et al. (2005). Chewing on It Can Chew You Up. *Journal of Personality and Social Psychology* 88(6), 969–983.

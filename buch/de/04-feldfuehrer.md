@@ -50,7 +50,7 @@ Vermutlich hat sie nie gelernt, offen zu sagen, was sie stört, oder es hat nie 
 
 Eine Stichelei lebt davon, dass niemand sie ausspricht. Wer sie erklären muss, steht entweder dazu oder rudert zurück.
 
-**Und wenn sie sagt „Sei doch nicht so empfindlich!“:** „Doch, bei dem Thema schon. Lass es bitte.“
+**Und wenn sie sagt „Sei doch nicht so empfindlich!“:** „Doch, bei dem Thema schon. Darüber rede ich nicht.“
 
 **Neue Stelle:** Schlusskontrolle, bevor die Gäste kommen. Sie sieht jeden Fleck auf jedem Glas. Lass sie ihn finden, solange er noch auf dem Glas ist und nicht auf dir.
 
@@ -110,7 +110,7 @@ Du sitzt inzwischen mit deinem Kaffee da und fühlst dich wie ein Dieb. Aus der 
 
 ## Kurze Kaffeepause
 
-Hast du bisher bei jeder Art an dieselbe Person gedacht, dann ist sie vielseitiger, als du dachtest. Hast du bei einer Art kurz an dich gedacht, dann sag es keinem. Das klären wir in Kapitel 12, unter uns.
+Hast du bisher bei jeder Art an dieselbe Person gedacht, dann trink aus. Es kommen noch vier. Hast du bei einer Art kurz an dich gedacht, dann sag es keinem. Das klären wir in Kapitel 12, unter uns.
 
 ## Feldnotiz
 

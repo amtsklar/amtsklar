@@ -2,7 +2,7 @@
 
 You know the moment. The remark lands, the forks stop, and your ears get hot. Now it's not about the topic anymore, it's about how you look.
 
-Back in 1955, the sociologist Erving Goffman called this "face": the image of ourselves we try to keep up in front of others. So eleven people at a table means eleven faces at risk. Everybody's guarding their own, and usually everybody else's, too.[^face]
+Back in 1955, the sociologist Erving Goffman called this "face": the image of ourselves we try to keep up in front of others. So ten people at a table means ten faces at risk. Everybody's guarding their own, and usually everybody else's, too.[^face]
 
 **People who are about to lose face rarely back down. Mostly, they double down.**
 

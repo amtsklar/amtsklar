@@ -32,7 +32,7 @@ Better: **one name, one job, one time.**
 
 - "Greg, you're on drinks. Here by eleven, please."
 - "Megan and Josh, you're on dishes after dinner."
-- "Mom, you're in charge of the stuffing. Nobody makes it like you."
+- "Mom, you're in charge of the stuffing. Yours is the only one that gets finished."
 
 And now the hard part: **let them do it their way.** If you follow Greg around because he bought the wrong ginger ale, you've got the job back and you'll never get Greg back.
 
@@ -50,7 +50,7 @@ Denise gives it ten minutes. Then she stops asking whether and starts asking whi
 
 Gary takes the gravy.
 
-At one, the turkey's done. At one thirty, Gary's still at the stove. He's got four pans going and he won't let anyone taste. At two, eleven people sit down to cold turkey and the best gravy of their lives.
+At one, the turkey's done. At one thirty, Gary's still at the stove. He's got four pans going and he won't let anyone taste. At two, nine people sit down to cold turkey and the best gravy of their lives.
 
 And for the first time in years, Gary doesn't give it a grade. He's too busy checking everybody's plate to see if they're leaving any.
 
@@ -66,7 +66,7 @@ Soup and bread is a holiday. Store-bought pie on a nice plate is homemade. And y
 
 ## If You're the Martyr
 
-(Women don't have a monopoly on this.)
+(Men, too. The sigh is just lower.)
 
 You've been saying what you need for years. Nobody hears it. So you do it yourself, because otherwise it doesn't happen, and because it always happens, everyone thinks it happens by itself. Every company has somebody like that. Everybody finds out who it is on that person's first day of vacation.
 

@@ -12,7 +12,7 @@ On a boat, you talk through the docking before you're in the harbor. Who takes w
 
 About question 1, a word from the stock market. An option is the right to do something, not the obligation. So is an invitation. And you're allowed to let either one expire.
 
-As for question 3: shorter is often better. Nobody has ever said, "That was lovely, but I wish we'd had one more day of not speaking to each other."
+As for question 3: shorter is often better. I have yet to hear anyone say, "That was lovely, but I wish we'd had one more day of not speaking to each other."
 
 And if there's something old in the room, the inheritance, caring for Mom and Dad, the loan, take it out of the holiday: "I want to talk with you about the house, just not on Christmas. Does January 10 work?"
 
@@ -92,7 +92,7 @@ Forty-one messages, and the potatoes are still an open position. So don't ask th
 
 ## Two Weeks Out: Two Phone Calls
 
-**The easy one.** Every family has at least one person who rolls their eyes at the same moment you do. Call them, and agree on who steps in for whom. You'll need a **code phrase** for "rescue me." "Have you seen my keys?" is good. "Mayday" is not.
+**The easy one.** Every family has at least one person who rolls their eyes at the same moment you do. Call them, and agree on who steps in for whom. You'll need a **code phrase** for "rescue me." "Have you seen my keys?" is good. Just not in front of Greg. He'll go move his car.
 
 **The hard one.** The whole family talks **about** Uncle Pete, and hardly anyone talks **to** him. Yet a phone call beforehand is so much easier than a line in front of an audience:
 

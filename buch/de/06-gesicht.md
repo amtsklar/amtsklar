@@ -2,7 +2,7 @@
 
 Du kennst den Moment. Der Spruch sitzt, alle kauen plötzlich sehr gründlich, und deine Ohren werden heiß. Jetzt geht es nicht mehr um die Sache. Jetzt geht es darum, wie du dastehst.
 
-Der Soziologe Erving Goffman hat dieses „Gesicht“ schon 1955 beschrieben: das Bild von uns, das wir vor anderen aufrechterhalten wollen. Sitzen elf Leute am Tisch, sind also elf Gesichter in Gefahr. Jeder passt auf seines auf und meistens auch auf das der anderen.[^gesicht]
+Der Soziologe Erving Goffman hat dieses „Gesicht“ schon 1955 beschrieben: das Bild von uns, das wir vor anderen aufrechterhalten wollen. Sitzen zehn Leute am Tisch, sind also zehn Gesichter in Gefahr. Jeder passt auf seines auf und meistens auch auf das der anderen.[^gesicht]
 
 Die wichtigste Regel dazu: **Wer sein Gesicht zu verlieren droht, gibt selten nach. Meistens legt er nach.**
 
@@ -52,7 +52,7 @@ Stille. Jürgen hat mit einem Gegenschlag gerechnet und steht jetzt mit erhobene
 
 Hat er. Eine halbe Stunde später sitzen zwei erwachsene Männer in der Einfahrt im Auto, fahren nirgendwohin und vergleichen Stufe zwei mit Stufe drei.
 
-Erst der wahre Teil, dann die Grenze, dann ein Ausgang. Das „Na also!“ hat Tom sich verkniffen.
+Erst der wahre Teil, dann die Bitte, dann ein Ausgang. Das „Na also!“ hat Tom sich verkniffen.
 
 Hast du gerade kein Auto da, geht auch: „Vielleicht hast du es anders gemeint.“ Schau, wie schnell er zugreift: „Nein, nein, ich mein ja nur die *Farbe*.“ Du musst es nicht glauben. Kommt derselbe Spruch wieder, ist die Tür zu. Und wer dich Jahr für Jahr erniedrigt, bekommt gar keine Brücke. Da reicht „Nein, so nicht“, und dann gehst du.
 

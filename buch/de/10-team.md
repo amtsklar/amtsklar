@@ -78,9 +78,9 @@ Vielleicht redet sie nie mit ihm. Deine Aufgabe wird es trotzdem nicht.
 
 ## Übergabe, 14 Uhr, vor der Haustür
 
-Zweiter Feiertag. Auf der einen Seite der Fußmatte steht Kathrin, auf der anderen ihr Ex-Mann Sven. Dazwischen steht Ida, sieben, mit Rucksack.
+Zweiter Feiertag. Auf der einen Seite der Fußmatte steht Miriam, auf der anderen ihr Ex-Mann Sven. Dazwischen steht Ida, sieben, mit Rucksack.
 
-Kathrin hat auf der Fahrt drei Sätze vorbereitet. Im ersten kommt der Unterhalt vor. Im zweiten seine Mutter.
+Miriam hat auf der Fahrt drei Sätze vorbereitet. Im ersten kommt der Unterhalt vor. Im zweiten seine Mutter.
 
 „Hallo“, sagt sie. „Hier ist der Rucksack. Schöne Feiertage.“
 
@@ -90,15 +90,15 @@ Sven wartet. „Ist das alles?“
 
 Zwei Tage später zieht Ida im Flur die Schuhe aus.
 
-„War's schön?“, fragt Kathrin.
+„War's schön?“, fragt Miriam.
 
 „Ja.“
 
-Kathrin hätte da noch ein paar Fragen. Zum Beispiel, ob er wieder den ganzen Tag telefoniert hat. Sie hängt den Rucksack auf.
+Miriam hätte da noch ein paar Fragen. Zum Beispiel, ob er wieder den ganzen Tag telefoniert hat. Sie hängt den Rucksack auf.
 
 „Papa hat auch nur gefragt, ob's schön war“, sagt Ida. „Ihr seid ganz schön langweilig geworden.“
 
-„Danke“, sagt Kathrin.
+„Danke“, sagt Miriam.
 
 Zeit und Ort hatten die beiden schon im Oktober schriftlich geklärt. Da war Dezember noch weit weg, und sie waren großzügiger.
 

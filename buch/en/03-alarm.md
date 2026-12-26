@@ -2,7 +2,7 @@
 
 Back to Linda's dining room, last year, 4:52 p.m. A minute ago the question was whether you roast a turkey at 325 or 350. Now there's a man in the driveway with his headlights on.
 
-Nobody leaves like that over twenty-five degrees. Two alarm systems went off: one in Pete and one in Megan.
+Twenty-five degrees doesn't do that. Two alarm systems went off: one in Pete and one in Megan.
 
 ## The Same Forty Seconds, Told Twice
 
@@ -12,7 +12,7 @@ Here's last year again, right before the storm door. Megan brings out the turkey
 
 **Inside Pete:** *That was funny. Why is nobody laughing? They used to laugh. And it's 325. It was always 325. "No idea." She says that in front of the kids. Forty years I worked, and I have no idea. They're all staring at me. I need to get out of here. Cap. Door. Truck. Why is there a Subaru.*
 
-Two people, one turkey, and each of them is sure the other one's winning.
+Each of them is sure the other one's winning.
 
 That doesn't make it fifty-fifty. Pete started it, and his crack was mean. But if you know there may be an embarrassed person inside the loud one, you've got a half-second head start.
 
@@ -32,13 +32,9 @@ He's quickest when you're being **judged in front of other people** and can't do
 
 Pete never yelled at his boss, by the way. So the guard can be trained. Hang on to that for the moment somebody says, "That's just who I am."
 
-## What About Everybody Else at the Table?
+Everyone at Linda's had one. Megan's attacked. Pete's ran, as far as Greg's Subaru. Linda's offered stuffing. The rest froze, forks in the air, in the headlights. Except Eli's. Eli was five, and he had a question.
 
-You didn't throw anything, and you didn't yell at anyone. Your heart is pounding in your ears anyway. Alarm is contagious, even if you're only watching.[^contagion] At Linda's, everyone had a guard, and every guard did something different. Megan's attacked. Pete's ran, as far as Greg's Subaru. Linda's offered stuffing. The rest froze, forks in the air, in the headlights.
-
-Freezing is the one people hold against themselves: "Why didn't I say anything?" You didn't decide not to. Your body hit the brakes without asking.[^freeze]
-
-Then the good line shows up in the shower. The professor's loose, and now she won't stop. At three in the morning you're giving the perfect speech, Pete is speechless, and even Grandma nods. And at breakfast you yell at somebody who bought the wrong coffee creamer.[^brooding] Tell one person, once. The ceiling has heard it.
+Ever frozen like that? You didn't decide to. Your body hit the brakes without asking.[^freeze] The good line shows up later, in the shower, and at three in the morning you're giving the perfect speech. Pete is speechless. Even Grandma nods.[^brooding]
 
 ## The Same Forty Seconds, Take Three
 
@@ -66,7 +62,7 @@ Let's run it again. Pete's on his feet, and this time everybody wants to help.
 >
 > *(Let him. Don't grab his arm, don't follow him. Greg, go move your car.)*
 
-Nobody gets to pick their first reaction. Everybody gets to pick the second one, Pete included.
+You don't get to pick your first reaction. You do get to pick the second one, and so does Pete.
 
 Maybe he still leaves. But he leaves slower, he takes his glasses, and he gets out of the driveway.
 
@@ -78,7 +74,7 @@ And if somebody threatens, hits, or scares you, your alarm is right. Get yoursel
 
 Hurricanes get a number, so people know when to board up the windows. They even get a name. At Linda's, it's "the Turkey Thing."
 
-Dining rooms never had a scale.
+Dining rooms get "Well, isn't this nice."
 
 | Level | What you'll notice |
 |---|---|

@@ -24,6 +24,8 @@ You don't need twenty techniques. You need one that still works when your pulse 
 >
 > **E**xit the topic (or the room)
 
+If that's too much for tonight, just take the M: one line, up to three times, same words. Everything else in this book is accessories.
+
 ## T: Take a Beat
 
 The first comeback that pops into your head is almost always the wrong one and, unfortunately, the funniest.
@@ -34,7 +36,7 @@ Sailors call this heaving to. You set the jib, the little sail up front, on the 
 
 This next part sounds silly, but nobody can hear it: use your own name. Not "Why does this always get to me?" but "Easy, Dave." Or: "Okay, Sarah, what's the smart move here?" Now you're talking to yourself the way you'd talk to a friend, and most of us are wiser with our friends.
 
-Both have been tested in the lab: putting feelings into words and calling yourself by name can turn the inner alarm down.[^label]^,^[^name] Granted, the lab wasn't a dinner table. But trying it costs you two seconds.
+In the lab, both of them can turn the inner alarm down.[^label]^,^[^name] Granted, the lab wasn't a dinner table.
 
 ## A: Acknowledge
 
@@ -45,11 +47,7 @@ Acknowledging does **not** mean agreeing. It means showing that you heard.
 - "You're worried, huh?"
 - "It was simpler back then, no question."
 
-Talk like yourself. If you've never said "I hear you" in your life, don't start with Uncle Pete. He'll think you're selling something.
-
-This feels wrong, because you happen to be right. Do it anyway. People who don't feel heard get louder.
-
-It even helps your case: people who show they're taking the other side seriously are easier to talk to, and more persuasive.[^open]
+Talk like yourself. If you've never said "I hear you" in your life, don't start with Uncle Pete. This feels wrong, because you happen to be right. Do it anyway. People who don't feel heard get louder. And people who show they're listening are more persuasive, too.[^open]
 
 Two things don't belong here: sarcasm ("Oh, poor you") and the word "but." "I hear you, but" translates to: I don't hear you. Stop at the period.
 
@@ -103,8 +101,6 @@ That's it for almost three hours. At 4:40 the food finally hits the table, late 
 
 It's true. It's a very good story. Uncle Pete tells it better than Grandma, and he knows it. He holds out for about two sentences, then he takes over.
 
-A minute ago he was the critic. Now he's the entertainment.
-
 ## What If Pete Won't Quit?
 
 Not everybody gives up after two sentences. It could just as easily have gone like this:
@@ -117,7 +113,7 @@ Not everybody gives up after two sentences. It could just as easily have gone li
 
 **Megan:** *(stands up, takes two plates)* "I'll be in the kitchen. Who wants coffee?"
 
-Three times is enough. After that you don't talk anymore, you **move**. If he keeps going, he keeps going without you. If it starts all over after coffee, get your coat, say thank you, and go home. Your partner wants to stay? Then one of you goes now and the other one follows. Work that out beforehand, including who's staying sober to drive. And let Pete have the last word. You have the car keys.
+Three times is enough. After that you don't talk anymore, you **move**. If he keeps going, he keeps going without you. If it starts all over after coffee, get your coat, say thank you, and go home. If your partner wants to stay, one of you goes now and the other one follows. Work that out beforehand, including who's staying sober to drive. And let Pete have the last word. You have the car keys.
 
 ## The Quiche Again, This Time with the Formula
 

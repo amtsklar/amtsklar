@@ -127,6 +127,5 @@ Eine beliebte Behauptung fehlt absichtlich, weil sie sich nicht belegen ließ: d
 [^stirn]: Arnsten, A. F. T. (2009): Stress Signalling Pathways That Impair Prefrontal Cortex Structure and Function. *Nature Reviews Neuroscience* 10(6), 410–422.
 [^bewertung]: Dickerson, S. S. & Kemeny, M. E. (2004): Acute Stressors and Cortisol Responses. *Psychological Bulletin* 130(3), 355–391. Auswertung von 208 Laborstudien.
 [^scham]: Tangney, J. P. u. a. (1992): Shamed Into Anger? *Journal of Personality and Social Psychology* 62(4), 669–675. Befragt wurden Studierende; der Zusammenhang galt für indirekte, nicht für offene Feindseligkeit.
-[^mitstress]: Engert, V. u. a. (2014): Cortisol Increase in Empathic Stress. *Psychoneuroendocrinology* 45, 192–201. 211 Zuschauende; bei Paaren 40 Prozent, bei Fremden 10 Prozent.
 [^starre]: Roelofs, K. (2017): Freeze for Action. *Philosophical Transactions of the Royal Society B* 372, 20160206.
 [^gruebeln]: Bushman, B. J. u. a. (2005): Chewing on It Can Chew You Up. *Journal of Personality and Social Psychology* 88(6), 969–983.

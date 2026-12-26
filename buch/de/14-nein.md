@@ -35,7 +35,7 @@ Absagen gehört zu meinem Beruf, und die Regel ist hier dieselbe: früh, kurz, f
 
 > „Wir feiern dieses Jahr zu Hause. Wir wünschen euch ein schönes Fest und melden uns am ersten Feiertag.“
 
-Erfinde keine Grippe. Sonst steht Tante Gerda mit Hühnersuppe vor der Tür, und du feierst Weihnachten im Bademantel mit genau den Leuten, denen du entkommen wolltest.
+Erfinde keine Grippe. Sonst steht Tante Gerda mit Hühnersuppe vor der Tür, und du musst husten.
 
 **Wenn Druck kommt:**
 
@@ -69,7 +69,7 @@ Bist du selbst die Person, zu der jemand den Kontakt abgebrochen hat, dann ist e
 
 Kaum jemand sagt einem vorher, dass man trauert, auch wenn die Entscheidung richtig war. Oft trauert man um die Mutter oder den Vater, den man gern gehabt hätte. Dass du an Weihnachten weinst, heißt nicht, dass du zurückmusst.
 
-Rechne außerdem mit Boten. Der Bruder, die Tante, der Vater: „Sie meint es doch nicht so. Ruf sie halt an.“ Der Satz dafür: „Ich weiß, dass du es gut meinst. Das ist eine Sache zwischen ihr und mir, und ich will dich da nicht hineinziehen.“
+Und wenn jemand als Bote kommt („Ruf sie halt an“): „Ich weiß, dass du es gut meinst. Das ist eine Sache zwischen ihr und mir.“
 
 ## Wenn es nicht mehr um Benehmen geht
 

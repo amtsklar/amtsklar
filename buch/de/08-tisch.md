@@ -10,7 +10,7 @@ In einer Umfrage von 2023 sagten 27 Prozent: „In meiner Familie können wir ü
 
 Sag es deshalb vorher: „Bei uns ist der Tisch heute politikfreie Zone. Wer diskutieren will: Der Balkon hat drei Grad und Nieselregen und ist frei.“
 
-Peter versteht irgendwann einen Wink. Dieter nicht. Einen Dieter gibt es in vielen Familien, er heißt nur überall anders:
+Peter versteht irgendwann einen Wink. Dieter hält ihn für ein Gegenargument:
 
 > **Dieter:** „Leute wie du machen dieses Land kaputt.“
 >

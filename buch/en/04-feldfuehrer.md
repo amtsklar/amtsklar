@@ -74,7 +74,7 @@ He may be stepping right on something he knows nothing about. You're allowed to 
 >
 > **Him:** "Mine? …Huh. I'd have to think."
 
-Let him think. Nobody's asked him in years.
+Let him think. It's been years since anyone asked.
 
 **Food:** any answer with a date in it.
 
@@ -209,7 +209,7 @@ Last year it was leggings. The year before that, essential oils. Her brother doe
 
 Don't buy one to be nice. You won't close the sale. You'll open an account. Try "I don't mix family and money. But how are *you* doing?" Then wait, because the second half is the real question. She's selling to family because family is who's left.
 
-And next year, put her in charge of getting eleven relatives to commit to a date. If anybody can close that, it's Tammy.
+And next year, put her in charge of getting fourteen relatives to commit to a date. If anybody can close that, it's Tammy.
 
 ## 8. The Comedian at Your Expense
 
@@ -277,4 +277,4 @@ She's about to hang up when he says, "That driveway. Same setup as last year?"
 
 "Hm," says Pete, and suddenly he has something on the stove.
 
-Two minutes and thirty-eight seconds. Afterward, Megan eats half a sleeve of Oreos standing up. Nobody apologized. Nobody said yes, either. Linda counts him in anyway.
+Two minutes and thirty-eight seconds. Afterward, Megan eats half a sleeve of Oreos standing up. There was no apology. There was no yes, either. Linda counts him in anyway.

@@ -146,6 +146,6 @@ So post a different one. A man who's carving the turkey is in no position to com
 - **He has to be better at it than you are.** Otherwise it's detention.
 - **You stay out of it.** Even if the slices come out like paperbacks.
 
-This isn't a reward for bad behavior. A mean remark gets a boundary, and that's Chapter 5. And you don't go job hunting for somebody who scares you. That's what Chapter 14 is for. But an amazing number of annoying people are just in the wrong job.
+This isn't a reward for bad behavior. A mean remark gets a boundary, and that's Chapter 5. But an amazing number of annoying people are just in the wrong job.
 
 So in the field guide, almost every species comes with a suggested transfer.
