@@ -1,6 +1,6 @@
 # Kinder am Tisch: Die Einzigen mit gutem Grund für einen Wutanfall
 
-Sie sind übermüdet und überzuckert, und die Schuhe drücken seit Stunden. Jetzt sollen sie auch noch der Großtante ein Küsschen geben. Angeblich kennt man sich. Da waren sie vier Monate alt.
+Sie sind übermüdet, überzuckert, haben seit Stunden Schuhe an, die drücken, und sollen jetzt der Großtante ein Küsschen geben, die sie zuletzt gesehen haben, als sie noch keine Zähne hatten.
 
 ## Kein Pflichtküsschen
 
@@ -36,19 +36,15 @@ Macht dein Kind um eine bestimmte Person plötzlich einen Bogen, frag später in
 >
 > **19.30 Uhr.** Alle sagen, ich bin müde. Ich bin nicht müde. Ich weine nur, weil die Gabel falsch ist.
 
-Ich lese beruflich Lebensläufe. So genau schreibt kaum jemand: Uhrzeit, Ort, Zeugen. Ich würde sie nehmen.
-
 An der Gabel liegt es nicht. Mia hätte um halb fünf ein Butterbrot gebraucht, zwischendurch eine halbe Stunde draußen und irgendwo ein Zimmer mit einer Decke und einem Hörspiel. Vorspielen ist ein Angebot. Frag vorher, unter vier Augen, und nimm ein Nein als Nein.
 
 Den Bagger kann man üben. „Danke, dass du an mich gedacht hast“ geht mit fünf so gut wie mit fünfzig. Und wenn es trotzdem herausrutscht, lach, denn ehrlicher wird der Abend nicht mehr.
 
-Um halb acht sagst du dann: „Die Kinder sind müde.“ Dagegen kommt nicht einmal das „So“ an. Nutz den Satz, solange sie klein sind.
-
-**Und wenn jemand dein Kind direkt schimpft:** Geh in die Knie und sprich zuerst mit dem Kind. Danach zum Erwachsenen: „Wenn was ist, sag es mir. Ich regle das.“ Und wenn Oma sagt: „Das hätte es bei uns nicht gegeben“, dann gib ihr recht: „Stimmt. Bei uns schon.“ Mehr nicht. Wer jetzt Erziehungsbücher zitiert, bekommt 1974 zurück.
+Um halb acht sagst du dann: „Die Kinder sind müde.“ Einen besseren Abschiedssatz gibt es nicht. Nutz ihn, solange sie klein sind.
 
 ## Wenn die Großen streiten
 
-Kinder merken Streit, lange bevor er laut wird. Schlimm ist für sie nicht jede Meinungsverschiedenheit. Schlimm ist, wenn niemand erklärt, was los ist, und wenn es nie aufhört.
+Kinder merken Streit lange, bevor er laut wird. Schlimm ist für sie nicht jede Meinungsverschiedenheit. Schlimm ist, wenn niemand erklärt, was los ist, und wenn es nie aufhört.
 
 Drei Sätze danach:
 
@@ -64,27 +60,7 @@ Eigentlich gehört an diese Stelle meine schlimme Kindheit. Ich kann nicht liefe
 
 ## Teenager
 
-Verlang von einem Teenager keine Begeisterung. Verhandle die Zeit.
-
-„Zwei Stunden am Tisch“, sagt Linas Mutter. „Ohne Handy. Danach bist du frei.“
-
-„Eine“, sagt Lina. Sie ist sechzehn.
-
-„Eineinhalb.“
-
-„Und für jedes ‚Was macht die Schule?‘ gehen fünf Minuten weg.“
-
-Ihre Mutter überlegt. „Zwei Minuten.“
-
-Sie geben sich die Hand darauf.
-
-Um kurz nach sechs beugt sich ein Onkel über den Tisch. „Na, Lina? Was macht die Schule?“
-
-„Gut“, sagt Lina und schaut ihre Mutter an. Die hält unter dem Tisch zwei Finger hoch.
-
-Um sieben ist sie frei. Ihre Mutter tippt auf die Uhr. Lina winkt ab. Oma erzählt gerade, wie sie mit siebzehn aus dem Fenster gestiegen ist, und sie ist erst auf dem Garagendach.
-
-Das klappt nur, wenn „frei“ auch frei heißt.
+Verlang von einem Teenager keine Begeisterung. Verhandle die Zeit. „Zwei Stunden mit uns am Tisch, ohne Handy. Danach bist du frei.“ Und dann halt dich daran. „Frei“ heißt nicht: noch schnell der Oma den Drucker einrichten.
 
 ## Der Stuhl: Zwischen den Jahren
 
@@ -96,7 +72,7 @@ In der Ecke, in Erwachsenenschrift: *Er will wissen, ob es hält. L.*
 
 Peter sucht einen Stift. Da fehlt ein N.
 
-Er findet einen, schraubt die Kappe ab und liest noch einmal. Dann schraubt er die Kappe wieder zu.
+Er findet einen, schraubt die Kappe ab und schaut das Bild noch einmal an. Dann schraubt er die Kappe wieder zu.
 
 An seinem Kühlschrank ist genau ein Magnet. Unter dem hängt schon der Umschlag vom Finanzamt, den Gerda ihm am ersten Feiertag mitgegeben hat. *HEISS, Peter.*
 

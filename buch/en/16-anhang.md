@@ -1,34 +1,16 @@
-# Emergency Card
-
-*Take a picture, keep it on your phone, read it in the bathroom. You're not catering tonight.*
-
-> **T – Take a beat.** Sip water. Feet on the floor. Breathe out longer than in.
->
-> **A – Acknowledge.** "I get it." (If it was just plain mean, skip this one.)
->
-> **M – Make your line clear.** "I'm not discussing that today." Three times if needed, same words. Then once: "If we stay on this, I'm taking a walk." Then take the walk.
->
-> **E – Exit the topic (or the room).** Ask someone else a question. Clear some plates. Or go.
-
-**When nothing works anymore:** "I need some air. I'll be back in ten minutes."
-
-**When you're scared:** No formula. Get somewhere safe and call 911. Not sure it's safe to leave? National Domestic Violence Hotline: 800-799-7233.
-
-**When you've had it:** "I'm done for today. Thank you for dinner. I'll be in touch."
-
 # Twelve Lines for Every Occasion
 
 **When someone gets a dig in:** "What do you mean by that?" Or: "Want to try that one again?"
 
 **When someone pries:** "I'm keeping that one to myself. How was your vacation?" Or: "Why do you ask?"
 
-**When someone's a know-it-all:** "That's how we do it at our house." Or: "Tell me about it later. Right now I want to eat."
+**When someone knows better:** "That's how we do it at our house." Or: "Tell me about it later. Right now I want to eat."
 
-**When it gets loud:** "I want to hear this. Just not at this volume." Or: "Let's take ten minutes and try this again."
+**When it gets loud:** "I want to hear this. Just not at this volume." Or: "We don't talk about people that way here."
 
 **When you want to leave:** "We're heading out. It was good to see you." Or: "I'd love to take some of that pie with me."
 
-**When it was you:** "Can I start over?" Or: "You're right."
+**When it was you:** "Can I start over?" Or: "You're right." *(The rarest words at any family holiday.)*
 
 # Family Holiday Bingo
 
@@ -36,7 +18,7 @@
 
 | | | |
 |---|---|---|
-| Somebody brought chips. Nice chips. | Somebody says, "I'm just saying." | The turkey is "a little dry" |
+| "You know what that costs now?" | Somebody says, "I'm just saying." | The turkey is "a little dry" |
 | An old grudge, including the year | "So when are you two…?" | Someone is asleep sitting up |
 | A fight about the dishwasher | "You've hardly eaten anything!" | Everyone laughs at the same time |
 
@@ -59,14 +41,12 @@
 
 # Who's Who
 
-- **Grandma:** mother of Linda, Pete, and Megan's dad. Hears everything, unless you need something.
+- **Grandma:** mother of Linda, Pete, and one who got away. Hears everything, unless you need something.
 - **Aunt Linda:** has hosted since 1994.
 - **Uncle Pete:** her brother. Always early. Owns jumper cables.
-- **Carol:** Pete's wife. Once took his phone away.
 - **Megan:** Pete's niece. Her dad is the one who got away.
-- **Josh, Eli, Greg:** Megan's husband, their son, and Josh's divorced brother. Greg also turns up at tables in this book where he has no relatives. He heard there was food.
+- **Josh, Eli, Greg:** Megan's husband, their son, and Josh's divorced brother.
 - **Cousin Barb:** makes the marshmallow thing.
-- **Uncle Ray, Aunt Diane, Warren, Tammy, and the rest:** other families. Possibly yours.
 
 # Where to Get Help
 
@@ -92,6 +72,7 @@ One popular claim is missing on purpose, because it didn't hold up: that every e
 [^steam]: Kjærvik, S. L., & Bushman, B. J. (2024). Meta-analysis of 154 studies with more than 10,000 people. *Clinical Psychology Review*, 109, 102414. doi.org/10.1016/j.cpr.2024.102414
 [^label]: Lieberman, M. D., et al. (2007). Putting feelings into words. *Psychological Science*, 18(5), 421–428.
 [^name]: Kross, E., et al. (2014). Self-talk as a regulatory mechanism. *Journal of Personality and Social Psychology*, 106(2), 304–324.
+[^open]: Yeomans, M., Minson, J., Collins, H., Chen, F., & Gino, F. (2020). Conversational receptiveness. *Organizational Behavior and Human Decision Processes*, 160, 131–148.
 [^ifthen]: Gollwitzer, P. M., & Sheeran, P. (2006). Implementation intentions and goal achievement. *Advances in Experimental Social Psychology*, 38, 69–119. Review of 94 tests.
 [^alc]: Bushman, B. J., & Cooper, H. M. (1990). Effects of alcohol on human aggression. *Psychological Bulletin*, 107(3), 341–354. The main analysis covered male social drinkers only.
 [^turkey]: Chen, M. K., & Rohla, R. (2018). The effect of partisanship and political advertising on close family ties. *Science*, 360, 1020–1024. Political leaning was inferred from home precincts, not asked.
@@ -100,6 +81,7 @@ One popular claim is missing on purpose, because it didn't hold up: that every e
 [^reczek]: Reczek, R., Stacey, L., & Thomeer, M. B. (2023). Parent–adult child estrangement in the United States by gender, race/ethnicity, and sexuality. *Journal of Marriage and Family*, 85(2), 494–517.
 [^ego]: Baumeister, R. F., Smart, L., & Boden, J. M. (1996). Relation of Threatened Egotism to Violence and Aggression. *Psychological Review* 103(1), 5–33.
 [^closeness]: Tesser, A. (1988). Toward a Self-Evaluation Maintenance Model of Social Behavior. *Advances in Experimental Social Psychology* 21, 181–227.
+[^envy]: van de Ven, N., Zeelenberg, M., & Pieters, R. (2009). Leveling Up and Down: The Experiences of Benign and Malicious Envy. *Emotion* 9(3), 419–429.
 [^favorite]: Suitor, J. J., et al. (2009). The Role of Perceived Maternal Favoritism in Sibling Relations in Midlife. *Journal of Marriage and Family* 71(4), 1026–1038.
 [^belong]: Baumeister, R. F., & Leary, M. R. (1995). The Need to Belong. *Psychological Bulletin* 117(3), 497–529.
 [^reactance]: Steindl, C., et al. (2015). Understanding Psychological Reactance. *Zeitschrift für Psychologie* 223(4), 205–214.
@@ -107,4 +89,10 @@ One popular claim is missing on purpose, because it didn't hold up: that every e
 [^intent]: Kruger, J., & Gilovich, T. (2004). Actions, Intentions, and Self-Assessment. *Personality and Social Psychology Bulletin* 30(3), 328–339.
 [^prefrontal]: Arnsten, A. F. T. (2009). Stress Signalling Pathways That Impair Prefrontal Cortex Structure and Function. *Nature Reviews Neuroscience* 10(6), 410–422.
 [^judged]: Dickerson, S. S., & Kemeny, M. E. (2004). Acute Stressors and Cortisol Responses. *Psychological Bulletin* 130(3), 355–391. A review of 208 lab studies.
+[^sleep]: Krizan, Z., & Hisler, G. (2019). Sleepy Anger. *Journal of Experimental Psychology: General* 148(7), 1239–1250. 142 participants.
+[^hunger]: Swami, V., et al. (2022). Hangry in the Field. *PLoS ONE* 17(7), e0269629. A correlation, not proof of cause.
+[^myopia]: Steele, C. M., & Josephs, R. A. (1990). Alcohol Myopia. *American Psychologist* 45(8), 921–933.
 [^shame]: Tangney, J. P., et al. (1992). Shamed Into Anger? *Journal of Personality and Social Psychology* 62(4), 669–675. The participants were college students; the link was with indirect, not direct, hostility.
+[^contagion]: Engert, V., et al. (2014). Cortisol Increase in Empathic Stress. *Psychoneuroendocrinology* 45, 192–201. 211 observers; 40 percent among couples, 10 percent among strangers.
+[^freeze]: Roelofs, K. (2017). Freeze for Action. *Philosophical Transactions of the Royal Society B* 372, 20160206.
+[^brooding]: Bushman, B. J., et al. (2005). Chewing on It Can Chew You Up. *Journal of Personality and Social Psychology* 88(6), 969–983.

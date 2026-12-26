@@ -73,7 +73,7 @@ Weihnachten 2026 ist vorbei. Sinnvoll: jetzt hochladen und mit echten Lesern tes
 >
 > You only see your family on the holidays, and that's exactly when it blows up? This book helps you show up calmer, answer more clearly, and get home earlier. No psychobabble, just lines you can use word for word.
 >
-> - The field guide: eight species of difficult relatives, with cartoons, what's behind them, and taming lines
+> - The field guide: ten species of difficult relatives, with cartoons, what's behind them, and taming lines
 > - Why they're like that: ego, envy, favorites, and the old pecking order
 > - When somebody blows up: what happens in them, what happens in you, and what helps
 > - The TAME formula: four steps, twenty seconds
@@ -82,6 +82,6 @@ Weihnachten 2026 ist vorbei. Sinnvoll: jetzt hochladen und mit echten Lesern tes
 > - Twelve lines for every occasion, a logbook, and an emergency card for the bathroom
 > - And the awkward test: Are you the asshole?
 >
-> With a story that runs through the whole book: Uncle Pete, a slammed storm door, and a pickup that's blocked in by three cars. With 14 cartoons. Just in time for the next holiday.
+> With a story that runs through the whole book: Uncle Pete, a slammed storm door, and a pickup that's blocked in by three cars. With 17 cartoons. Just in time for the next holiday.
 
 **Kategorien:** Ratgeber/Familie & Beziehungen, Humor · **Suchbegriffe:** Familienstreit, Weihnachten Stress, Schwiegereltern, Grenzen setzen, schwierige Verwandte, Geschenk Weihnachten lustig · family holidays, difficult relatives, setting boundaries, in-laws, Thanksgiving survival, funny gift

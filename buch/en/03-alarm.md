@@ -1,8 +1,18 @@
 # When Somebody Blows Up: What Happens in Them, and What Happens in You
 
-Back to Linda's dining room, last year, 4:52 p.m. A minute ago the question was whether you roast a turkey at 325 or 350. Now there's a man in the driveway with his headlights on.
+Back to Linda's dining room, last year, 4:52 p.m. A minute ago the question was whether you roast a turkey at 325 or 350. Now there's a man in the driveway with his brights on.
 
-Twenty-five degrees doesn't do that.
+Nobody leaves like that over twenty-five degrees. Two alarm systems went off: one in Pete and one in Megan.
+
+## In Him: The Guard Locks Up the Professor
+
+Imagine two people working inside your head. There's a **professor**: smart, patient, a little slow. She knows about consequences, context, and the phrase "let it go." And there's a **security guard**: fast, loud, and always on duty. He only has one question: *Danger, or no danger?*
+
+Normally the professor runs the place. Under stress, that changes. Even mild stress that you can't control can quickly slow down the very part of the brain that handles thinking things through and self-control.[^prefrontal] The guard locks the professor in the supply closet and grabs the microphone.
+
+![Inside the head, the security guard has taken the controls while reason sits tied up next to him.](bilder/{L}/zentrale.png)
+
+And what the guard considers danger doesn't have to have teeth. In experiments, the body reacts especially strongly when two things come together: you're being **judged by other people**, and it's **out of your control.**[^judged] In my business, that's called a job interview. But at least there, nobody's supposed to ask when you're having kids.
 
 ## The Same Forty Seconds, Told Twice
 
@@ -12,29 +22,52 @@ Here's last year again, right before the storm door. Megan brings out the turkey
 
 **Inside Pete:** *That was funny. Why is nobody laughing? They used to laugh. And it's 325. It was always 325. "No idea." She says that in front of the kids. Forty years I worked, and I have no idea. They're all staring at me. I need to get out of here. Cap. Door. Truck. Why is there a Subaru.*
 
-Each of them is sure the other one's winning.
+Two people, one turkey, and each of them is sure the other one's winning.
 
 That doesn't make it fifty-fifty. Pete started it, and his crack was mean. But if you know there may be an embarrassed person inside the loud one, you've got a half-second head start.
 
-## It's Not About the 325
+## What Was Already Under There
 
-Under stress, the part of the brain that thinks things through is the very part that slows down.[^prefrontal] That's why your best comeback always shows up while you're brushing your teeth.
+![A small casserole floats above the waterline, with a gigantic iceberg hanging below it.](bilder/{L}/eisberg.png)
 
-And few things stress people as reliably as being **judged in front of others** with no way to stop it.[^judged] In my line of work, that's called a panel interview. At least there you get a bottle of water and a parking pass. Pete got his between the turkey and the green beans, and the panel was his whole family. That's shame, and in a lot of people, shame comes out as a grudge.[^shame]
+The remark is just the tip. The rest was there before anybody sat down: not enough sleep, not enough lunch, and in plenty of families, too much bourbon.[^sleep]^,^[^hunger]^,^[^myopia] (Pete, for the record, was on coffee. Greg wouldn't have moved the cars otherwise.) A two o'clock dinner that's served at five is a safety hazard.
+
+At the very bottom there's **shame.** People who feel exposed want to disappear. If they can't, some of them would like everybody else to.[^shame] You hear a remark about a turkey. He hears something else entirely, and he's not going to tell you what.
 
 **When the reaction is bigger than the reason, it's rarely about the reason.**
 
+He doesn't yell at his boss, by the way. Anyone who can control himself around his boss **can** control himself. Hang on to that for the moment somebody says, "That's just how I am."
+
+## In You: Your Alarm Goes Off, Too
+
+Now for you. You didn't throw anything, and you didn't yell at anyone. Your heart is pounding in your ears anyway.
+
+Alarm is contagious. In one experiment, people simply watched somebody else being put under pressure. In about a quarter of them, the stress hormone went up measurably, too. When it was their own partner, it was 40 percent.[^contagion] If other people's fights make you sick to your stomach, you're not oversensitive. You're related.
+
+Usually one of four programs starts running:
+
+- **Fight:** "Oh yeah? And what about 2011?"
+- **Flight:** You suddenly need to check on the car.
+- **Freeze:** You say nothing and stew for three days.
+- **Appease:** "Oh, it's fine. More gravy?" And you feel like crying.
+
+You don't get to pick. **Freezing** is the one people hold against themselves: "Why didn't I say anything?" Because your body was standing on the brake.[^freeze]
+
+That's why the good line comes to you in the shower. The professor's back on duty. Unfortunately, she doesn't clock out. At three in the morning you're giving the perfect speech, Pete is speechless, and even Grandma nods. It feels like processing, but people who brood get mad faster at the next little thing.[^brooding] The next little thing is your spouse, at breakfast, who bought the wrong coffee creamer. Better to tell one person once than the ceiling seven times. (Unless there were threats or violence. Then keep telling people until somebody helps.)
+
 ## The Same Forty Seconds, Take Three
 
-Pete's on his feet, and this time everybody wants to help.
+![An anger curve shoots up steeply and comes down slowly.](bilder/{L}/kurve.png)
+
+Let's run it again. Pete's on his feet, and this time everybody wants to help.
 
 > **Greg:** "Whoa, whoa. Calm down!"
 >
-> *(Cut. Now he's mad at Greg, too. Again.)*
+> *(Cut. In the history of calming down, that has never been how it started. Again.)*
 >
 > **Josh,** Megan's husband: "Technically, the USDA says…"
 >
-> *(Cut. Josh is right, which is the worst thing you can be at this point.)*
+> *(Cut. The professor can't come to the phone. Every argument goes to the guard, and to him it's an attack.)*
 >
 > **Linda,** quietly: "Pete. Let's take a break."
 >
@@ -48,17 +81,17 @@ Pete's on his feet, and this time everybody wants to help.
 >
 > *(Let him. Don't grab his arm, don't follow him. Greg, go move your car.)*
 
-You don't get to pick your first reaction. You do get to pick the second one, and so does Pete.
+Maybe Pete still leaves. But he leaves slower, he takes his glasses, and he gets out of the driveway.
 
-Maybe he still leaves. But he leaves slower, he takes his glasses, and he gets out of the driveway.
+And you? For yourself, three things are enough: both feet on the floor, three breaths that are longer going out than coming in, and the question of whether something's really on fire or just loud. If the mean line's already on the tip of your tongue, go to the garage fridge. No trip to the garage fridge has ever been questioned.
 
-And you? Ask yourself whether something's really on fire or just loud. If the mean line's already on the tip of your tongue, go to the garage fridge. No trip to the garage fridge has ever been questioned.
+And if something is on fire, because somebody threatens, hits, or scares you, then your alarm is right. Get yourself and the kids to safety and get help. The numbers are in the back.
 
 ## The Family Storm Scale
 
-Hurricanes get a number, so people know when to board up the windows. Dining rooms get "Well, isn't this nice."
+Hurricanes get a number, so people know when to board up the windows. They even get a name. At Linda's, it's "the Turkey Thing."
 
-Hurricanes also get a name. So do dinners, but only afterward. At Linda's, it's "the Turkey Thing."
+But dining rooms never had a scale. Until now.
 
 | Level | What you'll notice |
 |---|---|
@@ -71,12 +104,12 @@ Hurricanes also get a name. So do dinners, but only afterward. At Linda's, it's 
 | **Category 4** | "Fine! Kids, get your shoes on!" |
 | **Category 5** | The driveway. |
 
-Up to a storm warning, keep eating. Category 1, change the subject. Category 2, short sentences, no jokes. Category 3, get some air. Category 4, let them go. Category 5, find out whose Subaru that is.
+Up to a storm warning, keep eating. At Category 1, change the subject. At Category 2, no more jokes, just short sentences. At Category 3, go get some air. At Category 4, let them go, and find out who's blocking the driveway.
 
-It works for couples, too. One of you mumbles "three," and the other one gets the coats.
+And don't wait till everybody agrees it's a storm. By then you're the guy on the Weather Channel, in a parka, holding on to a stop sign.
 
-(Threatening, hitting, and throwing things aren't on the scale. That's not weather. That's somebody doing it. Get yourself and the kids out, and call 911.)
+It works for couples, too. One of you mumbles "two," and the other one gets the coats.
 
-![An anger curve shoots up steeply and comes down slowly.](bilder/{L}/kurve.png)
+(Threatening, hitting, and throwing things aren't on the scale. That's not weather. That's somebody doing it.)
 
-And when is the storm over? Later than anybody thinks. It goes up fast and comes down slow. Ten minutes of fresh air will get you back in your chair. It'll even get you through a ten-second apology. It won't get you through a heart-to-heart. That can wait till Sunday.
+And when is the storm over? Later than anybody thinks. Ten minutes of fresh air will get you back in your chair. It won't get you through a heart-to-heart. Until then, the most anybody has to do is move a car.

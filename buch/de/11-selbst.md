@@ -6,7 +6,7 @@ Du hast bis hierher bei jeder Seite an jemand Bestimmten gedacht. Jetzt eine kur
 
 **Vorweg:** Wenn in deiner Familie ohnehin immer du an allem schuld bist, überspring diesen Test. Grenzen setzen, Abstand halten und verletzt sein macht niemanden zum Arschloch.
 
-Für alle anderen: Zähl, wie oft du „Ja, eigentlich schon“ denkst. „Ja, aber“ zählt auch.
+Für alle anderen: Zähl, wie oft du „Ja, eigentlich schon“ denkst. Das ist kein wissenschaftlicher Test, eher der Spiegel in einer Umkleidekabine.
 
 1. Ich habe schon „War doch nur Spaß“ gesagt, während der andere nicht gelacht hat.
 2. Ich weiß bei mindestens zwei Verwandten genau, was sie falsch machen, und sage es ihnen auch.
@@ -25,7 +25,7 @@ Für alle anderen: Zähl, wie oft du „Ja, eigentlich schon“ denkst. „Ja, a
 
 **7 bis 10:** Das war ehrlich. Deine Familie wird das Ergebnis nicht überraschen. Fang mit einem einzigen Punkt an, am besten mit dem, bei dem du gerade gedacht hast: „Moment, das ist bei mir was anderes.“
 
-Ich habe bei Nummer 10 auch nicht an mich gedacht. Ich habe an zwei gedacht.
+Ich habe bei Nummer 10 übrigens auch nicht an mich gedacht. Ich habe an zwei gedacht.
 
 ## Aus meiner Ehe: Das Tauschgeschäft
 
@@ -41,11 +41,11 @@ Fünfzehn Leute haben gelacht. Ich habe nach einer Antwort gesucht. Ich suche no
 
 Man muss dazu wissen: Meine Frau ist die Ruhigere von uns beiden. Sie sagt lange nichts. Sie lädt.
 
-Gefallen hat es mir trotzdem, sogar sehr. Wir sind seit sechzehn Jahren zusammen.
+Gefallen hat es mir trotzdem, sogar sehr. Wir sind seit sechzehn Jahren zusammen. Nachmachen bitte nur bei Leuten, die dich gernhaben.
 
 ## Art Nummer 9: Du
 
-Im Feldführer fehlt noch jemand. Stell dir vor, Onkel Peter hätte diesen Eintrag geschrieben. Ob du Männchen oder Weibchen bist, war hinter der Kühlschranktür nicht zu erkennen, darum schreibt er „es“.
+Im Feldführer fehlt noch jemand. Stell dir vor, Onkel Peter hätte diesen Eintrag geschrieben.
 
 **Ruf:** „Darüber rede ich nicht. Gibst du mir das Salz?“
 
@@ -63,39 +63,24 @@ Im Feldführer fehlt noch jemand. Stell dir vor, Onkel Peter hätte diesen Eintr
 
 **Zähmsatz:** „Schön, dass du da bist.“
 
+Den letzten Satz würde Peter natürlich nie sagen, also müsstest du damit anfangen.
+
 ## Warum wir uns selbst nicht sehen
 
 Bei anderen sehen wir das Verhalten. Bei uns sehen wir die Absicht. Wenn Jürgen zu spät kommt, ist er rücksichtslos. Wenn du zu spät kommst, war Stau. Das ist sogar untersucht: Wir rechnen uns gute Absichten eher an als anderen und schneiden deshalb im eigenen Urteil besser ab als sie.[^absicht]
 
 Dreh es einmal um. Gib Jürgen einen Stau. Und frag dich bei dir selbst nicht, wie es gemeint war, sondern wie es angekommen ist.
 
-## Eine Frage an deine Schwester
+## Erste Hilfe für Selbsterkenntnis
 
-> **Du:** „Was mach ich bei Familienfesten, das dich nervt?“
->
-> **Sie:** „Nichts.“
->
-> *(Warten.)*
->
-> **Sie:** „Na ja.“
->
-> *(Weiter warten.)*
->
-> **Sie:** „Du verbesserst die Leute.“
->
-> **Du:** „Das stimmt so nicht.“
-
-Das war die Antwort, und zwar von euch beiden. Frag also jemanden, dem du vertraust, und sag danach nur ein Wort: „Danke.“ Dann schreib es auf und schweig bis zum nächsten Tag. Ändern musst du genau das eine und sonst nichts.
-
-## Falls du der bist, der laut wird
-
-Dann such dir dein **Frühzeichen.** Fast jeder hat eines: der Kiefer, die heißen Ohren, die Stimme, die eine Stufe höher rutscht. Da hast du noch die Wahl, zehn Sekunden später kaum mehr. Sag also: „Ich merk, ich werd laut. Ich geh kurz raus und komm wieder.“ Der zweite Teil ist wichtig. Wer nur geht, lässt die anderen mit dem umgefallenen Stuhl allein.
-
-Wenn das öfter passiert, wenn andere Angst vor dir haben oder du über dich selbst erschrickst: Hol dir Hilfe. Mit Wut umgehen kann man lernen, und Beratungsstellen helfen dabei.
+- **Frag eine Person, der du vertraust:** „Was mache ich bei Familienfesten, das dich nervt?“ Dann sag nur: „Danke.“ Nicht: „Aber.“ Schreib es auf und schweig bis zum nächsten Tag.
+- **Rede die Hälfte.** Wenn du gerade etwas erzählt hast, stell danach zwei Fragen.
+- **Spar dir den Ratschlag.** Frag vorher: „Willst du einen Tipp oder soll ich nur zuhören?“ Meistens ist es Zuhören.
+- **Mach den Abwasch.** Unaufgefordert, ohne Ansage, ohne Fotobeweis.
 
 ## „So bin ich halt“
 
-Nein. So **machst** du halt. Und bei deinem Chef hast du es noch nie so gemacht.
+Nein. So **machst** du halt.
 
 ## Falls dir jemand dieses Buch geschenkt hat
 
@@ -138,7 +123,7 @@ Lena sagt nichts. Sie hat Angst, dass er sonst aufhört.
 
 Im Hintergrund hört man seine Küchenuhr.
 
-Jetzt wäre er da, der Satz. Seit fast drei Jahren hat sie ihn auf der Zunge. Als Gegenschlag hätte er jederzeit gepasst. Sie wartet noch einen Moment.
+Jetzt wäre er da, der Satz. Seit fast drei Jahren hat sie ihn auf der Zunge, und immer wäre es ein Gegenschlag gewesen. Sie wartet, bis es keiner mehr ist.
 
 „Die für Renate war von mir. Die Gerda vorgelesen hat. Gerda hatte mich gebeten. Nach der Beerdigung wollten wir's dir sagen. Und dann hat's nie gepasst.“
 
@@ -156,7 +141,7 @@ Sie hört, wie er den Hörer weglegt und sich die Nase putzt. Dann ist er wieder
 
 „Die war gut“, sagt Peter.
 
-Vor ihr ist das Loch in ihrem Schreibtisch, mit den Stiften darin.
+Lena schaut auf das Loch in ihrem Schreibtisch, mit den Stiften darin.
 
 „Und das mit der Ahnung tut mir leid“, sagt sie. „Von Kartoffelsalat hast du welche.“
 

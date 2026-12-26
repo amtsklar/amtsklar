@@ -6,7 +6,7 @@
 >
 > **A – Anerkennen.** „Kann ich verstehen.“ (War es einfach nur gemein, lass das weg.)
 >
-> **H – Haltung zeigen.** „Darüber rede ich heute nicht.“ Notfalls dreimal, gleiche Worte. Danach einmal: „Wenn das weitergeht, geh ich eine Runde raus.“ Und dann wirklich gehen.
+> **H – Haltung zeigen.** „Darüber rede ich heute nicht.“ Notfalls dreimal, gleiche Worte.
 >
 > **M – Mach weiter.** Frage an jemand anderen. Teller abräumen. Oder gehen.
 
@@ -20,7 +20,7 @@
 
 **Wenn jemand stichelt:** „Wie meinst du das?“ Oder: „Sag das bitte noch einmal, so, wie du es meinst.“
 
-**Wenn jemand bohrt:** „Das behalt ich für mich. Wie war dein Urlaub?“ Oder: „Wenn es was zu erzählen gibt, erzähl ich es.“
+**Wenn jemand bohrt:** „Das behalt ich für mich. Wie war dein Urlaub?“ Oder: „Warum interessiert dich das?“
 
 **Wenn jemand alles besser weiß:** „Bei uns machen wir das so.“ Oder: „Erzähl mir das nachher in Ruhe. Jetzt will ich essen.“
 
@@ -61,12 +61,10 @@
 
 - **Oma:** Mutter von Gerda, Peter und Lenas Vater. Hört alles, außer man will was von ihr.
 - **Tante Gerda:** Gastgeberin seit 1994.
-- **Onkel Peter:** ihr Bruder. Zwanzig Minuten zu Fuß.
-- **Renate:** Peters Frau. Hat im Familienchat seine Sprachnachrichten übersetzt.
+- **Onkel Peter:** ihr Bruder. Zwanzig Minuten zu Fuß. Redet er in den Beispielen über Politik, ist es der Peter von anderen Leuten.
 - **Lena:** Peters Nichte. Ihr Vater ist auf Teneriffa.
 - **Tom, Emil, Jürgen:** Lenas Mann, ihr Sohn und Toms geschiedener Bruder. Jürgen sitzt in diesem Buch auch an Tischen, an die er nicht gehört. Er kommt halt immer mit.
 - **Cousine Birgit:** macht den Schichtsalat. Wessen Cousine sie ist, weiß keiner mehr genau.
-- **Onkel Dieter:** kommt nur in den Ratschlägen vor. Dort redet er genug.
 
 # Hier bekommst du Hilfe
 
@@ -111,6 +109,7 @@ Eine beliebte Behauptung fehlt absichtlich, weil sie sich nicht belegen ließ: d
 [^dampf]: Kjærvik, S. L. & Bushman, B. J. (2024): Metaanalyse über 154 Studien mit gut 10.000 Menschen. *Clinical Psychology Review* 109, 102414. doi.org/10.1016/j.cpr.2024.102414
 [^label]: Lieberman, M. D. u. a. (2007): Putting Feelings Into Words. *Psychological Science* 18(5), 421–428.
 [^name]: Kross, E. u. a. (2014): Self-Talk as a Regulatory Mechanism. *Journal of Personality and Social Psychology* 106(2), 304–324.
+[^offen]: Yeomans, M., Minson, J., Collins, H., Chen, F. & Gino, F. (2020): Conversational Receptiveness. *Organizational Behavior and Human Decision Processes* 160, 131–148.
 [^wenndann]: Gollwitzer, P. M. & Sheeran, P. (2006): Implementation Intentions and Goal Achievement. *Advances in Experimental Social Psychology* 38, 69–119. Auswertung von 94 Tests.
 [^alk]: Bushman, B. J. & Cooper, H. M. (1990): Effects of Alcohol on Human Aggression. *Psychological Bulletin* 107(3), 341–354. Die Hauptauswertung umfasst nur Männer, die in Gesellschaft trinken.
 [^chrismon]: Kantar Public im Auftrag des Magazins *chrismon*, November 2023, 999 Befragte; berichtet bei evangelisch.de.
@@ -119,6 +118,7 @@ Eine beliebte Behauptung fehlt absichtlich, weil sie sich nicht belegen ließ: d
 [^entfremdung]: Arránz Becker, O. & Hank, K. (2022): Adult Children's Estrangement From Parents in Germany. *Journal of Marriage and Family* 84(1), 347–360; Wiederannäherung laut Mitteilung der Universität zu Köln.
 [^ego]: Baumeister, R. F., Smart, L. & Boden, J. M. (1996): Relation of Threatened Egotism to Violence and Aggression. *Psychological Review* 103(1), 5–33.
 [^naehe]: Tesser, A. (1988): Toward a Self-Evaluation Maintenance Model of Social Behavior. *Advances in Experimental Social Psychology* 21, 181–227.
+[^neid]: van de Ven, N., Zeelenberg, M. & Pieters, R. (2009): Leveling Up and Down: The Experiences of Benign and Malicious Envy. *Emotion* 9(3), 419–429.
 [^liebling]: Suitor, J. J. u. a. (2009): The Role of Perceived Maternal Favoritism in Sibling Relations in Midlife. *Journal of Marriage and Family* 71(4), 1026–1038.
 [^dazu]: Baumeister, R. F. & Leary, M. R. (1995): The Need to Belong. *Psychological Bulletin* 117(3), 497–529.
 [^trotz]: Steindl, C. u. a. (2015): Understanding Psychological Reactance. *Zeitschrift für Psychologie* 223(4), 205–214.
@@ -127,3 +127,5 @@ Eine beliebte Behauptung fehlt absichtlich, weil sie sich nicht belegen ließ: d
 [^stirn]: Arnsten, A. F. T. (2009): Stress Signalling Pathways That Impair Prefrontal Cortex Structure and Function. *Nature Reviews Neuroscience* 10(6), 410–422.
 [^bewertung]: Dickerson, S. S. & Kemeny, M. E. (2004): Acute Stressors and Cortisol Responses. *Psychological Bulletin* 130(3), 355–391. Auswertung von 208 Laborstudien.
 [^scham]: Tangney, J. P. u. a. (1992): Shamed Into Anger? *Journal of Personality and Social Psychology* 62(4), 669–675. Befragt wurden Studierende; der Zusammenhang galt für indirekte, nicht für offene Feindseligkeit.
+[^starre]: Roelofs, K. (2017): Freeze for Action. *Philosophical Transactions of the Royal Society B* 372, 20160206.
+[^gruebeln]: Bushman, B. J. u. a. (2005): Chewing on It Can Chew You Up. *Journal of Personality and Social Psychology* 88(6), 969–983.

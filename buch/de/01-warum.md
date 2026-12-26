@@ -4,25 +4,11 @@ Dieselben Menschen, die das ganze Jahr den Müll trennen, an roten Ampeln warten
 
 Das liegt selten am Kartoffelsalat.
 
-## Dasselbe wie jedes Jahr
+## Du bist nicht allein
 
-**Zweiter Feiertag, abends im Auto.** „Nie wieder“, sagst du. „Nie wieder“, sagt dein Partner. So einig wart ihr euch das ganze Jahr nicht.
+In einer YouGov-Umfrage von 2019 sagte rund ein Viertel der Deutschen, dass es zu Weihnachten immer oder gelegentlich Streit gibt.[^yougov] Am häufigsten kracht es mit dem Partner, knapp dahinter mit den Eltern. Und worüber? An erster Stelle steht **die Organisation der Feiertage.** Wer holt wen, wer kocht was, wer fährt wann wohin.
 
-**Januar.** Nie wieder. Du erzählst es im Büro, mit verstellten Stimmen.
-
-**Februar.** Nächstes Jahr fahren wir weg. Du schaust dir Teneriffa an.
-
-**Juni.** So schlimm war es eigentlich gar nicht.
-
-**September.** Im Supermarkt liegen die Lebkuchen. Du gehst schneller.
-
-**Oktober.** Jemand schreibt in die Familiengruppe: „Wie machen wir's denn dieses Jahr?“ Drei Tage lang antwortet niemand. Dann schickt jemand einen Kürbis.
-
-**24. Dezember, 17 Uhr.** Du stehst vor der Tür, eine Flasche Wein in der Hand. Drinnen lacht jemand zu laut. Du weißt, wer. „Noch können wir umdrehen“, sagt dein Partner und klingelt.
-
-An Silvester setzen wir uns vor den Fernseher und schauen freiwillig zu, wie ein Abendessen jedes Jahr genau gleich schiefgeht. *Same procedure as every year.* Wir lachen Tränen. Dabei benehmen sich die vier Gäste dort besser als unsere. Sie sind nicht da.
-
-Mit deinem Tisch bist du nicht allein. In einer YouGov-Umfrage von 2019 sagte rund ein Viertel der Deutschen, dass es zu Weihnachten immer oder gelegentlich Streit gibt.[^yougov] Und worüber? An erster Stelle steht **die Organisation der Feiertage.** Wer holt wen, wer kocht was, wer fährt wann wohin.
+Man kann das auch umgekehrt lesen: Die Mehrheit meldet keinen Streit. Vielleicht wollte sie nur keinen anfangen.
 
 ## Die Eckbank
 
@@ -66,7 +52,7 @@ So läuft es meistens ab:
 
 Jeder am Tisch hat dabei das Gefühl, nur zu **reagieren.** Angefangen hat immer der andere.
 
-Schuld bist du deshalb noch lange nicht. Aber an einer Stelle im Kreis sitzt du, und dort kann er reißen. Auf die anderen musst du dafür nicht warten.
+Schuld bist du deshalb noch lange nicht. Aber du sitzt an einer der Stellen, an denen der Kreis reißen kann, und musst nicht warten, bis sich alle anderen ändern.
 
 ## Was du ändern kannst und was nicht
 
@@ -78,13 +64,13 @@ Schuld bist du deshalb noch lange nicht. Aber an einer Stelle im Kreis sitzt du,
 | Ob es harmonisch wird | Neben wem du sitzt |
 | Die letzten dreißig Jahre | Die nächsten dreißig Sekunden |
 
-Über die linke Spalte reden wir auf der ganzen Anreise. Um die rechte geht es ab jetzt.
+Die linke Spalte ist die, über die wir auf der ganzen Anreise reden. Die rechte ist die, um die es ab jetzt geht.
 
 ## Und die Idee, einmal ordentlich Dampf abzulassen?
 
 „Das muss einmal raus!“ klingt gesund. Die Forschung sieht es anders: Was den Körper **herunterfährt**, etwa Atmen und Entspannen, senkt die Wut. Was ihn aufdreht, hilft im Schnitt nicht.[^dampf]
 
-Wer eine Stunde lang auf ein Kissen einschlägt, hat nichts herausgelassen. Er hat geübt.
+Wer eine Stunde lang auf ein Kissen einschlägt, ist danach nicht ruhig. Er ist verschwitzt und wütend, und das Kissen hat sich nicht entschuldigt.
 
 ## Der Stuhl: Elf Monate später
 
@@ -92,10 +78,10 @@ Im November schreibt Gerda in den Familienchat: *Heiligabend wie immer bei mir?*
 
 Vier Stunden lang antwortet niemand. Man sieht nur, wer es gelesen hat. Alle haben es gelesen.
 
-Peters Mantel hängt noch immer in Gerdas Garderobe. Er hat sich im Januar lieber einen neuen gekauft, eine Nummer zu klein. Es war keiner dabei, der etwas gesagt hätte. Der Stuhl steht in der Ecke des Esszimmers, weil er seit damals wackelt, und Gerda stapelt Zeitungen darauf, damit sich keiner hinsetzt. Mit seiner Nichte Lena hat Peter seither nicht gesprochen. Zu seinem Geburtstag hat sie ihm geschrieben. Er hat einen Daumen geschickt. Vermitteln könnte Lenas Vater, der dritte von den Geschwistern. Aber der hat wie jedes Jahr schon im Februar Teneriffa gebucht, über Weihnachten.
+Peters Mantel hängt noch immer in Gerdas Garderobe. Er hat sich im Januar lieber einen neuen gekauft, eine Nummer zu klein. Es war keiner dabei, der etwas gesagt hätte. Der Stuhl steht in der Ecke des Esszimmers, weil er seit damals wackelt, und Gerda stapelt Zeitungen darauf, damit sich keiner hinsetzt. Mit seiner Nichte Lena hat Peter seither nicht gesprochen. Zu seinem Geburtstag hat sie ihm geschrieben. Er hat einen Daumen geschickt. Vermitteln könnte Lenas Vater, der dritte von den Geschwistern. Aber der hat wie jedes Jahr schon im Februar Teneriffa gebucht, über Weihnachten. Der Mann weiß, was er tut.
 
 Um 17.40 Uhr schreibt Jürgen: *Passt.* Er ist der Bruder von Lenas Mann Tom und kommt seit seiner Scheidung immer mit.
 
 Um 17.41 Uhr schreibt Peter: *Mal sehen.*
 
-Lena liest die zwei Wörter öfter, als zwei Wörter es verdienen. Dann tut sie, was sie seit Jahren tut: Sie spielt im Kopf durch, was er sagen wird und was sie darauf sagt. Sie gewinnt jedes Mal.
+Lena liest die zwei Wörter öfter, als zwei Wörter es verdienen. Dann tut sie, was sie seit Jahren tut: Sie spielt im Kopf durch, was er sagen wird und was sie darauf sagt. Sie gewinnt jedes Mal. Besser schläft sie davon nicht.

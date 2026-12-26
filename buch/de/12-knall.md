@@ -6,7 +6,7 @@ Dieses Kapitel gilt für Streit auf Augenhöhe. Wenn jemand geschlagen oder bedr
 
 ## Die erste halbe Stunde
 
-Rede jetzt nicht. Dir fallen gerade sehr gute Sätze ein. Genau das ist das Problem. Geh raus, geh um den Block, spül Gläser.
+Rede jetzt nicht. Du bist randvoll mit Adrenalin, und am Mikrofon steht immer noch der Wachmann. Geh raus, geh um den Block, spül Gläser.
 
 Sag aber dazu, **dass du wiederkommst:** „Ich brauch eine Pause. In einer halben Stunde bin ich wieder da.“ Die Uhrzeit macht den Unterschied zwischen einer Pause und dem Davonlaufen.
 
@@ -26,11 +26,11 @@ Ihre Schwester macht auf.
 
 „Nächstes Mal mit Schuhen“, sagt ihre Schwester und hält ihr ein Paar Hausschuhe hin.
 
-Nimm die Hausschuhe. Und wenn dir keiner welche hinhält, stehst du eben noch eine Weile in Socken da.
+Nimm die Hausschuhe.
 
 ## Der Kamerablick
 
-Wenn du dich beruhigt hast, probier Folgendes: Stell dir vor, jemand hat den Streit durchs Fenster gesehen, kennt keinen von euch und wünscht allen das Beste. Was hätte er an dir verstanden, was am anderen?
+Wenn du dich beruhigt hast, probier Folgendes: Stell dir den Streit so vor, wie ihn eine neutrale Person gesehen hätte, die allen Beteiligten das Beste wünscht. Was hätte sie an dir verstanden, was an deinem Gegenüber?
 
 Ich mache das auch. (Am Abend der Quiche war ich verhindert.) Ich gehe innerlich einen Schritt hinaus, schaue mir das Ganze von außen an und frage mich: Ist es das wert? Meistens nicht. Dann lasse ich es bleiben. Es ist schade um die Lebenszeit.
 
@@ -40,43 +40,19 @@ In einer Studie mit 120 Ehepaaren schrieb die Hälfte im zweiten Jahr dreimal si
 
 Schau dir noch einmal an, was Katrin in Socken gesagt hat. Was sie getan hat, vor wem, dass es falsch war und was sie nächstes Mal anders macht. Vier Teile, zehn Sekunden, kein „aber“.
 
-Leicht ist das nicht. Jürgen hat an Silvester Birgits Schichtsalat „Sediment“ genannt. Jetzt sitzt er bei Tom im Auto und übt.
+Bei „Tut mir leid, **wenn** du dich verletzt fühlst“ entschuldigst du dich für die Gefühle des anderen. Bei „Tut mir leid, **aber** du hast angefangen“ gar nicht.
 
-> **Jürgen:** „Birgit, es tut mir leid, wenn du das falsch verstanden hast.“
->
-> **Tom:** „Nein. Damit ist sie schuld.“
->
-> **Jürgen:** „Es tut mir leid, aber man sieht die Schichten wirklich.“
->
-> **Tom:** „Nein.“
->
-> **Jürgen:** „Es tut mir leid, dass du da so empfindlich bist.“
->
-> **Tom:** „Das ist jetzt schlimmer als Sediment.“
->
-> **Jürgen** *(holt Luft)*: „Ich hab deinen Salat Sediment genannt. Vor allen. Das war falsch.“
->
-> **Tom:** „Gut. Und nächstes Mal?“
->
-> **Jürgen:** „Nehm ich den Nudelsalat.“
->
-> **Tom:** „Jürgen.“
->
-> **Jürgen:** „Nächstes Mal halt ich den Mund.“
-
-Er ruft sie an. Er sagt alles richtig auf, in der richtigen Reihenfolge.
-
-„*Sediment* hast du gesagt?“, fragt Birgit. „Ich hab ‚exzellent‘ verstanden.“
+Und dann musst du aushalten, dass vielleicht keiner Hausschuhe holt. Dann stehst du eben noch eine Weile in Socken da.
 
 ## Wenn du auf eine Entschuldigung wartest
 
-Manche Menschen entschuldigen sich mit Worten, manche mit einem Geschirrtuch und manche nie.
+Manche Menschen entschuldigen sich mit Worten, manche mit einem Teller Suppe und manche nie.
 
 Sag einmal klar, was du brauchst: „Was du am Tisch gesagt hast, hat mich verletzt. Mach das bitte nicht mehr.“ Mehr kannst du nicht tun. Ob und wann du verzeihst, entscheidest du, auch wenn „doch Weihnachten ist“. Und man kann jemandem verzeihen und trotzdem nicht mehr neben ihm sitzen.
 
 ## Der Donnerstagsanruf
 
-Am Donnerstag darauf ruft Katrin an. Vor ihr liegt ein Zettel mit drei Fragen.
+Ein paar Tage später ruft Katrin an. Vor ihr liegt ein Zettel mit drei Fragen.
 
 „Wie war's für dich?“
 
@@ -84,27 +60,15 @@ Am Donnerstag darauf ruft Katrin an. Vor ihr liegt ein Zettel mit drei Fragen.
 
 „Nein, im Ernst.“
 
-„Im Ernst? Die Kinder haben gefragt, ob ihr nächstes Jahr noch kommt.“
+Ihre Schwester sagt eine Weile nichts. „Die Kinder haben gefragt, ob ihr nächstes Jahr noch kommt.“
 
 Die zweite Frage wäre gewesen, was das Schlimmste war. Katrin streicht sie durch.
 
 „Und was machen wir nächstes Mal anders?“
 
-„Du schreist gleich auf der Terrasse. Da stehst du ja dann sowieso.“
+„Wir bauen eine normale Tür ein.“
 
-Am Ende einigen sie sich auf ein Wort. Wer laut wird, bekommt „Hausschuhe“ gesagt und geht raus.
-
-„Und wer entscheidet, wer laut ist?“, fragt Katrin.
-
-„Das hört man doch.“
-
-„Ich bin aber nicht laut. Ich rede deutlich.“
-
-„Du bist jetzt gerade laut.“
-
-„Ich bin *nicht* laut!“
-
-„Hausschuhe“, sagt ihre Schwester.
+Am Ende einigen sie sich auf ein Wort. Wer merkt, dass er laut wird, sagt „Hausschuhe“ und geht raus. Sonst vereinbaren sie nichts.
 
 Such dir auch so einen ruhigen Tag, und ruf an, statt zu schreiben. Danach trag das Fest hinten ins Logbuch ein, solange du noch weißt, an welcher Stelle es gekippt ist.
 
@@ -118,7 +82,7 @@ In meinem Beruf darf man über niemanden schreiben, dass er unerträglich war. M
 >
 > Er verfügt über Fachwissen auf allen Gebieten und stellte es auch ungefragt zur Verfügung.
 >
-> Seine Meinung vertrat er jederzeit klar und bis zur Haustür.
+> Seine Meinung vertrat er jederzeit klar und bis über das Gartentor hinaus.
 >
 > Von seinem Platz erhob er sich mit Nachdruck.
 >

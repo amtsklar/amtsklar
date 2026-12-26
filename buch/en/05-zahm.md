@@ -1,10 +1,10 @@
-# The TAME Formula: Say Your Line, Save Your Face
+# The TAME Formula
 
 ## The Driveway: The Night Before Thanksgiving
 
 Wednesday, almost dark. Linda is on her knees in the driveway with a bucket of sidewalk chalk.
 
-She's thought it through. KIA goes up by the garage, with STRAIGHT underlined twice. Then the minivan. Then GREG, and next to it a little drawing of the lawn with an X through it. And down at the end, right by the street, where nobody can get behind him, she writes PETE. She makes that one bigger than the others. She draws an arrow next to it, pointing out.
+She's thought it through. KIA goes up by the garage, with STRAIGHT underlined twice. Then the minivan. Then GREG, with a line around the lawn and an X through the lawn. And down at the end, right by the street, where nobody can get behind him, she writes PETE. She makes that one bigger than the others. She draws an arrow next to it, pointing out.
 
 "Is he coming?" the neighbor calls over the hedge.
 
@@ -24,19 +24,17 @@ You don't need twenty techniques. You need one that still works when your pulse 
 >
 > **E**xit the topic (or the room)
 
-If that's too much for tonight, just take the M: one line, up to three times, same words. Everything else in this book is accessories.
-
 ## T: Take a Beat
 
 The first comeback that pops into your head is almost always the wrong one and, unfortunately, the funniest.
 
 So buy yourself some time. Take a sip of water. Put both feet on the floor. Breathe out slowly, longer than you breathe in. And tell yourself, silently, what's going on: *I'm angry.* Or: *That hurt.*
 
-Sailors call this heaving to. You set the jib, the little sail up front, on the wrong side, on purpose, and turn the rudder against it. The boat all but stops, right in the middle of the storm. You can think. You can have a sandwich. I've also done it wrong. Then you don't stop, you've still got the storm, and there's no sandwich. So practice before the weather turns. Say your line out loud in the car, in the shower, to the cat. A line your mouth already knows will come out even when your head is on fire.
+Sailors call this heaving to. You back the jib, meaning you set the front sail on the wrong side on purpose, you turn the rudder against it, and the boat all but stops, right in the middle of the storm. You can think. You can have a sandwich. I've also done it wrong. Then you don't stop. You've still got the storm, and now you've got no sandwich. It's the same at the table: practice before the weather turns.
 
-This next part sounds silly, but nobody can hear it: use your own name. Not "Why does this always get to me?" but "Easy, Dave." Or: "Okay, Sarah, what's the smart move here?" Now you're talking to yourself the way you'd talk to a friend, and most of us are wiser with our friends.
+This next part sounds silly, but nobody can hear it: use your own name. Not "Why does this always get to me?" but "Easy, Mark." Or: "Okay, Sarah, what's the smart move here?" Now you're talking to yourself the way you'd talk to a friend, and most of us are wiser with our friends.
 
-In the lab, both tricks, naming the feeling and using your own name, can turn the inner alarm down.[^label]^,^[^name] Granted, the lab wasn't a dinner table.
+Both have been tested in the lab: putting feelings into words and calling yourself by name can turn the inner alarm down.[^label]^,^[^name] Granted, the lab wasn't a dinner table. But trying it costs you two seconds.
 
 ## A: Acknowledge
 
@@ -47,115 +45,45 @@ Acknowledging does **not** mean agreeing. It means showing that you heard.
 - "You're worried, huh?"
 - "It was simpler back then, no question."
 
-Here's what it sounds like without:
+Talk like yourself. Nobody has ever been calmed down by a training video.
 
-> **Your dad:** "You kids used to come by more."
->
-> **You:** "We were here in October!"
->
-> **Your dad:** "For lunch."
+This feels wrong, because you happen to be right. Do it anyway. People who don't feel heard get louder.
 
-Now you're both doing math. You'll be doing math all afternoon, and you'll win. Here it is with:
-
-> **Your dad:** "You kids used to come by more."
->
-> **You:** "You'd like to see us more."
->
-> *(Pause.)*
->
-> **Your dad:** "Your mother would, too."
-
-Talk like yourself. If you've never said "I hear you" in your life, don't start with Uncle Pete. Acknowledging feels wrong when you happen to be right. Do it anyway. People who don't feel heard get louder.
+It even helps your case: people who show they're taking the other side seriously are easier to talk to, and more persuasive.[^open]
 
 Two things don't belong here: sarcasm ("Oh, poor you") and the word "but." "I hear you, but" translates to: I don't hear you. Stop at the period.
 
-And if the comment was mean? Take a quick look for a worry or a hurt behind it. If you can't find one, skip the A. You don't have to honor an insult. It's also wasted on somebody who only wants to win. You'll meet him in Chapter 7.
+And if there's nothing to acknowledge, because the comment was plain mean? Skip the A. You don't have to honor an insult.
 
 ## M: Make Your Line Clear
 
-Now comes your line. One. If you picked a taming line in Chapter 4, this is where it goes. It's about you, contains no diagnosis of the other person, and fits on a cocktail napkin.
+Now comes your line. One. It's about you, contains no diagnosis of the other person, and fits on a cocktail napkin.
 
 - "I don't discuss my weight."
-- "I don't let anyone talk to the kids like that."
+- "I don't want you talking to the kids like that."
 - "I see it differently, and I'm leaving it there."
 
-Don't give reasons. Watch what happens to reasons.
+Don't give reasons. Every reason is something to argue with. "Because I'm on a diet right now" leads to forty minutes of diet advice. "I don't discuss that" leads to silence.
 
-> **Aunt:** "No pie? Why not?"
->
-> **You:** "I'm cutting back on sugar."
->
-> **Aunt:** "There's hardly any in it."
->
-> **You:** "It doesn't really agree with me."
->
-> **Aunt:** "Since when?"
->
-> **You:** "A while."
->
-> **Aunt:** "Bill! Something's wrong with her!"
+If they keep digging, say **the same line again.** Same words, same volume. After the third time it gets boring for everyone, and boredom is your ally.
 
-Three reasons in, you've got a condition, the name of a wonderful doctor in Scottsdale, and a slice of pie. Now without:
-
-> **Aunt:** "No pie? Why not?"
->
-> **You:** "Not today, thanks."
->
-> *(That's it. That's the whole conversation.)*
-
-If they keep digging, say **the same line again.** Same words, same volume. After the third time, it gets boring for everyone. The exception is somebody who needs to win. He can outlast you. He gets it once, and then you change rooms.
-
-**A boundary is not a demand.** "Stop it!" is a demand, and whether it's met is up to the other person. "If we stay on this topic, I'm taking a walk" is a boundary, because it describes what **you** will do. You can still ask: "Please drop it." Just know what you'll do if they don't. So here's the order: your line, up to three times. Then the boundary, once. Then you actually take the walk.
-
-**What if you don't think of it until dessert?** Then say it at dessert: "That thing about my job, before. Please don't do that again." If it doesn't come to you till you're home, call the next day. It counts just as much late. Nobody else in your family is on time, either.
+**A boundary is not a demand.** "Stop it!" is a demand, and whether it's met is up to the other person. "If this topic keeps going, I'm taking a walk" is a boundary, because it describes what **you** will do. Only announce what you'll really do.
 
 ## E: Exit the Topic (or the Room)
 
 Your line leaves a hole in the conversation. Don't leave it open, or someone will fall in. You have three options:
 
 1. **Change the subject.** With a real question to a different person: "Mom, how did you guys celebrate when you were little?"
-2. **Do something.** Clear plates, walk the dog, get more ice.
+2. **Do something.** Clear plates, walk the dog, get more ice. Moving is the most elegant way to change the subject.
 3. **Leave.** For ten minutes or for the day. Without slamming a door.
-
-If it starts all over after coffee, get your coat, say thank you, and go home. If your partner wants to stay, one of you goes now and the other one follows. Work that out beforehand, including who's staying sober to drive. And if the difficult one is the host, it's his house, his turkey, and your departure time. Announce it while you're still taking your coat off, and sleep somewhere else.
-
-Let him have the last word. You have the car keys.
-
-I learned about leaving from a professional.
-
-## The Man in the Swim Trunks
-
-Summer of 2003, a brutal heat wave. A candidate had called a few days ahead and set up an interview. So he'd had time to think about what to wear.
-
-The door opens, and there he is: barefoot, in swim trunks. That's it. No shirt. No résumé, but then, where would he have put it? Next to him, his girlfriend. Also barefoot. Very small bikini.
-
-"Hey," he says. "I've got a job interview."
-
-My coworker looks him up and down. It doesn't take long. "Is that any way to show up?"
-
-The candidate thinks it over.
-
-"You know what? Kiss my ass."
-
-He turns around and leaves. So does his girlfriend.
-
-I've done this job for a lot of years, and that's still the strangest interview I've ever had. But I'll give him this: he had no shirt, no shoes, and no résumé, and he still didn't lose face. It was the only thing he'd brought.
 
 ## The Driveway: This Year, 4:40 p.m.
 
-Thanksgiving, back at Linda's. At a quarter to two, a pickup rolls past the house, slowly. Then it rolls past again.
+Thanksgiving, back at Linda's. At a quarter to two, a pickup rolled past the house, slowly. Then it rolled past again. Five minutes later, Pete came up the sidewalk on foot, carrying a homemade pecan pie and no explanation. The pie had seen better days. Megan opened the door. "You're early," she said. "It's pie," said Pete, and handed it to her. That's all they've said to each other so far. Now it's 4:40, the food has finally hit the table, late again, and he says across it to Megan: "Nobody makes a living from writing. Get a real job."
 
-Five minutes later, Pete comes up the sidewalk on foot, carrying a homemade pecan pie and no explanation. The pie has seen better days.
+**T:** *Water. Feet. The one thing I asked him on the phone. He made it almost three hours. Okay, Megan, you're mad.*
 
-Megan opens the door. "You're early."
-
-"It's pie," says Pete, and hands it to her.
-
-That's it for almost three hours. At 4:40 the food finally hits the table, late again, and he says across it to Megan: "Nobody makes a living writing. Get a real job."
-
-**T:** *Water. Feet. The one thing I asked him on the phone. He almost made it to the pie. Okay, Megan, you're mad.*
-
-**A:** *That was mean. It might also be worry. He gets one.* "I know you worry about me."
+**A:** "I know you worry about me."
 
 **M:** "I'm not discussing my job today."
 
@@ -167,6 +95,20 @@ That's it for almost three hours. At 4:40 the food finally hits the table, late 
 
 It's true. It's a very good story. Uncle Pete tells it better than Grandma, and he knows it. He holds out for about two sentences, then he takes over.
 
+## What If Pete Won't Quit?
+
+It would be nice if everyone gave up after two sentences. It could also have gone like this:
+
+**Pete:** "Oh great, now she's offended."
+
+**Megan:** "I'm not discussing my job today."
+
+**Pete** *(to the whole table)*: "Kids today can't take a joke!"
+
+**Megan:** *(stands up, takes two plates)* "I'll be in the kitchen. Who wants coffee?"
+
+Three times is enough. After that you don't talk anymore, you **move**. If he keeps going, he keeps going without you. If it starts all over after coffee: coat, thank you, home. Your partner wants to stay? Then one of you goes now and the other one follows. Work that out beforehand, including who's staying sober to drive. And let Pete have the last word. You have the car keys.
+
 ## The Quiche Again, This Time with the Formula
 
 You remember: two quiches, one grin, and a word that's now on a book cover. Here's my scorecard.
@@ -174,12 +116,18 @@ You remember: two quiches, one grin, and a word that's now on a book cover. Here
 - **T:** skipped.
 - **A:** also skipped. And she had a point: there was somebody else at the table who didn't eat bacon.
 - **M:** present. Tone needs work. Also, this book defines "asshole" as a behavior, not a person. The behavior was sitting across from me, grinning.
-- **E:** missed it. I could have stopped after "I think that one's for me." Six words, and I was winning.
+- **E:** missed it. I went into overtime.
 
-And watch out for the move her husband made. One second we're talking about her tone. The next, we're talking about whether I'm lazy. The minute you start listing your wineglasses, you've lost. (I know. You've read the list.) Better: "Happy to talk about that later. Right now we're talking about how she said it."
+And watch out for the move her husband made. One second we're talking about her tone. The next, we're talking about whether I'm lazy. She was on trial, and now I am. The minute you start listing your wineglasses, you've lost. (I know. You've read the list.) Better: "Happy to talk about that later. Right now we're talking about how she said it."
 
-With the formula: "Oh, so there are two of us who don't eat bacon. Let's put it in the middle." And we both would've had quiche.
+With the formula, even the beginning would have sounded different: "Oh, so there are two of us who don't eat bacon. Let's put it in the middle. And next time, just ask me." Three sentences, and we both would've had quiche.
 
 Do I regret what I said? No. Do I recommend it? Also no.
 
-Who else gets invited isn't up to me. Whether I show up is, and Chapter 13 covers that.
+You don't get to pick who else is invited. You do get to pick whether you show up next time, and Chapter 14 covers how.
+
+## What If It Doesn't Work?
+
+Then the formula still did something: you didn't say anything you'll have to take back tomorrow. It won't change the other person.
+
+Practice your line out loud beforehand. In the car, in the shower, to the cat. A line your mouth already knows will come out even when your head is on fire.

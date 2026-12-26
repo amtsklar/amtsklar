@@ -34,6 +34,6 @@ svg=f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 2560" width="1
  <rect x="600" y="2085" width="400" height="92" rx="10" fill="#FFF6E5"/><text x="800" y="2148" font-size="50" font-weight="800" fill="#14251D" text-anchor="middle">{T["name"]}</text>
 </g>
 {title}{sub}
-<g transform="rotate(-10 1330 1560)"><circle cx="1330" cy="1560" r="160" fill="#FFD23F"/><text x="1330" y="1570" font-size="130" font-weight="900" fill="#14251D" text-anchor="middle">14</text><text x="1330" y="1630" font-size="44" font-weight="800" fill="#14251D" text-anchor="middle">{'Karikaturen' if lang=='de' else 'cartoons'}</text></g>
+<g transform="rotate(-10 1330 1560)"><circle cx="1330" cy="1560" r="160" fill="#FFD23F"/><text x="1330" y="1570" font-size="130" font-weight="900" fill="#14251D" text-anchor="middle">{14 if lang=="de" else 17}</text><text x="1330" y="1630" font-size="44" font-weight="800" fill="#14251D" text-anchor="middle">{'Karikaturen' if lang=='de' else 'cartoons'}</text></g>
 <text x="800" y="2480" font-size="76" font-weight="700" fill="#FFF6E5" text-anchor="middle">{a}</text></svg>'''
 open(out,'w').write(svg)

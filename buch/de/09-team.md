@@ -1,6 +1,6 @@
 # Schwiegereltern, Ex und Patchwork: Erst ihr zwei, dann der Rest
 
-Die eigene Familie ist seltsam, aber man ist damit aufgewachsen. In die Familie des Partners kommt man als Erwachsener. Bei Schröders zum Beispiel nimmt man niemals das letzte Würstchen. Das erfährst du, während du es kaust.
+Die eigene Familie ist seltsam, aber man kennt die Seltsamkeiten. Bei der Familie des Partners fehlt dir die Bedienungsanleitung. Du weißt nicht, dass man bei Schröders niemals das letzte Würstchen nimmt. Bis du es nimmst.
 
 ## Jeder zähmt die eigene Verwandtschaft
 
@@ -8,9 +8,13 @@ Wenn deine Mutter stichelt, redest **du** mit ihr. Nicht dein Partner. Aus dem M
 
 Der Satz dafür: „Mama, wenn du Jana kritisierst, kritisierst du mich. Bitte lass das.“
 
-In meiner Quiche-Geschichte war es meine Frau, die als Erste etwas gegen den Ton gesagt hat. Zu ihrer eigenen Verwandtschaft, vor allen. Sie hat es geregelt wie eine Erwachsene. Ich nicht.
+In meiner Quiche-Geschichte war es meine Frau, die als Erste etwas gegen den Ton gesagt hat. Zu ihrer eigenen Verwandtschaft, vor allen. Sie hat es geregelt wie eine Erwachsene. Ich wie einer, dem man die Quiche weggenommen hat.
 
-**Und wenn dein Partner das Problem nicht sieht?** Lass den Charakter seiner Eltern weg. Eine Szene, eine Bitte: „Letztes Jahr hat dein Vater mich vor allen aufgezogen. Du hast nichts gesagt, und das war schlimmer als der Spruch. Ruf ihn bitte vorher an.“ Will er nicht anrufen, dann sag vorher, was **du** tust: „Kommt der Spruch wieder, geh ich eine Runde raus. Bleib ruhig sitzen. Aber lach nicht mit.“
+Und der Satz, der **nicht** geht: „Du kennst sie ja, sie meint es nicht so.“ Übersetzt heißt das: Ich habe es gesehen, und du stehst allein.
+
+**Und wenn dein Partner das Problem nicht sieht?** Lass den Charakter seiner Eltern weg. Eine Szene, eine Bitte: „Letztes Jahr hat dein Vater mich vor allen aufgezogen. Du hast nichts gesagt, und das war schlimmer als der Spruch. Ruf ihn bitte vorher an.“
+
+**Und wenn dein Partner nicht anrufen will?** Dann sag vorher, was **du** tust: „Kommt der Spruch wieder, geh ich eine Runde raus. Bleib ruhig sitzen. Aber lach nicht mit.“
 
 ## Sandra und der Teilzeitwitz
 
@@ -48,61 +52,29 @@ Er nickt. „Und woran merk ich, dass du mich brauchst?“
 
 „Dann nimm es dir vorher.“
 
-Drinnen hebt der Schwiegervater das Glas in Sandras Richtung. Dann bemerkt er Markus, der diesmal nicht in den Teller schaut. „Schmeckt gut, die Suppe“, sagt er.
+Drinnen hebt der Schwiegervater das Glas. Er schaut zu Sandra, dann zu Markus, der diesmal zurückschaut. „Schmeckt gut, die Suppe“, sagt er.
 
-Beim zweiten Teller rutscht ihm dann doch etwas raus, über Kitas. Sandra sagt nichts. Sie reicht Markus den Brotkorb.
+Gegen neun rutscht ihm dann doch etwas raus, über Kitas. Sandra sagt nichts. Sie reicht Markus den Brotkorb.
 
 Markus legt den Löffel hin.
 
 „Papa.“
 
-Der Schwiegervater schaut in seine Suppe.
+Mehr sagt er nicht. Der Schwiegervater schaut in seine Suppe.
 
 **Die fünf Minuten im Auto könnt ihr übernehmen,** auch ohne Brotkorb: Wovor graut dir? Woran merke ich, dass du Hilfe brauchst? Was soll ich dann tun, eingreifen, ablenken oder mit dir rausgehen? Und wann fahren wir?
 
-Dasselbe gilt für die Frage, zu wem ihr überhaupt fahrt. Gerade Jahre dort, ungerade Jahre hier, dann müsst ihr nie wieder verhandeln. Entscheidet zu zweit und teilt es dann mit. „Wir haben entschieden“ ist ein kompletter Satz. Sag nie „Stefan will nicht“. Sonst fragt deine Mutter Stefan bei jedem Besuch, ob er heute wenigstens Kuchen will.
+Dasselbe gilt für die Frage, zu wem ihr überhaupt fahrt. Gerade Jahre dort, ungerade Jahre hier, dann müsst ihr nie wieder verhandeln. Entscheidet zu zweit und teilt es dann mit. „Wir haben entschieden“ ist ein kompletter Satz. „Stefan will nicht“ ist Verrat.
 
 ## „Lass doch gut sein“
 
 Der Spruch vom Onkel tut weh. Schlimmer ist, wenn deine Mutter danach zu **dir** kommt: „Du weißt doch, wie er ist. Musstest du das jetzt sagen?“
 
-Bei ihm ist der Stuhl umgefallen, und du sollst leiser sitzen. Denn du bist die Vernünftige, und bei dir ist die Chance größer, dass es klappt.
+Bei ihm ist der Stuhl umgefallen, und du sollst leiser sitzen. Das ist kein Zufall. Du bist die Vernünftige, und bei dir ist die Chance größer, dass es klappt.
 
 Sag ihr: „Mama, ich hab nicht angefangen. Wenn du Ruhe willst, red mit ihm.“ Und wenn sie traurig schaut: „Ich weiß, du sitzt dazwischen. Ich will dich da raushaben.“
 
-## Wenn der Satz nichts hilft
-
-Nadine hat ihren Satz im Auto geübt. Bei Stefans Eltern sitzt sie noch keine Viertelstunde, da ist es so weit.
-
-„Bist du wieder schwanger?“, fragt ihre Schwiegermutter. „Oder ist das der Pullover?“
-
-„Über mein Gewicht rede ich nicht.“
-
-„Man wird ja noch fragen dürfen.“
-
-„Über mein Gewicht rede ich nicht.“
-
-„Ich mein's doch nur gut.“
-
-„Über mein Gewicht rede ich nicht.“
-
-„Eben“, sagt die Schwiegermutter. „Weil es dich belastet.“
-
-Stefans Bruder kennt da eine Diät mit Kohlsuppe. Der Schwiegervater hat die auch gemacht und erzählt, wie es war. Er erzählt es genau. Beim Kaffee wissen alle, wie es war.
-
-Nadine steht auf. „Ich fahr jetzt. Stefan kommt nach.“
-
-„Wegen so was?“
-
-„Ja.“
-
-Die Jacken liegen im Schlafzimmer auf dem Bett, alle dreizehn. Sie zieht eine schwarze heraus und geht. Keiner läuft ihr nach. Keiner sagt, dass es ihm leidtut. Durchs Fenster sieht sie, wie sich jemand ihren Kuchen nimmt.
-
-Erst an der Tankstelle greift sie in die Tasche und findet fremde Hustenbonbons. Es ist die Jacke der Schwiegermutter.
-
-Sie passt wie angegossen.
-
-**Hat der Satz versagt?** Nein. Er ist keine Fernbedienung. Manchmal wird der andere still, und manchmal kennt er eine Diät. Der Satz ist dafür da, dass du nicht zurückschreist und hinterher weißt, dass du alles versucht hast, was in einen Satz passt. Danach kommt der Autoschlüssel, und der funktioniert immer.
+Vielleicht redet sie nie mit ihm. Deine Aufgabe wird es trotzdem nicht.
 
 ## Übergabe, 14 Uhr, vor der Haustür
 
@@ -124,36 +96,16 @@ Zwei Tage später zieht Ida im Flur die Schuhe aus.
 
 Miriam hätte da noch ein paar Fragen. Zum Beispiel, ob er wieder den ganzen Tag telefoniert hat. Sie hängt den Rucksack auf.
 
-„Papa hat auch nur gefragt, ob's schön war“, sagt Ida. „Habt ihr das geübt?“
+„Papa hat auch nur gefragt, ob's schön war“, sagt Ida. „Ihr seid ganz schön langweilig geworden.“
 
-(Zeit und Ort hatten die beiden schon im Oktober schriftlich geklärt. Das gilt für Ex-Partner, die nur anstrengend sind. Wenn du oder dein Kind Angst habt, dann mach keine Übergabe allein. Beratungsstellen wissen, wie es sicher geht.)
+„Danke“, sagt Miriam.
 
-**Und wenn ein Stiefkind mitkommt:** Es muss niemanden Oma nennen. Es bekommt nicht das kleinere Geschenk. Und es darf vom anderen Elternteil erzählen, ohne dass es am Tisch still wird.
+Zeit und Ort hatten die beiden schon im Oktober schriftlich geklärt. Da war Dezember noch weit weg, und sie waren großzügiger.
 
-## Der Stuhl: Zweiter Feiertag
+(Das gilt für Ex-Partner, die nur anstrengend sind. Wenn du oder dein Kind Angst habt, dann mach keine Übergabe allein. Beratungsstellen wissen, wie es sicher geht.)
 
-Lena und Tom sitzen in ihrer Küche und essen Reste. Emil liegt unter dem Tisch, mit Filzstiften.
+## Neue im Rudel
 
-„Du hast an Heiligabend gar nichts gesagt“, sagt Lena.
+Wenn jemand neu dazukommt, ob als neuer Partner, Stiefkind oder Freundin der Tochter: Gib ihm vorab drei Informationen (wer ist wer, was ist das heikle Thema, wo ist das Klo) und eine Aufgabe. Sonst ist es wie am ersten Arbeitstag: Alle sind nett, und keiner sagt dir, wo du sitzt. Wer einen Stapel Teller in der Hand hat, gehört sofort dazu.
 
-„Wozu?“
-
-„Zu Peter. Als er wieder mit dem Schreiben angefangen hat.“
-
-„Du hattest das doch im Griff.“
-
-„Ja.“
-
-Tom isst weiter. Dann legt er die Gabel hin. „Hätte ich sollen?“
-
-Eigentlich nicht, findet Lena. Ihr Onkel, ihr Satz. „Du hättest aufhören können zu kauen.“
-
-„Innerlich hab ich aufgehört.“
-
-„Tom.“
-
-„Nächstes Mal hör ich so auf, dass du es siehst“, sagt er.
-
-„Mama?“, kommt es von unten. „Wie schreibt man ‚dünn‘?“
-
-„Wie man's spricht.“
+Eine Garantie ist das nicht. Bei uns in der Arbeit hatten wir einmal einen, der hat den Arbeitsvertrag unterschrieben und die komplette Ausstattung bekommen: Arbeitskleidung, nagelneue Schuhe, Helm, Kappe, Regenschirm, Sonnenbrille. Am nächsten Tag war er weg. Handy tot, das Bett in der Unterkunft unberührt. Vermutlich saß er noch am selben Abend im Zug nach Hause. Wir haben ihn nie wieder gesehen. Den Regenschirm auch nicht.

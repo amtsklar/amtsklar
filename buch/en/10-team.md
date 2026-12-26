@@ -1,0 +1,99 @@
+# In-Laws, Exes, and Blended Families: Same Team First
+
+Your own family is weird, but you know the weirdness. Your partner's family didn't come with a manual. You don't know that at the Millers', you never take the last roll. Until you take it.
+
+## Rule One: Everyone Tames Their Own Relatives
+
+If your mother is the one needling, **you** talk to her. Not your partner. Coming from her own child, it's a family conversation. Coming from the daughter-in-law, it's an act of war the grandchildren will still be talking about.
+
+The line for this: "Mom, when you criticize Jenna, you're criticizing me. Please stop."
+
+In my quiche story, my wife was the first one to call out the tone. To her own relatives, in front of everybody. After that, I could have let it go. You've read how well that went. She handled it like family. I handled it like a man who'd lost a quiche.
+
+And the line that does **not** work: "You know how she is, she doesn't mean it." Translated: I saw it, and you're on your own.
+
+**What if your partner doesn't see the problem?** Leave their parents' character out of it. One scene, one request: "Last year your dad made fun of me in front of everyone. You didn't say anything, and that was worse than the joke. Please call him before we go."
+
+**What if your partner won't call?** Then say beforehand what **you'll** do: "If that joke comes up again, I'm taking a walk. You can stay put. Just don't laugh along."
+
+## Kim and the Part-Time Joke
+
+Christmas at the in-laws'. Kim works twenty-five hours a week. The rest is two kids, laundry, and the PTA. Her father-in-law raises his glass in her direction.
+
+"So, Kim. Enjoying your time off?"
+
+Two people laugh. Mark, her husband, studies his mashed potatoes like there's going to be a test.
+
+"Which time off?" says Kim.
+
+"Half days!" says her father-in-law, to the room. "My wife never would've gotten away with it."
+
+"I've got a job and two kids, Walt. That joke doesn't work for me." She passes the green beans. Her hand shakes a little.
+
+Nobody says anything until the turnpike. Then Mark says, "You know how he is."
+
+"I do," says Kim. "I thought I knew how you were."
+
+That's forty quiet miles.
+
+A year later, the second week of December, Mark is out in the garage with the door shut, so the kids won't hear, on the phone. "Dad, no part-time jokes this year." Pause. "Yeah, it does. It bothers *me*." Long pause. "No, she didn't put me up to it."
+
+On Christmas they sit in the car outside his parents' house for a minute. The kids are already leaning on the doorbell.
+
+"What are you dreading most?" says Mark.
+
+"You studying the potatoes."
+
+He nods. "How will I know you need me?"
+
+"I'll pass you the green beans."
+
+"What if I just want green beans?"
+
+"Nobody just wants green beans, Mark."
+
+At dinner, his father raises his glass. He looks at Kim. He looks at Mark. "Good potatoes," he says.
+
+Around eight, something slips out anyway, about daycare. Kim doesn't say a word. She passes Mark the green beans.
+
+Mark puts down his fork.
+
+"Dad."
+
+His father reaches for the potatoes.
+
+**You can borrow that minute in the car,** with or without a vegetable: What are you dreading? How will I know you need help? What should I do then: step in, distract, or go outside with you? And when are we leaving? On the drive home, a lot of couples aren't fighting about the mother-in-law. They're fighting because one of them said nothing, or the wrong thing.
+
+## "Honey, Just Let It Go"
+
+Your uncle's crack hurts. What's worse is when your mom comes over afterward, to **you:** "You know how he is. Did you have to say something?"
+
+He stormed out, and you're the one who's supposed to be quieter. There's a reason. You're the reasonable one, so she figures she's got a better shot with you.
+
+Tell her: "Mom, I didn't start it. If you want peace, talk to him." And if she looks sad: "I know you're stuck in the middle. I'd like to get you out of there."
+
+Maybe she never talks to him. That still doesn't make it your job.
+
+## Whose House This Year?
+
+You can't be perfectly fair, but you can be clear. Thanksgiving there, Christmas here, and swap next year: now you never have to negotiate again. Doing both in one day only works if it's a short drive. Otherwise your kids will remember a rest stop off I-71.
+
+Decide as a couple first, then announce it. "We've decided" is a complete sentence. "Josh doesn't want to" is throwing Josh under the bus.
+
+## Handoff, 2 p.m., in the Driveway
+
+There's your ex, there's your kid, and there's the backpack. It would be such a good moment to bring up the orthodontist bill.
+
+Say, "Hi, here's the backpack, happy holidays." You settled the time and the place in writing back in October, when December was far away and you were both still generous. And when your kid comes home, ask, "Did you have fun?" That's plenty. "So, was he on his phone all day again?" turns a kid into a witness.
+
+Beforehand, tell them it's okay to look forward to seeing the other parent. They'll remember you said it.
+
+(This is for exes who are merely annoying. If you or your child is afraid of yours, get advice from a hotline or a lawyer before any handoff.)
+
+## New to the Pack
+
+When someone new joins, whether a new partner, a stepchild, or your daughter's girlfriend, give them three pieces of information up front (who's who, what's the touchy subject, where's the bathroom) and one job. In hiring, that's called onboarding. Most families skip it and just wait to see who cracks.
+
+Just don't overdo it right away. We once had a new hire who signed the contract and picked up a full set of gear: work clothes, brand-new shoes, a hard hat, a cap, an umbrella, sunglasses. The next day he was gone. Phone dead. The bed in the company housing hadn't been slept in. Our best guess is that he was on a train home that same night, ready for any weather. We never saw him again. Or the umbrella.
+
+

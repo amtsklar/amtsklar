@@ -1,4 +1,4 @@
-# Nicht hingehen: Das geht auch
+# Nicht hingehen: Der Satz mit vier Buchstaben
 
 Nein.
 
@@ -10,11 +10,11 @@ Nach dem Weihnachten mit der Quiche habe ich zu meiner Frau gesagt: „Ich brauc
 
 Dabei bleibt es. Die zwei treffe ich jetzt mindestens zwei Jahre nicht. Nächstes Weihnachten sind wir gar nicht daheim, da sind wir unterwegs.
 
-Und wenn den beiden das nicht passt, ist das ihr Problem, nicht unseres. Angeblich gibt es acht bis neun Milliarden Menschen. Ich mag sie alle. Aber ich muss nicht mit jedem auskommen. Bei zweien habe ich es probiert.
+Und wenn den beiden das nicht passt, ist das ihr Problem, nicht unseres. Angeblich gibt es acht bis neun Milliarden Menschen. Nachgezählt habe ich nicht. Ich mag sie alle. Aber ich muss nicht mit jedem auskommen. Bei zweien habe ich es probiert.
 
-Ganz vorne in diesem Buch steht, ich möchte zu Weihnachten weiterhin eingeladen werden. Das stimmt auch. Von Hingehen steht da nichts. Und dass man das Arschloch nicht loswird, stimmt ebenfalls. Aber man muss nicht mit ihm essen.
+Ganz vorne in diesem Buch steht, ich möchte zu Weihnachten weiterhin eingeladen werden. Das stimmt auch. Von Hingehen steht da nichts. Dort vorne steht auch, dass man das Arschloch nicht loswird. Das stimmt ebenfalls. Aber man muss nicht mit ihm essen.
 
-Es geht ja nur um zwei Leute. Die anderen am Tisch können nichts dafür. Meine Frau hat zu mir gehalten, und irgendwer hat mir extra die Quiche ohne Speck hingestellt. Mit solchen Leuten kann man sich auch an einem anderen Tag treffen.
+Es geht ja nur um zwei Leute. Die anderen am Tisch können nichts dafür. Meine Frau hat zu mir gehalten, und irgendwer hat mir extra die Quiche ohne Speck hingestellt. Mit solchen Leuten kann man sich auch an einem anderen Tag treffen. Es gibt noch dreihundertzweiundsechzig.
 
 ## Der Test vor dem Absagen
 
@@ -27,63 +27,49 @@ Frag dich:
 
 Ich habe den Test selbst gemacht. Habe ich klar gesagt, was mich stört? Das kann man so sagen. Hat sich etwas geändert? Er hat gegrinst.
 
-Geht es dir jedes Mal schlecht, und Reden hat nichts geändert, dann probier zuerst die kleinere Dosis. Reicht auch die nicht, bleib daheim. Und hast du es noch nie gesagt, dann fang damit an, einmal.
-
-**Und wenn du gar nicht wegkannst,** weil ihr im selben Haus wohnt oder du jemanden pflegst? Dann such keinen Abstand in Kilometern, sondern in Stunden: eine Tür, die zugeht, ein fester freier Nachmittag und jemand, der dich an dem Tag ablöst. Frag bei der Pflegeberatung nach.
+Oft ist die Antwort trotzdem nicht „nie mehr“, sondern „kürzer“ oder „anders“.
 
 ## Wie man absagt
 
-Wie es nicht geht, weiß ich aus der Arbeit. Da hatten wir einmal einen Neuen, der hat den Arbeitsvertrag unterschrieben und die komplette Ausstattung bekommen: Arbeitskleidung, nagelneue Schuhe, Helm, Kappe, Regenschirm, Sonnenbrille. Am nächsten Tag war er weg. Handy tot, das Bett in der Unterkunft unberührt. Vermutlich saß er noch am selben Abend im Zug nach Hause. Wir haben ihn nie wieder gesehen. Den Regenschirm auch nicht.
-
-Besser geht es früh, kurz, freundlich und ohne Roman.
+Absagen gehört zu meinem Beruf, und die Regel ist hier dieselbe: früh, kurz, freundlich, ohne Roman.
 
 > „Wir feiern dieses Jahr zu Hause. Wir wünschen euch ein schönes Fest und melden uns am ersten Feiertag.“
 
-Bei Mama geht das nur am Telefon.
+Erfinde keine Grippe. Sonst steht Tante Gerda mit Hühnersuppe vor der Tür, und du musst husten.
 
-> **Du:** „Wir feiern dieses Jahr zu Hause.“
->
-> **Mama:** „Und was mach ich mit der ganzen Gans?“
->
-> **Du:** „Ich ruf dich am ersten Feiertag an.“
->
-> **Mama:** „Fünf Kilo.“
->
-> **Du:** „Ich freu mich drauf.“
->
-> *(Man hört, wie eine Gefriertruhe aufgeht.)*
->
-> **Mama:** „Die Hälfte krieg ich rein.“
+**Wenn Druck kommt:**
 
-Kommt ein schwererer Satz, etwa „Du zerstörst die Familie“, dann genauso kurz: „Ich komme dieses Jahr nicht. Das ist alles.“
+- „Aber Oma ist so traurig!“ → „Das verstehe ich. Ich ruf sie an.“
+- „Du zerstörst die Familie.“ → „Ich komme dieses Jahr nicht. Das ist alles.“
+- „Was sollen die Leute denken?“ → „Dass wir zu Hause feiern.“
 
-Schuldgefühle sind normal. Sie kommen auch, wenn du alles richtig machst.
+Schuldgefühle sind dabei normal. Sie kommen auch, wenn du alles richtig machst.
+
+**Wenn du an Feiertagen arbeitest:** In der Pflege, in der Küche, bei der Polizei und an der Tankstelle kennt man das. „Ich hab Dienst“ reicht als Erklärung, und ein schlechtes Gewissen schuldest du niemandem obendrauf. Such dir ein eigenes Datum. Und falls du dich heimlich freiwillig für den Dienst gemeldet hast: Schau auf die Liste. Du bist nicht der Einzige.
+
+## Nora fährt nicht hin
+
+Heiligabend, 16 Uhr. Um diese Zeit steht Nora sonst im Flur ihrer Mutter und hört: „So gehst du auf die Straße?“ Dieses Jahr steht sie in ihrer eigenen Küche und schneidet Zwiebeln.
+
+Um halb fünf kommt die Nachricht ihres Bruders. *Mama weint. Bist du jetzt zufrieden?*
+
+Nora setzt sich hin. Es sticht, genau da, wo es immer sticht. Sie schreibt: *Ich weiß, dass das für dich gerade schwer ist. Ich komme heute nicht. Frohe Weihnachten.* Dann legt sie das Handy in die Schublade mit den Geschirrtüchern.
+
+Danach weint sie zehn Minuten.
+
+Um sechs klingelt ihre Nachbarin, die auch allein ist, mit einem Kuchen, der in der Mitte eingefallen ist. Sie essen ihn trotzdem. Niemand sagt etwas über Noras Pullover. Um neun fällt Nora auf, dass ihre Schultern unten sind. Sie hatte gar nicht gewusst, dass sie sonst oben sind.
 
 ## Wenn der Kontakt ganz abbricht
 
-Das ist häufiger, als an Festtagen zugegeben wird. In einer deutschen Langzeitstudie war jedes fünfte erwachsene Kind irgendwann dem Vater entfremdet, etwa jedes elfte der Mutter. Das heißt nicht immer Funkstille, manchmal ist man sich nur sehr fern. Zur Mutter fanden später 62 Prozent wieder zurück, zum Vater 44.[^entfremdung] Es muss also nicht für immer sein. Es darf aber. Wer zurückwill, fängt klein an.
+Das ist häufiger, als an Festtagen zugegeben wird. In einer deutschen Langzeitstudie war jedes fünfte erwachsene Kind irgendwann dem Vater entfremdet, etwa jedes elfte der Mutter. Das heißt nicht immer Funkstille, manchmal ist man sich nur sehr fern. Zur Mutter fanden später 62 Prozent wieder zurück, zum Vater 44.[^entfremdung] Es muss also nicht für immer sein. Es darf aber. Und wer zurückwill, fängt klein an: ein Kaffee, eine Stunde, nicht gleich Heiligabend mit dreizehn Leuten.
 
-Ein Bahnhofscafé, ein Mittwoch im Februar. Nach vier Jahren sitzt ein Vater am Tisch und hat schon bestellt. Für seinen Sohn mit Milch und zwei Zucker.
+Ein Kontaktabbruch ist manchmal der gesündeste Weg und manchmal eine Tür, die man lieber angelehnt hätte. Wenn du darüber nachdenkst, sprich vorher mit jemandem, der nicht zur Familie gehört: einer Freundin, einer Beratungsstelle, einer Therapeutin.
 
-„Ich trink ihn schwarz“, sagt der Sohn.
-
-„Seit wann?“
-
-„Seit drei Jahren.“
-
-Der Vater holt einen Kugelschreiber heraus und schreibt *schwarz* auf den Kassenzettel.
-
-Nach einer Stunde steht der Sohn auf.
-
-„War's das?“, fragt der Vater.
-
-„Für heute.“
-
-Denkst du selbst über einen Kontaktabbruch nach, dann sprich vorher mit jemandem, der nicht zur Familie gehört: einer Freundin, einer Beratungsstelle, einer Therapeutin.
-
-Und hat jemand den Kontakt zu dir abgebrochen, dann ist eine kurze Nachricht ohne Vorwurf besser als zehn mit. „Ich denke an dich. Du musst nicht antworten.“ Hat die Person dich gebeten, gar nicht zu schreiben, dann ist auch diese eine zu viel.
+Bist du selbst die Person, zu der jemand den Kontakt abgebrochen hat, dann ist eine kurze Nachricht ohne Vorwurf besser als zehn mit. „Ich denke an dich. Du musst nicht antworten. Wenn du reden magst, höre ich zu.“ Und dann hältst du dich daran. Hat die Person dich gebeten, gar nicht zu schreiben, dann ist auch diese Nachricht eine zu viel.
 
 Kaum jemand sagt einem vorher, dass man trauert, auch wenn die Entscheidung richtig war. Oft trauert man um die Mutter oder den Vater, den man gern gehabt hätte. Dass du an Weihnachten weinst, heißt nicht, dass du zurückmusst.
+
+Und wenn jemand als Bote kommt („Ruf sie halt an“): „Ich weiß, dass du es gut meinst. Das ist eine Sache zwischen ihr und mir.“
 
 ## Wenn es nicht mehr um Benehmen geht
 
@@ -91,7 +77,7 @@ Bei Gewalt, Drohungen, Übergriffen oder Angst gelten die Tipps in diesem Buch *
 
 **Worte zählen mit.** Wenn dich jemand über Jahre abwertet, beschämt oder dir einredet, du hättest dir alles nur eingebildet, dann ist das seelische Gewalt. Sie hinterlässt keine blauen Flecken, und deshalb fragen sich viele jahrelang, ob sie übertreiben. Du hast es nicht ausgelöst, indem du falsch reagiert hast, und du musst nicht beweisen, dass es schlimm genug war. „Ich melde mich, wenn ich so weit bin. Bis dahin bitte keine Anrufe“ reicht.
 
-Die Nummern am Ende sind für beides da, für Schläge und für Worte.
+Die Nummern stehen am Ende. Sie sind für beides da.
 
 ## Allein feiern
 
@@ -101,7 +87,7 @@ Wenn du allein feierst, plan es wie einen Besuch bei jemandem, den du magst: ein
 
 ## Der Stuhl: Im März
 
-Am 9. März klingelt bei Peter das Telefon. Er hat heute noch mit niemandem gesprochen. Vor ihm auf dem Küchentisch liegt ein Autoatlas, falsch herum.
+Am 9. März, einem Dienstag, klingelt bei Peter das Telefon. Er hat heute noch mit niemandem gesprochen. Vor ihm auf dem Küchentisch liegt ein Autoatlas, falsch herum.
 
 „Ich steh in der Küche“, sagt Lena. „Die Kartoffeln sind durch. Wie heiß muss die Brühe sein?“
 
@@ -123,8 +109,8 @@ Am anderen Ende wird ein Stuhl gerückt.
 
 Sie hält das Telefon über den Topf.
 
-„Gut“, sagt Peter. „Jetzt drüber. Alles. Und nicht so rühren, die zerfallen dir.“
+„Gut“, sagt Peter. „Jetzt drüber. Alles. Und nicht rühren wie ein Betonmischer, die zerfallen dir.“
 
-Er bleibt dran, bis der Salat durchgezogen ist. Es dauert vierzig Minuten, und über den Kartoffelsalat reden sie davon vielleicht zehn.
+Er bleibt dran, bis die Schüssel voll ist. Es dauert vierzig Minuten, und über den Kartoffelsalat reden sie davon vielleicht zehn.
 
-Das mit der Brühe hat er ihr im Januar schon gesagt. Er erwähnt es nicht. Er fragt auch nicht, warum heute.
+Er fragt nicht, warum heute. Sie sagt es auch nicht.

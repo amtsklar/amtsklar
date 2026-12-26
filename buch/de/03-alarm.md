@@ -2,6 +2,8 @@
 
 Zurück in Gerdas Esszimmer, letztes Jahr, 19.52 Uhr. Eben ging es noch um die Frage, ob in den Kartoffelsalat Brühe gehört. Jetzt liegt ein Stuhl am Boden.
 
+Da sind zwei Alarmanlagen losgegangen: eine in Peter und eine in Lena.
+
 ## Dieselben vierzig Sekunden, zweimal erzählt
 
 Lena bringt den Kartoffelsalat. Peter sagt: „Mit Brühe wär's einer. Aber zwischen deinen Gedichten kommt man halt nicht zum Kochen.“ Lena stellt die Schüssel ab, etwas zu fest, und sagt: „Du hast doch überhaupt keine Ahnung.“ Peter steht auf. Der Stuhl fällt um. „Dann macht euren Mist doch allein!“
@@ -10,21 +12,33 @@ Lena bringt den Kartoffelsalat. Peter sagt: „Mit Brühe wär's einer. Aber zwi
 
 **In Peter:** *Das war doch lustig. Warum lacht keiner? Früher haben sie gelacht. Und da gehört Brühe dran. Da war immer Brühe dran. „Überhaupt keine Ahnung.“ Vor dem Kleinen sagt sie das. Vierzig Jahre hab ich gearbeitet, und dann keine Ahnung. Alle schauen mich an. Ich muss hier raus. Warum ist der verdammte Stuhl so laut?*
 
-Beide fühlen sich klein. Beide halten den anderen für den Großen.
+Zwei Leute fühlen sich klein, und jeder hält den anderen für den Großen.
 
-Quitt sind sie deshalb nicht. Peter hat angefangen, und sein Spruch war gemein. Aber wer ahnt, dass sich da einer schämt, hat eine halbe Sekunde Vorsprung.
+Quitt sind sie deshalb nicht. Peter hat angefangen, und sein Spruch war gemein. Aber wer ahnt, dass in dem Lauten ein Beschämter sitzt, hat eine halbe Sekunde Vorsprung.
 
-## Es geht nicht um die Brühe
+## Wer da gerade spricht
 
-Unter Stress wird genau der Teil des Gehirns ausgebremst, der fürs Nachdenken zuständig ist.[^stirn] Darum fällt dir die gute Antwort immer erst ein, wenn du schon wieder daheim die Schuhe ausziehst.
+In jedem Kopf arbeiten zwei. Eine **Professorin,** klug, geduldig, etwas langsam. Und ein **Wachmann,** schnell, laut und nur an einer Frage interessiert: *Gefahr oder nicht?*
 
-Und kaum etwas stresst so zuverlässig, wie **vor anderen beurteilt zu werden** und nichts dagegen tun zu können.[^bewertung] In meinem Beruf heißt das Vorstellungsgespräch. Dazu wird man wenigstens eingeladen, und es gibt Wasser. Peter hatte seines zwischen Kartoffelsalat und Würstchen, und in der Kommission saß die ganze Familie. So etwas beschämt, und Scham kommt bei vielen als Groll heraus.[^scham]
+An ruhigen Tagen leitet die Professorin den Betrieb. Unter Stress wird genau der Teil des Gehirns ausgebremst, der für Überlegung zuständig ist.[^stirn] Dann hat der Wachmann das Mikrofon.
+
+![Im Kopf übernimmt der Wachmann das Steuer, die Vernunft sitzt gefesselt daneben.](bilder/{L}/zentrale.png)
+
+Meinen kennst du schon. Er hat im Vorwort den Satz mit den Arschlöchern gesagt. Die Professorin hatte etwas über Weingläser vorbereitet.
+
+Besonders schnell ist er, wenn man **vor anderen beurteilt wird** und nichts dagegen tun kann.[^bewertung] In meinem Beruf heißt das Vorstellungsgespräch. Bei Peter heißt es Kartoffelsalat. Er hört nicht „keine Ahnung von Kartoffelsalat“. Er hört „keine Ahnung“, und der ganze Tisch hört mit. Er schämt sich, und Scham kommt bei vielen als Groll heraus.[^scham]
 
 **Wenn die Reaktion größer ist als der Anlass, geht es selten um den Anlass.**
 
+Seinen Chef hat Peter übrigens nie angeschrien. Den Wachmann kann man also erziehen. Merk dir das für den Moment, in dem jemand sagt: „Ich bin halt so.“
+
+An Gerdas Tisch hatte jeder einen. Der von Lena griff an. Der von Peter flüchtete, ohne Mantel. Der von Gerda bot Würstchen an. Die anderen erstarrten und sahen eine Garderobe an, bis auf Emil, der war fünf und wollte etwas wissen.
+
+Bist du auch einmal erstarrt? Du hast das nicht beschlossen. Dein Körper stand auf der Bremse.[^starre] Der gute Satz kommt dann unter der Dusche, und nachts um drei hältst du die perfekte Rede. Peter ist sprachlos, und sogar Oma nickt.[^gruebeln]
+
 ## Dieselben vierzig Sekunden, dritter Versuch
 
-Peter steht, der Stuhl liegt, und diesmal wollen alle helfen.
+Spielen wir die Szene noch einmal. Peter steht, der Stuhl liegt, und diesmal wollen alle helfen.
 
 > **Jürgen:** „Jetzt beruhig dich doch mal!“
 >
@@ -50,7 +64,9 @@ Die erste Reaktion sucht sich keiner aus. Die zweite schon, Peter genauso wie du
 
 Vielleicht geht er trotzdem. Aber er geht langsamer, und er nimmt den Mantel mit.
 
-Liegt dir selbst der böse Satz schon auf der Zunge, geh aufs Klo.
+Und du? Frag dich, ob es wirklich brennt oder nur laut ist. Liegt der böse Satz schon auf der Zunge, geh aufs Klo.
+
+Und wenn es doch brennt, weil jemand droht, schlägt oder dir Angst macht, gilt dein Alarm. Bring dich und die Kinder in Sicherheit und hol Hilfe. Die Nummern stehen am Ende.
 
 ## Windstärke am Tisch
 
@@ -71,7 +87,7 @@ Bis 4 isst du weiter. Ab 5 wechselst du das Thema. Ab 7 keine Witze mehr, nur ku
 
 Das geht auch zu zweit. Einer murmelt „neun“, der andere holt die Mäntel.
 
-(Peters Stuhl ist umgekippt. Wer einen wirft, droht oder schlägt, steht nicht auf der Skala. Das ist kein Wetter. Das macht jemand. Dann bring dich und die Kinder in Sicherheit und hol Hilfe. Die Nummern stehen am Ende.)
+(Peters Stuhl ist umgekippt. Wer einen wirft, droht oder schlägt, steht nicht auf der Skala. Das ist kein Wetter. Das macht jemand.)
 
 ![Eine Wutkurve steigt steil an und fällt langsam ab.](bilder/{L}/kurve.png)
 

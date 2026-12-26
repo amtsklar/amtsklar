@@ -64,21 +64,17 @@ Und trefft euch im Juli. Gleiche Leute, Grillwürstchen, null Bedeutung. Wer sic
 
 ## Und wenn er sich nie ändert?
 
-Dann ändert er sich eben nicht. Ob es trotzdem besser wird, misst du an der **Nachspielzeit.** Das ist die Zeit, in der du nach dem Fest mit ihm weiterstreitest, unter der Dusche, an der Ampel, nachts um drei. Du bist brillant dabei. Er ist nicht da.
-
-Beim ersten Mal geht sie bis Dreikönig. Im Jahr darauf bis Silvester. Und irgendwann biegst du auf die Autobahn, und es ist vorbei, und ihr redet darüber, wo man um die Zeit noch Pommes bekommt. Er hat sich nicht verändert. Funktioniert hat es trotzdem.
-
-Ewig da sein wird er auch nicht. Das ist kein Grund, sich alles gefallen zu lassen, und wer dir wirklich geschadet hat, ist hier nicht gemeint.
+Dann ändert er sich eben nicht. Aber er wird auch nicht ewig da sein. Das ist kein Grund, sich alles gefallen zu lassen, und wer dir wirklich geschadet hat, ist hier nicht gemeint.
 
 Vielleicht bleibt er bis zum Schluss ein Mann, der zu laut redet. Vielleicht ist er auch der Einzige, der noch weiß, wie dein Großvater gelacht hat. Frag ihn danach.
 
-So weit der Rat. Meine zwei von der Quiche haben mich bis heute kein einziges Mal positiv überrascht.
+Meine zwei von der Quiche haben mich bis heute kein einziges Mal positiv überrascht.
 
 Auf der Heimfahrt habe ich mir gedacht: Mensch. Die haben noch viel zu lernen im Leben. Das ist ein herrliches Gefühl, so ganz über den Dingen. Wer wirklich drübersteht, schreibt darüber natürlich kein Buch.
 
 ## Deine Zielvereinbarung
 
-Gute Vorsätze halten bis Mitte Januar. Darum hier schriftlich. Bitte ausfüllen:
+Am Jahresende vereinbart man in meinem Beruf Ziele. Meistens stehen sie im Januar im Ordner und im Dezember noch immer. Dieses Formular ist kürzer. Bitte ausfüllen:
 
 > Beim nächsten Fest sage ich zu ______________ nicht mehr: „______________“
 >
@@ -130,7 +126,7 @@ Neun Leute schauen auf ihre Teller.
 
 Lena steht auf und drückt ihm die Grillzange in die Hand. „Deins“, sagt sie. „Alles.“
 
-Peter wartet auf den Haken. Es kommt keiner. Dann stellt er sich an den Grill, und eine halbe Stunde lang hört man von ihm nur einen einzigen Satz. Er geht an Jürgen: „Da redet man nicht hinein.“
+Peter schaut die Zange an. Er wartet auf den Haken. Dann stellt er sich an den Grill, und eine halbe Stunde lang hört man von ihm nur einen einzigen Satz, und den sagt er zu Jürgen: „Da redet man nicht hinein.“
 
 Neben dem Grill stehen zwei Schüsseln Kartoffelsalat, links mit Brühe, rechts mit Mayonnaise. Beide hat Lena gemacht. Peter nimmt sich aus der linken. Dann schaut er, ob jemand schaut, und nimmt noch einen Löffel aus der rechten.
 
