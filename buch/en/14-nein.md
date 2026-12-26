@@ -53,7 +53,7 @@ And there will be messengers. Your brother, your aunt, your dad: "She doesn't me
 
 There's something between "a little tactless" and being hit. If someone puts you down for years, shames you, humiliates you in front of others, or convinces you that you imagined it all, that's emotional abuse. It doesn't leave bruises, which is why so many people spend years wondering if they're overreacting.
 
-You don't have to find the right line for that. You didn't cause it by reacting the wrong way. Keeping your distance isn't punishment. It's protection. The hotlines in the back of this book are there for this, too, not only once somebody gets hit.
+You don't have to find the right line for that. You didn't cause it by reacting the wrong way. You're allowed to protect yourself. The hotlines in the back of this book are there for this, too, not only once somebody gets hit.
 
 Distance can sound like this: "I'll be in touch when I'm ready. Until then, please don't call." You don't have to give reasons, and you don't have to prove it was bad enough.
 
@@ -61,17 +61,17 @@ Distance can sound like this: "I'll be in touch when I'm ready. Until then, plea
 
 With violence, threats, assault, or fear, the tips in this book do **not** apply. No taming line, no acknowledging, no "for Grandma's sake." Then leaving and getting help is right, even on Christmas Eve, even in the middle of dinner. If you're afraid of what happens when you leave, call a hotline first if you can. They'll help you plan a safe way out. In immediate danger, call 911. The numbers are in the back.
 
-## The Whole Thing in Action: Nora Stays Home
+## The Whole Thing in Action: Nicole Stays Home
 
-Christmas Eve, 4 p.m. This is usually when Nora's standing in her mother's hallway, hearing, "You went out in that?" This year she's in her own kitchen, chopping onions.
+Christmas Eve, 4 p.m. This is usually when Nicole's standing in her mother's hallway, hearing, "You went out in that?" This year she's in her own kitchen, chopping onions.
 
 At four thirty, her brother texts. *Mom's crying. Happy now?*
 
-Nora sits down. It stings, right where it always stings. She writes: *I know this is hard on you. I'm not coming today. Merry Christmas.* Then she puts her phone in the drawer with the dish towels.
+Nicole sits down. It stings, right where it always stings. She writes: *I know this is hard on you. I'm not coming today. Merry Christmas.* Then she puts her phone in the drawer with the dish towels.
 
 After that, she cries for ten minutes. Some of it's the onions.
 
-At six, her neighbor rings the bell. She's alone tonight, too, and she's holding a cake that has collapsed in the middle. They eat it anyway. Nobody says a word about Nora's sweater. Around nine, Nora notices that her shoulders are down. She'd never realized they were usually up.
+At six, her neighbor rings the bell. She's alone tonight, too, and she's holding a cake that has collapsed in the middle. They eat it anyway. Nobody says a word about Nicole's sweater. Around nine, Nicole notices that her shoulders are down. She'd never realized they were usually up.
 
 ## Celebrating Alone
 

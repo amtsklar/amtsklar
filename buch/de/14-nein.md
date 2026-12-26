@@ -25,7 +25,7 @@ Erfinde keine Grippe. Erstens musst du dann husten. Zweitens brauchst du nächst
 
 **Wenn Druck kommt:**
 
-- „Aber die Oma ist sehr traurig!“ → „Das verstehe ich. Ich ruf sie an.“
+- „Aber Oma ist so traurig!“ → „Das verstehe ich. Ich ruf sie an.“
 - „Du zerstörst die Familie.“ → „Ich komme dieses Jahr nicht. Das ist alles.“
 - „Was sollen die Leute denken?“ → „Dass wir zu Hause feiern.“
 
@@ -53,7 +53,7 @@ Und es kommen Boten. Der Bruder, die Tante, der Vater: „Sie meint es doch nich
 
 Es gibt etwas zwischen „ein bisschen taktlos“ und einem Schlag. Wenn dich jemand über Jahre abwertet, beschämt, vor anderen kleinmacht oder dir einredet, du hättest dir alles nur eingebildet, dann ist das seelische Gewalt. Sie hinterlässt keine blauen Flecken, und deshalb fragen sich viele jahrelang, ob sie übertreiben.
 
-Du musst dafür keinen passenden Satz finden. Du hast es nicht ausgelöst, indem du falsch reagiert hast. Abstand ist dann keine Strafe, sondern Schutz. Die Beratungsstellen am Ende des Buches sind auch dafür da, nicht erst, wenn jemand zuschlägt.
+Du musst dafür keinen passenden Satz finden. Du hast es nicht ausgelöst, indem du falsch reagiert hast. Du darfst dich schützen. Die Beratungsstellen am Ende des Buches sind auch dafür da, nicht erst, wenn jemand zuschlägt.
 
 So kann Abstand klingen: „Ich melde mich, wenn ich so weit bin. Bis dahin bitte keine Anrufe.“ Du musst ihn nicht begründen und nicht beweisen, dass es schlimm genug war.
 
@@ -77,4 +77,4 @@ Um sechs klingelt ihre Nachbarin, die auch allein ist, mit einem Kuchen, der in 
 
 Einsam sein kann man auch zwischen zwölf Verwandten.
 
-Wenn du allein feierst, plan es wie einen Besuch bei jemandem, den du magst: ein gutes Essen, etwas Schönes zum Anschauen, einmal hinaus an die Luft, ein fest verabredeter Anruf. Viele Gemeinden, Pfarreien und Vereine machen offene Feste oder suchen Helfer. Und wenn der Abend schwer wird: Die Telefonseelsorge ist auch dann da, wenn „nichts Schlimmes“ ist.
+Wenn du allein feierst, plan es wie einen Besuch bei jemandem, den du magst: ein gutes Essen, etwas Schönes zum Anschauen, einmal hinaus an die Luft, ein fest verabredeter Anruf. Viele Kirchengemeinden und Vereine machen offene Feste oder suchen Helfer. Und wenn der Abend schwer wird: Die Telefonseelsorge ist auch dann da, wenn „nichts Schlimmes“ ist.

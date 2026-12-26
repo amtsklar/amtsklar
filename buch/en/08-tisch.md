@@ -80,7 +80,6 @@ Sometimes there's a worry behind the crack: Is my daughter going to be okay? And
 - "Enough to bring the pie."
 - "You don't have to worry about us."
 - "It's my day off. New topic."
-- "Next time your power's out, you know who to call."
 
 **Serious:** "You make that joke every year. It hasn't been funny yet."
 
@@ -98,7 +97,7 @@ And if he keeps going?
 >
 > **You:** "About this, yes. I'm getting more rolls."
 
-You don't win when he runs out of cracks. You win when the evening moves on without you defending yourself. The next step doesn't happen at the table. It happens beforehand, and somebody else does it: see Chapter 10.
+You don't win when he runs out of cracks. You win when the evening moves on without you defending yourself. The rest is a phone call before next year: see Chapter 10.
 
 ## 5. Parenting
 
@@ -118,6 +117,8 @@ In families, money is rarely just money. It's also: who was loved more?
 
 **Inheritance:** "Let's sit down with everyone it affects and set a separate date." And then really do it, with its own date, its own agenda, and if needed a lawyer or a mediator. Never over pie.
 
+**The gift exchange:** Somebody will bring a candle, and somebody will bring a chain saw. That's not a crisis, that's White Elephant. Steal the chain saw.
+
 ## 7. "Remember When You…?"
 
 In every family you stay who you were at twelve: the lazy one, the good one, the sensitive one. You run a department now, but at this table you're the kid who fell in the pond.
@@ -126,9 +127,15 @@ In every family you stay who you were at twelve: the lazy one, the good one, the
 
 ## 8. The Classic Fight About Nothing
 
-Sometimes it's about nothing at all. The dishwasher. The correct way to load glasses. Usually somebody's tired, cramped, or still hearing an old "You never listen to me."
+Sometimes it's about nothing at all. The dishwasher. The thermostat. Whether it's dressing or stuffing. Usually somebody's tired, cramped, or still hearing an old "You never listen to me."
 
 **Line:** "I think we're both fried. Want to take ten minutes?"
+
+## Bonus: "Let's Go Around and Say What We're Thankful For"
+
+For half the table, this is the nicest part of the day. For the other half, it's a pop quiz with witnesses. Have one ready. One sentence, true, and aimed at nobody: "I'm thankful I got to see Grandma eat two pieces of pie."
+
+"I'm thankful *some* of us made it on time" doesn't count.
 
 ## When Other People Fight
 
@@ -142,29 +149,47 @@ If it gets physical, don't step in between. Get the kids out and call 911.
 
 And one thing never works: taking sides when you've only heard one side of the backstory. Which is to say, practically always.
 
-## The Chair: This Year, 7:52 p.m.
+## Getting Out the Door
+
+There are two American ways to leave a family dinner, and you should know both.
+
+**The Midwest goodbye.** You slap your knees and say "Welp." This starts a process. There's the goodbye in the living room, the goodbye in the hallway, the leftovers, the goodbye on the porch, and finally one through the car window, with the engine running. Allow forty-five minutes. A lot of fights start in the hallway, when everybody has their coat on and figures there's nothing left to lose. So hug the difficult one *first*, in the living room, while there are still witnesses and pie.
+
+**The Irish goodbye.** You're gone, and you text from the car: *Had to get the kids home. Thank you for everything. Best stuffing yet.* It's a little rude. It's a lot less rude than what you were about to say.
+
+## The Driveway: This Year, 4:52 p.m.
 
 "So Grandpa," says Pete, "grabs the pitcher and puts it out. With bourbon!"
 
 Eli shrieks with laughter. Grandma says it was cider. She was there. Pete wasn't born yet.
 
-It's been twelve minutes since Pete made the crack about writing, phone call or no phone call. Twelve minutes since Lena said her line, twice, and then asked about the turkey. Her heart is still pounding.
+It's been twelve minutes since Pete made the crack about writing, phone call or no phone call. Twelve minutes since Megan said her line, twice, and then asked about the turkey. Her heart is still pounding.
 
-Then Eli points to the corner. "Is that the chair you knocked over?"
+Then Eli looks out the window, at the driveway, at all the cars, and does some thinking.
 
-Nobody's chewing anymore. Linda takes a breath, probably for stuffing. Greg studies the ceiling. Lena feels her mouth opening to cover it up with something nice, quick. She closes it again. *Feet. Breathe out.*
+"Uncle Pete? Did you park on the street so you can leave when you get mad?"
 
-Pete's ears are red. He looks at the chair with the newspapers on it, and you can tell his first answer is a different one.
+Nobody's chewing anymore. Linda takes a breath, probably for stuffing. Greg studies the ceiling. Megan feels her mouth opening to cover it up with something nice, quick. She closes it again. *Feet. Breathe out.*
 
-"Yeah," he says. "That's the one."
+Pete's ears are red. You can tell his first answer is a different one.
 
-For a while he doesn't say anything. And then: "Linda, you got any wood glue?"
+"Yeah," he says. "That's why I parked on the street."
 
-By eight thirty, Pete and Eli are lying under the chair, and Pete is explaining that you put wood glue on thin. Thin! It's not peanut butter! He explains it four times, and for the first time in years, somebody wants to know.
+For a while it's very quiet.
 
-"Nobody sits on that for twenty-four hours," he tells the whole table.
+"Haven't needed it, though," says Pete. He looks at his watch. "So far."
 
-When he leaves, Linda holds out the old coat. He puts it on over the new one. In the doorway, he turns around to Lena.
+Grandma laughs first.
+
+At eight o'clock, Greg's Subaru won't start. It's sitting at the very end of the driveway, so nobody else is going anywhere, either. Eight people stand on the porch with foil-covered plates and look at it.
+
+One person can leave. Pete zips up his jacket and walks down to the street, and everybody hears the truck start on the first try. The headlights swing around. Then they come up the driveway, slowly, and stop nose to nose with the Subaru.
+
+Of course he has jumper cables.
+
+"Red on the dead one," he tells Eli, who gets to hold the flashlight. "Red on the good one. Black on the good one. And the last one on bare metal. Not on the battery! Bare metal!" He explains it four times, and for the first time in years, somebody wants to know.
+
+When the Subaru's running, Linda comes down the steps with his old reading glasses. He sticks them on his cap, next to the new ones. Then he turns around to Megan.
 
 "Turkey was good."
 
@@ -176,4 +201,4 @@ When he leaves, Linda holds out the old coat. He puts it on over the new one. In
 
 "It was good."
 
-It isn't until she's in the car that Lena realizes she spent the whole evening waiting to hear something else.
+It isn't until they're on the interstate that Megan realizes she spent the whole day waiting to hear something else.

@@ -10,11 +10,49 @@ The line for this: "Mom, when you criticize Jenna, you're criticizing me. Please
 
 And the line that does **not** work: "You know how she is, she doesn't mean it." Translated: I saw it, and you're on your own.
 
-**What if your partner doesn't see the problem?** Then don't talk about their parents' character. Talk about one scene and one request: "Last year your dad asked me in front of everyone if I was making any money. You didn't say anything, and that hurt more than the joke did. Please call him beforehand and tell him it's over."
-
-That call can be short: "Dad, the jokes about Mark's job are done. They bother me. Can't wait to see you."
+**What if your partner doesn't see the problem?** Leave their parents' character out of it. One scene, one request: "Last year your dad made fun of me in front of everyone. You didn't say anything, and that was worse than the joke. Please call him before we go."
 
 **What if your partner won't call?** Then say beforehand what **you'll** do: "If that joke comes up again, I'm taking a walk. You can stay put. Just don't laugh along."
+
+## The Whole Thing in Action: Kim and the Part-Time Joke
+
+Christmas at the in-laws'. Kim works twenty-five hours a week. The rest is two kids, laundry, and the PTA, which is a job with cupcakes. Her father-in-law raises his glass in her direction.
+
+"So, Kim. Enjoying your time off?"
+
+Two people laugh. Mark, her husband, studies his mashed potatoes like there's going to be a test.
+
+"Which time off?" says Kim.
+
+"Half days!" says her father-in-law, to the room. "My wife never would've gotten away with it."
+
+"I've got a job and two kids, Walt. That joke doesn't work for me." She passes the green beans. Her hand shakes a little. The green beans notice.
+
+Nobody says anything until the turnpike. Then Mark says, "You know how he is."
+
+"I do," says Kim. "I thought I knew how you were."
+
+That's forty quiet miles.
+
+A year later, the second week of December, Mark is out in the garage with the door shut, so the kids won't hear, on the phone. "Dad, no part-time jokes this year." Pause. "Yeah, it does. It bothers *me*." Long pause. "No, she didn't put me up to it."
+
+Christmas dinner. His father raises his glass. He looks at Kim. He looks at Mark. "Good potatoes," he says.
+
+Around eight, something slips out anyway, about daycare. This time Mark puts down his fork.
+
+"Dad."
+
+That's all he says. Kim has rarely found her husband so attractive.
+
+## "Honey, Just Let It Go"
+
+Your uncle's crack hurts. What's worse is when your mom comes over afterward, to **you:** "You know how he is. Did you have to say something?"
+
+He stormed out, and you're the one who's supposed to be quieter. There's a reason. You're the reasonable one, so she figures she's got a better shot with you.
+
+Tell her: "Mom, I didn't start it. If you want peace, talk to him." And if she looks sad: "I know you're stuck in the middle. I'd like to get you out of there."
+
+Maybe she never talks to him. But you can stop doing her part for her.
 
 ## The Five-Minute Briefing
 
@@ -35,7 +73,7 @@ You can't be perfectly fair, but you can be clear. Three models that work:
 - **Split the day:** Only if it's a short drive. Christmas on the interstate isn't a tradition, it's a traffic report.
 - **Host it yourself:** Everyone's invited. Nobody's subpoenaed.
 
-Decide as a couple first, then announce it. "We've decided" is a complete sentence. "Tom doesn't want to" is throwing Tom under the bus.
+Decide as a couple first, then announce it. "We've decided" is a complete sentence. "Josh doesn't want to" is throwing Josh under the bus.
 
 ## With Your Ex
 

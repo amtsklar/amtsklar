@@ -4,13 +4,13 @@ Ich möchte zu Weihnachten weiterhin eingeladen werden. Deshalb steht auf dem Um
 
 Wer es unbedingt wissen will, findet ihn im Impressum. Aber wer in der Familie liest schon das Impressum?
 
-Noel Truce ist also ein Künstlername. *Noël* ist Französisch für Weihnachten, *truce* ist Englisch für Waffenstillstand. Den hat es wirklich gegeben. Im Dezember 1914 legten Soldaten an Teilen der Westfront über Weihnachten die Waffen nieder, sangen Lieder und tauschten Tabak. Wenn das im Schützengraben ging, muss es auch zwischen Suppe und Braten gehen.
+Noel Truce ist also ein Künstlername. *Noël* ist Französisch für Weihnachten, *truce* ist Englisch für Waffenstillstand. Den hat es wirklich gegeben. Im Dezember 1914 legten Soldaten an Teilen der Westfront über Weihnachten die Waffen nieder, sangen Lieder und tauschten Tabak. Wenn das im Schützengraben ging, muss es auch zwischen Bescherung und Nachtisch gehen.
 
 Beruflich habe ich mit Menschen zu tun, genauer gesagt mit Personal. Dort geht es ständig um dieselbe Frage: Wer passt zu wem? Man schaut sich einen Menschen an, redet mit ihm, denkt nach. Und wenn es nicht passt, sagt man freundlich ab.
 
 In der Familie gibt es dieses Vorstellungsgespräch nicht. Niemand hat Onkel Peter gefragt, wo er sich in fünf Jahren sieht. Er sieht sich an deinem Tisch, am Kopfende.
 
-In der Freizeit segle ich gern. Auf einem Boot lernt man zwei Dinge, die auch unterm Christbaum gelten. Erstens: Wer den Sturm anschreit, hat trotzdem Sturm. Zweitens: Es ist eng, keiner kann weg, und irgendwer weiß immer besser, wie man anlegt.
+In der Freizeit segle ich gern. Auf einem Boot lernt man zwei Dinge, die auch unterm Weihnachtsbaum gelten. Erstens: Wer den Sturm anschreit, hat trotzdem Sturm. Zweitens: Es ist eng, keiner kann weg, und irgendwer weiß immer besser, wie man anlegt.
 
 Aus dem Beruf und vom Wasser kommt meine Überzeugung, dass die meisten Menschen nicht böse sind. Sie sind müde, gekränkt, neidisch, unsicher oder hungrig. Das macht sie nicht angenehmer. Aber es macht sie berechenbarer.
 

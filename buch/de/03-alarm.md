@@ -1,8 +1,8 @@
 # Wenn einer ausflippt: Was in ihm passiert und was in dir
 
-Zurück in Gerdas Esszimmer, letztes Jahr, 19.52 Uhr. Eben ging es noch um die Frage, ob man einen Braten bei 160 oder bei 180 Grad macht. Jetzt liegt ein Stuhl am Boden.
+Zurück in Gerdas Esszimmer, letztes Jahr, 19.52 Uhr. Eben ging es noch um die Frage, ob in den Kartoffelsalat Brühe gehört. Jetzt liegt ein Stuhl am Boden.
 
-Wegen zwanzig Grad steht niemand so auf. Da sind zwei Alarmanlagen losgegangen: eine in Peter und eine in Lena. Vermutlich kennst du beide.
+Wegen Mayonnaise steht niemand so auf. Da sind zwei Alarmanlagen losgegangen: eine in Peter und eine in Lena. Vermutlich kennst du beide.
 
 ## In ihm: Der Wachmann sperrt die Professorin ein
 
@@ -18,21 +18,21 @@ Und was der Wachmann für Gefahr hält, muss keine Zähne haben. Der Körper rea
 
 ![Über dem Wasser schwimmt ein kleiner Kartoffelsalat, darunter hängt ein riesiger Eisberg.](bilder/{L}/eisberg.png)
 
-- **Zu wenig Schlaf.** Wer zwei Nächte lang kürzer schlafen durfte, wurde in einem Versuch über denselben Lärm wütender als ausgeschlafene Leute.[^schlaf]
-- **Hunger.** 64 Erwachsene notierten drei Wochen lang Hunger und Laune. Je hungriger, desto gereizter.[^hunger] Der Braten, der erst um neun fertig ist, ist ein Sicherheitsrisiko.
-- **Alkohol.** Er verengt den Blick auf das, was gerade laut ist. Die Folgen von morgen sieht man schlechter.[^tunnel]
-- **Scham.** Der unterschätzte Zünder. Wer zu Scham neigt, ist in Studien auch öfter wütend und gibt eher anderen die Schuld.[^scham] Wer sich bloßgestellt fühlt, will verschwinden. Und wenn das nicht geht, will er, dass die anderen verschwinden. Wut fühlt sich eben besser an als Scham: Sie macht groß statt klein.
-- **Etwas von früher.** Ein Satz von heute trifft eine Stelle von damals. Von außen sieht man nur, dass die Reaktion viel zu groß ist. Für heute stimmt das. Für 1983 hätte die Größe vielleicht gepasst.
+Der Spruch ist nur der Tropfen. Im Fass schwappt vorher schon einiges: zu wenig Schlaf, zu wenig im Magen, zu viel im Glas.[^schlaf]^,^[^hunger]^,^[^tunnel] Wenn vor den Würstchen noch vier Strophen gesungen werden, ist das ein Sicherheitsrisiko.
 
-Merksatz: **Wenn die Reaktion größer ist als der Anlass, geht es selten nur um den Anlass.**
+Dazu kommt der Zünder, über den keiner redet: **Scham.** Wer sich bloßgestellt fühlt, will verschwinden. Und wenn das nicht geht, sollen die anderen verschwinden. Wut fühlt sich besser an, denn sie macht einen wenigstens groß.[^scham]
+
+Und ganz unten liegt etwas von früher. Du hörst einen Satz über Mayonnaise. Er hört einen Satz von 1983.
+
+**Wenn die Reaktion größer ist als der Anlass, geht es selten um den Anlass.**
 
 ## Warum es gerade die Familie abbekommt
 
-Den Chef schreit er nicht an. Die Kassiererin auch nicht. Nur euch. Das ist unfair, und es ist leider ziemlich menschlich.
+Den Chef schreit er nicht an. Die Kassiererin auch nicht. Nur euch.
 
-Der Chef kann kündigen. Eine Familie, so hofft er, kann das nicht. Dazu kommt: Bei einem Fremden ist ein dummer Satz ein dummer Satz. Beim eigenen Bruder ist er ein Urteil. Wer uns wichtig ist, kann uns auch richtig treffen.
+Der Chef kann kündigen. Eine Familie, so hofft er, kann das nicht. Und von einem Fremden ist ein dummer Satz ein dummer Satz. Vom eigenen Bruder ist er ein Urteil.
 
-Fühl dich nicht geehrt. Und eine Erlaubnis ist das auch nicht. Wer sich beim Chef beherrschen kann, **kann** sich beherrschen. Merk dir den Satz für den Fall, dass jemand sagt: „Ich kann nichts dafür, ich bin halt so.“
+Fühl dich trotzdem nicht geehrt. Wer sich beim Chef beherrschen kann, **kann** sich beherrschen. Merk dir das für den Moment, in dem jemand sagt: „Ich bin halt so.“
 
 ## In dir: Dein Alarm geht mit los
 
@@ -40,7 +40,7 @@ Jetzt zu dir. Du hast nichts geworfen und niemanden angeschrien. Trotzdem klopft
 
 ![Ein Mensch am Tisch, daneben Hinweise, was gerade im Körper passiert.](bilder/{L}/koerper.png)
 
-Alarm steckt an. In einem Versuch sahen Menschen nur dabei zu, wie jemand anders unter Druck gesetzt wurde. Bei gut einem Viertel der Zuschauer stieg das Stresshormon messbar mit. War es der eigene Partner, bei 40 Prozent.[^mitstress] Du bist also nicht überempfindlich, wenn dir beim Streit der anderen schlecht wird. Du bist verwandt.
+Alarm steckt an. In einem Versuch sahen Menschen nur dabei zu, wie jemand anders unter Druck gesetzt wurde. Bei gut einem Viertel der Zuschauer stieg das Stresshormon messbar mit. War es der eigene Partner, bei 40 Prozent.[^mitstress] Wenn dir beim Streit der anderen schlecht wird, bist du nicht überempfindlich. Du bist verwandt.
 
 Meistens springt eines von vier Programmen an:
 
@@ -51,13 +51,13 @@ Meistens springt eines von vier Programmen an:
 | **Erstarren** | Kopf leer, Stimme weg, alles wie durch Watte | Du sagst nichts und ärgerst dich drei Tage |
 | **Beschwichtigen** | Lächeln, obwohl dir zum Heulen ist | „Ist ja nicht so schlimm. Noch Soße?“ |
 
-Keines davon ist feige oder dumm. Den ersten Impuls suchst du dir nicht aus. Was du daraus machst, schon eher. Gerade das **Erstarren** nehmen sich viele übel: „Warum hab ich nichts gesagt?“ Weil dein Körper auf der Bremse stand. Forscher beschreiben das nicht als Schwäche, sondern als Zustand, in dem der Körper stillhält und sich auf den nächsten Schritt vorbereitet.[^starre]
+Feige ist keines davon. Du suchst es dir nicht aus. Gerade das **Erstarren** nehmen sich viele übel: „Warum hab ich nichts gesagt?“ Weil dein Körper auf der Bremse stand.[^starre]
 
 Der gute Satz fällt dir deshalb erst unter der Dusche ein. Da hat die Professorin den Schlüssel gefunden.
 
 ## Dieselben vierzig Sekunden, zweimal erzählt
 
-So ging es letztes Jahr zu, kurz bevor der Stuhl fiel. Lena bringt den Braten. Peter sagt: „Bei 160 wär er saftig. Aber zwischen deinen Gedichten schaut man halt nicht in den Ofen.“ Lena stellt die Platte ab, etwas zu fest, und sagt: „Du hast doch überhaupt keine Ahnung.“ Peter steht auf. Der Stuhl fällt um. „Dann macht euren Mist doch allein!“
+So ging es letztes Jahr zu, kurz bevor der Stuhl fiel. Lena bringt den Kartoffelsalat. Peter sagt: „Mit Brühe wär's einer. Aber zwischen deinen Gedichten kommt man halt nicht zum Kochen.“ Lena stellt die Schüssel ab, etwas zu fest, und sagt: „Du hast doch überhaupt keine Ahnung.“ Peter steht auf. Der Stuhl fällt um. „Dann macht euren Mist doch allein!“
 
 **In Lena:** *Schon wieder. Vor allen. Ich bin vierunddreißig und muss mich rechtfertigen wie mit vierzehn. Gerda schaut weg. Natürlich schaut sie weg. Meine Hände zittern, hoffentlich sieht das keiner. Sag was. Sag irgendwas. „Du hast doch überhaupt keine Ahnung.“ Jetzt steht er auf. Jetzt bin ich wieder schuld.*
 
@@ -90,22 +90,15 @@ Und wenn es doch brennt, wenn also jemand droht, wirft, schlägt, dir den Weg ve
 
 ## Wie lange dauert das?
 
-Länger, als alle glauben. Der erste Schub ist schnell da. Das Abklingen dauert. In den Versuchen von vorhin brauchte der Körper am längsten zur Erholung, wenn beides zusammenkam: von anderen beurteilt und nichts im Griff. Also genau dann, wenn am Tisch schon wieder jemand „Na, dann ist ja alles gut“ sagt.
-
-Darum geht die Versöhnung nach fünf Minuten so oft schief. Beide reden schon wieder nett, und beide sind noch geladen. Gib euch eine gute halbe Stunde, besser den Abend. Niemand muss um 20.05 Uhr eine Aussprache führen. Um 20.05 Uhr muss man höchstens den Stuhl aufheben.
+Länger, als alle glauben. Darum geht die Versöhnung nach fünf Minuten so oft schief: Beide reden schon wieder nett, und beide sind noch geladen. Gebt euch eine gute halbe Stunde, besser den Abend. Niemand muss um 20.05 Uhr eine Aussprache führen. Um 20.05 Uhr muss man höchstens den Stuhl aufheben.
 
 ## Nachts um drei: Das Kopfkino
 
 Du liegst im Bett und spielst die Szene noch einmal durch. Diesmal sagst du den perfekten Satz. Peter ist sprachlos. Alle klatschen. Zugabe.
 
-Das fühlt sich an wie Verarbeiten. Es ist aber eher Nachlegen: Wer nach einer Kränkung grübelte, reagierte in Versuchen danach auf eine Kleinigkeit aggressiver als Leute, die abgelenkt wurden.[^gruebeln] Die Kleinigkeit ist dann am nächsten Morgen dein Partner mit der falschen Marmelade.
+Fühlt sich an wie Verarbeiten, ist aber Holz nachlegen: Wer grübelt, wird danach schneller bei Kleinigkeiten wütend.[^gruebeln] Die Kleinigkeit ist am nächsten Morgen dein Partner, der die falschen Brötchen geholt hat.
 
-**Was besser hilft:**
-
-- **Schreib es einmal auf.** Was war, was hat wehgetan, was mach ich nächstes Mal. Dann Zettel weg.
-- **Erzähl es einer Person.** Nicht sieben, sonst grübelt ihr nur zu acht. (Bei Drohungen oder Gewalt gilt das nicht. Dann erzähl es, bis dir jemand hilft.)
-- **Gib dem Kopf etwas anderes.** Buch, Podcast, Serie. Ablenkung ist hier kein Davonlaufen.
-- **Und am Morgen:** erst die Marmelade, dann das Urteil über die Menschheit.
+Besser: Schreib es einmal auf und leg den Zettel weg. Erzähl es einer Person, nicht sieben. (Außer es ging um Drohungen oder Gewalt. Dann erzähl es, bis dir jemand hilft.) Danach eine Serie, möglichst eine dumme.
 
 ## Und wenn du selbst der bist, der ausflippt?
 

@@ -10,7 +10,7 @@ For each species you'll find what may be behind it, what it sets off in you, its
 
 **Call:** "People really need to do their own research."
 
-**Habitat:** head of the table, the grill, the family group chat.
+**Habitat:** the head of the table, the grill, the comments section.
 
 He watched a video, and now he has a lecture. He knows how to fix the climate, the traffic, and your furnace. It's the same solution all three times.
 
@@ -32,7 +32,7 @@ He watched a video, and now he has a lecture. He knows how to fix the climate, t
 
 **Habitat:** doorways, the kitchen, always just out of earshot of witnesses.
 
-Her specialty is the poisoned compliment. Push back, and you're too sensitive. Don't push back, and here comes the next one.
+Her specialty is the poisoned compliment. In the South it comes with "bless your heart," at no extra charge. Push back, and you're too sensitive. Don't push back, and here comes the next one.
 
 **What may be behind it:** She probably never learned to say straight out what bothers her, or it never got her anywhere. So it comes out sideways. There's often a comparison behind it, one where she feels she came up short.
 
@@ -60,19 +60,23 @@ Her specialty is the poisoned compliment. Push back, and you're too sensitive. D
 
 ![A man leans way in and shines a desk lamp in somebody's face.](bilder/{L}/verhoer.png)
 
-**Call:** "So when are you two going to have kids?"
+Transcript of an interview, Thanksgiving, 1:20 p.m. The detective is sitting next to you. He's always sitting next to you.
 
-**Habitat:** next to you. Always right next to you.
+> **Him:** "So when are you two going to have kids?"
+>
+> **You:** "Oh, we're just taking it slow right now." *(Mistake. Every answer comes with three follow-ups.)*
+>
+> **Him:** "Slow? What are you now, thirty-six? You still renting?"
 
-Kids, marriage, salary, weight, the house. Sometimes it's curiosity. Sometimes it's awkwardness: someone who sees you twice a year only has the big questions left. Sometimes it's control. The taming line is the same.
+Most of the time he's not being mean. If you only see someone twice a year, the big questions are all you've got left. Marriage, house, kid: that's the form he filled out for his own life, and yours still has blanks. It makes him nervous.
 
-**What may be behind it:** He's checking off milestones. Marriage, house, kid: that's how he measured his own life. People with different milestones make him nervous.
+He may be stepping right on something he knows nothing about. You're allowed to let it show. You don't have to explain it.
 
-**What it does to you:** You feel like you're taking a test you never signed up for. Some questions, like the ones about kids, can really hurt. You're allowed to let it show. You don't have to explain it.
+> **You:** "If there's news, you'll hear it. What about you? What was your best weekend this year?"
+>
+> **Him:** "Mine? …Huh. I'd have to think."
 
-**Food:** information. Every answer comes with three follow-ups.
-
-**Taming line:** "If there's news, you'll hear it. What about you? What was your best weekend this year?"
+Let him think. Nobody's asked him in years.
 
 ## 4. The Martyr
 
@@ -100,19 +104,13 @@ She's been doing everything alone since 6 a.m., she doesn't want help, and she w
 
 **Call:** "I'm just saying."
 
-**Habitat:** anywhere it was peaceful a minute ago.
-
-She tosses a topic into the room the way other people toss a match, leans back, and watches. She doesn't much care about the topic. She was bored.
-
-**What may be behind it:** A fight is attention, too. When things blow up, she's the only one who stays calm, and that feels a little like power. And whoever starts the fire at least doesn't get overlooked.
-
-**What it does to you:** Heat. You know perfectly well it's bait, and you want to bite anyway. Afterward you're mad twice: at her, and because she won again.
+She tosses a topic into the room the way other people toss a match, leans back, and reaches for the popcorn. Vaccines, tipping, who gets Grandma's ring: she doesn't care which. She was bored, and when everybody else is on fire, she's the calm one.
 
 **Food:** your red face.
 
 **Taming line:** "Nice try." Smile. "Who wants more stuffing?"
 
-You name the game without playing it. This works best if two of you have agreed beforehand that nobody takes the bait.
+That's all I'm going to say about her. She'd enjoy it too much.
 
 ## 6. The Accountant
 
@@ -120,19 +118,21 @@ You name the game without playing it. This works best if two of you have agreed 
 
 **Call:** "You didn't bring anything in 2009, either."
 
-**Habitat:** the past.
+He keeps a running tab, accurate to the penny and only on one side of the ledger:
 
-He keeps a running tab of gifts, visits, and slights, accurate to the penny and only on one side of the ledger.
+| Date | Item | Status |
+|---|---|---|
+| Easter 2003 | Brought pie. No thank-you. | Open |
+| May 2007 | Helped you move. Third floor. | Open |
+| Thanksgiving 2009 | You: nothing | OPEN |
+| Summer 2011 | Paid for the drinks. All of them. | Open |
+| Fall 2014 | In the hospital. No visit. | – |
 
-**What may be behind it:** Behind the list there's usually one single item that never got paid: "You weren't there for me back then." He doesn't say that one out loud, so he bills you for bottles of wine.
+Look at the last line. That's the one. He can't say it out loud, so he bills you for wine.
 
-**What it does to you:** You immediately start your own list in your head. Item one: who paid for the drinks in 2011.
+**Food:** your own list. *You* paid for the drinks in 2011, and you have the receipt. It won't help.
 
-**Food:** your own list. You're probably right about 2011. It won't help.
-
-**Taming line:** "I can tell that still bugs you. Let's talk about it properly. I'll call you Sunday."
-
-Real injuries deserve a real conversation, just not between the turkey and the pie. But then actually call on Sunday.
+**Taming line:** "I can tell that still bugs you. I'll call you Sunday and we'll talk about it right." Then actually call on Sunday. Otherwise you're the next line.
 
 ## 7. The Drinker at Cruising Altitude
 
@@ -140,19 +140,23 @@ Real injuries deserve a real conversation, just not between the turkey and the p
 
 **Call:** "One more won't hurt."
 
-**Habitat:** near the fridge.
+He's been flying this route for years, and he's never once been delayed:
 
-Charming until six, loud by eight, and by ten either sentimental or mean. He's been running on this schedule for years, and he's more reliable than any airline.
+- **3:00** charming
+- **4:30** very charming
+- **6:00** loud
+- **7:15** "You want to know the truth?"
+- **8:00** weepy or mean, depending on the gate
 
-**What may be behind it:** The first drink takes away the tension, the fourth one takes away the brakes. What comes out then isn't "the truth," as a lot of people think. It's whatever was loudest at the moment, minus everything else.
+What you hear at 7:15 isn't the truth, by the way. It's whatever was loudest in there, minus the brakes.
 
-**What it does to you:** You're on watch. You count glasses and listen for the change in tone while you pretend to eat salad. People who grew up with someone like that often do it without noticing. It's exhausting, and you're allowed to clock out.
+And you? You're counting glasses and listening for the change in tone while you pretend to eat salad. People who grew up with someone like that often do it without noticing. You're allowed to clock out.
 
-**Food:** arguments after the tipping point. You can't have a conversation with the alcohol.
+**Food:** arguing after six.
 
-**Taming line:** Early, not late: "We're eating at one and heading out at five." After that, just: "Let's talk about that another day." And line up his ride before dinner, not in the driveway.
+**Taming line:** You say it before he's had any: "We're eating at one and heading out at five." By 7:15 you're on your own couch. And line up his ride before dinner, not in the driveway.
 
-**Why it works:** You plan around the tipping point instead of hoping for a miracle. And if the drinking runs the show every single year, that's no longer a manners problem. There are support services for families, too, not only for the person drinking. And if he gets threatening when he drinks, skip the taming line and go to Chapter 14.
+If the drinking runs the show every single year, no line will fix it. There's support for families, too, not only for the person drinking. And if he gets threatening when he drinks, go to Chapter 14.
 
 ## 8. The Director
 
@@ -174,25 +178,23 @@ She has a perfect holiday in her head, and none of you got the script. There's a
 
 When you have one thing for certain, it's easier to let go of ten others.
 
-## 9. The Couch Ghost
+## 9. The Side Hustler
 
-![A young man hangs over the back of the couch like a towel, staring at his phone.](bilder/{L}/handtuch.png)
+![A beaming woman presents a table full of little bottles and a chart shaped like a pyramid.](bilder/{L}/neun.png)
 
-**Call:** (none)
+**Call:** "So I've been working on something really exciting."
 
-**Habitat:** the couch, behind a phone.
+**Habitat:** next to anyone who can't get up easily.
 
-Shows up late, doesn't help, doesn't talk, leaves early. An asshole not by action but by omission. Or someone for whom this whole thing is way too much right now. From the outside, both look the same.
+Last year it was leggings. The year before that, essential oils. Her brother has the male version, which is crypto. Somewhere between the pie and the coffee, there's an opportunity, and you're it.
 
-**What may be behind it:** Some people shut down when it gets to be too much: too loud, too crowded, too many questions. What looks like not caring is often self-protection. And sometimes, let's be honest, it's laziness.
+**What may be behind it:** She may be in for more money than she's told anyone, and there's a garage full of inventory to prove it. The more cheerful the pitch, the worse the month. She's selling to family because family is who's left.
 
-**What it does to you:** You read his silence as "He doesn't care about us." Ask before you believe it.
+**What it does to you:** You feel like a wallet with a face. Then you feel cheap for feeling that way, and that's how people end up with forty dollars' worth of lavender.
 
-**Food:** public commentary. "Well, look who decided to join us!"
+**Food:** buying one to be nice. You're not a customer now. You're a downline.
 
-**Taming line:** In private, with a clear mission: "I need you for ten minutes. Will you help me bring in the drinks from the garage?"
-
-**Why it works:** Carrying things side by side is easier than sitting face-to-face. The best family conversations happen in the garage.
+**Taming line:** "I don't mix family and money. But how are *you* doing?" Then wait. The second half is the real question, and it may be the first time all year anyone's asked it.
 
 ## 10. The Comedian at Your Expense
 
@@ -216,6 +218,10 @@ The sentence is so short there's nothing to argue with.
 
 **And if everyone keeps laughing?** Don't laugh along. One straight face at the table ruins a punch line more thoroughly than any speech. And people never forget the person who stood up for them.
 
+## What If He Never Used to Be Like This?
+
+Sometimes none of the species fits. Somebody was easygoing all their life, and for the past year they've been suspicious, or rude, or they tell the same story three times in one evening. Skip the taming line and help them get to a doctor. A change like that can be an illness, and finding out early saves everybody a lot of fighting about meanness that never was.
+
 ## Field Notes
 
 Now pick **one** person. Not four. Write down:
@@ -227,9 +233,9 @@ Now pick **one** person. Not four. Write down:
 
 About number 3: **food is not fault.** The person responsible for a mean remark is the person who makes it. You're only looking for the part you control.
 
-## The Chair: Lena's Field Notes
+## The Driveway: Megan's Field Notes
 
-Lena writes *Pete* at the top of the page and fills in the four lines.
+Megan writes *Pete* at the top of the page and fills in the four lines.
 
 *He runs down my work.*
 
@@ -237,37 +243,39 @@ Lena writes *Pete* at the top of the page and fills in the four lines.
 
 She gets stuck on that last part. When was it last just them?
 
-She was eleven, and it was in his workshop. He built her a desk out of an old door. "Because you're always writing," he said. Back then, it sounded like a good thing.
+She was sixteen, and it was the church parking lot, Sunday afternoons, in his old truck. Her dad had given up after one lesson. Pete set up two trash cans and taught her to parallel park between them. It took five Sundays. On the third one she flattened a trash can. He got out, looked at it for a while, and got back in.
 
-Lena looks at the wood under her piece of paper. The hole from the doorknob is still there, on the left. It's where she keeps her pens.
+"Again," he said. That was all. He never raised his voice once.
 
 It doesn't make the crack any better.
 
 *What makes it bigger? Me explaining how much I earn.*
 
+There's one sentence that would shut him up for good. It's been on the tip of her tongue for two years. She doesn't write it down.
+
 *Taming line: I'm not discussing my job today.*
 
-## The Chair: Two Minutes and Thirty-Eight Seconds
+## The Driveway: Two Minutes and Thirty-Eight Seconds
 
 The next evening, she calls him. It takes three tries. On the third one, he picks up.
 
 "Yeah?"
 
-"It's me. Lena."
+"It's me. Megan."
 
-There's a TV on in the background. Then there isn't.
+There's a game on in the background. Then there isn't.
 
-"Is it Grandma?"
+"Is it your grandma?"
 
 "No, she's fine. I just wanted to call you."
 
 "Huh."
 
-She has a note in front of her that says: nice thing, request, job. "I'd be happy if you came," she says. It's about seventy percent true. "And I have one favor to ask. Let's leave my work out of it that night."
+She has a note in front of her that says: nice thing, request, job. "I'd be happy if you came," she says. It's about seventy percent true. "And I have one favor to ask. Let's leave my work out of it this year."
 
 Nothing. She can hear him breathing.
 
-"And Eli wants to hear the story about the burning turkey."
+"And Eli wants to hear about the time Grandpa set the turkey on fire."
 
 "He knows that one."
 
@@ -275,10 +283,10 @@ Nothing. She can hear him breathing.
 
 "Grandma tells it wrong," says Pete. That's not a yes. But it beats "We'll see."
 
-She's about to hang up when he says, "That chair. Does it wobble?"
+She's about to hang up when he says, "That driveway. Same setup as last year?"
 
-"Pretty bad."
+"Same driveway."
 
 "Hm," says Pete, and suddenly he has something on the stove.
 
-Two minutes and thirty-eight seconds. Afterward, Lena eats half a chocolate bar standing up. Nobody apologized. Nobody said yes, either. Linda sets a place for him anyway.
+Two minutes and thirty-eight seconds. Afterward, Megan eats half a sleeve of Oreos standing up. Nobody apologized. Nobody said yes, either. Linda sets a place for him anyway.

@@ -2,17 +2,17 @@
 
 Kein Mensch ist nur eine Art. Die meisten sind Mischlinge, und viele sind den Rest des Jahres ganz in Ordnung. Der Feldführer hilft dir beim Wichtigsten: das Muster zu erkennen, **bevor** du drinsteckst.
 
-Zu jeder Art findest du, was dahinterstecken kann, was sie in dir auslöst, das Futter (was das Verhalten größer macht) und den Zähmsatz (was es kleiner macht). Das Dahinter ist geraten, keine Diagnose und keine Entschuldigung. Den Zähmsatz sagst du ruhig, ohne Begründung, und dann nimmst du dir Kartoffeln.
+Zu jeder Art findest du, was dahinterstecken kann, was sie in dir auslöst, das Futter (was das Verhalten größer macht) und den Zähmsatz (was es kleiner macht). Das Dahinter ist geraten, keine Diagnose und keine Entschuldigung. Den Zähmsatz sagst du ruhig, ohne Begründung, und dann nimmst du dir Kartoffelsalat.
 
 ## 1. Der Welterklärer
 
 ![Ein Mann mit riesigem Mund hält einen Vortrag und hebt den Zeigefinger.](bilder/{L}/welterklaerer.png)
 
-**Ruf:** „Da muss man sich halt einmal richtig informieren.“
+**Ruf:** „Da muss man sich halt mal richtig informieren.“
 
 **Lebensraum:** Kopfende des Tisches, Grillstation, WhatsApp.
 
-Er hat ein Video gesehen, und jetzt hat er einen Vortrag. Er kennt die Lösung für das Klima, den Verkehr und deine Heizung. Es ist dreimal dieselbe.
+Er hat ein Video gesehen, und jetzt hat er einen Vortrag. Er kennt die Lösung für das Klima, die Bahn und deine Heizung. Es ist dreimal dieselbe.
 
 **Was dahinterstecken kann:** Vielleicht haben ihn vierzig Jahre lang Leute um Rat gefragt. Dann kam der Ruhestand, und das Telefon blieb still. Recht zu haben ist der Ersatz dafür. Widerspruch hört er deshalb nicht als andere Meinung, sondern als „Dich brauchen wir nicht mehr“.
 
@@ -60,19 +60,23 @@ Ihre Spezialität ist das vergiftete Kompliment. Wehrst du dich, bist du empfind
 
 ![Ein Mann beugt sich mit einer Schreibtischlampe weit vor und leuchtet ins Gesicht.](bilder/{L}/verhoer.png)
 
-**Ruf:** „Und, wann ist es bei euch so weit?“
+Protokoll einer Vernehmung, erster Feiertag, 13.20 Uhr. Der Beamte sitzt neben dir. Er sitzt immer neben dir.
 
-**Lebensraum:** neben dir. Immer genau neben dir.
+> **Er:** „Und, wann ist es bei euch so weit?“
+>
+> **Du:** „Womit?“ *(Fehler. Jede Antwort bringt drei Folgefragen.)*
+>
+> **Er:** „Na, mit Kindern. Ihr seid doch jetzt auch schon … wie alt bist du? Und das mit dem Haus?“
 
-Kinder, Hochzeit, Gehalt, Gewicht, Hausbau. Manchmal ist es Neugier, manchmal Unbeholfenheit: Wer dich zweimal im Jahr sieht, kennt nur noch die großen Fragen. Manchmal ist es Kontrolle. Der Zähmsatz ist derselbe.
+Meistens ist es keine Bosheit. Wer dich zweimal im Jahr sieht, kennt nur noch die großen Fragen. Heirat, Haus, Kind: Daran hat er selbst abgehakt, ob ein Leben gelingt, und bei dir sind noch Kästchen frei. Das macht ihn nervös.
 
-**Was dahinterstecken kann:** Er hakt Stationen ab. Heirat, Haus, Kind: Daran hat er selbst gemessen, ob ein Leben gelingt. Wer andere Stationen hat, macht ihn nervös.
+Dich trifft es vielleicht mitten in etwas, das er nicht weiß. Das darfst du zeigen. Erklären musst du es nicht.
 
-**Was es in dir macht:** Du fühlst dich wie bei einer Prüfung, für die du dich nicht angemeldet hast. Bei manchen Fragen, etwa nach Kindern, kann es richtig wehtun. Du darfst das zeigen. Du musst es aber nicht erklären.
+> **Du:** „Wenn es was zu erzählen gibt, erzähl ich es. Und bei dir? Was war dein bestes Wochenende in diesem Jahr?“
+>
+> **Er:** „Meins? … Da müsst ich überlegen.“
 
-**Futter:** Auskunft. Jede Antwort bringt drei Folgefragen.
-
-**Zähmsatz:** „Wenn es etwas zu erzählen gibt, erzähl ich es. Und bei dir? Was war dein bestes Wochenende in diesem Jahr?“
+Lass ihn überlegen. Das hat ihn seit Jahren keiner gefragt.
 
 ## 4. Die Märtyrerin
 
@@ -100,19 +104,13 @@ Sie macht seit sechs Uhr früh alles allein, will keine Hilfe und verzeiht dir n
 
 **Ruf:** „Ich sag ja nur.“
 
-**Lebensraum:** überall, wo gerade Frieden war.
-
-Sie wirft ein Thema in die Runde wie andere Leute ein Streichholz, lehnt sich zurück und schaut zu. Das Thema ist ihr ziemlich egal. Ihr war langweilig.
-
-**Was dahinterstecken kann:** Streit ist auch eine Form von Aufmerksamkeit. Wenn es kracht, ist sie die Einzige, die ruhig bleibt. Das fühlt sich ein bisschen nach Macht an. Und wer das Feuer legt, wird wenigstens nicht übersehen.
-
-**Was es in dir macht:** Hitze. Du weißt genau, dass es ein Köder ist, und willst trotzdem hineinbeißen. Danach ärgerst du dich doppelt: über sie und darüber, dass sie schon wieder gewonnen hat.
+Sie wirft ein Thema in die Runde wie andere Leute ein Streichholz, lehnt sich zurück und nimmt sich Popcorn. Impfen, Gendern, wer den Schmuck von Oma bekommt: völlig egal. Ihr war langweilig, und wenn alle brennen, ist sie die Einzige, die ruhig bleibt.
 
 **Futter:** Dein roter Kopf.
 
-**Zähmsatz:** „Netter Versuch.“ Lächeln. „Wer mag noch Knödel?“
+**Zähmsatz:** „Netter Versuch.“ Lächeln. „Wer möchte noch Würstchen?“
 
-Du benennst das Spiel, ohne mitzuspielen. Das geht am besten, wenn vorher zwei Leute am Tisch vereinbart haben, dass keiner einsteigt.
+Mehr gibt es zu ihr nicht zu sagen. Sonst freut sie sich.
 
 ## 6. Der Buchhalter
 
@@ -120,19 +118,21 @@ Du benennst das Spiel, ohne mitzuspielen. Das geht am besten, wenn vorher zwei L
 
 **Ruf:** „2009 habt ihr auch nichts mitgebracht.“
 
-**Lebensraum:** Vergangenheit.
+Er führt Buch, auf den Cent genau und nur auf einer Seite:
 
-Er führt Buch über Geschenke, Besuche und Kränkungen, auf den Cent genau und nur auf einer Seite des Kontos.
+| Datum | Posten | Offen |
+|---|---|---|
+| Ostern 2003 | Kuchen mitgebracht. Kein Dank. | ja |
+| Mai 2007 | Beim Umzug geholfen, zweiter Stock | ja |
+| Weihnachten 2009 | Ihr: nichts mitgebracht | JA |
+| Sommer 2011 | Getränke bezahlt (alle!) | ja |
+| Herbst 2014 | Im Krankenhaus gelegen. Kein Besuch. | – |
 
-**Was dahinterstecken kann:** Hinter der Liste steht meistens ein einziger Posten, der nie bezahlt wurde: „Damals wart ihr nicht da.“ Weil er den nicht ausspricht, rechnet er dir Weinflaschen vor.
+Schau auf die letzte Zeile. Um die geht es. Weil er sie nicht ausspricht, rechnet er dir Weinflaschen vor.
 
-**Was es in dir macht:** Du beginnst im Kopf sofort deine eigene Liste. Posten eins: wer 2011 die Getränke bezahlt hat.
+**Futter:** Die Gegenrechnung. Die Getränke 2011 hast nämlich *du* bezahlt, das weißt du noch genau. Es hilft nichts.
 
-**Futter:** Die Gegenrechnung. Du hast vermutlich recht mit 2011. Es hilft nichts.
-
-**Zähmsatz:** „Das ärgert dich noch immer. Reden wir am Donnerstag in Ruhe, ich ruf dich an.“
-
-Echte Verletzungen verdienen ein echtes Gespräch, bloß nicht zwischen Suppe und Braten. Aber dann ruf am Donnerstag auch an.
+**Zähmsatz:** „Das ärgert dich noch immer. Ich ruf dich am Donnerstag an, dann reden wir in Ruhe.“ Und dann ruf am Donnerstag auch an. Sonst stehst du in der nächsten Zeile.
 
 ## 7. Der Trinker auf Betriebstemperatur
 
@@ -140,29 +140,33 @@ Echte Verletzungen verdienen ein echtes Gespräch, bloß nicht zwischen Suppe un
 
 **Ruf:** „Eins geht noch.“
 
-**Lebensraum:** Nähe Kühlschrank.
+Diesen Fahrplan hält er seit Jahren ein. Die Bahn könnte von ihm lernen:
 
-Bis 18 Uhr charmant, ab 20 Uhr laut, ab 22 Uhr entweder sentimental oder gemein. Diesen Fahrplan hält er seit Jahren ein, pünktlicher als jede Bahn.
+- **17.00** charmant
+- **18.30** sehr charmant
+- **20.00** laut
+- **21.15** erzählt dir „jetzt mal die Wahrheit“
+- **22.00** weint oder wird gemein, je nach Gleis
 
-**Was dahinterstecken kann:** Das erste Glas nimmt ihm die Anspannung, das vierte die Bremse. Was dann herauskommt, ist nicht „die Wahrheit“, wie viele glauben. Es ist das, was gerade am lautesten war, ohne den Rest.
+Die Wahrheit ist das um 21.15 Uhr übrigens nicht. Es ist das, was gerade am lautesten war, ohne die Bremse.
 
-**Was es in dir macht:** Wachsamkeit. Du zählst Gläser und hörst auf die Tonlage, während du so tust, als würdest du Salat essen. Wer mit so jemandem aufgewachsen ist, macht das oft, ohne es zu merken. Das ist anstrengend, und du darfst Feierabend machen.
+Und du? Zählst Gläser und hörst auf die Tonlage, während du so tust, als würdest du Salat essen. Wer mit so jemandem aufgewachsen ist, macht das oft, ohne es zu merken. Du darfst Feierabend machen.
 
-**Futter:** Diskussionen nach dem Umschlagpunkt. Mit dem Alkohol kann man nicht reden.
+**Futter:** Diskutieren nach 20 Uhr.
 
-**Zähmsatz:** Früh, nicht spät: „Wir essen heute um eins und fahren um fünf.“ Und später nur noch: „Das besprechen wir ein andermal.“
+**Zähmsatz:** Den sagst du, bevor er trinkt: „Wir essen um eins und fahren um fünf.“ Um 21.15 Uhr sitzt du dann schon auf deinem eigenen Sofa.
 
-**Warum das wirkt:** Du planst um den Umschlagpunkt herum, statt auf ein Wunder zu hoffen. Wenn das Trinken jedes Jahr alles bestimmt, ist das übrigens kein Benimmproblem mehr. Suchtberatungsstellen beraten auch Angehörige. Und wenn er betrunken bedrohlich wird, gilt kein Zähmsatz mehr, sondern Kapitel 14.
+Wenn das Trinken jedes Jahr den Abend bestimmt, hilft kein Satz mehr. Suchtberatungsstellen beraten auch Angehörige. Und wenn er betrunken bedrohlich wird, lies Kapitel 14.
 
 ## 8. Die Regisseurin
 
 ![Eine Frau ruft durch ein Megafon und hält eine meterlange Checkliste.](bilder/{L}/regisseurin.png)
 
-**Ruf:** „Bei uns wird um Punkt sechs gesungen.“
+**Ruf:** „Erst wird gesungen. Dann gibt's Geschenke.“
 
 **Lebensraum:** eine Checkliste.
 
-Sie hat ein perfektes Fest im Kopf, und ihr seid alle falsch besetzt. Den Onkel Regisseur gibt es übrigens auch: Er dirigiert die Autos in der Einfahrt.
+Sie hat ein perfektes Fest im Kopf, mit echter Blockflöte, und ihr seid alle falsch besetzt. Den Onkel Regisseur gibt es übrigens auch: Er dirigiert die Autos in der Einfahrt.
 
 **Was dahinterstecken kann:** Wenn alles nach Plan läuft, kann nichts wehtun. Oft versucht sie, ein Fest von früher zurückzuholen, mit Menschen, die nicht mehr am Tisch sitzen. Und das geht mit keiner Checkliste der Welt.
 
@@ -180,7 +184,7 @@ Wer eine Sache sicher hat, kann zehn andere leichter loslassen.
 
 **Ruf:** (keiner)
 
-**Lebensraum:** Sofa, hinter einem Handy.
+**Lebensraum:** Sofa, hinter einem Handy. Der Platz ist seit 16 Uhr reserviert, wie die Liege am Pool.
 
 Kommt spät, hilft nicht, sagt nichts, geht früh. Kein Arschloch durch Tat, sondern durch Unterlassung. Oder jemand, dem das alles gerade viel zu viel ist. Von außen sieht beides gleich aus.
 
@@ -190,7 +194,7 @@ Kommt spät, hilft nicht, sagt nichts, geht früh. Kein Arschloch durch Tat, son
 
 **Futter:** Öffentliche Kommentare. „Schau, der Herr Sohn ist auch noch da!“
 
-**Zähmsatz:** Unter vier Augen und mit klarem Auftrag: „Ich brauch dich zehn Minuten. Trägst du mit mir die Getränke rauf?“
+**Zähmsatz:** Unter vier Augen und mit klarem Auftrag: „Ich brauch dich zehn Minuten. Holst du mit mir die Getränke aus dem Keller?“
 
 **Warum das wirkt:** Nebeneinander tragen ist leichter als gegenüber sitzen. Die besten Familiengespräche finden im Keller statt.
 
@@ -215,6 +219,10 @@ Sein Witz hat immer eine Zielscheibe, und die ist nie er selbst.
 Der Satz ist so kurz, dass man nichts daran aufhängen kann.
 
 **Und wenn alle weiterlachen?** Dann lach nicht mit. Ein einziges ernstes Gesicht am Tisch verdirbt eine Pointe gründlicher als jede Rede.
+
+## Und wenn er früher ganz anders war?
+
+Manchmal passt keine Art. Jemand war immer friedlich und ist seit einem Jahr misstrauisch, grob oder erzählt dieselbe Geschichte dreimal am Abend. Dann such keinen Zähmsatz, sondern einen Arzttermin. Hinter so einer Veränderung kann eine Krankheit stecken, und wer das früh weiß, erspart allen eine Menge Streit über Bosheit, die keine war.
 
 ## Feldnotiz
 
@@ -245,6 +253,8 @@ Den Spruch macht das nicht besser.
 
 *Was macht es größer? Dass ich vorrechne, was ich verdiene.*
 
+Einen Satz gäbe es, der ihn sofort zum Schweigen bringen würde. Sie hat ihn seit zwei Jahren auf der Zunge. Sie schreibt ihn nicht auf.
+
 *Zähmsatz: Meine Arbeit ist heute kein Thema.*
 
 ## Der Stuhl: Zwei Minuten achtunddreißig
@@ -257,7 +267,7 @@ Am nächsten Abend ruft sie ihn an. Sie braucht drei Anläufe. Beim dritten hebt
 
 Im Hintergrund läuft ein Fernseher. Dann läuft er nicht mehr.
 
-„Ist was mit der Oma?“
+„Ist was mit Oma?“
 
 „Nein. Ich wollte dich anrufen.“
 
@@ -273,7 +283,7 @@ Nichts. Sie hört ihn atmen.
 
 „Von Oma.“
 
-„Die Oma erzählt sie falsch“, sagt Peter. Ein Ja ist das nicht. Aber es ist schon mehr als „Mal sehen“.
+„Oma erzählt sie falsch“, sagt Peter. Ein Ja ist das nicht. Aber es ist schon mehr als „Mal sehen“.
 
 Sie will gerade auflegen, da sagt er: „Der Stuhl. Wackelt der?“
 

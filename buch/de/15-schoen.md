@@ -4,7 +4,7 @@ Bis hierher ging es darum, das Schlimmste zu verhindern. Das ist nötig. Aber f�
 
 ## Die Eins-Regel
 
-Nimm dir für jedes Treffen **ein** gutes Gespräch mit **einem** Menschen vor. Mehr nicht. Mit der Cousine, die du immer nur beim Verabschieden sprichst. Mit dem Opa, bevor es zu spät ist.
+Nimm dir für jedes Treffen **ein** gutes Gespräch mit **einem** Menschen vor. Mehr nicht. Mit der Cousine, die du immer nur beim Verabschieden sprichst. Mit Opa, bevor es zu spät ist.
 
 Wenn dieses eine Gespräch gelungen ist, war das Fest ein Erfolg. Egal, was Peter gesagt hat. Vielleicht war es sogar das mit Peter.
 
@@ -50,13 +50,15 @@ Weil die Gartenstühle nicht reichen, hat jemand die aus dem Esszimmer geholt. E
 
 „Nein, der Stuhl.“
 
-„Lass mich einmal.“ Peter setzt sich darauf, rutscht nach links, rutscht nach rechts. Er wackelt wirklich. Peter bleibt trotzdem sitzen.
+„Lass mich mal.“ Peter setzt sich darauf, rutscht nach links, rutscht nach rechts. Er wackelt wirklich. Peter bleibt trotzdem sitzen.
 
 Dann schaut er zum Grill. „Viel zu heiß“, sagt er.
 
 Neun Leute schauen auf ihre Teller.
 
 Lena steht auf und drückt ihm die Grillzange in die Hand.
+
+Neben dem Grill stehen zwei Schüsseln Kartoffelsalat. Peter nimmt sich aus der linken. Dann schaut er, ob jemand schaut, und nimmt noch einen Löffel aus der rechten.
 
 ## Und jetzt du
 

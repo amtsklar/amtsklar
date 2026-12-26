@@ -38,7 +38,7 @@ Almost everybody forgets this: the whole family talks **about** Uncle Pete, and 
 
 > "Pete, I'm looking forward to seeing you. One favor: I can't do politics this year. Would you teach the kids poker instead?"
 
-One nice thing, one request, one job. That's how Lena did it, too, back in Chapter 4. He doesn't lose face in front of anyone. And he knows somebody's waiting for him. (This is for people who get on your nerves. Someone who scares you doesn't get a call.)
+One nice thing, one request, one job. That's how Megan did it, too, back in Chapter 4. He doesn't lose face in front of anyone. And he knows somebody's waiting for him. (This is for people who get on your nerves. Someone who scares you doesn't get a call.)
 
 ## One Week Out: If-Then Plans
 
@@ -51,6 +51,23 @@ Good intentions ("This year I'll stay calm") last until roughly the appetizers. 
 This format is well studied and clearly beats good intentions alone.[^ifthen] You're making the decision before your head is overloaded.
 
 Three at most. Write them down and put the note in your pocket.
+
+## If You're Flying In
+
+Three-day visits are where good intentions go to die. A few rules from people who've done it:
+
+- **Rent the car.** Yes, your dad offered to pick you up. A person without a car is a hostage with a carry-on.
+- **Day one is for hugging, day two is for the holiday, day three is for leaving.** By day four, somebody will bring up your haircut.
+- **Schedule an errand a day.** Costco, a run, "I promised I'd see a friend." You'll come back nicer. So will they.
+- **Book the flight home before you book the flight there.** "Our flight's at eleven" is the only goodbye nobody argues with.
+
+## Not Just Thanksgiving
+
+- **Christmas:** Thanksgiving with an invoice. Settle the gift rules before Black Friday, not after.
+- **Easter:** Brunch. Short, sunny, kids outside. If your family can only handle one holiday a year, make it this one.
+- **The Fourth of July:** Outdoors, paper plates, nobody at the head of anything. The easiest holiday there is, as long as Uncle Pete isn't in charge of the fireworks.
+- **Weddings:** Assigned seats and an open bar. Find out your table number early, and get up for every slow song.
+- **Funerals:** Nobody's at their best. Whatever gets said there, let half of it go.
 
 ## The Conversation That Has to Happen First
 
@@ -75,7 +92,7 @@ If you're hosting, or you have some pull with whoever is, don't rearrange the pe
 ## The Day Of
 
 - Eat something before you leave. On an empty stomach, everybody is a difficult relative.
-- Park where nobody can block you in. This is the most important practical advice in this book. Flew in? Stuck at your parents' for four days? Then your exit is a rental car, a ride app, or a cousin with a couch. Set it up before you land.
+- Park where nobody can block you in. This is the most important practical advice in this book, and Uncle Pete paid full price for it. Flew in? Stuck at your parents' for four days? Then your exit is a rental car, a ride app, or a cousin with a couch. Set it up before you land.
 - Sit in the car for two minutes. Read your note. Then go in and hug the people you like first.
 
 **If the party's at your place:** Ten minutes before the doorbell rings, apron off, sit down, door closed. Whatever isn't done by then goes to the first person who asks if they can help.

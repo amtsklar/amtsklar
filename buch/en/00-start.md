@@ -12,11 +12,11 @@ This book is for that exact moment. And for the four weeks before it.
 
 **What it can't do:** fix other people. Generations of daughters-in-law have already tried.
 
-So here's the uncomfortable news up front: You're not taming your uncle. You're taming the situation. You decide what you feed, how long you stay, and where the door is. It's surprising how often that's enough. An asshole without an audience is just somebody with an opinion.
+So here's the uncomfortable news up front: You're not taming your uncle. You're taming the situation. You decide what you feed, how long you stay, and where the door is. It's surprising how often that's enough.
 
 ## So What's an Asshole, Exactly?
 
-In this book, "asshole" is not a diagnosis and not a personality type. It's a **behavior**: someone treats other people badly, notices or could notice, and keeps going.
+In this book, "asshole" is a **behavior**: someone treats other people badly, notices or could notice, and keeps going.
 
 That definition has two advantages. First, a behavior can stop. A personality, not so much. Second, it can happen to anyone. Including you. That's what Chapter 12 is for.
 
@@ -25,14 +25,20 @@ That definition has two advantages. First, a behavior can stop. A personality, n
 - **You still have weeks?** Start at the beginning.
 - **Somebody gave you this book, and you're not sure how they meant it?** Start with "If Somebody Gave You This Book" in Chapter 12.
 - **You want to know why they're like that?** Chapter 2: ego, envy, and the old pecking order.
-- **Somebody just knocked over a chair?** Chapter 3: what's going on in them, what's going on in you, and what helps right now.
+- **Somebody just stormed out?** Chapter 3: what's going on in them, what's going on in you, and what helps right now.
 - **It's tomorrow?** Read Chapter 5 (the TAME formula) and find your suspect in Chapter 4.
 - **You're hiding in your in-laws' bathroom right now?** Go straight to the emergency card, right after this introduction. Breathe. Flush for cover.
 
-And what about Pete, Lena, and the chair? Their story continues between the chapters. Look for the heading "The Chair."
+And what about Uncle Pete? His story continues between the chapters. Look for the heading "The Driveway." So you don't spend the whole dinner guessing, like somebody's new boyfriend:
+
+- **Grandma:** mother of Linda and Pete. Hears everything, unless you need something.
+- **Aunt Linda:** has hosted since 1994.
+- **Uncle Pete:** her brother. Been on his own for a few years.
+- **Megan:** his niece. Her dad is the third sibling. He moved to Arizona and sends a fruit basket. Smart man.
+- **Josh, Eli, Greg:** Megan's husband, their son, and Josh's divorced brother.
 
 ## When This Is the Wrong Book
 
-This book is about digs, know-it-alls, old grudges, and bad manners. It is not about violence. If you're afraid of someone in your family, if someone hits, threatens, controls, or sexually harasses you, you don't need a clever comeback. You need safety and people who know how to help. The numbers are in the back of the book. You don't have to prove anything to be allowed to call.
+This book is about digs, know-it-alls, old grudges, and bad manners. It is not about violence. If you're afraid of someone in your family, if someone hits, threatens, controls, or sexually harasses you, you need safety and people who know how to help. The numbers are in the back of the book. You don't have to prove anything to be allowed to call.
 
 **Words can be abuse, too.** If someone has been belittling or shaming you for years, or keeps telling you it's all in your head, that's not bad manners anymore. In that case, you don't have to tame anything. Read Chapter 14 first.

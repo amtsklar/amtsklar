@@ -12,11 +12,11 @@ Dieses Buch ist für genau diesen Moment. Und für die vier Wochen davor.
 
 **Was es nicht kann:** andere Menschen umbauen. Das haben schon ganze Generationen von Schwiegertöchtern versucht.
 
-Das ist die unbequeme Nachricht gleich zu Beginn: Du zähmst nicht den Onkel. Du zähmst die Situation. Du bestimmst, was du fütterst, wie lange du bleibst und wo die Tür ist. Erstaunlich oft reicht das. Ein Arschloch ohne Publikum ist nur noch jemand mit einer Meinung.
+Das ist die unbequeme Nachricht gleich zu Beginn: Du zähmst nicht den Onkel. Du zähmst die Situation. Du bestimmst, was du fütterst, wie lange du bleibst und wo die Tür ist. Erstaunlich oft reicht das.
 
 ## Was ist hier eigentlich ein Arschloch?
 
-In diesem Buch ist „Arschloch“ keine Diagnose und kein Charakter, sondern ein **Verhalten**: Jemand tritt anderen auf die Zehen, merkt es oder könnte es merken, und macht weiter.
+In diesem Buch ist „Arschloch“ ein **Verhalten**: Jemand tritt anderen auf die Zehen, merkt es oder könnte es merken, und macht weiter.
 
 Das hat zwei Vorteile. Erstens kann ein Verhalten aufhören, ein Charakter eher nicht. Zweitens kann es jedem passieren. Auch dir. Dafür gibt es Kapitel 12.
 
@@ -29,10 +29,16 @@ Das hat zwei Vorteile. Erstens kann ein Verhalten aufhören, ein Charakter eher 
 - **Es ist morgen?** Lies Kapitel 5 (die ZAHM-Formel) und such dir in Kapitel 4 deinen Kandidaten.
 - **Du sitzt gerade auf dem Klo der Schwiegereltern?** Blättere zur Notfallkarte gleich nach dieser Gebrauchsanweisung. Atme. Spül zur Tarnung.
 
-Und was ist mit Peter, Lena und dem Stuhl? Ihre Geschichte geht zwischen den Kapiteln weiter. Du erkennst sie an der Überschrift „Der Stuhl“.
+Und was ist mit Peter, Lena und dem Stuhl? Ihre Geschichte geht zwischen den Kapiteln weiter. Du erkennst sie an der Überschrift „Der Stuhl“. Damit du nicht den ganzen Abend rätselst wie der neue Freund der Cousine:
+
+- **Oma:** Mutter von Gerda und Peter. Hört alles, außer man will was von ihr.
+- **Tante Gerda:** Gastgeberin seit 1994.
+- **Onkel Peter:** ihr Bruder. Seit ein paar Jahren allein.
+- **Lena:** seine Nichte. Ihr Vater ist der dritte Bruder und verbringt Weihnachten auf Teneriffa. Der Mann weiß, was er tut.
+- **Tom, Emil, Jürgen:** Lenas Mann, ihr Sohn und Toms geschiedener Bruder.
 
 ## Wann dieses Buch das falsche ist
 
-Hier geht es um Sticheleien, Besserwisserei, alte Rechnungen und schlechtes Benehmen. Es geht nicht um Gewalt. Wenn du vor jemandem in deiner Familie Angst hast, wenn jemand schlägt, droht, dich kontrolliert oder dich sexuell bedrängt, dann brauchst du keinen schlagfertigen Satz, sondern Schutz und Menschen, die sich auskennen. Die Nummern stehen am Ende des Buches. Du musst dort nichts beweisen, um anrufen zu dürfen.
+Hier geht es um Sticheleien, Besserwisserei, alte Rechnungen und schlechtes Benehmen. Es geht nicht um Gewalt. Wenn du vor jemandem in deiner Familie Angst hast, wenn jemand schlägt, droht, dich kontrolliert oder dich sexuell bedrängt, dann brauchst du Schutz und Menschen, die sich auskennen. Die Nummern stehen am Ende des Buches. Du musst dort nichts beweisen, um anrufen zu dürfen.
 
 **Auch Worte können Gewalt sein.** Wenn dich jemand seit Jahren kleinmacht, beschämt oder dir einredet, du würdest dir alles nur einbilden, dann ist das kein schlechtes Benehmen mehr. Dann musst du nichts zähmen. Lies Kapitel 14 zuerst.

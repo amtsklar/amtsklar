@@ -17,7 +17,7 @@ Write the list down once, completely. Everything, including "remember that." The
 Better: **one name, one job, one time.**
 
 - "Greg, you're on drinks. Here by eleven, please."
-- "Lena and Tom, you're on dishes after dinner."
+- "Megan and Josh, you're on dishes after dinner."
 - "Mom, you're in charge of the stuffing. Nobody makes it like you."
 
 And now the hard part: **let them do it their way.** If you follow Greg around because he bought the wrong napkins, you've got the job back and you'll never get Greg back. Handing over a job means handing over the napkins.
@@ -64,13 +64,13 @@ Then the family chat will go quiet. Let it be quiet. Eventually somebody will wr
 
 If you do the inviting, you get to set the frame. Say it ahead of time, kindly, and the same for everyone:
 
-> "We're so glad you're coming. Two requests: politics stays outside, and smoking's on the patio. We'll wrap up at five, before the kids collapse."
+> "We're so glad you're coming. Two requests: politics stays outside, and smoking's on the patio. We'll wrap up around five. The kids turn into pumpkins."
 
 If someone ignores that, go step by step:
 
 1. **Remind them in private.** "Hey, we agreed on this."
 2. **Say clearly what happens next.** "If this keeps going, we're calling it a night."
-3. **Do it.** "I'm getting you a ride." Calmly, no speech.
+3. **Do it.** "I called you an Uber." Calmly, no speech.
 
 You'll rarely need step 3. But everyone can tell whether you have it in you.
 
@@ -81,3 +81,27 @@ You'll rarely need step 3. But everyone can tell whether you have it in you.
 - I don't catch what other people drop.
 - I don't apologize for my own food.
 - If I don't want to host next year, I say so in the summer, not on December 20.
+
+## The Driveway: The Morning After
+
+Friday, nine o'clock. Half of America is fighting over televisions. Linda's in her bathrobe, up to her elbows in the roasting pan, when there's a knock at the back door.
+
+"Forgot my jumper cables," says Pete.
+
+They're on the counter, coiled up, with a twist tie around them. He looks at them. He doesn't pick them up. There's a dish towel hanging on the oven door, right next to his hand, so he takes it and dries a glass. Then another one. Linda doesn't say anything. She's learned not to startle him.
+
+"She did it at 350," he says after a while, to the glass.
+
+"It was a good turkey, Pete."
+
+"I said it was good."
+
+"Carol always did it at 325."
+
+He dries the glass some more. It's been dry for a while.
+
+It'll be three years in March. There's still an index card on his refrigerator, in her handwriting. *325. Do NOT keep opening the oven, Pete.*
+
+"Does Megan know that?" asks Linda. "Why you get like that about the turkey?"
+
+"It's just a turkey," says Pete.

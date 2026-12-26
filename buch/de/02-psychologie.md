@@ -14,7 +14,7 @@ Wer dauernd prahlt, belehrt und recht haben muss, wirkt, als hätte er zu viel S
 
 Forscher haben schon in den Neunzigern die Studien zu Aggression durchgesehen und kamen zu einem überraschenden Schluss: Heikel ist weniger ein kleines Selbstwertgefühl als ein **aufgeblasenes, an dem jemand kratzt**.[^ego] Dort ging es um echte Gewalt und nicht um Tischgespräche. Aber das Muster kommt einem bekannt vor: Der Lauteste im Raum ist oft der, den eine kleine Korrektur am tiefsten trifft.
 
-**Daran erkennst du es:** Er kann über alles lachen, nur nicht über sich. Das gibt es in jedem Alter, auch mit Studienabschluss und veganem Braten.
+**Daran erkennst du es:** Er kann über alles lachen, nur nicht über sich. Das gibt es in jedem Alter, auch mit Doktortitel und Hafermilch.
 
 **Was hilft:** Kratz nicht vor Publikum daran. Du musst ihn nicht loben. Du musst nur aufhören, ihn vor allen zu widerlegen.
 

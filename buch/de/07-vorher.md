@@ -18,7 +18,7 @@ Unklare Erwartungen sind das beste Futter für Streit. Schreib deshalb eine kurz
 
 Beachte, was fehlt: eine Entschuldigung, eine Begründung und die Frage, ob das für alle passt. Freundlich ist sie trotzdem.
 
-**Schlaf nach Möglichkeit woanders.** Ein Pensionszimmer kostet Geld. Um Mitternacht auf der Luftmatratze neben dem Heizungskeller zu liegen und innerlich die Diskussion vom Abendessen zu gewinnen, kostet mehr. Der Satz dazu: „Wir schlafen im Gasthof, dann haben alle mehr Platz.“
+**Schlaf nach Möglichkeit woanders.** Ein Hotelzimmer kostet Geld. Um Mitternacht auf der Luftmatratze neben dem Heizungskeller zu liegen und innerlich die Diskussion vom Abendessen zu gewinnen, kostet mehr. Der Satz dazu: „Wir schlafen im Hotel, dann haben alle mehr Platz.“
 
 ## Zwei Wochen vorher: Verbündete suchen
 
@@ -51,6 +51,22 @@ Gute Vorsätze („Dieses Jahr bleib ich ruhig“) halten ungefähr bis zur Vors
 Diese Bauart ist gut untersucht und schlägt den bloßen Vorsatz deutlich.[^wenndann] Du nimmst dem Kopf die Entscheidung ab, bevor er überfordert ist.
 
 Nimm höchstens drei. Schreib sie auf und steck den Zettel ein.
+
+## Drei Tage, drei Gefahrenstufen
+
+Andere Länder haben einen Weihnachtstag. Wir haben zweieinhalb, und jeder ist auf seine Art gefährlich.
+
+- **Heiligabend:** höchste Erwartung, dünnste Nerven. Am Vormittag war noch jemand im Supermarkt. Klärt vorher eine einzige Frage: erst essen oder erst Bescherung? Daran sind schon Ehen gereift.
+- **Erster Feiertag:** Gans, Rotkohl, gute Bluse. Viel Sitzen. Plant den Spaziergang fest ein, und zwar bevor es dunkel wird, also ungefähr um elf.
+- **Zweiter Feiertag:** die Rundreise zur anderen Familie. Alle sind satt, keiner will noch. Hier reicht Kaffee und Kuchen, von drei bis fünf.
+
+**Und sonst im Jahr:**
+
+- **Ostern:** Weihnachten ohne Druck, dafür mit Garten. Wer nur ein Fest schafft, nimmt dieses.
+- **Omas Achtzigster:** Restaurant, lange Tafel, eine Rede. Setz dich in die Nähe der Tür und weit weg vom Beamer.
+- **Konfirmation und Kommunion:** Es geht einen Tag lang um ein Kind. Merk dir das, falls du über das Erbe reden willst.
+- **Hochzeiten:** Hier spricht nach Mitternacht nur noch der Alkohol. Geh um halb zwölf.
+- **Beerdigungen:** Beim Kaffee danach ist niemand in Bestform. Leg nicht jedes Wort auf die Goldwaage.
 
 ## Das Gespräch, das vorher stattfinden muss
 

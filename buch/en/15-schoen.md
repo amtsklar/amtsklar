@@ -28,7 +28,7 @@ The last one may make people cry. Usually the good kind of crying.
 - **The three o'clock walk:** Whoever wants to, comes along. It's easier to talk side by side.
 - **The family recording:** One person asks, the phone records, Grandma tells the story. Get permission first. In twenty years you'll be fighting over who gets it.
 - **Leftovers day:** Sweatpants, no decorations, no expectations. In a lot of families, secretly the best day of all.
-- **The July party:** Same people, hot dogs, zero pressure. Once you've seen each other in July, December doesn't have to carry everything.
+- **The Fourth of July:** Same people, hot dogs, zero pressure. Once you've seen each other in July, December doesn't have to carry everything.
 
 That last one may be the most important in this book. If you only meet on holidays, you put the whole year on one table: the longing, the anger, the news, the old grudges. No table can hold that. A phone call in March can save December.
 
@@ -38,25 +38,29 @@ He won't be around forever. That's no reason to put up with everything, and none
 
 Maybe he'll be a man who talks too loud right to the end. But maybe he's also the only one left who knows how your grandfather laughed. Ask him before dessert. He gets loud after.
 
-## The Chair: In July
+## The Driveway: The Fourth of July
 
-Linda's backyard, eighty-five degrees. Same people, hot dogs. Greg brought the drinks, and he was here by eleven. Linda is sitting down. Everyone acts like that's normal.
+Ninety-one degrees, and Megan's late. Linda's street is parked solid on both sides, all the way down to the stop sign. The driveway is a used-car lot.
 
-There aren't enough lawn chairs, so somebody's brought out the ones from the dining room. Eli sits down and rocks.
+Right in front of the house, there's one empty space. There's a lawn chair in it. Next to the lawn chair stands Uncle Pete with his arms crossed, like a man guarding a bank.
 
-"It still wobbles!"
+"He's been out there since noon," Linda calls from the porch. "He made the UPS guy go around."
 
-"That's the lawn," says Pete.
+Pete folds up the chair and steps onto the curb. He raises one hand to wave her in. Then he thinks better of it and puts the hand in his pocket.
 
-"No, it's the chair."
+Megan backs in. First try.
 
-"Let me see." Pete sits down on it, shifts left, shifts right. It really does wobble. Pete stays put anyway.
+He looks at the back tire. He looks at the front tire. "Little far from the curb," he says.
 
-Then he looks over at the grill. "Way too hot," he says.
+She looks at him.
 
-Nine people study their plates.
+"It's good," says Pete.
 
-Lena gets up and hands him the tongs.
+Josh gets the cooler out of the trunk. Eli's already around the back of the house. Pete's still standing there with his lawn chair, looking up the street, where there's nothing but open road in front of her bumper.
+
+"This way you can get out whenever you want," he says.
+
+She stays till the fireworks.
 
 ## Now It's Your Turn
 

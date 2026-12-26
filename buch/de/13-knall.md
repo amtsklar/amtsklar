@@ -61,4 +61,4 @@ Bevor du es vergisst, schreib drei Zeilen auf:
 - Das war der Moment, in dem es gekippt ist:
 - Nächstes Jahr mache ich genau eine Sache anders:
 
-Leg den Zettel in die Schachtel mit dem Christbaumschmuck. Du findest ihn genau dann wieder, wenn du ihn brauchst.
+Leg den Zettel in die Kiste mit dem Weihnachtsschmuck. Du findest ihn genau dann wieder, wenn du ihn brauchst.

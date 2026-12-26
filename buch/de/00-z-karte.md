@@ -4,7 +4,7 @@
 
 > **Z – Zeit nehmen.** Wasser trinken. Füße auf den Boden. Länger aus- als einatmen.
 >
-> **A – Anerkennen.** „Dir ist das wichtig, das merk ich.“
+> **A – Anerkennen.** „Kann ich verstehen.“
 >
 > **H – Haltung zeigen.** „Darüber rede ich heute nicht.“ Notfalls dreimal, gleiche Worte.
 >
@@ -12,6 +12,6 @@
 
 **Wenn gar nichts mehr geht:** „Ich brauch frische Luft. Ich bin in zehn Minuten wieder da.“
 
-**Wenn du Angst hast:** Keine Formel. Geh raus, bring dich in Sicherheit, ruf 112.
+**Wenn du Angst hast:** Keine Formel. Geh raus, bring dich in Sicherheit, ruf die 110 (in Österreich 133, in der Schweiz 117). Die 112 geht überall.
 
 **Wenn es wirklich reicht:** „Für mich ist es für heute genug. Danke fürs Essen. Ich melde mich.“

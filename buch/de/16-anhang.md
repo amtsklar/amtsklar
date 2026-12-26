@@ -18,7 +18,7 @@
 
 **Wenn es um Job und Geld geht**
 
-11. „Reicht für die Knödel.“
+11. „Reicht für die Würstchen.“
 12. „Heute hab ich frei. Themenwechsel.“
 13. „Fragen darfst du. Ich sag nur nichts dazu.“
 
@@ -60,9 +60,9 @@
 
 | | | |
 |---|---|---|
-| „Früher war mehr Schnee.“ | Jemand sagt „Ich sag ja nur.“ | Das Fleisch ist „ein bisschen trocken“ |
+| „Der Baum war letztes Jahr schöner.“ | Jemand sagt „Ich sag ja nur.“ | „Wir hatten doch gesagt, wir schenken uns nichts!“ |
 | Eine alte Kränkung mit Jahreszahl | „Wann ist es bei euch so weit?“ | Jemand schläft im Sitzen |
-| Streit um den Geschirrspüler | „Esst doch noch was!“ | Alle lachen gleichzeitig |
+| Jemand räumt die Spülmaschine noch mal um | „Esst doch noch was!“ | Alle lachen gleichzeitig |
 
 *Das letzte Feld zählt doppelt.*
 
@@ -102,18 +102,11 @@
 **Danach**
 
 - ☐ Donnerstagsanruf
-- ☐ Drei Zeilen in die Schachtel mit dem Christbaumschmuck
+- ☐ Drei Zeilen in die Kiste mit dem Weihnachtsschmuck
 
 # Hier bekommst du Hilfe
 
 *Stand: Dezember 2026. Bei akuter Gefahr immer zuerst den Notruf wählen.*
-
-**Österreich**
-
-- Polizei: **133**, Euronotruf: **112**
-- Frauenhelpline gegen Gewalt: **0800 222 555** (rund um die Uhr, kostenlos)
-- Männerinfo: **0800 400 777** (rund um die Uhr, kostenlos)
-- Telefonseelsorge: **142** (rund um die Uhr, kostenlos)
 
 **Deutschland**
 
@@ -121,6 +114,13 @@
 - Hilfetelefon „Gewalt gegen Frauen“: **116 016** (rund um die Uhr, kostenlos)
 - Hilfetelefon „Gewalt an Männern“: **0800 1239900** (kostenlos, nicht rund um die Uhr)
 - Telefonseelsorge: **0800 111 0 111**, **0800 111 0 222** oder **116 123** (rund um die Uhr, kostenlos)
+
+**Österreich**
+
+- Polizei: **133**, Euronotruf: **112**
+- Frauenhelpline gegen Gewalt: **0800 222 555** (rund um die Uhr, kostenlos)
+- Männerinfo: **0800 400 777** (rund um die Uhr, kostenlos)
+- Telefonseelsorge: **142** (rund um die Uhr, kostenlos)
 
 **Schweiz**
 
@@ -139,15 +139,14 @@ Dieses Buch ist ein humorvoller Ratgeber und ersetzt keine Therapie, Rechtsberat
 Eine beliebte Behauptung fehlt absichtlich, weil sie sich nicht belegen ließ: dass jedes Gefühl nach neunzig Sekunden vorbei ist.
 
 [^yougov]: YouGov Deutschland, Umfrage vom 4. bis 6. Dezember 2019, 2.021 Befragte: 24 Prozent streiten zu Weihnachten immer oder gelegentlich. Unter ihnen nannten 36 Prozent den Partner und 35 Prozent die Eltern; häufigster Anlass war mit 34 Prozent die Organisation der Tage.
-[^marketagent]: Marketagent, Umfrage in Österreich, 29. Oktober bis 4. November 2025, 1.060 Befragte; diese Frage ging an die 1.006, die Weihnachten feiern (Mehrfachnennung). Gefragt wurde nach No-Gos, nicht danach, wie oft es tatsächlich Streit gibt.
 [^dampf]: Kjærvik, S. L. & Bushman, B. J. (2024): Metaanalyse über 154 Studien mit gut 10.000 Menschen. *Clinical Psychology Review* 109, 102414. doi.org/10.1016/j.cpr.2024.102414
 [^label]: Lieberman, M. D. u. a. (2007): Putting Feelings Into Words. *Psychological Science* 18(5), 421–428.
 [^name]: Kross, E. u. a. (2014): Self-Talk as a Regulatory Mechanism. *Journal of Personality and Social Psychology* 106(2), 304–324.
 [^offen]: Yeomans, M., Minson, J., Collins, H., Chen, F. & Gino, F. (2020): Conversational Receptiveness. *Organizational Behavior and Human Decision Processes* 160, 131–148.
 [^wenndann]: Gollwitzer, P. M. & Sheeran, P. (2006): Implementation Intentions and Goal Achievement. *Advances in Experimental Social Psychology* 38, 69–119. Auswertung von 94 Tests.
 [^alk]: Bushman, B. J. & Cooper, H. M. (1990): Effects of Alcohol on Human Aggression. *Psychological Bulletin* 107(3), 341–354. Die Hauptauswertung umfasst nur Männer, die in Gesellschaft trinken.
-[^politik]: American Psychological Association / Harris Poll, 25. bis 27. November 2024, 2.083 Befragte.
-[^truthahn]: Chen, M. K. & Rohla, R. (2018): The Effect of Partisanship and Political Advertising on Close Family Ties. *Science* 360, 1020–1024. Die politische Haltung wurde aus dem Wohngebiet abgeleitet, nicht abgefragt.
+[^chrismon]: Kantar Public im Auftrag des Magazins *chrismon*, November 2023, 999 Befragte; berichtet bei evangelisch.de.
+[^spuel]: immowelt, April 2024, 1.011 Befragte ab 18 Jahren in Nordrhein-Westfalen; 10,4 Prozent der Paare nannten das richtige Einräumen, 5,4 Prozent das Badputzen.
 [^kamera]: Finkel, E. J. u. a. (2013): A Brief Intervention to Promote Conflict Reappraisal Preserves Marital Quality Over Time. *Psychological Science* 24(8), 1595–1601.
 [^entfremdung]: Arránz Becker, O. & Hank, K. (2022): Adult Children's Estrangement From Parents in Germany. *Journal of Marriage and Family* 84(1), 347–360; Wiederannäherung laut Mitteilung der Universität zu Köln.
 [^ego]: Baumeister, R. F., Smart, L. & Boden, J. M. (1996): Relation of Threatened Egotism to Violence and Aggression. *Psychological Review* 103(1), 5–33.

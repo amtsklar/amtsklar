@@ -62,25 +62,61 @@ And one more thing: people rarely give a book like this to someone they don't ca
 
 There's one exception: if it comes from someone who's been cutting you down for years, it's not a hint. It's the next jab. Put it away, or read Chapter 14.
 
-## The Chair: In January
+## The Driveway: In January
 
-*(In case you started here: two years in a row, Pete ran down his niece Lena's work in front of the whole family. One of those times, a chair went over.)*
+*(In case you started here: two years in a row, Pete ran down his niece Megan's work in front of the whole family. One of those times, he stormed out and got stuck in the driveway.)*
 
-In January, Lena's phone rings. No TV in the background.
+In January, Megan's phone rings. No game in the background.
 
 "That thing I said about your writing was dumb," says Pete. "The one the year before, too."
 
-Lena doesn't say anything. She's afraid he'll stop.
+Megan doesn't say anything. She's afraid he'll stop.
 
 "What do you write, anyway?"
 
-She tells him. He only interrupts twice. For Pete, that's a record.
+"Speeches," says Megan. "Weddings. Retirements. People call me when they don't know how to say it."
 
-"And I'm sorry I said you had no idea," she says then. "About turkey, you do."
+"Somebody pays for that?"
 
-"And the desk?" he asks at the end. "You still have it?"
+"Yep."
 
-"I'm sitting at it."
+"Huh."
+
+"And funerals," she says.
+
+She can hear his kitchen clock.
+
+So here it is, the sentence. It's been on the tip of her tongue for two years, and every time, she would have said it to win. She waits until it doesn't feel like that anymore.
+
+"I wrote Carol's. Linda asked me to. I thought you knew."
+
+Nothing, for a long time. Just the clock.
+
+"The part about the map," Pete finally says. "How she always held it upside down and got us there anyway."
+
+"Yeah."
+
+"That was you."
+
+"Yeah."
+
+He blows his nose. It sounds like a truck downshifting.
+
+"That was good," says Pete.
+
+Megan has to look out the window for a second. Her car's down there, between two others, six inches from the curb.
+
+"I'm sorry I said you had no idea," she says. "About turkey, you do."
+
+"325," says Pete.
+
+"And don't keep opening the oven."
+
+The clock again.
+
+"Who told you that?"
+
+"Linda."
 
 "Well, then," says Pete.
 

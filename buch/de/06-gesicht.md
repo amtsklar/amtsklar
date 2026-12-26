@@ -10,7 +10,7 @@ Meine wichtigste Regel für dieses Kapitel: **Wer sein Gesicht zu verlieren droh
 
 **1. Werd langsamer, nicht lauter.** Wer eine Pause aushält, wirkt sicher. Auch wenn innen gerade die Feuerwehr ausrückt.
 
-**2. Sag weniger.** Ein Satz hat Würde. Neun Sätze sind eine Verteidigung.
+**2. Sag weniger.** Nach dem dritten Satz verteidigst du dich.
 
 **3. Gib den wahren Teil zu.** „Stimmt, ich komm immer zu spät.“ Damit ist die Luft draußen. Über etwas, das du selbst schon gesagt hast, kann dich keiner mehr stolpern lassen.
 
@@ -20,9 +20,9 @@ Meine wichtigste Regel für dieses Kapitel: **Wer sein Gesicht zu verlieren droh
 
 **6. Red nicht für das Publikum.** Du musst den Tisch nicht überzeugen. Die meisten hoffen ohnehin nur, dass jemand das Thema wechselt.
 
-**7. Geh, bevor du musst.** Wer ruhig aufsteht, geht. Wer brüllt und dann aufsteht, flüchtet.
+**7. Geh, bevor du musst.** Also vor dem Brüllen.
 
-**Der Nächstes-Jahr-Test:** Stell dir vor, dein Satz wird beim nächsten Fest nacherzählt. Willst du dann der sein, der ihn gesagt hat? Falls ja: raus damit. Falls nein: Kartoffeln.
+**Der Nächstes-Jahr-Test:** Stell dir vor, dein Satz wird beim nächsten Fest nacherzählt. Willst du dann der sein, der ihn gesagt hat? Falls ja: raus damit. Falls nein: Kartoffelsalat.
 
 ## Und wenn du schon explodiert bist?
 
@@ -45,24 +45,24 @@ Das klingt ungerecht. *Er* war gemein, und *du* sollst ihn schonen? Nicht ihm zu
 
 ![Zwei Brüder stehen links und rechts von einem roten Auto.](bilder/{L}/brueder.png)
 
-Tom hat ein neues Auto. Jürgen, sein älterer Bruder, umrundet es in der Einfahrt wie ein Zollbeamter.
+Tom hat ein neues Auto. Jürgen, sein älterer Bruder, umrundet es in der Einfahrt wie der TÜV.
 
 **Jürgen** *(später, bei Tisch, laut)*: „Unser Tom braucht halt was zum Angeben. Früher hat er nicht einmal ein Fahrrad reparieren können.“
 
 Toms erster Gedanke: *Du bist ja nur neidisch.* Sein zweiter: *Meins springt wenigstens an.* Beide sind gut. Beide kosten ihn den Abend.
 
-**Tom** *(Pause, Schluck Wasser)*: „Stimmt, das Fahrrad hast damals du repariert.“
+**Tom** *(Pause, Schluck Wasser)*: „Stimmt. Mein Fahrrad hast immer du repariert.“
 
 Stille. Jürgen hat mit einem Gegenschlag gerechnet und steht jetzt mit erhobenen Fäusten vor einem Kompliment.
 
-**Tom:** „Und das mit dem Angeben lass bitte. Das trifft mich. Magst du nachher eine Runde fahren?“
+**Tom:** „Und das mit dem Angeben lass bitte. Das trifft mich. Willst du nachher eine Runde fahren?“
 
 **Jürgen:** „… Hat der Sitzheizung?“
 
-Schau, was passiert ist. Tom hat den wahren Teil zugegeben, seine Grenze gesagt und Jürgen eine Tür aufgemacht.
+Hat er. Sie fahren dreimal um den Block.
 
 ## Gesicht wahren heißt nicht, alles zu schlucken
 
-Verwechsle Würde nicht mit Stillhalten. Lächeln, während dich jemand kleinmacht, ist keine Größe. „Nein, so nicht“ zu sagen und zu gehen, ist genauso würdevoll wie jede kluge Antwort. Oft würdevoller.
+Du musst nicht lächeln, während dich jemand kleinmacht. „Nein, so nicht“ sagen und gehen reicht völlig.
 
 Und bei jemandem, der dich systematisch erniedrigt, brauchst du keine Brücke zu bauen. Da darfst du die Brücke hinter dir hochziehen.

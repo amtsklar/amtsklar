@@ -10,7 +10,7 @@ My most important rule for this chapter: **People who are about to lose face rar
 
 **1. Get slower, not louder.** Someone who can stand a pause looks confident. Even if there's a five-alarm fire inside.
 
-**2. Say less.** One sentence has dignity. Nine sentences are a defense.
+**2. Say less.** By the third sentence, you're defending yourself.
 
 **3. Admit the true part.** "It's true, I'm always late." That lets the air right out. Nobody can trip you with something you already said yourself.
 
@@ -20,7 +20,7 @@ My most important rule for this chapter: **People who are about to lose face rar
 
 **6. Don't play to the audience.** You don't have to win over the table. Most of them are just hoping somebody changes the subject.
 
-**7. Leave before you have to.** If you stand up calmly, you're leaving. If you yell and then stand up, you're fleeing.
+**7. Leave before you have to.** Meaning before the yelling.
 
 **The next-year test:** Imagine your line being retold at next year's dinner. Do you want to be the one who said it? If yes, let it fly. If no: mashed potatoes.
 
@@ -45,24 +45,24 @@ It sounds unfair. *They* were mean, and *you're* supposed to go easy on them? No
 
 ![Two brothers stand on either side of a red car.](bilder/{L}/brueder.png)
 
-Tom has a new car. His older brother, Greg, walks around it in the driveway like a customs officer.
+Josh has a new car. His older brother, Greg, walks around it in the driveway like a TSA agent.
 
-**Greg** *(later, at the table, loudly)*: "Tommy needs something to show off with. The guy couldn't even fix a bike."
+**Greg** *(later, at the table, loudly)*: "Joshy needs something to show off with. The guy couldn't even fix a bike."
 
-Tom's first thought: *You're just jealous.* His second: *At least mine starts.* Both are good. Both will cost him the evening.
+Josh's first thought: *You're just jealous.* His second: *At least mine starts.* Both are good. Both will cost him the evening.
 
-**Tom** *(pause, sip of water)*: "That's true. You're the one who fixed my bike."
+**Josh** *(pause, sip of water)*: "That's true. You're the one who fixed my bike."
 
 Silence. Greg was braced for a counterpunch, and now he's sitting there with his fists up, facing a compliment.
 
-**Tom:** "But lay off the showing-off stuff, okay? That one stings. Want to take it for a drive later?"
+**Josh:** "But lay off the showing-off stuff, okay? That one stings. Want to take it for a drive later?"
 
 **Greg:** "…Does it have heated seats?"
 
-Look at what happened. Tom admitted the true part, named his boundary, and opened a door for Greg.
+It does. They go around the block three times.
 
 ## Saving Face Doesn't Mean Swallowing Everything
 
-Don't confuse dignity with just taking it. Smiling while somebody cuts you down isn't the high road. Saying "No, not like this" and leaving is every bit as dignified as a clever answer. Often more.
+You don't have to smile while somebody cuts you down. Saying "No, not like this" and leaving is plenty.
 
 And you don't owe a bridge to someone who humiliates you systematically. That bridge, you're allowed to burn.

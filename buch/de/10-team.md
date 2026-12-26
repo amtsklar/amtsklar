@@ -1,6 +1,6 @@
 # Schwiegereltern, Ex und Patchwork: Team vor Tribüne
 
-Die eigene Familie ist seltsam, aber man kennt die Seltsamkeiten. Bei der Familie des Partners fehlt dir die Bedienungsanleitung. Du weißt nicht, dass man bei Hubers niemals den letzten Knödel nimmt. Bis du ihn nimmst.
+Die eigene Familie ist seltsam, aber man kennt die Seltsamkeiten. Bei der Familie des Partners fehlt dir die Bedienungsanleitung. Du weißt nicht, dass man bei Schröders niemals das letzte Würstchen nimmt. Bis du es nimmst.
 
 ## Regel eins: Jeder zähmt die eigene Verwandtschaft
 
@@ -10,11 +10,49 @@ Der Satz dafür: „Mama, wenn du Jana kritisierst, kritisierst du mich. Bitte l
 
 Und der Satz, der **nicht** geht: „Du kennst sie ja, sie meint es nicht so.“ Übersetzt heißt das: Ich habe es gesehen, und du stehst allein.
 
-**Und wenn dein Partner das Problem nicht sieht?** Dann rede nicht über den Charakter seiner Eltern, sondern über eine Szene und eine Bitte: „Letztes Jahr hat dein Vater vor allen gefragt, ob ich was verdiene. Du hast nichts gesagt, und das hat mir mehr wehgetan als der Spruch. Ruf ihn bitte vorher an und sag ihm, dass das aufhört.“
-
-Dieser Anruf kann kurz sein: „Papa, die Witze über Markus' Job sind vorbei. Mich stört das. Ich freu mich auf euch.“
+**Und wenn dein Partner das Problem nicht sieht?** Lass den Charakter seiner Eltern weg. Eine Szene, eine Bitte: „Letztes Jahr hat dein Vater mich vor allen aufgezogen. Du hast nichts gesagt, und das war schlimmer als der Spruch. Ruf ihn bitte vorher an.“
 
 **Und wenn dein Partner nicht anrufen will?** Dann sag vorher, was **du** tust: „Kommt der Spruch wieder, geh ich eine Runde raus. Bleib ruhig sitzen. Aber lach nicht mit.“
+
+## Einmal im Ganzen: Sandra und der Teilzeitwitz
+
+Heiligabend bei den Schwiegereltern. Sandra arbeitet 25 Stunden, der Rest ist zwei Kinder, Wäsche und ein Elternbeirat. Der Schwiegervater hebt sein Glas in ihre Richtung.
+
+„Na, Sandra. Genießt du deine Freizeit?“
+
+Zwei lachen. Markus, ihr Mann, schaut in seine Suppe, als stünde da etwas.
+
+„Welche?“, sagt Sandra.
+
+„Halbtags!“, sagt der Schwiegervater zur Runde. „Das hätte meine Frau sich nicht getraut.“
+
+„Ich hab einen Job und zwei Kinder, Werner. Der Witz passt mir nicht.“ Dann reicht sie den Rotkohl weiter. Ihre Hand zittert ein bisschen. Der Rotkohl merkt es.
+
+Auf der Autobahn sagt lange keiner was. Dann sagt Markus: „Du kennst ihn doch.“
+
+„Ja“, sagt Sandra. „Dich auch, dachte ich.“
+
+Das sind vierzig stille Kilometer.
+
+Am dritten Advent des nächsten Jahres steht Markus im Keller, zwischen den Fahrrädern, damit die Kinder es nicht hören, und telefoniert. „Papa, die Teilzeitwitze lässt du dieses Jahr.“ Pause. „Doch. Mich stört's.“ Lange Pause. „Nein, *sie* hat mich nicht geschickt.“
+
+Heiligabend hebt der Schwiegervater das Glas. Er schaut zu Sandra. Er schaut zu Markus. „Schmeckt gut, die Suppe“, sagt er.
+
+Gegen neun rutscht ihm dann doch etwas raus, über Kitas. Aber diesmal legt Markus den Löffel hin.
+
+„Papa.“
+
+Mehr sagt er nicht. Sandra hat ihren Mann selten so gut aussehend gefunden.
+
+## „Lass doch gut sein“
+
+Der Spruch vom Onkel tut weh. Schlimmer ist, wenn deine Mutter danach zu **dir** kommt: „Du weißt doch, wie er ist. Musstest du das jetzt sagen?“
+
+Er hat den Stuhl umgeworfen, und du sollst leiser sitzen. Das ist kein Zufall. Du bist die Vernünftige, und bei dir ist die Chance größer, dass es klappt.
+
+Sag ihr: „Mama, ich hab nicht angefangen. Wenn du Ruhe willst, red mit ihm.“ Und wenn sie traurig schaut: „Ich weiß, du sitzt dazwischen. Ich will dich da raushaben.“
+
+Vielleicht redet sie nie mit ihm. Aber du hörst auf, ihren Teil mitzuerledigen.
 
 ## Das Fünf-Minuten-Briefing
 
@@ -31,11 +69,11 @@ Punkt 3 ist Gold wert. Viele Paare streiten auf der Heimfahrt nicht über die Sc
 
 Man kann nicht gerecht sein, aber man kann klar sein. Drei Modelle, die funktionieren:
 
-- **Abwechseln:** gerade Jahre dort, ungerade Jahre da. Der Vorteil: Man muss nie wieder verhandeln.
+- **Abwechseln:** gerade Jahre dort, ungerade Jahre hier. Der Vorteil: Man muss nie wieder verhandeln.
 - **Aufteilen:** Heiligabend hier, am zweiten Feiertag dort. Nur wenn die Strecke kurz ist. Weihnachten auf der Autobahn ist keine Tradition, sondern eine Verkehrsmeldung.
 - **Selbst einladen:** Eingeladen sind alle. Vorgeladen ist keiner.
 
-Entscheidet zuerst zu zweit, dann teilt es mit. „Wir haben entschieden“ ist ein kompletter Satz. „Der Thomas will nicht“ ist Verrat.
+Entscheidet zuerst zu zweit, dann teilt es mit. „Wir haben entschieden“ ist ein kompletter Satz. „Thomas will nicht“ ist Verrat.
 
 ## Mit dem Ex-Partner
 

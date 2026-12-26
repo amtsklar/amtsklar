@@ -26,13 +26,16 @@ Both have been tested in the lab: putting feelings into words and calling yourse
 
 Acknowledging does **not** mean agreeing. It means showing that you heard.
 
-- "This really matters to you. I can tell."
-- "You're worried about the money."
-- "You'd like it to be the way it used to be."
+- "Yeah, that stinks."
+- "I get it."
+- "You're worried, huh?"
+- "It was simpler back then, no question."
+
+Talk like yourself. The minute you sound like a training video, you've lost.
 
 This feels wrong, because you happen to be right. Do it anyway. People who don't feel heard get louder. People who feel heard don't have to shout.
 
-People who visibly engage with the other side come across as better conversation partners, and are even more persuasive.[^open] You're not giving in. You're using the better trick.
+People who visibly engage with the other side come across as better conversation partners, and are even more persuasive.[^open]
 
 Two things don't belong here: sarcasm ("Oh, poor you") and the word "but." "I hear you, but" translates to: I don't hear you. Stop at the period.
 
@@ -62,11 +65,11 @@ Your line leaves a hole in the conversation. Don't leave it open, or someone wil
 
 ## The Whole Thing in Action
 
-Let's fast-forward. This year, Thanksgiving, back at Linda's. At a quarter to five, a car door slammed outside, and there was Pete, no speech, holding a pecan pie. Now it's 7:40 p.m., dinner is late again, and he says across the table to Lena: "Nobody makes a living from writing. Get a real job."
+Let's fast-forward. This year, Thanksgiving, back at Linda's. At a quarter to two, a pickup rolled past the house, slowly. Then it rolled past again. Five minutes later, Pete came up the sidewalk on foot, carrying a homemade pecan pie and no explanation. The pie had seen better days. Now it's 4:40, dinner is late again, and he says across the table to Megan: "Nobody makes a living from writing. Get a real job."
 
-**T:** *Water. Feet. Okay, Lena, you're mad.*
+**T:** *Water. Feet. Okay, Megan, you're mad.*
 
-**A:** "You want me to be financially secure."
+**A:** "I know you worry about me."
 
 **M:** "I'm not discussing my job today."
 
@@ -84,13 +87,13 @@ It would be nice if everyone gave up after two sentences. It could also have gon
 
 **Pete:** "Oh great, now she's offended."
 
-**Lena:** "Maybe. I'm still not discussing my job."
+**Megan:** "Maybe. I'm still not discussing my job."
 
 **Pete** *(to the whole table)*: "Kids today can't take anything!"
 
-**Lena:** *(stands up, takes two plates)* "I'll be in the kitchen. Who wants coffee?"
+**Megan:** *(stands up, takes two plates)* "I'll be in the kitchen. Who wants coffee?"
 
-Three times is enough. After that you don't talk anymore, you **move**. If he keeps going, he keeps going without you. And if it starts all over after coffee: coat, thank you, home. Your partner wants to stay? Then one of you goes now and the other one follows. Work that out beforehand. You don't need the last word. You have the car keys. (That's why you didn't drink. Or picked a driver.)
+Three times is enough. After that you don't talk anymore, you **move**. If he keeps going, he keeps going without you. And if it starts all over after coffee: coat, thank you, home. Your partner wants to stay? Then one of you goes now and the other one follows. Work that out beforehand. Let him have the last word. You have the car keys. (That's why you didn't drink. Or picked a driver.)
 
 ## What If It Doesn't Work?
 

@@ -6,7 +6,7 @@ Falls du das kennst: Dieses Kapitel ist für dich. Falls du derjenige im Wohnzim
 
 ## Die unsichtbare Liste
 
-Ein Fest besteht nicht nur aus Kochen. Jemand hat daran gedacht, dass Emil keine Nüsse verträgt, dass der Christbaumständer beim Nachbarn ist, dass Oma im Zug einen Sitzplatz braucht und dass Batterien im Haus sind. Dieses Drandenken ist Arbeit, und meistens macht sie eine Person.
+Ein Fest besteht nicht nur aus Kochen. Jemand hat daran gedacht, dass Emil keine Nüsse verträgt, dass der Baumständer beim Nachbarn steht, dass Oma im Zug einen Sitzplatz braucht und dass Batterien im Haus sind. Dieses Drandenken ist Arbeit, und meistens macht sie eine Person.
 
 Schreib die Liste einmal vollständig auf. Alles, auch „daran denken, dass“. Dann häng sie dorthin, wo alle sie sehen. Nenn es Inventur.
 
@@ -18,9 +18,15 @@ Besser: **ein Name, eine Aufgabe, eine Uhrzeit.**
 
 - „Jürgen, du bringst die Getränke, bitte bis 11.“
 - „Lena und Tom, ihr macht den Abwasch nach dem Hauptgang.“
-- „Mama, du bist für die Suppe zuständig. Niemand macht sie wie du.“
+- „Mama, du machst den Rotkohl. Den kann keiner wie du.“
 
 Und jetzt der schwere Teil: **Lass sie es auf ihre Art machen.** Wenn du hinter Jürgen herräumst, weil er die falschen Servietten gekauft hat, hast du die Aufgabe zurück und ihn nie wieder. Eine Aufgabe abgeben heißt, auch die Servietten abgeben.
+
+## „Ihr müsst nichts mitbringen“
+
+Diesen Satz sagst du jedes Jahr, und jedes Jahr meinst du ihn ungefähr zur Hälfte. Deine Gäste wissen das. Sie wissen nur nicht, welche Hälfte.
+
+Sag stattdessen, was fehlt: „Bringt bitte Brot mit. Zwei Stück, vom Bäcker.“ Dann hast du zwei Brote statt sieben Flaschen Rotwein, und niemand steht mit schlechtem Gewissen und einer Amaryllis vor der Tür.
 
 ## Weniger Fest
 
@@ -30,7 +36,7 @@ Erlaubt sind ausdrücklich:
 
 - Suppe und Brot
 - gekaufte Kekse, die man auf einen schönen Teller legt
-- ein Fest im Gasthaus, bei dem niemand abwäscht
+- ein Essen im Restaurant, bei dem niemand abwäscht
 - jedes zweite Jahr woanders
 - ein Fest am 28., wenn alle entspannter sind
 
@@ -56,7 +62,7 @@ Und eine Frage, die nur du beantworten kannst: Was wäre, wenn dich keiner mehr 
 
 Du darfst nach zehn, zwanzig oder dreißig Jahren aufhören. Sag es im Sommer und biete keine Lösung an, denn sonst bist du schon wieder zuständig:
 
-> „Dieses Jahr richte ich Weihnachten nicht aus. Ich komme gern als Gast. Klärt untereinander, wer übernimmt, oder wir gehen ins Gasthaus.“
+> „Dieses Jahr richte ich Weihnachten nicht aus. Ich komme gern als Gast. Klärt untereinander, wer übernimmt, oder wir gehen essen.“
 
 Dann wird es still im Familienchat. Halt die Stille aus. Irgendwann schreibt jemand. Und falls nicht: Ein ruhiger Abend mit den Menschen, die du wirklich sehen willst, ist auch ein Fest.
 
@@ -81,3 +87,29 @@ Stufe 3 brauchst du selten. Aber alle merken, ob du sie im Schrank hast.
 - Ich fange nicht auf, was andere fallen lassen.
 - Ich entschuldige mich nicht für mein eigenes Essen.
 - Wenn ich im nächsten Jahr nicht will, sage ich es im Sommer und nicht am 20. Dezember.
+
+## Der Stuhl: Am Morgen danach
+
+Erster Feiertag, zehn Uhr. Gerda steht im Bademantel zwischen den Gläsern, da klingelt es.
+
+„Ich wollte nach dem Leim sehen“, sagt Peter.
+
+„Du hast gesagt, vierundzwanzig Stunden.“
+
+„Ich will ja nur schauen.“
+
+Er schaut. Der Stuhl steht da wie ein Stuhl. Dann nimmt Peter ein Geschirrtuch vom Haken, weil es nun mal neben ihm hängt, und trocknet ein Glas ab. Und noch eins. Gerda sagt nichts dazu. Sie hat gelernt, dass man ihn dabei nicht erschrecken darf.
+
+„Der mit Brühe“, sagt er irgendwann zu dem Glas.
+
+„Ich hab ihn nach Renates Zettel gemacht.“
+
+„Hab ich geschmeckt.“
+
+Drei Jahre sind es im März. Der Zettel ist hinten auf einen Briefumschlag vom Finanzamt geschrieben. *Brühe heiß drüber, nicht warm. HEISS, Peter.*
+
+Gerda spült. Peter trocknet ab.
+
+„Weiß Lena das?“, fragt Gerda. „Warum du bei dem Salat so wirst?“
+
+„Ist doch nur Salat“, sagt Peter.

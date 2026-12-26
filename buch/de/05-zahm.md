@@ -18,7 +18,7 @@ Der erste Satz, der dir einfällt, ist fast immer der falsche. Er ist nur leider
 
 Also kauf dir Zeit. Trink einen Schluck Wasser. Stell beide Füße auf den Boden. Atme langsam aus, länger als ein. Und sag dir im Kopf, was gerade los ist: *Ich bin wütend.* Oder: *Das hat wehgetan.*
 
-Klingt albern, kostet nichts: Sprich dich dabei mit deinem Namen an. Nicht „Warum trifft mich das immer?“, sondern „Ruhig, Markus.“ Oder: „Okay, Sabine, was ist jetzt klug?“ Du redest dann mit dir wie mit einem Freund, und zu Freunden ist man meistens gescheiter.
+Klingt albern, kostet nichts: Sprich dich dabei mit deinem Namen an. Nicht „Warum trifft mich das immer?“, sondern „Ruhig, Markus.“ Oder: „Okay, Sabine, was ist jetzt klug?“ Du redest dann mit dir wie mit einem Freund, und zu Freunden ist man meistens klüger.
 
 Beides ist im Labor untersucht: Gefühle zu benennen und sich selbst beim Namen zu nennen kann den inneren Alarm leiser stellen.[^label]^,^[^name] Das Labor war zwar kein Weihnachtstisch. Aber der Versuch kostet dich zwei Sekunden.
 
@@ -26,13 +26,16 @@ Beides ist im Labor untersucht: Gefühle zu benennen und sich selbst beim Namen 
 
 Anerkennen heißt **nicht** zustimmen. Es heißt: zeigen, dass du gehört hast.
 
-- „Dir ist das wichtig, das merk ich.“
-- „Du machst dir Sorgen ums Geld.“
-- „Du hättest es gern so wie früher.“
+- „Ja, ist blöd.“
+- „Kann ich verstehen.“
+- „Du machst dir Sorgen, oder?“
+- „Früher war das einfacher, stimmt.“
+
+Rede dabei wie du. Sobald du klingst wie eine Fortbildung, hast du verloren.
 
 Das fühlt sich falsch an, weil du gerade recht hast. Mach es trotzdem. Wer sich nicht gehört fühlt, wird lauter. Wer sich gehört fühlt, muss nicht mehr schreien.
 
-Wer erkennbar auf die andere Seite eingeht, gilt als angenehmerer Gesprächspartner und wirkt sogar überzeugender.[^offen] Nachgeben ist das nicht. Eher der bessere Trick.
+Wer erkennbar auf die andere Seite eingeht, gilt als angenehmerer Gesprächspartner und wirkt sogar überzeugender.[^offen]
 
 Zwei Dinge gehören hier nicht hin: Sarkasmus („Ja, du Armer“) und das Wort „aber“. „Ich versteh dich, aber“ heißt übersetzt: Ich versteh dich nicht. Mach einen Punkt.
 
@@ -57,16 +60,16 @@ Wird trotzdem nachgebohrt, sag **denselben Satz noch einmal.** Gleiche Worte, gl
 Nach deinem Satz entsteht ein Loch. Lass es nicht offen, sonst fällt jemand hinein. Du hast drei Möglichkeiten:
 
 1. **Thema wechseln.** Mit einer echten Frage an eine andere Person: „Mama, wie habt ihr eigentlich als Kinder gefeiert?“
-2. **Etwas tun.** Teller abräumen, Hund ausführen, Holz holen. Bewegung ist der eleganteste Themenwechsel.
+2. **Etwas tun.** Teller abräumen, mit dem Hund raus, Flaschen in den Keller bringen. Bewegung ist der eleganteste Themenwechsel.
 3. **Gehen.** Für zehn Minuten oder für heute. Ohne Türenknallen.
 
 ## Einmal im Ganzen
 
-Spulen wir vor. Dieses Jahr, Heiligabend, wieder bei Gerda. Um Viertel vor fünf hat es geklingelt, und da stand Peter, ohne ein Wort, mit einem Christstollen. Jetzt ist es 19.40 Uhr, und er sagt quer über den Tisch zu Lena: „Vom Schreiben kann man doch nicht leben. Such dir was Gescheites.“
+Spulen wir vor. Dieses Jahr, Heiligabend, wieder bei Gerda. Um Viertel vor fünf hat es geklingelt, und da stand Peter, ohne ein Wort, mit einem Christstollen. Selbst gebacken. Man sah es ihm an. Jetzt ist es 19.40 Uhr, und er sagt quer über den Tisch zu Lena: „Vom Schreiben kann man doch nicht leben. Such dir was Richtiges.“
 
 **Z:** *Wasser. Füße. Okay, Lena, du bist sauer.*
 
-**A:** „Du willst, dass ich abgesichert bin.“
+**A:** „Du machst dir Sorgen um mich. Weiß ich.“
 
 **H:** „Meine Arbeit ist heute kein Thema.“
 
@@ -90,7 +93,7 @@ Schön wär's, wenn alle nach zwei Sätzen Ruhe gäben. Es hätte auch so weiter
 
 **Lena:** *(steht auf, nimmt zwei Teller)* „Ich bin kurz in der Küche. Wer mag Kaffee?“
 
-Dreimal reicht. Danach redest du nicht mehr, du **bewegst** dich. Wer weitermacht, macht es ohne dich. Und wenn es nach dem Kaffee von vorn losgeht: Jacke, danke, heim. Will dein Partner noch bleiben? Dann fährt einer, und der andere kommt nach. Das macht ihr vorher aus. Du musst nicht das letzte Wort haben. Du hast den Autoschlüssel. (Darum hast du nichts getrunken. Oder jemand anders fährt.)
+Dreimal reicht. Danach redest du nicht mehr, du **bewegst** dich. Wer weitermacht, macht es ohne dich. Und wenn es nach dem Kaffee von vorn losgeht: Jacke, danke, tschüss. Will dein Partner noch bleiben? Dann fährt einer, und der andere kommt nach. Das macht ihr vorher aus. Lass ihm das letzte Wort. Du hast den Autoschlüssel. (Darum hast du nichts getrunken. Oder jemand anders fährt.)
 
 ## Und wenn es nicht klappt?
 

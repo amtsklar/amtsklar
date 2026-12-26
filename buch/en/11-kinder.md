@@ -37,6 +37,14 @@ Three things to say afterward:
 
 And if you make up with Pete later, let your child see it. They already know how to fight. Somebody has to show them how to make up.
 
+## The Kids' Table
+
+It wobbles, it's in another room, and it's the best seat in the house. Nobody there has ever asked about anyone's mortgage. The rules:
+
+- There's no graduation ceremony. If you're thirty-one and still sitting there, count your blessings and pass the rolls.
+- One grown-up sits with them. This is not a punishment. It's a promotion, and people will figure that out by the second year.
+- What's said at the kids' table stays at the kids' table. Unless somebody swallowed something.
+
 ## Teenagers
 
 A teenager who shows up for dinner is a gift. Don't demand enthusiasm on top of it. Negotiate beforehand: "Two hours at the table with us, no phone. Then you're free." Two real hours is more than some adults deliver.

@@ -4,7 +4,7 @@
 
 > **T – Take a beat.** Sip water. Feet on the floor. Breathe out longer than in.
 >
-> **A – Acknowledge.** "This really matters to you. I can tell."
+> **A – Acknowledge.** "I get it."
 >
 > **M – Make your line clear.** "I'm not discussing that today." Three times if needed, same words.
 >

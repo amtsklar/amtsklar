@@ -50,7 +50,7 @@ Das war vermutlich als Witz gemeint. Und es hat vermutlich ein bisschen wehgetan
 
 Vielleicht bist du der Peter in deiner Familie. Der, bei dem alle die Augen verdrehen, sich vorher absprechen und hinterher aufatmen. Das ist kein schönes Gefühl, und in den meisten Ratgebern steht dazu nichts, weil sie nur für die anderen geschrieben sind.
 
-Vielleicht hat es sich so eingeschlichen. Früher hat man dich gefragt. Jetzt fragt keiner mehr, also sagst du es ungefragt. Vielleicht hörst du am großen Tisch nicht mehr alles und redest deshalb lieber selbst. Vielleicht ist es daheim die meiste Zeit sehr still, und an drei Tagen im Jahr muss alles heraus.
+Vielleicht hat es sich so eingeschlichen. Früher hat man dich gefragt. Jetzt fragt keiner mehr, also sagst du es ungefragt. Vielleicht hörst du am großen Tisch nicht mehr alles und redest deshalb lieber selbst. Vielleicht ist es zu Hause die meiste Zeit sehr still, und an drei Tagen im Jahr muss alles heraus.
 
 Das erklärt es. Es entschuldigt nicht, wenn du jemandem wehtust. Aber man kann etwas daraus machen:
 
@@ -74,14 +74,44 @@ Lena sagt nichts. Sie hat Angst, dass er sonst aufhört.
 
 „Was schreibst du da eigentlich?“
 
-Sie erzählt es ihm. Er unterbricht sie nur zweimal. Für Peter ist das Rekord.
+„Reden“, sagt Lena. „Für Hochzeiten. Für Jubiläen. Leute rufen an und wissen nicht, wie sie es sagen sollen.“
 
-„Und das mit der Ahnung tut mir leid“, sagt sie dann. „Von Braten hast du eine.“
+„Dafür zahlt einer?“
 
-„Und der Schreibtisch?“, fragt er am Ende. „Steht der noch?“
+„Ja.“
 
-„Ich sitz gerade dran.“
+„Hm.“
 
-„Na dann“, sagt Peter.
+„Und für Beerdigungen“, sagt sie.
+
+Im Hintergrund hört man seine Küchenuhr.
+
+Jetzt wäre er da, der Satz. Seit zwei Jahren hat sie ihn auf der Zunge, und immer hätte sie ihn gesagt, um zu gewinnen. Sie wartet, bis er sich nicht mehr so anfühlt.
+
+„Die für Renate war von mir. Gerda hatte mich gebeten. Ich dachte, du weißt das.“
+
+Lange nichts. Nur die Uhr.
+
+„Das mit dem Autoatlas“, sagt Peter schließlich. „Dass sie ihn immer falsch herum gehalten hat und trotzdem angekommen ist.“
+
+„Ja.“
+
+„Das warst du.“
+
+„Ja.“
+
+Sie hört, wie er sich die Nase putzt. Es klingt wie ein kleiner Lkw.
+
+„Die war gut“, sagt Peter.
+
+Lena schaut auf das Loch in ihrem Schreibtisch, mit den Stiften darin.
+
+„Und das mit der Ahnung tut mir leid“, sagt sie. „Von Kartoffelsalat hast du welche.“
+
+„Heiße Brühe“, sagt Peter. „Nicht warm.“
+
+„Heiß.“
+
+„Na dann.“
 
 Mehr kommt nicht. Aber er legt auch nicht auf.

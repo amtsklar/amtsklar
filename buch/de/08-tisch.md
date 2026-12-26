@@ -6,7 +6,7 @@ Die Themen wechseln erstaunlich wenig. Hier sind die acht Klassiker, jeweils mit
 
 Du wirst heute niemanden überzeugen. Ihr habt schon beim letzten Mal niemanden überzeugt. Trotzdem steigen jedes Jahr zwei Leute in denselben Ring, und alle anderen halten sich an der Soße fest.
 
-Du bist mit dem Wunsch nach Ruhe in guter Gesellschaft: In den USA hofften 2024 in einer Umfrage 72 Prozent, über die Feiertage mit der Familie nicht über Politik zu reden.[^politik] Und als Forscher Handydaten rund um Thanksgiving 2016 auswerteten, kurz nach der Präsidentschaftswahl, waren die Essen zwischen Gästen aus politisch gegnerischen Wohngegenden 30 bis 50 Minuten kürzer.[^truthahn] Man kann das traurig finden. Oder effizient.
+Viele machen deshalb vorher einen Bogen: In einer Umfrage von 2023 wollten 30 Prozent nicht über aktuelle Kriege reden, 27 Prozent ließen Klimaschutz und Energiewende weg. Ebenfalls 27 Prozent sagten: „In meiner Familie können wir über alles reden.“[^chrismon] Man wüsste gern, was der Rest dieser Familien dazu sagt.
 
 **Vorher:** „Bei uns ist der Tisch heute politikfreie Zone. Wer diskutieren will: Der Balkon hat zehn Grad minus und ist frei.“
 
@@ -74,10 +74,9 @@ Hinter dem Spruch steckt manchmal eine Sorge: Ist meine Tochter versorgt? Und ma
 
 **Trocken:**
 
-- „Reicht für die Knödel.“
+- „Reicht für die Würstchen.“
 - „Um uns musst du dir keine Sorgen machen.“
 - „Heute hab ich frei. Themenwechsel.“
-- „Wenn bei dir wieder der Strom weg ist, weißt du ja, wen du anrufst.“
 
 **Ernst:** „Den Spruch bringst du jedes Jahr. Er ist jedes Jahr daneben.“
 
@@ -85,7 +84,7 @@ Und wenn er nachlegt?
 
 > **Er:** „Mein Nachbar, der hat ja studiert.“
 >
-> **Du:** „Schön für ihn. Gibst du mir die Soße?“
+> **Du:** „Schön für ihn. Gibst du mir den Senf?“
 >
 > **Er:** „Man wird ja wohl fragen dürfen, ob das reicht.“
 >
@@ -95,7 +94,7 @@ Und wenn er nachlegt?
 >
 > **Du:** „Bei dem Thema schon. Ich hol noch Brot.“
 
-Du gewinnst hier nicht, wenn ihm die Sprüche ausgehen. Du gewinnst, wenn der Abend ohne deine Verteidigungsrede weitergeht. Der nächste Schritt passiert dann nicht am Tisch, sondern vorher und durch jemand anderen: siehe Kapitel 10.
+Du gewinnst hier nicht, wenn ihm die Sprüche ausgehen. Du gewinnst, wenn der Abend ohne deine Verteidigungsrede weitergeht. Den Rest erledigt nächstes Jahr ein Anruf: siehe Kapitel 10.
 
 ## 5. Erziehung
 
@@ -123,9 +122,17 @@ In jeder Familie bleibt man das, was man mit zwölf war: der Faule, die Brave, d
 
 ## 8. Der Klassiker ohne Thema
 
-Manchmal geht es um gar nichts. Um den Geschirrspüler. Darum, wie man Gläser einräumt. Meistens ist da jemand müde, eingeklemmt oder hört noch immer ein altes „Du hörst mir nie zu“.
+Manchmal geht es um gar nichts. Zum Beispiel darum, wie man die Spülmaschine richtig einräumt. In einer Umfrage unter gut tausend Menschen in Nordrhein-Westfalen war das der häufigste Haushaltsstreit unter Paaren.[^spuel] Nicht das Putzen. Das Einräumen. Meistens ist da jemand müde, eingeklemmt oder hört noch immer ein altes „Du hörst mir nie zu“.
 
 **Satz:** „Ich glaub, wir sind beide fertig. Machen wir zehn Minuten Pause?“
+
+## Bonus: „Wir schenken uns dieses Jahr nichts“
+
+Das ist kein Beschluss. Das ist eine Falle, und sie schnappt jedes Jahr zu. Zwei halten sich daran, drei haben „nur eine Kleinigkeit“, und Tante Gerda hat für alle gestrickt.
+
+Übersetzt heißt der Satz: *Ich will nicht, dass du dir Stress machst, aber ich wäre traurig, wenn du es wirklich nicht tust.* Frag deshalb einmal nach: „Wirklich nichts? Auch keine Kleinigkeit?“ Lautet die Antwort „Na ja, vielleicht eine Kleinigkeit“, dann wichtelt.
+
+Und falls du mit leeren Händen dastehst: „Wir hatten nichts gesagt, und ich hab's geglaubt. Danke, ich freu mich.“ Kein Gutschein aus dem Stegreif. Den löst nie jemand ein.
 
 ## Wenn andere streiten
 
@@ -139,17 +146,31 @@ Wird jemand handgreiflich, geh nicht dazwischen. Bring die Kinder hinaus und ruf
 
 Und eines geht nie: Partei ergreifen, wenn du die Vorgeschichte nur von einer Seite kennst. Also praktisch immer.
 
+## Rauskommen: Das deutsche „So“
+
+Du brauchst für den Abgang keine Ausrede. Du brauchst ein Wort und zwei Oberschenkel. Hände auf die Schenkel, aufstehen, und dann: „So.“
+
+Jeder in diesem Land weiß, was das heißt. Es lässt sich nicht diskutieren, denn es wurde ja nichts behauptet.
+
+Danach kommen noch drei Prüfungen:
+
+- **Die Tupperdose.** Nimm sie. Widerstand kostet zehn Minuten, und den Salat bekommst du trotzdem.
+- **Der Flur.** Hier fallen die schlimmsten Sätze, weil alle schon die Jacke anhaben und glauben, es zählt nicht mehr. Zieh die Schuhe an und rede vom Wetter.
+- **Die Autobahn.** „Fahrt vorsichtig“ und „Meldet euch, wenn ihr da seid“ heißen in vielen Familien: Ich hab dich lieb. Also melde dich, wenn du da bist.
+
 ## Der Stuhl: Dieses Jahr, 19.52 Uhr
 
-„Und der Opa“, sagt Peter, „nimmt die Karaffe und löscht. Mit Schnaps!“
+„Und Opa“, sagt Peter, „nimmt die Karaffe und löscht. Mit Schnaps!“
 
 Emil kreischt vor Lachen. Oma sagt, es war Wein. Sie war dabei. Peter war noch nicht geboren.
 
 Zwölf Minuten ist es her, dass Peter das mit dem Schreiben gesagt hat, trotz Anruf. Zwölf Minuten, dass Lena ihren Satz gesagt hat, zweimal, und dann nach dem Baum gefragt hat. Ihr Herz klopft immer noch.
 
+Auf dem Tisch stehen zwei Schüsseln Kartoffelsalat. Eine mit Mayonnaise, eine mit Brühe. Gerda hat sie hingestellt, ohne ein Wort darüber zu verlieren, und seit einer Stunde beobachten alle, wer sich woraus nimmt.
+
 Da zeigt Emil in die Ecke. „Ist das der Stuhl, den du umgeworfen hast?“
 
-Keiner kaut mehr. Gerda holt Luft, vermutlich für Knödel. Jürgen studiert die Zimmerdecke. Lena merkt, wie ihr Mund schon aufgeht, um schnell etwas Nettes darüberzulegen. Sie macht ihn wieder zu. *Füße. Ausatmen.*
+Keiner kaut mehr. Gerda holt Luft, vermutlich für Würstchen. Jürgen studiert die Zimmerdecke. Lena merkt, wie ihr Mund schon aufgeht, um schnell etwas Nettes darüberzulegen. Sie macht ihn wieder zu. *Füße. Ausatmen.*
 
 Peters Ohren sind rot. Er schaut auf den Stuhl mit den Zeitungen, und man sieht ihm an, dass ihm zuerst etwas anderes einfällt.
 
@@ -157,17 +178,21 @@ Peters Ohren sind rot. Er schaut auf den Stuhl mit den Zeitungen, und man sieht 
 
 Dann sagt er eine Weile nichts. Und dann: „Gerda, hast du Leim?“
 
-Um halb neun liegen Peter und Emil unter dem Stuhl, und Peter erklärt, dass man Leim dünn aufträgt. Dünn! Nicht wie Marmelade! Er erklärt es viermal, und zum ersten Mal seit Jahren will es jemand wissen.
+Um halb neun liegen Peter und Emil unter dem Stuhl, und Peter erklärt, dass man Leim dünn aufträgt. Dünn! Nicht wie Nutella! Er erklärt es viermal, und zum ersten Mal seit Jahren will es jemand wissen.
 
 „Da setzt sich vierundzwanzig Stunden keiner drauf“, sagt er zum ganzen Tisch.
 
 Als er geht, hält Gerda ihm den alten Mantel hin. Er zieht ihn über den neuen. In der Tür dreht er sich zu Lena um.
 
-„Der Braten war gut.“
+„Ich hab von deinem probiert.“
+
+„Hab ich gesehen.“
+
+„Der war gut.“
 
 „Danke.“
 
-„Bei 160 wär er halt …“
+„Mit Brühe wär er halt …“
 
 „Peter.“
 

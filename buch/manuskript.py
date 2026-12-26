@@ -14,7 +14,7 @@ Das ist eine Testfassung für ausgewählte Leserinnen und Leser. Bitte nicht wei
 
 Lies es, wie du ein gekauftes Buch lesen würdest. Wo du aufhörst oder blätterst, mach dir ein Zeichen. Genau das wollen wir wissen. Die Fragen stehen ganz hinten.
 
-Text, Übersetzung, Karikaturen und Covergestaltung wurden mit Unterstützung von KI (Claude von Anthropic) erstellt. Alle Szenen und Personen sind erfunden.
+Text, Karikaturen und Covergestaltung wurden mit Unterstützung von KI (Claude von Anthropic) erstellt. Alle Szenen und Personen sind erfunden.
 ''')
 elif TEST:
     print(f'''# Review Copy {{.unlisted}}
@@ -25,7 +25,7 @@ This is a test version for a small group of readers. Please don't share it or po
 
 Read it the way you'd read a book you bought. Wherever you stop or start skipping, make a note. That's exactly what we want to know. The questions are at the very end.
 
-Text, translation, cartoons, and cover design were created with the help of AI (Claude by Anthropic). All scenes and characters are fictional.
+Text, cartoons, and cover design were created with the help of AI (Claude by Anthropic). All scenes and characters are fictional.
 ''')
 elif L=='de':
     print(f'''# Impressum {{.unlisted}}
@@ -39,7 +39,7 @@ Medieninhaber, Herausgeber und Hersteller: {n}, {a}\\
 Verlags- und Herstellungsort: siehe Anschrift\\
 Kontakt: {m}
 
-Text, Übersetzung, Karikaturen und Covergestaltung wurden mit Unterstützung von KI (Claude von Anthropic) erstellt.
+Text, Karikaturen und Covergestaltung wurden mit Unterstützung von KI (Claude von Anthropic) erstellt.
 
 Alle Szenen und Personen sind erfunden. Ähnlichkeiten mit deinem Schwager sind zufällig.
 ''')
@@ -54,7 +54,7 @@ How to Tame Difficult Relatives, Survive Every Holiday, and Still Get Dessert
 Published by {n}, {a}\\
 Contact: {m}
 
-Text, translation, cartoons, and cover design were created with the help of AI (Claude by Anthropic).
+Text, cartoons, and cover design were created with the help of AI (Claude by Anthropic).
 
 All scenes and characters are fictional. Any resemblance to your brother-in-law is a coincidence.
 ''')

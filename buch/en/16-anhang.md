@@ -122,7 +122,7 @@ This is a humorous advice book. It doesn't replace therapy, legal advice, or cri
 One popular claim is missing on purpose, because it didn't hold up: that every emotion is over in ninety seconds.
 
 [^politics]: American Psychological Association / Harris Poll, November 25–27, 2024; 2,083 US adults.
-[^yougov]: YouGov Germany, December 4–6, 2019; 2,021 respondents. Twenty-four percent said they argue at Christmas always or occasionally; among them, 34 percent named organizing the days as a cause.
+[^yougov]: The Economist / YouGov, November 20–23, 2026; US adults who planned to celebrate Thanksgiving. Ten percent expected arguments about politics, 85 percent did not.
 [^steam]: Kjærvik, S. L., & Bushman, B. J. (2024). Meta-analysis of 154 studies with more than 10,000 people. *Clinical Psychology Review*, 109, 102414. doi.org/10.1016/j.cpr.2024.102414
 [^label]: Lieberman, M. D., et al. (2007). Putting feelings into words. *Psychological Science*, 18(5), 421–428.
 [^name]: Kross, E., et al. (2014). Self-talk as a regulatory mechanism. *Journal of Personality and Social Psychology*, 106(2), 304–324.
