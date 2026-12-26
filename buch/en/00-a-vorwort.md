@@ -44,7 +44,7 @@ That sounds easy until he grins. Hence the other fifteen chapters.
 
 Me. It's a pen name, because I'd like to keep getting invited to Christmas. My real name is on the copyright page, but who in the family ever reads the copyright page?
 
-It's also what I'm after: a Christmas truce. There really was one. In December 1914, soldiers along parts of the Western Front put down their weapons, sang carols, and traded tobacco. If they could do it in the trenches, we can do it between the turkey and the pie.
+It's also what I'm after: a Christmas truce. There really was one. In December 1914, soldiers along parts of the Western Front put down their weapons, sang carols, and traded tobacco.
 
 I work in hiring. You look at a person, you talk to them, you think it over, and if it isn't a fit, you send a friendly no. Families skip the interview. Nobody ever asked Uncle Pete where he sees himself in five years. He sees himself at your table, at the head of it.
 

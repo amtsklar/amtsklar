@@ -20,7 +20,7 @@ So ging es letztes Jahr zu, kurz bevor der Stuhl fiel. Lena bringt den Kartoffel
 
 **In Lena:** *Schon wieder. Vor allen. Ich bin vierunddreißig und muss mich rechtfertigen wie mit vierzehn. Gerda schaut weg. Natürlich schaut sie weg. Meine Hände zittern, hoffentlich sieht das keiner. Sag was. Sag irgendwas. „Du hast doch überhaupt keine Ahnung.“ Jetzt steht er auf. Jetzt bin ich wieder schuld.*
 
-**In Peter:** *Das war doch lustig. Warum lacht keiner? Früher haben sie gelacht. „Überhaupt keine Ahnung.“ Vor dem Kleinen sagt sie das. Vierzig Jahre hab ich gearbeitet, und dann keine Ahnung. Alle schauen mich an. Ich muss hier raus. Warum ist der verdammte Stuhl so laut?*
+**In Peter:** *Das war doch lustig. Warum lacht keiner? Früher haben sie gelacht. Und da gehört Brühe dran. Da war immer Brühe dran. „Überhaupt keine Ahnung.“ Vor dem Kleinen sagt sie das. Vierzig Jahre hab ich gearbeitet, und dann keine Ahnung. Alle schauen mich an. Ich muss hier raus. Warum ist der verdammte Stuhl so laut?*
 
 Zwei Leute, die sich beide klein fühlen. Und beide sind sicher, dass der andere gerade der Große ist.
 
@@ -53,7 +53,7 @@ Meistens springt eines von vier Programmen an:
 
 Du suchst es dir nicht aus. Gerade das **Erstarren** nehmen sich viele übel: „Warum hab ich nichts gesagt?“ Weil dein Körper auf der Bremse stand.[^starre]
 
-Der gute Satz fällt dir deshalb erst unter der Dusche ein. Da hat die Professorin den Schlüssel gefunden.
+Der gute Satz fällt dir deshalb erst unter der Dusche ein. Da hat die Professorin den Schlüssel gefunden. Leider hört sie dann nicht mehr auf. Nachts um drei hältst du die perfekte Rede, Peter ist sprachlos, und sogar Oma nickt. Das fühlt sich an wie Verarbeiten, aber wer grübelt, wird danach schneller bei Kleinigkeiten wütend.[^gruebeln] Die Kleinigkeit ist am nächsten Morgen dein Partner, der die falschen Brötchen geholt hat. Erzähl die Sache lieber einmal einer Person statt siebenmal der Zimmerdecke. (Außer es ging um Drohungen oder Gewalt. Dann erzähl es, bis dir jemand hilft.)
 
 ## Dieselben vierzig Sekunden, dritter Versuch
 
@@ -83,9 +83,7 @@ Spielen wir die Szene noch einmal. Peter steht, der Stuhl liegt, und diesmal wol
 
 Vielleicht geht Peter trotzdem. Aber er geht langsamer, und er nimmt den Mantel mit.
 
-(Will einer betrunken ans Steuer, ist die Szene vorbei: Taxi oder Sofa. Fährt er trotzdem, ruft ihr die Polizei.)
-
-Und du? Für dich selbst reichen drei Dinge: beide Füße auf den Boden, drei Atemzüge, bei denen du länger aus- als einatmest, und die Frage, ob es wirklich brennt oder nur laut ist. Liegt der böse Satz schon auf der Zunge, geh aufs Klo. Das ist der einzige Raum, in den dir keiner nachkommt, es sei denn, du hast Kinder.
+Und du? Für dich selbst reichen drei Dinge: beide Füße auf den Boden, drei Atemzüge, bei denen du länger aus- als einatmest, und die Frage, ob es wirklich brennt oder nur laut ist. Liegt der böse Satz schon auf der Zunge, geh aufs Klo. Auf dem Klo hat noch nie jemand etwas gesagt, das er an Ostern zurücknehmen musste.
 
 Und wenn es doch brennt, wenn also jemand droht, wirft, schlägt, dir den Weg versperrt oder du Angst vor ihm hast: Dann gilt dein Alarm. Bring dich und die Kinder in Sicherheit und hol Hilfe. Dafür gibt es Kapitel 14 und die Nummern am Ende.
 
@@ -113,17 +111,3 @@ Das geht auch zu zweit. Einer murmelt „sieben“, der andere holt die Mäntel.
 (Peters Stuhl ist umgekippt. Wer einen wirft, wer droht oder schlägt, steht nicht auf der Skala. Das ist kein Wetter. Das macht jemand.)
 
 Und wann ist der Sturm vorbei? Später, als alle glauben. Zehn Minuten frische Luft reichen, um wieder am Tisch zu sitzen. Zum Aussprechen reichen sie nicht. Um 20.05 Uhr muss man höchstens den Stuhl aufheben.
-
-## Nachts um drei: Das Kopfkino
-
-Du liegst im Bett und spielst die Szene noch einmal durch. Diesmal sagst du den perfekten Satz. Peter ist sprachlos. Alle klatschen. Zugabe. Fühlt sich an wie Verarbeiten. Aber wer grübelt, wird danach schneller bei Kleinigkeiten wütend.[^gruebeln] Die Kleinigkeit ist am nächsten Morgen dein Partner, der die falschen Brötchen geholt hat.
-
-Besser: Schreib es einmal auf, leg den Zettel weg und erzähl es einer Person statt sieben. (Außer es ging um Drohungen oder Gewalt. Dann erzähl es, bis dir jemand hilft.)
-
-## Und wenn du selbst der bist, der ausflippt?
-
-Dann such dir dein **Frühzeichen.** Fast jeder hat eines: der Kiefer, die heißen Ohren, die Stimme, die eine Stufe höher rutscht. An dieser Stelle hast du noch die Wahl, zehn Sekunden später kaum mehr.
-
-Sag dann laut: „Ich merk, ich werd gerade laut. Ich geh kurz raus und komm wieder.“ Der zweite Teil ist wichtig. Wer nur geht, lässt die anderen mit dem umgefallenen Stuhl allein.
-
-Und wenn es öfter passiert, wenn andere Angst vor dir haben oder du dich selbst erschreckst: Hol dir Hilfe. Mit Wut umgehen kann man lernen, und Beratungsstellen helfen dabei.

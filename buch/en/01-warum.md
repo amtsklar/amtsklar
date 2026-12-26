@@ -64,7 +64,7 @@ In early November, Linda texts the family group chat: *Thanksgiving at my place,
 
 For four hours, silence. This is a group that once produced sixty-one messages about a lost Tupperware lid.
 
-Pete's reading glasses are still on Linda's windowsill, next to the African violets, where he left them that day. He went to Walgreens and bought another pair rather than ask. Megan is his niece, and Eli, the one who asked about the driveway, is her son. Megan's dad, the third sibling, moved to Arizona and sends a fruit basket. Smart man. Megan and Pete haven't spoken since the driveway. She texted him on his birthday. He sent back a thumbs-up.
+Pete's reading glasses are still on Linda's windowsill, next to the African violets, where he left them that day. He went to Walgreens and bought another pair rather than ask. He hasn't spoken to his niece Megan since. She texted him on his birthday. He sent back a thumbs-up. Eli, the one who asked about the driveway, is her son. Her dad, the third sibling, could step in, but he moved to Arizona and sends a fruit basket. Smart man.
 
 At 5:40, Greg answers. He's Megan's brother-in-law, and he's come along every year since his divorce. *I'm in. I'll park on the lawn.*
 

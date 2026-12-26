@@ -1,6 +1,6 @@
 # Der Feldführer: Zehn Arten und wie man sie nicht füttert
 
-Kein Mensch ist nur eine Art. Die meisten sind Mischlinge, und viele sind den Rest des Jahres ganz in Ordnung. Der Feldführer hilft dir beim Wichtigsten: das Muster zu erkennen, **bevor** du drinsteckst.
+Kein Mensch ist nur eine Art. Die meisten sind Mischformen, und viele sind den Rest des Jahres ganz in Ordnung. Der Feldführer hilft dir beim Wichtigsten: das Muster zu erkennen, **bevor** du drinsteckst.
 
 Zwei Dinge stehen bei jeder Art: das **Futter** (was das Verhalten größer macht) und der **Zähmsatz** (was es kleiner macht). Den Zähmsatz sagst du ruhig, ohne Begründung, und dann nimmst du dir Kartoffelsalat. Was hinter dem Verhalten steckt, ist geraten.
 

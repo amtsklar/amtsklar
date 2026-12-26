@@ -210,7 +210,7 @@ Last year it was leggings. The year before that, essential oils. Her brother doe
 
 She may be in for more money than she's told anyone, with a garage full of inventory to prove it. The more exclamation points, the worse the month. She's selling to family because family is who's left. Knowing that makes you feel cheap for saying no, and feeling cheap is how people end up with forty dollars' worth of lavender.
 
-**Food:** buying one to be nice. That doesn't make you a customer, it makes you a downline.
+**Food:** buying one to be nice. You didn't close the sale. You opened an account.
 
 **Taming line:** "I don't mix family and money. But how are *you* doing?" Then wait, because the second half is the real question.
 

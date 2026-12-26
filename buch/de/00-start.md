@@ -8,7 +8,7 @@ Oder die Schwiegermutter. Sie fährt mit dem Finger über dein Regal und schaut 
 
 Den Rest des Jahres geht das. Ihr seht euch nicht. Dann kommt ein Feiertag, und plötzlich sitzt ihr zu elft um einen Tisch für acht, das Fleisch ist trocken, das Zimmer ist zu heiß, und jemand sagt: „Man wird ja wohl noch fragen dürfen.“
 
-Dieses Buch ist für genau diesen Moment und für die vier Wochen davor. Andere Menschen umbauen kann es nicht. Das haben schon ganze Generationen von Schwiegertöchtern versucht, und die Schwiegermütter sind unverändert im Einsatz. Aber du bestimmst, was du fütterst, wie lange du bleibst und wo die Tür ist. Du zähmst nicht den Onkel, du zähmst den Abend. Erstaunlich oft reicht das.
+Dieses Buch ist für genau diesen Moment und für die vier Wochen davor. Andere Menschen umbauen kann es nicht. Aber du bestimmst, was du fütterst, wie lange du bleibst und wo die Tür ist. Du zähmst nicht den Onkel, du zähmst den Abend. Erstaunlich oft reicht das.
 
 ## Kurzer Test: Brauchst du das überhaupt?
 

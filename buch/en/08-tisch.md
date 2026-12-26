@@ -72,15 +72,27 @@ Sometimes there's a worry behind the crack: Is my daughter going to be okay? And
 >
 > **You:** "Good for him. Could you pass the gravy?"
 >
-> **Him:** "I'm just asking if it's enough to live on."
->
-> **You:** "You can ask. I'm just not answering."
->
 > **Him:** "Touchy, too!"
 >
 > **You:** "About this, yes. I'm getting more rolls."
 
-He won't run out of cracks. Eventually you'll run out of rolls. Next year, a phone call beforehand helps: see Chapters 7 and 10.
+Next year, a phone call beforehand helps: see Chapters 7 and 10.
+
+## From My Marriage: The Trade-In
+
+The dumb joke at the table doesn't always come from Uncle Pete. Once, it came from me.
+
+It was somebody's birthday, or something like that. Fifteen people at the table. My wife was closing in on thirty, and I was on a roll.
+
+> **Me**, loud enough for everyone: "When she gets old, I'm trading her in for a younger one."
+>
+> **My wife**, perfectly calm: "You'll hit forty before I do. And when you do, I'm trading you in for two twenties."
+
+Fifteen people laughed. I looked for a comeback. I'm still looking.
+
+You should know that my wife is the quiet one. She can go a whole evening without saying much. She's not being shy. She's reloading.
+
+The thing is, I loved it. We've been together sixteen years. So only try this with people who love you, and only if you can laugh when it comes back. With Uncle Pete, it costs you a dinner.
 
 ## 4 to 6. Babies, Parenting, Money: Minutes of a Main Course
 
@@ -116,7 +128,7 @@ These three travel in a pack. A main course takes twenty-two minutes, which is p
 
 **Re: 5:39.** If somebody scolds your child, get down on their level and talk to your child first. Then, to the adult: "If there's a problem, tell me. I'll handle it."
 
-**Re: 5:48.** In families, money is rarely just money. It's love, with receipts. So the inheritance gets its own date, its own agenda, and, if needed, a lawyer or a mediator. What it doesn't get is pie. As for gifts, "Thank you for thinking of me" is enough. It's true even when it's your third air fryer.
+**Re: 5:48.** In families, money is rarely just money. Usually somebody's working out who was loved more. So the inheritance gets its own date, its own agenda, and, if needed, a lawyer or a mediator. What it doesn't get is pie. As for gifts, "Thank you for thinking of me" is enough. It's true even when it's your third air fryer.
 
 ## 7. "Remember When You…?"
 
@@ -136,22 +148,6 @@ For half the table, this is the nicest part of the day. For the other half, it's
 
 "I'm thankful *some* of us made it on time" doesn't count.
 
-## From My Marriage: The Trade-In
-
-The dumb joke at the table doesn't always come from Uncle Pete. Once, it came from me.
-
-It was somebody's birthday, or something like that. Fifteen people at the table. My wife was closing in on thirty, and I was on a roll.
-
-> **Me**, loud enough for everyone: "When she gets old, I'm trading her in for a younger one."
->
-> **My wife**, perfectly calm: "You'll hit forty before I do. And when you do, I'm trading you in for two twenties."
-
-Fifteen people laughed. I looked for a comeback. I'm still looking.
-
-You should know that my wife is the quiet one. She can go a whole evening without saying much. She's not being shy. She's reloading.
-
-The thing is, I loved it. We've been together sixteen years. So only try this with people who love you, and only if you can laugh when it comes back. With Uncle Pete, it costs you a dinner.
-
 ## When Other People Fight
 
 You're not the fire department. You can help, but you don't have to. Three things that work:
@@ -162,7 +158,7 @@ You're not the fire department. You can help, but you don't have to. Three thing
 
 If it gets physical, don't step in between. Get the kids out and call 911.
 
-And one thing never works: taking sides when you've only heard one side of the backstory, which is practically always.
+And one thing rarely works: taking sides in an old fight when you've only heard half the backstory, which is practically always. (A mean crack doesn't need a backstory. You can speak up right away.)
 
 ## Getting Out the Door
 

@@ -32,7 +32,7 @@ Your brother bought a boat. He's mentioned it. Now you're all standing in his si
 
 And there it is. You don't care about insurance. You have never once asked anybody about insurance.
 
-Hardly anyone is truly envious of the billionaire on TV, and he has a boat that carries a smaller boat. The psychologist Abraham Tesser explained this well: somebody else's success stings most when that person is **close to us** and happens to be good at exactly the thing **that matters to us.**[^closeness] If you never wanted a boat, you're happy for your brother. If you've had a picture of one on your fridge since college, you're asking about insurance.
+Hardly anyone is truly envious of the billionaire on TV, and he has a boat that carries a smaller boat. The psychologist Abraham Tesser explained this well: somebody else's success stings most when that person is **close to us** and happens to be good at exactly the thing **that matters to us.**[^closeness] So it matters whose fridge has had the picture of the boat on it since college.
 
 Envy also comes in two varieties.[^envy] One says, *I want to get there, too.* The other says, *They shouldn't have that.* The first one starts saving. The second one says at dinner, "Well, must be nice to have that kind of money."
 
@@ -120,4 +120,4 @@ And sometimes there's nothing behind it, and somebody just behaved badly. Then y
 
 Caught you. Maybe what bugs you about your sister isn't *how* she talks about her vacation. Maybe it's that you haven't had one in three years.
 
-So stop griping about her vacation. Book yours.
+So stop griping about her vacation. Price one of your own. Even a long weekend counts.

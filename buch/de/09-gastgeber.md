@@ -116,7 +116,7 @@ Er schaut. Der Stuhl steht da wie ein Stuhl. Dann nimmt Peter ein Geschirrtuch v
 
 „Ich weiß“, sagt Peter. Nach einer Weile sagt er: „Hab ich geschmeckt.“
 
-Im März ist Renate drei Jahre tot. Gerda nimmt den Zettel vom Kühlschrank und legt ihn neben die Gläser. Ein Briefumschlag vom Finanzamt, hinten beschrieben. *Brühe heiß drüber, nicht warm. HEISS, Peter.*
+Im März ist Renate drei Jahre tot. Den Ring trägt er noch. Gerda nimmt den Zettel vom Kühlschrank und legt ihn neben die Gläser. Ein Briefumschlag vom Finanzamt, hinten beschrieben. *Brühe heiß drüber, nicht warm. HEISS, Peter.*
 
 Gerda spült. Peter trocknet ab.
 

@@ -13,7 +13,7 @@ If that one conversation happened, the holiday was a success. No matter what Pet
 Write them on slips of paper, put them in a bowl, everybody draws one:
 
 - What was your first job, and what did you do with your first paycheck?
-- What food tastes like childhood to you?
+- What food takes you straight back to being a kid?
 - When did you laugh the hardest this year?
 - What did you get away with as a kid that nobody knows about? (Grandma may answer. Brace yourself.)
 - Who do you wish the kids could have met?
@@ -37,7 +37,7 @@ Maybe he'll be a man who talks too loud right to the end. But maybe he's also th
 
 And maybe nothing happens at all. The two from the quiche story have yet to pleasantly surprise me even once. Some people you don't change. I'd settle for quiche.
 
-On the drive home, I think: Man, those two have a lot to learn. It's a wonderful feeling, being above it all. You can check it on the speedometer, by the way. People who are truly above it all don't do ninety-five.
+On the drive home, I think: Man, those two have a lot to learn. It's a wonderful feeling, being above it all. You can check it on the speedometer. People who are truly above it all don't do ninety-five.
 
 ## Your Goals for Next Year
 

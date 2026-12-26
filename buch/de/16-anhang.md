@@ -6,7 +6,7 @@
 2. „Das war jetzt nicht nett.“
 3. „Ich find's nicht lustig.“
 4. „Sag das bitte noch einmal, so, wie du es meinst.“
-5. „Das lass ich so stehen.“
+5. „Den Satz lass ich bei dir.“
 
 **Wenn jemand bohrt**
 
@@ -126,7 +126,7 @@
 - **Onkel Peter:** ihr Bruder. Zwanzig Minuten zu Fuß.
 - **Lena:** Peters Nichte. Ihr Vater ist auf Teneriffa.
 - **Tom, Emil, Jürgen:** Lenas Mann, ihr Sohn und Toms geschiedener Bruder.
-- **Cousine Birgit:** macht den Schichtsalat.
+- **Cousine Birgit:** macht den Schichtsalat. Wessen Cousine sie ist, weiß keiner mehr genau.
 
 # Hier bekommst du Hilfe
 

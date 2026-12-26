@@ -6,7 +6,7 @@ Die Themen wechseln erstaunlich wenig. Hier sind die acht Klassiker, jeweils mit
 
 Du wirst heute niemanden überzeugen. Ihr habt schon beim letzten Mal niemanden überzeugt. Trotzdem steigen jedes Jahr zwei Leute in denselben Ring, und alle anderen halten sich an der Soße fest.
 
-Viele machen deshalb vorher einen Bogen: In einer Umfrage von 2023 wollten 30 Prozent nicht über aktuelle Kriege reden, 27 Prozent ließen Klimaschutz und Energiewende weg. Ebenfalls 27 Prozent sagten: „In meiner Familie können wir über alles reden.“[^chrismon]
+In einer Umfrage von 2023 sagten 27 Prozent: „In meiner Familie können wir über alles reden.“[^chrismon] Man würde gern die anderen am Tisch dazu hören.
 
 **Vorher:** „Bei uns ist der Tisch heute politikfreie Zone. Wer diskutieren will: Der Balkon hat drei Grad und Nieselregen und ist frei.“
 
@@ -17,7 +17,7 @@ Viele machen deshalb vorher einen Bogen: In einer Umfrage von 2023 wollten 30 Pr
 - *Der Fernseher läuft, und alle regen sich auf:* „Ich schalt das jetzt aus. Ihr überlebt das.“
 - *„Ihr seid ja alle gleich“:* „Hier sitzt kein ‚ihr‘. Hier sitze nur ich.“
 - *Das Video im Familienchat:* Stumm schalten. Kein Kommentar, kein Daumen nach unten.
-- *„Und, wen hast du gewählt?“:* „Das ist geheim. Steht im Grundgesetz. Noch Rotkohl?“
+- *„Und, wen hast du gewählt?“:* „Das ist geheim. Steht im Grundgesetz.“
 
 **Wenn die Formel nicht reicht.** Peter versteht irgendwann einen Wink. Dafür brauchen wir einen Onkel, der keinen versteht, sagen wir Dieter:
 
@@ -51,7 +51,7 @@ Und schon steht Jürgen im Ring, jemand weint, und jemand anders sagt „Verfass
 
 **Satz:** „Über meinen Körper reden wir nicht. Gibst du mir das Salz?“
 
-**Bei vegan oder vegetarisch:** „Da ist doch nur ein bisschen Speck drin.“ Satz: „Ich hab mir was mitgebracht. Es reicht auch für dich.“ An alle anderen: Niemand nimmt euch die Gans weg. Und an alle, die gern bekehren: Die Gans hört euch nicht mehr, und Onkel Peter hat noch nie zugehört.
+**Bei vegan oder vegetarisch:** „Da ist doch nur ein bisschen Speck drin.“ Satz: „Ich hab mir was mitgebracht. Es reicht auch für dich.“ An alle anderen: Niemand nimmt euch die Gans weg. Und an alle, die gern bekehren: Die Gans hört euch nicht mehr.
 
 Und wenn du weißt, was jemand isst, dann stell es ihm hin und lass es dort stehen. Ich schreibe das aus gegebenem Anlass.
 
@@ -71,15 +71,27 @@ Hinter dem Spruch steckt manchmal eine Sorge: Ist meine Tochter versorgt? Und ma
 >
 > **Du:** „Schön für ihn. Gibst du mir den Senf?“
 >
-> **Er:** „Man wird ja wohl fragen dürfen, ob das reicht.“
->
-> **Du:** „Darfst du. Ich sag nur nichts dazu.“
->
 > **Er:** „Empfindlich ist er auch noch!“
 >
 > **Du:** „Bei dem Thema schon. Ich hol noch Brot.“
 
-Die Sprüche gehen ihm nicht aus. Dir geht nur irgendwann das Brot aus. Nächstes Jahr hilft ein Anruf vorher: siehe Kapitel 7 und 10.
+Nächstes Jahr hilft ein Anruf vorher: siehe Kapitel 7 und 10.
+
+## Aus meiner Ehe: Das Tauschgeschäft
+
+Der dumme Spruch am Tisch kommt nicht immer von Onkel Peter. Einmal kam er von mir.
+
+Wir haben gefeiert, ein Geburtstag oder so, fünfzehn Leute am Tisch. Meine Frau ging damals auf die dreißig zu, und ich war in Form.
+
+> **Ich**, so laut, dass alle es hören: „Wenn sie älter wird, tausche ich sie gegen eine Jüngere aus.“
+>
+> **Meine Frau**, ganz ruhig: „Du wirst aber vor mir vierzig. Und dann tausche ich dich aus. Gegen zwei Zwanzigjährige.“
+
+Fünfzehn Leute haben gelacht. Ich habe nach einer Antwort gesucht. Ich suche noch.
+
+Man muss dazu wissen: Meine Frau ist die Ruhigere von uns beiden. Sie sagt lange nichts. Sie lädt.
+
+Gefallen hat es mir trotzdem, sogar sehr. Wir sind seit sechzehn Jahren zusammen. Nachmachen bitte nur bei Leuten, die dich gernhaben. Bei Onkel Peter fällt dafür ein Stuhl um.
 
 ## 4 bis 6. Kinderwunsch, Erziehung, Geld: Protokoll eines Hauptgangs
 
@@ -135,22 +147,6 @@ Das ist kein Beschluss. Das ist eine Falle, und sie schnappt jedes Jahr zu. Zwei
 
 Frag deshalb einmal nach: „Wirklich nichts? Auch keine Kleinigkeit?“ Lautet die Antwort „Na ja, vielleicht eine Kleinigkeit“, dann wichtelt. Und falls du mit leeren Händen dastehst: „Wir hatten nichts gesagt, und ich hab's geglaubt. Danke, ich freu mich.“
 
-## Aus meiner Ehe: Das Tauschgeschäft
-
-Der dumme Spruch am Tisch kommt nicht immer von Onkel Peter. Einmal kam er von mir.
-
-Wir haben gefeiert, ein Geburtstag oder so, fünfzehn Leute am Tisch. Meine Frau ging damals auf die dreißig zu, und ich war in Form.
-
-> **Ich**, so laut, dass alle es hören: „Wenn sie älter wird, tausche ich sie gegen eine Jüngere aus.“
->
-> **Meine Frau**, ganz ruhig: „Du wirst aber vor mir vierzig. Und dann tausche ich dich aus. Gegen zwei Zwanzigjährige.“
-
-Fünfzehn Leute haben gelacht. Ich habe nach einer Antwort gesucht. Ich suche noch.
-
-Man muss dazu wissen: Meine Frau ist die Ruhigere von uns beiden. Sie sagt lange nichts. Sie lädt.
-
-Gefallen hat es mir trotzdem, sogar sehr. Wir sind seit sechzehn Jahren zusammen. Nachmachen bitte nur bei Leuten, die dich gernhaben. Bei Onkel Peter fällt dafür ein Stuhl um.
-
 ## Wenn andere streiten
 
 Du bist nicht die Feuerwehr. Du darfst helfen, du musst nicht. Drei Dinge, die gehen:
@@ -161,15 +157,13 @@ Du bist nicht die Feuerwehr. Du darfst helfen, du musst nicht. Drei Dinge, die g
 
 Wird jemand handgreiflich, geh nicht dazwischen. Bring die Kinder hinaus und ruf die Polizei.
 
-Und eines geht nie: Partei ergreifen, wenn du die Vorgeschichte nur von einer Seite kennst, also praktisch immer.
+Und eines geht selten gut: in einem alten Streit Partei ergreifen, dessen Vorgeschichte du nur von einer Seite kennst, also praktisch immer. (Bei einem gemeinen Spruch brauchst du keine Vorgeschichte. Da darfst du sofort.)
 
 ## Rauskommen: Das deutsche „So“
 
 Du brauchst für den Abgang keine Ausrede. Du brauchst ein Wort und zwei Oberschenkel. Hände auf die Schenkel, aufstehen, und dann: „So.“
 
-Jeder in diesem Land weiß, was das heißt.
-
-Das erste „So“ ist allerdings nur die Vorwarnung. Zwischen ihm und dem Auto liegen noch drei Prüfungen:
+Das erste „So“ ist nur die Vorwarnung. Zwischen ihm und dem Auto liegen noch drei Prüfungen:
 
 - **Die Tupperdose.** Nimm sie. Widerstand kostet zehn Minuten, und den Salat bekommst du trotzdem.
 - **Der Flur.** Hier fallen die schlimmsten Sätze, weil alle schon die Jacke anhaben und glauben, es zählt nicht mehr. Zieh die Schuhe an und rede vom Wetter.

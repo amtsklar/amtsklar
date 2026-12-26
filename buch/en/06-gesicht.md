@@ -38,6 +38,12 @@ People with shirts do the same thing. Corner a man in front of an audience, and 
 
 **The next-year test:** Imagine your line being retold at next year's dinner. Do you want to be the one who said it? If yes, let it fly. If no: mashed potatoes.
 
+## What If You're the One Who Gets Loud?
+
+Then find your **early sign.** Almost everyone has one: the jaw, the hot ears, the voice that slides up a notch. At that point you still have a choice, and ten seconds later you barely do. So say it: "I can tell I'm getting loud. I'm going to step out for a minute, and I'll be back." The second part matters. If you just leave, everybody else is still sitting there in your headlights.
+
+If it happens a lot, if people are afraid of you, or if you scare yourself: get help now, not after the next holiday. A counselor can teach you to handle anger.
+
 ## What If You Already Blew Up?
 
 Then you didn't lose face. You lost your temper for a minute. What counts is what you do next.

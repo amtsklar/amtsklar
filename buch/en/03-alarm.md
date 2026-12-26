@@ -20,7 +20,7 @@ Here's last year again, right before the storm door. Megan brings out the turkey
 
 **Inside Megan:** *Again. In front of everybody. I'm thirty-four, and I'm on trial for a turkey. Linda's looking away. Of course she's looking away. My hands are shaking, please don't let anyone see. Say something. Say anything. "You have no idea what you're talking about." Now he's getting up. Now it's my fault again.*
 
-**Inside Pete:** *That was funny. Why is nobody laughing? They used to laugh. "No idea." She says that in front of the kids. Forty years I worked, and I have no idea. They're all staring at me. I need to get out of here. Cap. Door. Truck. Why is there a Subaru.*
+**Inside Pete:** *That was funny. Why is nobody laughing? They used to laugh. And it's 325. It was always 325. "No idea." She says that in front of the kids. Forty years I worked, and I have no idea. They're all staring at me. I need to get out of here. Cap. Door. Truck. Why is there a Subaru.*
 
 Two people, one turkey, and each of them is sure the other one's winning.
 
@@ -32,7 +32,7 @@ That doesn't make it fifty-fifty. Pete started it, and his crack was mean. But i
 
 The remark is just the tip. The rest was there before anybody sat down: not enough sleep, not enough lunch, and in plenty of families, too much bourbon.[^sleep]^,^[^hunger]^,^[^myopia] (Pete, for the record, was on coffee. Greg wouldn't have moved the cars otherwise.) A two o'clock dinner that's served at five is a safety hazard.
 
-At the very bottom there's **shame.** People who feel exposed want to disappear. If they can't, some of them would like everybody else to.[^shame] You hear a remark about a turkey. He hears one from 1983.
+At the very bottom there's **shame.** People who feel exposed want to disappear. If they can't, some of them would like everybody else to.[^shame] You hear a remark about a turkey. He hears something else entirely, and he's not going to tell you what.
 
 **When the reaction is bigger than the reason, it's rarely about the reason.**
 
@@ -53,7 +53,7 @@ Usually one of four programs starts running:
 
 You don't get to pick. **Freezing** is the one people hold against themselves: "Why didn't I say anything?" Because your body was standing on the brake.[^freeze]
 
-That's why the good line comes to you in the shower. The professor's back on duty.
+That's why the good line comes to you in the shower. The professor's back on duty. Unfortunately, she doesn't clock out. At three in the morning you're giving the perfect speech, Pete is speechless, and even Grandma nods. It feels like processing, but people who brood get mad faster at the next little thing.[^brooding] The next little thing is your spouse, at breakfast, who bought the wrong coffee creamer. Better to tell one person once than the ceiling seven times. (Unless there were threats or violence. Then keep telling people until somebody helps.)
 
 ## The Same Forty Seconds, Take Three
 
@@ -82,8 +82,6 @@ Let's run it again. Pete's on his feet, and this time everybody wants to help.
 > *(Let him. Don't grab his arm, don't follow him. Greg, go move your car.)*
 
 Maybe Pete still leaves. But he leaves slower, he takes his glasses, and he gets out of the driveway.
-
-(If he's drunk and reaching for his keys, the scene is over: a ride or the couch. If he drives anyway, call 911.)
 
 And you? For yourself, three things are enough: both feet on the floor, three breaths that are longer going out than coming in, and the question of whether something's really on fire or just loud. If the mean line's already on the tip of your tongue, go to the garage fridge. No trip to the garage fridge has ever been questioned.
 
@@ -115,17 +113,3 @@ It works for couples, too. One of you mumbles "two," and the other one gets the 
 (Threatening, hitting, and throwing things aren't on the scale. That's not weather. That's somebody doing it.)
 
 And when is the storm over? Later than anybody thinks. Ten minutes of fresh air will get you back in your chair. It won't get you through a heart-to-heart. At 5:05, the most anybody has to do is move a car.
-
-## Three in the Morning: The Replay
-
-You're in bed, running the scene again. This time you deliver the perfect line. Pete is speechless. Everybody claps. Encore. It feels like processing. But people who brood get mad faster at the next little thing.[^brooding] The next little thing is your spouse, at breakfast, who bought the wrong coffee creamer.
-
-So write it down once, put the paper away, and tell one person instead of seven. (Unless there were threats or violence. Then keep telling people until somebody helps.)
-
-## What If You're the One Who Blows Up?
-
-Then find your **early sign.** Almost everyone has one: the jaw, the hot ears, the voice that slides up a notch. At that point you still have a choice, and ten seconds later you barely do.
-
-So say it out loud: "I can tell I'm getting loud. I'm going to step out for a minute, and I'll be back." The second part matters. If you just leave, everybody else is still sitting there in your headlights.
-
-And if it happens a lot, if people are afraid of you, or if you scare yourself: get help now, not after the next holiday. A counselor can teach you to handle anger.

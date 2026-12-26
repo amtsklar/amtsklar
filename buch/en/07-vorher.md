@@ -14,6 +14,14 @@ About question 3: shorter is often better. Four good hours beat three grim days.
 
 One more word on question 1, from the stock market. An option is the right to do something, not the obligation. So is an invitation. And both lose value by the hour. By eleven at night, you're only holding on because you're hoping for a rebound. There is no rebound. There's cold coffee and somebody saying, "While I've got you all here."
 
+## The Conversation That Has to Happen First
+
+Some things belong neither on the table nor under the rug. The inheritance. Caring for Mom and Dad. The loan. The thing from 2009.
+
+If you know something like that is in the room, take it out of the holiday:
+
+> "I want to talk with you about the house, just not on Christmas. Does January 10 work?"
+
 ## Three Weeks Out: Send the Facts
 
 Fuzzy expectations are the best fuel for a fight. So send a short message while everyone is still sober:
@@ -105,17 +113,9 @@ She's thought it through. KIA goes up by the garage, with STRAIGHT underlined tw
 
 That night it rains. In the morning, the whole plan is a pale blue puddle by the garage. Only the arrow is left.
 
-## The Conversation That Has to Happen First
-
-Some things belong neither on the table nor under the rug. The inheritance. Caring for Mom and Dad. The loan. The thing from 2009.
-
-If you know something like that is in the room, take it out of the holiday:
-
-> "I want to talk with you about the house, just not on Christmas. Does January 10 work?"
-
 ## The Seating Chart: A Kitchen Drama
 
-If you're hosting, don't try to change the people. Change the setup. That sounds easy until it's ten at night and two of you are at the kitchen table with a stack of Post-its.
+If you're hosting, don't try to change the people. Change the setup. Then it's ten at night, and two of you are at the kitchen table with a stack of Post-its.
 
 > **You:** "Pete next to Greg?"
 >
@@ -135,7 +135,7 @@ If you're hosting, don't try to change the people. Change the setup. That sounds
 
 Have the kids make the place cards. Nobody argues with a place card that has a unicorn on it.
 
-Eat at lunch instead of dinner, put out food and good nonalcoholic drinks from the start, and keep the hard liquor out of sight.[^alc] And put the end on the invitation. For many guests, "noon to five" is a relief.
+Serve at one instead of five, put out snacks and good nonalcoholic drinks from the start, and keep the hard liquor out of sight.[^alc] And put an end time on the invitation. For many guests, "noon to five" is a relief.
 
 ## The Day Of
 

@@ -38,6 +38,12 @@ Wer vor Publikum gefragt wird, was das für eine Art ist, zieht sich nicht um. E
 
 **Der Nächstes-Jahr-Test:** Stell dir vor, dein Satz wird beim nächsten Fest nacherzählt. Willst du dann der sein, der ihn gesagt hat? Falls ja: raus damit. Falls nein: Kartoffelsalat.
 
+## Und wenn du der bist, der laut wird?
+
+Dann such dir dein **Frühzeichen.** Fast jeder hat eines: der Kiefer, die heißen Ohren, die Stimme, die eine Stufe höher rutscht. Da hast du noch die Wahl, zehn Sekunden später kaum mehr. Sag also: „Ich merk, ich werd laut. Ich geh kurz raus und komm wieder.“ Der zweite Teil ist wichtig. Wer nur geht, lässt die anderen mit dem umgefallenen Stuhl allein.
+
+Passiert es öfter, haben andere Angst vor dir oder erschreckst du dich selbst: Hol dir Hilfe. Mit Wut umgehen kann man lernen, und Beratungsstellen helfen dabei.
+
 ## Und wenn du schon explodiert bist?
 
 Dann hast du nicht dein Gesicht verloren, sondern kurz deine Nerven. Es kommt darauf an, was du danach tust.
@@ -81,4 +87,4 @@ Hat er. Eine halbe Stunde später sitzen zwei erwachsene Männer in der Einfahrt
 
 Du musst nicht lächeln, während dich jemand kleinmacht. „Nein, so nicht“ sagen und gehen reicht völlig.
 
-Und bei jemandem, der dich systematisch erniedrigt, brauchst du keine Brücke zu bauen. Da darfst du die Brücke hinter dir hochziehen.
+Und bei jemandem, der dich systematisch erniedrigt, brauchst du keine Brücke zu bauen. Da reicht eine Tür, und zwar von außen.

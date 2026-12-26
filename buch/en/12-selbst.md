@@ -11,7 +11,7 @@ For everybody else: Count how often you think, "Well, yeah, actually." This isn'
 1. I've said "It was just a joke" while the other person wasn't laughing.
 2. I know exactly what at least two relatives are doing wrong, and I tell them.
 3. I can't remember the last time I did the dishes at a family holiday.
-4. When I start a speech, people suddenly volunteer to do the dishes.
+4. When I start a story, people suddenly remember something in the car.
 5. I say "No, no, I'll do it" and then resent that nobody helps.
 6. I often say, "That's just who I am."
 7. After two drinks I get "honest."
@@ -35,7 +35,7 @@ Somebody's missing from the field guide. Imagine Uncle Pete had written it.
 
 **Habitat:** the kitchen, the bathroom, a parked car. Gets up for more rolls than any person could eat.
 
-**Markings:** Breathes out loud. Keeps a note in one pocket and checks it when it thinks nobody's looking. Lately it answers everything with "What do you mean by that?" It's the only one who didn't drink, so it'll remember all of this tomorrow.
+**Markings:** Breathes out loud. Keeps a note in one pocket and checks it when it thinks nobody's looking. Lately it answers everything with "What do you mean by that?" Takes a sip of water before every sentence, like it's testifying.
 
 **What may be behind it:** It wanted one nice dinner.
 
@@ -106,7 +106,7 @@ She can hear his kitchen clock.
 
 So here it is, the sentence. It's been on the tip of her tongue for almost three years, and every time, she would have said it to win. She waits until it doesn't feel like that anymore.
 
-"I wrote Carol's. Linda asked me to. We should have told you."
+"I wrote Carol's. The one Linda read. She asked me to. We should have told you."
 
 Nothing, for a long time. Just the clock.
 

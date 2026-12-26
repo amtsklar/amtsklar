@@ -35,7 +35,7 @@ Diese hier funktionieren **nicht:**
 - „Tut mir leid, **aber** du hast angefangen.“ (Alles vor dem „aber“ ist gestrichen.)
 - „Ich hab mich doch schon entschuldigt!“
 
-Und dann musst du aushalten, dass der andere nicht sofort sagt: „Schon gut.“ Eine Entschuldigung ist kein Pfandautomat. Es kommt kein Bon.
+Und dann musst du aushalten, dass der andere nicht sofort sagt: „Schon gut.“ Eine Entschuldigung ist kein Pfandautomat. Manchmal blinkt nur das Lämpchen, und du stehst da mit deiner leeren Flasche.
 
 ## Die Schiebetür
 

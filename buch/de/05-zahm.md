@@ -67,7 +67,7 @@ Nach deinem Satz entsteht ein Loch. Lass es nicht offen, sonst fällt jemand hin
 
 ## Der Stuhl: Dieses Jahr, 19.40 Uhr
 
-Spulen wir vor. Dieses Jahr, Heiligabend, wieder bei Gerda. Um Viertel vor fünf klingelt es, und im Wohnzimmer wird es still. Lena geht aufmachen. Vor der Tür steht Peter mit einem Christstollen. Selbst gebacken. Man sieht es ihm an.
+Spulen wir vor. Dieses Jahr, Heiligabend, wieder bei Gerda. Abgemacht war drei. Um Viertel vor fünf klingelt es, und im Wohnzimmer wird es still. Lena geht aufmachen. Vor der Tür steht Peter mit einem Christstollen. Selbst gebacken. Man sieht es ihm an.
 
 „Kalt heute“, sagt Lena.
 
