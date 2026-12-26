@@ -8,11 +8,21 @@ So why do they do what they do? Usually it isn't malice so much as something the
 
 ## Ego: Big and Thin-Skinned
 
-Someone who constantly brags, lectures, and has to be right looks like a person with too much confidence. Often he's one correction away from having none.
+> **Uncle:** "Well, the capital of Australia is Sydney."
+>
+> **Nephew,** twelve, holding up his phone: "It's Canberra."
+>
+> **Uncle:** "Since when?"
+>
+> **Nephew:** "Since before you were born."
+>
+> **Uncle:** "Then they never announced it."
 
-Back in the nineties, researchers went through the studies on aggression and came to a surprising conclusion: the touchy case isn't so much low self-esteem as **inflated self-esteem that somebody just poked**.[^ego] They were looking at real violence, not dinner conversation. But the pattern sounds familiar.
+A man who always has to be right looks like he's got too much confidence. Often he's one correction away from having none. He doesn't care about Canberra. But eleven people just saw that phone.
 
-You don't have to flatter him. You just have to stop proving him wrong in front of everyone.
+Back in the nineties, researchers went through the studies on aggression, and the touchy case turned out to be not so much low self-esteem as **inflated self-esteem that somebody just poked**.[^ego] They were looking at real violence, not geography. But the pattern sounds familiar.
+
+You don't have to flatter him. You just have to stop proving him wrong in front of everyone. Canberra can wait.
 
 ## Envy: The Boat
 

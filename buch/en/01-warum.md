@@ -22,7 +22,7 @@ It's rarely about the casserole.
 
 **The fourth Thursday in November.** You're on the porch, holding a pie. Inside, somebody's laughing too loud, and you know exactly who. "We could still make a run for it," says your spouse, and rings the bell.
 
-It's not just your family. In late November 2024, 72 percent of American adults in a national poll said they hoped to avoid discussing politics with family over the holidays.[^politics] Two years later, a different poll asked who expected an actual argument about politics at their Thanksgiving. Ten percent did.[^yougov]
+It's not just your family. In late November 2024, 72 percent of American adults in a national poll said they hoped to avoid discussing politics with family over the holidays.[^politics] Two years later, a different poll asked who expected an actual argument about politics at their Thanksgiving. Ten percent did.[^yougov] Either everybody's gotten nicer, or everybody's gotten good at ducking.
 
 Nobody polled the other fights. Who's hosting. Who hosted last time. What "I'll bring something" means. Whether two o'clock means two o'clock.
 
@@ -88,7 +88,7 @@ The left column is what we talk about for the entire drive there. The right colu
 
 "I just need to let it out!" sounds healthy. The research says otherwise: things that **calm** the body, like breathing and relaxation, bring anger down. Things that rev it up, on average, don't.[^steam]
 
-Punch a pillow for an hour, and you're still mad, and now you have to sleep on it.
+Punch a pillow for an hour, and you're still mad. The pillow has never looked better.
 
 ## The Driveway: Eleven Months Later
 

@@ -78,13 +78,13 @@ Schuld bist du deshalb noch lange nicht. Aber du sitzt an einer der Stellen, an 
 | Ob es harmonisch wird | Neben wem du sitzt |
 | Die letzten dreißig Jahre | Die nächsten dreißig Sekunden |
 
-Die linke Spalte ist die, über die wir auf der ganzen Anreise reden. Die rechte ist die, um die es ab jetzt geht.
+Über die linke Spalte reden wir auf der ganzen Anreise. Um die rechte geht es ab jetzt.
 
 ## Und die Idee, einmal ordentlich Dampf abzulassen?
 
 „Das muss einmal raus!“ klingt gesund. Die Forschung sieht es anders: Was den Körper **herunterfährt**, etwa Atmen und Entspannen, senkt die Wut. Was ihn aufdreht, hilft im Schnitt nicht.[^dampf]
 
-Wer eine Stunde lang auf ein Kissen einschlägt, ist danach nicht ruhig. Er ist immer noch wütend und hat jetzt auch noch Muskelkater.
+Wer eine Stunde lang auf ein Kissen einschlägt, ist danach nicht ruhig. Er ist immer noch wütend. Nur das Kissen ist jetzt schön locker.
 
 ## Der Stuhl: Elf Monate später
 

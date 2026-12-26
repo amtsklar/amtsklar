@@ -16,7 +16,7 @@ Am Nachmittag geht sie noch einmal los und kauft Kartoffeln. Sie hat schon Karto
 
 ## Vier Schritte, zwanzig Sekunden
 
-Du brauchst kein Dutzend Techniken. Du brauchst eine, die noch funktioniert, wenn dein Puls bei 120 ist und jemand gerade „in deinem Alter“ gesagt hat.
+Eine Technik reicht. Sie muss nur noch funktionieren, wenn dein Puls bei 120 ist und jemand gerade „in deinem Alter“ gesagt hat.
 
 > **Z**eit nehmen
 >
@@ -34,11 +34,11 @@ Der erste Satz, der dir einfällt, ist fast immer der falsche und leider auch de
 
 Also kauf dir Zeit. Trink einen Schluck Wasser. Stell beide Füße auf den Boden. Atme langsam aus, länger als ein. Und sag dir im Kopf, was gerade los ist: *Ich bin wütend.* Oder: *Das hat wehgetan.*
 
-Auf dem Boot heißt das Beidrehen. Man stellt das Vorsegel absichtlich falsch herum in den Wind, legt das Ruder dagegen, und das Boot steht fast still, mitten im Sturm. Man kann in Ruhe nachdenken oder ein Brot essen. Ich habe es auch schon falsch gemacht. Dann steht man nicht still. Dann hat man immer noch Sturm, und das Brot ist auch weg. Am Tisch ist es genauso: Üb es, solange die See ruhig ist.
+Auf dem Boot heißt das Beidrehen. Man stellt das Vorsegel absichtlich falsch herum in den Wind, legt das Ruder dagegen, und das Boot steht fast still, mitten im Sturm. Man kann in Ruhe nachdenken oder ein Brot essen. Ich habe es auch schon falsch gemacht. Dann steht man nicht still. Dann hat man immer noch Sturm, und das Brot ist auch weg. Am Tisch ist es genauso: Üb es, solange die See ruhig ist. Sag deinen Satz vorher laut, im Auto, unter der Dusche, vor der Katze. Was dein Mund schon kennt, kommt auch heraus, wenn der Kopf brennt.
 
 Klingt albern, hört aber keiner: Sprich dich dabei im Kopf mit deinem Namen an. Nicht „Warum trifft mich das immer?“, sondern „Ruhig, Martin.“ Oder: „Okay, Sabine, was ist jetzt klug?“ Du redest dann mit dir wie mit einem Freund, und zu Freunden ist man meistens klüger.
 
-Das Gefühl benennen und sich selbst mit Namen anreden: Beides macht den Alarm im Labor leiser.[^label]^,^[^name]
+Das Gefühl benennen und sich selbst mit Namen anreden: Beides macht den Alarm leiser, zumindest im Labor.[^label]^,^[^name]
 
 ## A: Anerkennen
 
@@ -49,7 +49,7 @@ Anerkennen heißt **nicht** zustimmen. Es heißt: zeigen, dass du gehört hast.
 - „Du machst dir Sorgen, oder?“
 - „Früher war das einfacher, stimmt.“
 
-Rede dabei wie du und nicht wie eine Fortbildung. Es fühlt sich falsch an, weil du gerade recht hast. Mach es trotzdem: Wer sich nicht gehört fühlt, wird lauter. Und wer zeigt, dass er zugehört hat, überzeugt sogar eher.[^offen]
+Rede dabei wie du und nicht wie eine Fortbildung. Es fühlt sich falsch an, weil du gerade recht hast. Mach es trotzdem: Wer sich nicht gehört fühlt, wird lauter.
 
 Zwei Dinge gehören hier nicht hin: Sarkasmus („Ja, du Armer“) und das Wort „aber“. „Ich versteh dich, aber“ heißt übersetzt: Ich versteh dich nicht. Mach einen Punkt.
 
@@ -63,7 +63,29 @@ Jetzt kommt dein Satz. Einer. Er handelt von dir, enthält keine Diagnose des Ge
 - „Wenn du so mit den Kindern redest, geh ich mit ihnen nach nebenan.“
 - „Da bin ich anderer Meinung, und das bleibt heute so.“
 
-Begründe ihn nicht. Jede Begründung ist ein Haken, an dem der andere seine Gegenrede aufhängt. „Weil ich gerade eine Diät mache“ führt zu vierzig Minuten Diätberatung. „Darüber rede ich nicht“ führt zu Stille.
+Begründe ihn nicht. Ich zeige dir, warum.
+
+> **Tante:** „Kein Kuchen? Warum denn nicht?“
+>
+> **Du:** „Ich esse gerade weniger Zucker.“
+>
+> **Tante:** „Da ist fast keiner drin.“
+>
+> **Du:** „Ich vertrag ihn auch nicht so gut.“
+>
+> **Tante:** „Seit wann?“
+>
+> **Du:** „Schon länger.“
+>
+> **Tante:** „Hans, das Kind ist krank!“
+
+Drei Gründe später hast du ein Leiden, die Nummer von einem sehr guten Internisten und ein Stück Kuchen. Und jetzt ohne:
+
+> **Tante:** „Kein Kuchen? Warum denn nicht?“
+>
+> **Du:** „Heute nicht, danke.“
+>
+> *(Sie schaut den Kuchen an, ob etwas mit ihm ist.)*
 
 Wird trotzdem nachgebohrt, sag **denselben Satz noch einmal.** Gleiche Worte, gleiche Lautstärke. Nach dem dritten Mal wird es für alle langweilig.
 
@@ -76,6 +98,10 @@ Nach deinem Satz entsteht ein Loch. Lass es nicht offen, sonst fällt jemand hin
 1. **Thema wechseln.** Mit einer echten Frage an eine andere Person: „Mama, wie habt ihr eigentlich als Kinder gefeiert?“
 2. **Etwas tun.** Teller abräumen, mit dem Hund raus, Flaschen in den Keller bringen.
 3. **Gehen.** Für zehn Minuten oder für heute. Ohne Türenknallen.
+
+Geht es nach dem Kaffee von vorn los: Jacke, danke, tschüss. Will dein Partner noch bleiben, fährt einer, und der andere kommt nach. Das macht ihr vorher aus, auch wer nichts trinkt. Und ist der Schwierige der Gastgeber, dann gilt sein Haus, sein Braten und deine Uhrzeit. Sag schon beim Mantelausziehen, wann ihr fahrt, und schlaf woanders.
+
+Das letzte Wort lässt du ihm. Du hast den Autoschlüssel.
 
 Das Gehen habe ich übrigens von einem Profi.
 
@@ -123,19 +149,11 @@ Es stimmt. Es ist eine sehr gute Geschichte. Onkel Peter erzählt sie besser als
 
 Versetzung um 19.41 Uhr. Er hat nichts gemerkt.
 
-## Und wenn deiner nicht aufhört?
-
-Nicht jeder gibt nach zwei Sätzen Ruhe. Dann sagst du deinen Satz ein drittes Mal, und danach: „Wenn das weitergeht, bin ich in der Küche.“ Es geht weiter. Also **bewegst** du dich. „Wer mag Kaffee?“
-
-Geht es nach dem Kaffee von vorn los: Jacke, danke, tschüss. Will dein Partner noch bleiben, fährt einer, und der andere kommt nach. Das macht ihr vorher aus, auch wer nichts trinkt. Und das letzte Wort lässt du ihm. Du hast den Autoschlüssel.
-
-Und wenn er der Gastgeber ist? Dann gilt sein Haus, sein Braten und deine Uhrzeit. Komm mit etwas in der Hand, sag schon beim Mantelausziehen, wann ihr fahrt, und schlaf woanders.
-
 ## Zwei Brüder und ein Auto
 
 ![Zwei Brüder stehen links und rechts von einem roten Auto.](bilder/{L}/brueder.png)
 
-Vielleicht willst du den Abend aber retten, oder sogar den Menschen behalten. Dann hilft dir ein Soziologe: Erving Goffman hat schon 1955 beschrieben, dass am Tisch jeder auf sein „Gesicht“ aufpasst, auf das Bild, das die anderen von ihm haben sollen.[^gesicht] **Wer es zu verlieren droht, gibt selten nach. Meistens legt er nach.** Also lass ihm eine Tür offen. Nicht ihm zuliebe. Wer in der Ecke steht, beißt.
+Manchmal willst du mehr als deine Ruhe. Du willst den Abend retten, oder sogar den Menschen behalten. Dann hilft dir ein Soziologe: Erving Goffman hat schon 1955 beschrieben, dass am Tisch jeder auf sein „Gesicht“ aufpasst, auf das Bild, das die anderen von ihm haben sollen.[^gesicht] **Wer es zu verlieren droht, gibt selten nach. Meistens legt er nach.** Also lass ihm eine Tür offen. Nicht ihm zuliebe. Wer in der Ecke steht, beißt.
 
 Ostern. Tom hat ein neues Auto. Jürgen, sein älterer Bruder, umrundet es in der Einfahrt zweimal und tritt gegen einen Reifen. Warum, weiß er selbst nicht.
 
@@ -171,15 +189,3 @@ Mit Formel: „Stimmt, wir sind zwei ohne Speck. Stell sie doch in die Mitte. Un
 Bereue ich meine Sätze? Nein. Empfehle ich sie? Auch nicht.
 
 Ob die zwei zur Familie gehören, hat mich keiner gefragt. Ob ich ihnen beim nächsten Mal wieder gegenübersitze, entscheide ich, und wie man das macht, steht in Kapitel 13.
-
-## Falls du der bist, der laut wird
-
-Dann such dir dein **Frühzeichen.** Fast jeder hat eines: der Kiefer, die heißen Ohren, die Stimme, die eine Stufe höher rutscht. Da hast du noch die Wahl, zehn Sekunden später kaum mehr. Sag also: „Ich merk, ich werd laut. Ich geh kurz raus und komm wieder.“ Der zweite Teil ist wichtig. Wer nur geht, lässt die anderen mit dem umgefallenen Stuhl allein.
-
-Wenn das öfter passiert, wenn andere Angst vor dir haben oder du über dich selbst erschrickst: Hol dir Hilfe. Mit Wut umgehen kann man lernen, und Beratungsstellen helfen dabei.
-
-## Zum Üben
-
-Sag deinen Satz vorher laut. Im Auto, unter der Dusche, vor der Katze. Ein Satz, den dein Mund schon kennt, kommt auch heraus, wenn der Kopf gerade brennt.
-
-Und falls dir am Tisch ein besserer einfällt: Stell dir vor, er wird nächstes Jahr nacherzählt. Willst du dann der sein, der ihn gesagt hat? Falls ja, raus damit. Falls nein, weiterkauen.

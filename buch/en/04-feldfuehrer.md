@@ -54,8 +54,6 @@ A dig only works as long as nobody asks what it means. Once somebody does, she h
 
 **New job:** final inspection, before the guests get there. She can spot a smudge on a wineglass from the hallway. Let her find it while it's still on the glass and not on you.
 
-You may recall that I met something similar over a quiche. You may also recall that I didn't say, "What do you mean by that?"
-
 ## 3. The Interrogator
 
 ![A man leans way in and shines a desk lamp in somebody's face.](bilder/{L}/verhoer.png)
@@ -156,7 +154,7 @@ He never asked for that. He doesn't know which column to put it in.
 
 ![A beaming woman presents a table full of little bottles and a chart shaped like a pyramid.](bilder/{L}/neun.png)
 
-Somewhere between the pie and the coffee, there will be an opportunity, and you're it. (I trade options myself, so I know what a pitch feels like from the inside. It feels like doing everybody a favor.) Don't buy one to be nice. It won't be one. It'll be one a month. Try "I don't mix family and money. But how are *you* doing?" Then wait, because the second half is the real question. She's selling to family because family is who's left.
+Somewhere between the pie and the coffee, there will be an opportunity, and you're it. (I trade options myself, so I know what a pitch feels like from the inside. It feels like doing everybody a favor.) Don't buy one to be nice. The second one ships automatically. Try "I don't mix family and money. But how are *you* doing?" Then wait, because the second half is the real question. She's selling to family because family is who's left.
 
 **5:30.** Laughter, but only from one person. **The Comedian at Your Expense.** He's got four jokes. You're in three of them. He's in none.
 
@@ -184,7 +182,7 @@ I've been this one, too, by the way. For exactly one joke. My wife handled it, a
 
 **7:15.** "You want to know the truth?" he asks somebody. It isn't your sister. She announced at the door that she was leaving at six, and at six she left.
 
-**8:00.** Weepy or mean, and they never announce which. We're packing up.
+**8:00.** Weepy or mean, and he won't announce which. We're packing up.
 
 You can stop whispering now. If he's been drinking and reaches for his keys, offer a ride, offer the couch, lose the keys in a casserole dish. If he drives off, call 911. He can be mad at you tomorrow. And if the drinking runs the show every single year, no line will fix it, and no job will, either. There's support for families, too. It's called Al-Anon, and it's listed in the back. If he gets threatening when he drinks, go to Chapter 13.
 
@@ -216,7 +214,7 @@ She was sixteen, and it was the church parking lot, Sunday afternoons, in his ol
 
 It doesn't make the crack any better.
 
-*What makes it bigger? Me explaining that it's a real job.*
+*What makes it bigger? Me saying it's a real job. He's never asked what it is.*
 
 There's one sentence that would shut him up for good. It's been on the tip of her tongue for more than two years. She doesn't write it down.
 

@@ -60,7 +60,7 @@ Three things to say afterward:
 
 And if you make up with Pete later, let your child see it. They already know how to fight. Somebody has to show them how to make up.
 
-This is where the author usually brings up his terrible childhood. I can't help you there. When I was little, Christmas at our house was relaxed. In my line of writing, that's a handicap. I had to marry into my material. But it's also how I know it can be done.
+This is the part where the author usually brings up his terrible childhood. I can't help you there. When I was little, Christmas at our house was relaxed. In my line of writing, that's a handicap. I had to marry into my material. But it's also how I know it can be done.
 
 ## Teenagers
 

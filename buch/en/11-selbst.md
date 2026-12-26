@@ -31,7 +31,7 @@ I didn't think of myself on number 10, either, by the way. I thought of two peop
 
 And since we're being honest, about number 1: the dumb joke at the table doesn't always come from Uncle Pete. Once, it came from me.
 
-It was somebody's birthday, or something like that. Fifteen people at the table. My wife was closing in on thirty, and I was on a roll.
+It was somebody's birthday, I think. Fifteen people at the table. My wife was closing in on thirty, and I was on a roll.
 
 > **Me**, loud enough for everyone: "When she gets old, I'm trading her in for a younger one."
 >
@@ -71,12 +71,29 @@ With other people, we see the behavior. With ourselves, we see the intention. Wh
 
 Try it the other way around. Assume Greg hit traffic, too. And with yourself, skip how you meant it and ask how it landed.
 
-## How to Find Out
+## One Question for Your Sister
 
-- **Ask one person you trust:** "What do I do at family get-togethers that drives you nuts?" Then say only, "Thank you." Not "But." Write it down and keep quiet until the next day.
-- **Talk half as much.** When you've just told a story, ask two questions.
-- **Hold the advice.** Ask first: "Do you want advice, or should I just listen?" Most people want you to listen.
-- **Do the dishes.** Unprompted, unannounced, with no photographic evidence.
+> **You:** "What do I do at family stuff that drives you nuts?"
+>
+> **Her:** "Nothing."
+>
+> *(Wait.)*
+>
+> **Her:** "I mean."
+>
+> *(Keep waiting.)*
+>
+> **Her:** "You correct people."
+>
+> **You:** "Well, technically, I don't."
+
+There's your answer, and you both gave it. So ask somebody you trust, and then say two words: "Thank you." Write it down and keep quiet until the next day. You only have to fix the one thing.
+
+## What If You're the One Who Loses It?
+
+Then find your **early sign.** Almost everyone has one: the jaw, the hot ears, the voice that slides up a notch. At that point you still have a choice, and ten seconds later you barely do. So say it: "I can tell I'm getting loud. I'm going to step out for a minute, and I'll be back." The second part matters. If you just leave, everybody else is still sitting there in your headlights.
+
+If it happens a lot, if people are afraid of you, or if you scare yourself: get help now, not after the next holiday. A counselor can teach you to handle anger.
 
 ## "That's Just Who I Am"
 
@@ -137,7 +154,7 @@ Nothing, for a long time. Just the clock.
 
 "Yeah."
 
-He blows his nose. It takes a while.
+He blows his nose.
 
 "That was good," says Pete.
 

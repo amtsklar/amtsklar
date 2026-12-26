@@ -109,7 +109,6 @@ Eine beliebte Behauptung fehlt absichtlich, weil sie sich nicht belegen ließ: d
 [^dampf]: Kjærvik, S. L. & Bushman, B. J. (2024): Metaanalyse über 154 Studien mit gut 10.000 Menschen. *Clinical Psychology Review* 109, 102414. doi.org/10.1016/j.cpr.2024.102414
 [^label]: Lieberman, M. D. u. a. (2007): Putting Feelings Into Words. *Psychological Science* 18(5), 421–428.
 [^name]: Kross, E. u. a. (2014): Self-Talk as a Regulatory Mechanism. *Journal of Personality and Social Psychology* 106(2), 304–324.
-[^offen]: Yeomans, M., Minson, J., Collins, H., Chen, F. & Gino, F. (2020): Conversational Receptiveness. *Organizational Behavior and Human Decision Processes* 160, 131–148.
 [^wenndann]: Gollwitzer, P. M. & Sheeran, P. (2006): Implementation Intentions and Goal Achievement. *Advances in Experimental Social Psychology* 38, 69–119. Auswertung von 94 Tests.
 [^alk]: Bushman, B. J. & Cooper, H. M. (1990): Effects of Alcohol on Human Aggression. *Psychological Bulletin* 107(3), 341–354. Die Hauptauswertung umfasst nur Männer, die in Gesellschaft trinken.
 [^chrismon]: Kantar Public im Auftrag des Magazins *chrismon*, November 2023, 999 Befragte; berichtet bei evangelisch.de.
@@ -127,5 +126,3 @@ Eine beliebte Behauptung fehlt absichtlich, weil sie sich nicht belegen ließ: d
 [^stirn]: Arnsten, A. F. T. (2009): Stress Signalling Pathways That Impair Prefrontal Cortex Structure and Function. *Nature Reviews Neuroscience* 10(6), 410–422.
 [^bewertung]: Dickerson, S. S. & Kemeny, M. E. (2004): Acute Stressors and Cortisol Responses. *Psychological Bulletin* 130(3), 355–391. Auswertung von 208 Laborstudien.
 [^scham]: Tangney, J. P. u. a. (1992): Shamed Into Anger? *Journal of Personality and Social Psychology* 62(4), 669–675. Befragt wurden Studierende; der Zusammenhang galt für indirekte, nicht für offene Feindseligkeit.
-[^starre]: Roelofs, K. (2017): Freeze for Action. *Philosophical Transactions of the Royal Society B* 372, 20160206.
-[^gruebeln]: Bushman, B. J. u. a. (2005): Chewing on It Can Chew You Up. *Journal of Personality and Social Psychology* 88(6), 969–983.

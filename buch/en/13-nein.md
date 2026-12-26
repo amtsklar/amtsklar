@@ -10,7 +10,7 @@ After the quiche Christmas, I told my wife, "I don't need them. I don't depend o
 
 And I am. I won't be seeing those two for at least two years. Next Christmas we won't even be home. We'll be traveling.
 
-And if those two don't like it, that's their problem, not ours. They say there are eight or nine billion people in the world. I like all of them. I just don't have to get along with every single one. With two of them, I tried.
+And if those two don't like it, that's their problem, not ours. Supposedly, there are eight or nine billion people in the world. I like all of them. I just don't have to get along with every single one. With two of them, I tried.
 
 At the start of this book, I said I'd like to keep getting invited to Christmas. That's still true. I didn't say anything about going. I also told you that you can't get rid of the asshole. Also true. But you don't have to eat with him.
 
@@ -33,17 +33,33 @@ If you feel awful every time and talking changed nothing, try the smaller dose f
 
 ## How to Say No
 
-Turning people down is part of my job, and the rule's the same here: early, short, friendly, no essay.
+I know from work how not to do it. We once had a new hire who signed the paperwork and picked up a full set of gear: work clothes, brand-new shoes, a hard hat, a cap, an umbrella, sunglasses. The next day he was gone. Phone dead. We'd given him a place to stay, too, and the bed hadn't been slept in. Our best guess is that he was on a train home that same night. We never saw him again. Or the umbrella.
+
+Here's the better way: early, short, friendly, no essay.
 
 > "We're staying home this year. We hope you have a wonderful holiday, and we'll call you Thanksgiving morning."
 
-Don't fake the flu. Somebody will show up with soup, and now you have to cough.
+With Mom, you'll have to do it by phone.
 
-**When they push back:**
+> **You:** "We're staying home this year."
+>
+> **Mom:** "And what am I supposed to do with a nineteen-pound turkey?"
+>
+> **You:** "I'll call you Thanksgiving morning."
+>
+> **Mom:** "Nineteen pounds."
+>
+> **You:** "I'm looking forward to it."
+>
+> **Mom:** "To the turkey?"
+>
+> **You:** "To talking to you."
+>
+> *(The sound of a freezer being opened.)*
+>
+> **Mom:** "I could get half of it in here."
 
-- "But Grandma will be so sad!" → "I understand. I'll call her."
-- "You're tearing this family apart." → "I'm not coming this year. That's all."
-- "What will people think?" → "That we're staying home."
+No reasons, and no debate about the turkey. If it gets heavier, "You're tearing this family apart," it's the same move: "I'm not coming this year. That's all."
 
 Feeling guilty is normal. It shows up even when you're doing everything right.
 
@@ -83,9 +99,9 @@ After an hour, the son stands up.
 
 For a Wednesday, that's a lot. At Christmas dinner, with thirteen people, they wouldn't have made it to the coffee.
 
-Sometimes going no-contact is the healthiest way out, and sometimes it's a door you wish you'd left open a crack. Often you don't find out which until later. If you're thinking about it, talk first with someone outside the family: a friend, a counselor, a therapist.
+If you're thinking about cutting contact yourself, talk first with someone outside the family: a friend, a counselor, a therapist.
 
-And if you're the one somebody cut off: one short message without blame beats ten with it. "I'm thinking of you. You don't have to answer. If you want to talk, I'll listen." Then stick to it. If the person has asked you not to write at all, even that message is one too many.
+And if you're the one somebody cut off, one short message without blame beats ten with it. "I'm thinking of you. You don't have to answer." If the person has asked you not to write at all, even that is one too many.
 
 Hardly anyone tells you beforehand that you'll grieve, even when the decision was right. Often you're grieving the mother or father you wish you'd had. Crying on Christmas doesn't mean you have to go back.
 
@@ -131,6 +147,6 @@ The kitchen clock. Then a chair scrapes.
 
 Megan takes her hand off the oven door.
 
-He calls back at noon to check on it. He calls back at two. He calls back at four, and neither of them mentions the turkey for quite a while.
+He calls back at noon to check on it. He calls back at two. He calls back at four, and it's twenty minutes before either of them mentions the turkey.
 
 He doesn't ask why today. She doesn't say.

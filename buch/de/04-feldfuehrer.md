@@ -148,11 +148,11 @@ Er braucht elf Minuten. Danach bleibt er neben ihr sitzen. Sie zeigt ihm Fotos v
 
 ![Ein Mann mit Narrenkappe lacht laut und zeigt mit dem Finger auf jemanden.](bilder/{L}/witzbold.png)
 
-> **Er:** „Vorsicht, Leute, heute hat sie selbst gekocht!“
+> **Er:** „Vorsicht, Leute, den Salat hat sie selbst gemacht!“
 >
 > *(Er wartet auf die anderen.)*
 >
-> **Er:** „Selbst! Gekocht!“
+> **Er:** „Selbst! Gemacht!“
 >
 > **Deine Schwester:** „Ich find's nicht lustig.“
 >
@@ -162,7 +162,7 @@ Er braucht elf Minuten. Danach bleibt er neben ihr sitzen. Sie zeigt ihm Fotos v
 >
 > *(Jemand prustet los. Es ist das Handtuch.)*
 
-Mehr als ihren Satz braucht es nicht, ohne Zittern und ohne Vortrag. Der Witzbold lebt von Applaus, und dazu zählt auch höfliches Mitlachen. Mag er Kinder, dann setz ihn an den Kindertisch, in Hörweite und mit einer Bedingung: keine Witze über Kinder. Dort sitzt das ehrlichste Publikum, das es gibt.
+Mehr als ihren Satz braucht es nicht, ohne Zittern und ohne Vortrag. Der Witzbold lebt von Applaus, und dazu zählt auch höfliches Mitlachen. Mag er Kinder, dann setz ihn an den Kindertisch, in Hörweite und mit einer Bedingung: keine Witze über Kinder. Dort lacht keiner aus Höflichkeit.
 
 Ich war übrigens auch schon einer. Einen Witz lang. Meine Frau hat das geregelt, nachzulesen in Kapitel 11.
 

@@ -74,7 +74,7 @@ Auf der Heimfahrt habe ich mir gedacht: Mensch. Die haben noch viel zu lernen im
 
 ## Deine Zielvereinbarung
 
-Am Jahresende vereinbart man in meinem Beruf Ziele. Meistens stehen sie im Januar im Ordner und im Dezember noch immer. Dieses Formular ist kürzer. Bitte ausfüllen:
+Gute Vorsätze halten bis Mitte Januar. Unterschriebene halten etwas länger. Dieses Formular ist kürzer. Bitte ausfüllen:
 
 > Beim nächsten Fest sage ich zu ______________ nicht mehr: „______________“
 >

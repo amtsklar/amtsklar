@@ -33,19 +33,35 @@ Geht es dir jedes Mal schlecht, und Reden hat nichts geändert, dann probier zue
 
 ## Wie man absagt
 
-Absagen gehört zu meinem Beruf, und die Regel ist hier dieselbe: früh, kurz, freundlich, ohne Roman.
+Wie es nicht geht, weiß ich aus der Arbeit. Da hatten wir einmal einen Neuen, der hat den Arbeitsvertrag unterschrieben und die komplette Ausstattung bekommen: Arbeitskleidung, nagelneue Schuhe, Helm, Kappe, Regenschirm, Sonnenbrille. Am nächsten Tag war er weg. Handy tot, das Bett in der Unterkunft unberührt. Vermutlich saß er noch am selben Abend im Zug nach Hause. Wir haben ihn nie wieder gesehen. Den Regenschirm auch nicht.
+
+Besser geht es früh, kurz, freundlich und ohne Roman.
 
 > „Wir feiern dieses Jahr zu Hause. Wir wünschen euch ein schönes Fest und melden uns am ersten Feiertag.“
 
-Erfinde keine Grippe. Sonst steht Tante Gerda mit Hühnersuppe vor der Tür, und du musst husten.
+Bei Mama geht das nur am Telefon.
 
-**Wenn Druck kommt:**
+> **Du:** „Wir feiern dieses Jahr zu Hause.“
+>
+> **Mama:** „Und was mach ich mit der ganzen Gans?“
+>
+> **Du:** „Ich ruf dich am ersten Feiertag an.“
+>
+> **Mama:** „Fünf Kilo.“
+>
+> **Du:** „Ich freu mich drauf.“
+>
+> **Mama:** „Auf die Gans?“
+>
+> **Du:** „Aufs Telefonieren.“
+>
+> *(Man hört, wie eine Gefriertruhe aufgeht.)*
+>
+> **Mama:** „Die Hälfte krieg ich rein.“
 
-- „Aber Oma ist so traurig!“ → „Das verstehe ich. Ich ruf sie an.“
-- „Du zerstörst die Familie.“ → „Ich komme dieses Jahr nicht. Das ist alles.“
-- „Was sollen die Leute denken?“ → „Dass wir zu Hause feiern.“
+Keine Begründung, kein Streit über die Gans. Kommt ein schwererer Satz, etwa „Du zerstörst die Familie“, dann genauso: „Ich komme dieses Jahr nicht. Das ist alles.“
 
-Schuldgefühle sind dabei normal. Sie kommen auch, wenn du alles richtig machst.
+Schuldgefühle sind normal. Sie kommen auch, wenn du alles richtig machst.
 
 **Wenn du an Feiertagen arbeitest:** „Ich hab Dienst“ reicht als Erklärung. Such dir ein eigenes Datum. Und falls du dich heimlich freiwillig für den Dienst gemeldet hast: Schau auf die Liste. Du bist nicht der Einzige.
 
@@ -83,9 +99,9 @@ Nach einer Stunde steht der Sohn auf.
 
 Für einen Mittwoch ist das viel. An Heiligabend, mit dreizehn Leuten, wären sie nicht einmal bis zum Kaffee gekommen.
 
-Ein Kontaktabbruch ist manchmal der gesündeste Weg und manchmal eine Tür, die man lieber angelehnt hätte. Wenn du darüber nachdenkst, sprich vorher mit jemandem, der nicht zur Familie gehört: einer Freundin, einer Beratungsstelle, einer Therapeutin.
+Denkst du selbst über einen Kontaktabbruch nach, dann sprich vorher mit jemandem, der nicht zur Familie gehört: einer Freundin, einer Beratungsstelle, einer Therapeutin.
 
-Bist du selbst die Person, zu der jemand den Kontakt abgebrochen hat, dann ist eine kurze Nachricht ohne Vorwurf besser als zehn mit. „Ich denke an dich. Du musst nicht antworten. Wenn du reden magst, höre ich zu.“ Und dann hältst du dich daran. Hat die Person dich gebeten, gar nicht zu schreiben, dann ist auch diese Nachricht eine zu viel.
+Und hat jemand den Kontakt zu dir abgebrochen, dann ist eine kurze Nachricht ohne Vorwurf besser als zehn mit. „Ich denke an dich. Du musst nicht antworten.“ Hat die Person dich gebeten, gar nicht zu schreiben, dann ist auch diese eine zu viel.
 
 Kaum jemand sagt einem vorher, dass man trauert, auch wenn die Entscheidung richtig war. Oft trauert man um die Mutter oder den Vater, den man gern gehabt hätte. Dass du an Weihnachten weinst, heißt nicht, dass du zurückmusst.
 

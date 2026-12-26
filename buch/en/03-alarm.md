@@ -34,8 +34,6 @@ Pete never yelled at his boss, by the way. So the guard can be trained.
 
 Everyone at Linda's had a guard on duty. Megan's attacked. Pete's ran, as far as Greg's Subaru. Linda's offered stuffing. The rest froze, forks in the air, in the headlights. Except Eli's. Eli was five, and he had a question.
 
-Ever frozen like that? You didn't decide to. Your body hit the brakes without asking.[^freeze] The good line shows up later, in the shower, and at three in the morning you're giving the perfect speech. Pete is speechless. Even Grandma nods. It feels like practice. Mostly it keeps you mad.[^brooding]
-
 ## The Same Forty Seconds, Take Three
 
 Let's run it again. Pete's on his feet, and this time everybody wants to help.
@@ -68,9 +66,9 @@ And you? Ask yourself whether something's really on fire or just loud. If the me
 
 ## The Family Storm Scale
 
-Hurricanes get a number, so people know when to board up the windows. They even get a name. At Linda's, it's "the Turkey Thing."
+Hurricanes get a number, so people know when to board up the windows. They even get a name. Dining rooms get "Well, isn't this nice."
 
-Dining rooms get "Well, isn't this nice."
+The name comes later. At Linda's, it's "the Turkey Thing."
 
 | Level | What you'll notice |
 |---|---|
@@ -89,7 +87,7 @@ And don't wait till everybody agrees it's a storm.
 
 It works for couples, too. One of you mumbles "three," and the other one gets the coats.
 
-(Threatening, hitting, and throwing things aren't on the scale. That's not weather. That's somebody doing it. Get yourself and the kids out and get help. The numbers are in the back.)
+(Threatening, hitting, and throwing things aren't on the scale. That's not weather. That's somebody doing it. Get yourself and the kids out, and call 911.)
 
 ![An anger curve shoots up steeply and comes down slowly.](bilder/{L}/kurve.png)
 

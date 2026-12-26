@@ -90,7 +90,6 @@ One popular claim is missing on purpose, because it didn't hold up: that every e
 [^steam]: Kjærvik, S. L., & Bushman, B. J. (2024). Meta-analysis of 154 studies with more than 10,000 people. *Clinical Psychology Review*, 109, 102414. doi.org/10.1016/j.cpr.2024.102414
 [^label]: Lieberman, M. D., et al. (2007). Putting feelings into words. *Psychological Science*, 18(5), 421–428.
 [^name]: Kross, E., et al. (2014). Self-talk as a regulatory mechanism. *Journal of Personality and Social Psychology*, 106(2), 304–324.
-[^open]: Yeomans, M., Minson, J., Collins, H., Chen, F., & Gino, F. (2020). Conversational receptiveness. *Organizational Behavior and Human Decision Processes*, 160, 131–148.
 [^ifthen]: Gollwitzer, P. M., & Sheeran, P. (2006). Implementation intentions and goal achievement. *Advances in Experimental Social Psychology*, 38, 69–119. Review of 94 tests.
 [^alc]: Bushman, B. J., & Cooper, H. M. (1990). Effects of alcohol on human aggression. *Psychological Bulletin*, 107(3), 341–354. The main analysis covered male social drinkers only.
 [^turkey]: Chen, M. K., & Rohla, R. (2018). The effect of partisanship and political advertising on close family ties. *Science*, 360, 1020–1024. Political leaning was inferred from home precincts, not asked.
@@ -108,5 +107,3 @@ One popular claim is missing on purpose, because it didn't hold up: that every e
 [^prefrontal]: Arnsten, A. F. T. (2009). Stress Signalling Pathways That Impair Prefrontal Cortex Structure and Function. *Nature Reviews Neuroscience* 10(6), 410–422.
 [^judged]: Dickerson, S. S., & Kemeny, M. E. (2004). Acute Stressors and Cortisol Responses. *Psychological Bulletin* 130(3), 355–391. A review of 208 lab studies.
 [^shame]: Tangney, J. P., et al. (1992). Shamed Into Anger? *Journal of Personality and Social Psychology* 62(4), 669–675. The participants were college students; the link was with indirect, not direct, hostility.
-[^freeze]: Roelofs, K. (2017). Freeze for Action. *Philosophical Transactions of the Royal Society B* 372, 20160206.
-[^brooding]: Bushman, B. J., et al. (2005). Chewing on It Can Chew You Up. *Journal of Personality and Social Psychology* 88(6), 969–983.

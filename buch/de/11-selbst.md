@@ -71,12 +71,29 @@ Bei anderen sehen wir das Verhalten. Bei uns sehen wir die Absicht. Wenn Jürgen
 
 Dreh es einmal um. Gib Jürgen einen Stau. Und frag dich bei dir selbst nicht, wie es gemeint war, sondern wie es angekommen ist.
 
-## Erste Hilfe für Selbsterkenntnis
+## Eine Frage an deine Schwester
 
-- **Frag eine Person, der du vertraust:** „Was mache ich bei Familienfesten, das dich nervt?“ Dann sag nur: „Danke.“ Nicht: „Aber.“ Schreib es auf und schweig bis zum nächsten Tag.
-- **Rede die Hälfte.** Wenn du gerade etwas erzählt hast, stell danach zwei Fragen.
-- **Spar dir den Ratschlag.** Frag vorher: „Willst du einen Tipp oder soll ich nur zuhören?“ Meistens ist es Zuhören.
-- **Mach den Abwasch.** Unaufgefordert, ohne Ansage, ohne Fotobeweis.
+> **Du:** „Was mach ich bei Familienfesten, das dich nervt?“
+>
+> **Sie:** „Nichts.“
+>
+> *(Warten.)*
+>
+> **Sie:** „Na ja.“
+>
+> *(Weiter warten.)*
+>
+> **Sie:** „Du verbesserst die Leute.“
+>
+> **Du:** „Das stimmt so nicht.“
+
+Das war die Antwort, und zwar von euch beiden. Frag also jemanden, dem du vertraust, und sag danach nur ein Wort: „Danke.“ Dann schreib es auf und schweig bis zum nächsten Tag. Ändern musst du genau das eine und sonst nichts.
+
+## Falls du der bist, der laut wird
+
+Dann such dir dein **Frühzeichen.** Fast jeder hat eines: der Kiefer, die heißen Ohren, die Stimme, die eine Stufe höher rutscht. Da hast du noch die Wahl, zehn Sekunden später kaum mehr. Sag also: „Ich merk, ich werd laut. Ich geh kurz raus und komm wieder.“ Der zweite Teil ist wichtig. Wer nur geht, lässt die anderen mit dem umgefallenen Stuhl allein.
+
+Wenn das öfter passiert, wenn andere Angst vor dir haben oder du über dich selbst erschrickst: Hol dir Hilfe. Mit Wut umgehen kann man lernen, und Beratungsstellen helfen dabei.
 
 ## „So bin ich halt“
 

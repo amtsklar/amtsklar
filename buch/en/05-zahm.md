@@ -32,7 +32,7 @@ The first comeback that pops into your head is almost always the wrong one and, 
 
 So buy yourself some time. Take a sip of water. Put both feet on the floor. Breathe out slowly, longer than you breathe in. And tell yourself, silently, what's going on: *I'm angry.* Or: *That hurt.*
 
-Sailors call this heaving to. You set the jib, the little sail up front, on the wrong side, on purpose, and turn the rudder against it. The boat all but stops, right in the middle of the storm. You can think. You can have a sandwich. I've also done it wrong. Then you don't stop. You've still got the storm, and now you've got no sandwich. It's the same at the table: practice before the weather turns.
+Sailors call this heaving to. You set the jib, the little sail up front, on the wrong side, on purpose, and turn the rudder against it. The boat all but stops, right in the middle of the storm. You can think. You can have a sandwich. I've also done it wrong. Then you don't stop. You've still got the storm, and now you've got no sandwich. It's the same at the table: practice before the weather turns. Say your line out loud in the car, in the shower, to the cat. A line your mouth already knows will come out even when your head is on fire.
 
 This next part sounds silly, but nobody can hear it: use your own name. Not "Why does this always get to me?" but "Easy, Dave." Or: "Okay, Sarah, what's the smart move here?" Now you're talking to yourself the way you'd talk to a friend, and most of us are wiser with our friends.
 
@@ -47,7 +47,7 @@ Acknowledging does **not** mean agreeing. It means showing that you heard.
 - "You're worried, huh?"
 - "It was simpler back then, no question."
 
-Talk like yourself. If you've never said "I hear you" in your life, don't start with Uncle Pete. This feels wrong, because you happen to be right. Do it anyway. People who don't feel heard get louder. And people who show they're listening are more persuasive, too.[^open]
+Talk like yourself. If you've never said "I hear you" in your life, don't start with Uncle Pete. This feels wrong, because you happen to be right. Do it anyway. People who don't feel heard get louder.
 
 Two things don't belong here: sarcasm ("Oh, poor you") and the word "but." "I hear you, but" translates to: I don't hear you. Stop at the period.
 
@@ -61,7 +61,29 @@ Now comes your line. One. It's about you, contains no diagnosis of the other per
 - "I don't let anyone talk to the kids like that."
 - "I see it differently, and I'm leaving it there."
 
-Don't give reasons. Every reason is something to argue with. "Because I'm on a diet right now" leads to forty minutes of diet advice. "I don't discuss that" leads to silence.
+Don't give reasons. Watch what happens to reasons.
+
+> **Aunt:** "No pie? Why not?"
+>
+> **You:** "I'm cutting back on sugar."
+>
+> **Aunt:** "There's hardly any in it."
+>
+> **You:** "It doesn't really agree with me."
+>
+> **Aunt:** "Since when?"
+>
+> **You:** "A while."
+>
+> **Aunt:** "Bill! Something's wrong with her!"
+
+Three reasons in, you've got a condition, the name of a wonderful doctor in Scottsdale, and a slice of pie. Now without:
+
+> **Aunt:** "No pie? Why not?"
+>
+> **You:** "Not today, thanks."
+>
+> *(She takes a hard look at the pie.)*
 
 If they keep digging, say **the same line again.** Same words, same volume. After the third time, it gets boring for everyone.
 
@@ -74,6 +96,10 @@ Your line leaves a hole in the conversation. Don't leave it open, or someone wil
 1. **Change the subject.** With a real question to a different person: "Mom, how did you guys celebrate when you were little?"
 2. **Do something.** Clear plates, walk the dog, get more ice.
 3. **Leave.** For ten minutes or for the day. Without slamming a door.
+
+If it starts all over after coffee, get your coat, say thank you, and go home. If your partner wants to stay, one of you goes now and the other one follows. Work that out beforehand, including who's staying sober to drive. And if the difficult one is the host, it's his house, his turkey, and your departure time. Announce it while you're still taking your coat off, and sleep somewhere else.
+
+Let him have the last word. You have the car keys.
 
 I learned about leaving from a professional.
 
@@ -121,19 +147,11 @@ That's it for almost three hours. At 4:40 the food finally hits the table, late 
 
 It's true. It's a very good story. Uncle Pete tells it better than Grandma, and he knows it. He holds out for about two sentences, then he takes over.
 
-## What If Yours Won't Quit?
-
-Not everybody gives up after two sentences. So you say your line a third time, and then: "If we stay on this, I'll be in the kitchen." He stays on it. So you **move**. "Who wants coffee?"
-
-If it starts all over after coffee, get your coat, say thank you, and go home. If your partner wants to stay, one of you goes now and the other one follows. Work that out beforehand, including who's staying sober to drive. And let him have the last word. You have the car keys.
-
-And if he's the host? Then it's his house, his turkey, and your departure time. Bring something, announce when you're leaving while you're still taking your coat off, and sleep somewhere else.
-
 ## Two Brothers and a Car
 
 ![Two brothers stand on either side of a red car.](bilder/{L}/brueder.png)
 
-But maybe you'd like to save the evening, or even the relationship. Back in 1955, the sociologist Erving Goffman pointed out that everybody at a table is guarding their "face": the picture of themselves they want the others to see.[^face] **People who are about to lose it rarely back down. Mostly, they double down.** So leave them a way out. Not for their sake. A person in a corner bites.
+Sometimes you want more than peace and quiet. You'd like to save the evening, or even the relationship. Back in 1955, the sociologist Erving Goffman pointed out that everybody at a table is guarding their "face": the picture of themselves they want the others to see.[^face] **People who are about to lose it rarely back down. Mostly, they double down.** So leave them a way out. Not for their sake. A person in a corner bites.
 
 Easter Sunday. Josh, Megan's husband, has a new car. His older brother, Greg, walks around it in the driveway like it's a rental and he's looking for the scratch.
 
@@ -169,15 +187,3 @@ With the formula: "Oh, so there are two of us who don't eat bacon. Let's put it 
 Do I regret what I said? No. Do I recommend it? Also no.
 
 Who else gets invited isn't up to me. Whether I show up is, and Chapter 13 covers that.
-
-## What If You're the One Who Loses It?
-
-Then find your **early sign.** Almost everyone has one: the jaw, the hot ears, the voice that slides up a notch. At that point you still have a choice, and ten seconds later you barely do. So say it: "I can tell I'm getting loud. I'm going to step out for a minute, and I'll be back." The second part matters. If you just leave, everybody else is still sitting there in your headlights.
-
-If it happens a lot, if people are afraid of you, or if you scare yourself: get help now, not after the next holiday. A counselor can teach you to handle anger.
-
-## Homework
-
-Practice your line out loud. In the car, in the shower, to the cat. A line your mouth already knows will come out even when your head is on fire.
-
-And if a better one comes to you at the table, imagine it being retold at next year's dinner. Do you want to be the one who said it? If yes, let it fly. If no: mashed potatoes.

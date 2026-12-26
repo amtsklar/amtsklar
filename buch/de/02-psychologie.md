@@ -10,11 +10,21 @@ Warum also tun sie, was sie tun? Meistens steckt keine Bosheit dahinter, sondern
 
 ## Das Ego: groß und dünnhäutig
 
-Wer dauernd prahlt, belehrt und recht haben muss, wirkt, als hätte er zu viel Selbstbewusstsein. Oft ist es eher eines, das wackelt.
+> **Onkel:** „Die Hauptstadt der Türkei ist Istanbul.“
+>
+> **Neffe,** zwölf, hält das Handy hoch: „Ankara.“
+>
+> **Onkel:** „Seit wann?“
+>
+> **Neffe:** „1923.“
+>
+> **Onkel:** „Das hat sich nicht durchgesetzt.“
 
-Forscher haben schon in den Neunzigern die Studien zu Aggression durchgesehen und kamen zu einem überraschenden Schluss: Heikel ist weniger ein kleines Selbstwertgefühl als ein **aufgeblasenes, an dem jemand kratzt**.[^ego] Dort ging es um echte Gewalt und nicht um Tischgespräche. Aber das Muster kommt einem bekannt vor. Es sitzt am Kopfende und lacht über alles, nur nicht über sich.
+Wer immer recht haben muss, wirkt, als hätte er zu viel Selbstbewusstsein. Oft ist es eher eines, das wackelt. Um Ankara geht es dem Onkel nicht. Es haben nur gerade elf Leute das Handy gesehen.
 
-Du musst ihn deshalb nicht loben. Du musst nur aufhören, ihn vor allen zu widerlegen.
+Forscher haben schon in den Neunzigern die Studien zu Aggression durchgesehen: Heikel ist weniger ein kleines Selbstwertgefühl als ein **aufgeblasenes, an dem jemand kratzt**.[^ego] Dort ging es um echte Gewalt und nicht um Hauptstädte. Aber das Muster kommt einem bekannt vor.
+
+Du musst ihn nicht loben. Du musst nur aufhören, ihn vor allen zu widerlegen. Ankara läuft nicht weg.
 
 ## Der Neid: Führung durch die neue Küche
 

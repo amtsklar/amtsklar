@@ -94,7 +94,7 @@ Einundvierzig Nachrichten, und keiner ist für die Getränke zuständig. Frag al
 
 > „Peter, ich freu mich auf dich. Eine Bitte: Politik halt ich dieses Jahr nicht aus. Bringst du dafür den Kindern Pokern bei?“
 
-Eine Freude, eine Bitte, eine Aufgabe. Die Aufgabe ist das Wichtigste, denn das ist die Versetzung aus Kapitel 2, und zwar noch vor Dienstantritt. So hat es auch Lena in Kapitel 4 gemacht. Gestichelt hat er trotzdem, aber sie hatte ihren Satz schon fertig. Am Telefon verliert keiner das Gesicht, es schaut ja niemand zu. Kommt nur ein „Aha“, reicht das. Er hat es gehört. (Wer dir Angst macht, bekommt keinen Anruf.)
+Eine Freude, eine Bitte, eine Aufgabe. Die Aufgabe ist das Wichtigste, denn das ist die Versetzung, noch vor Dienstantritt. Bei Lena hat er trotzdem gestichelt. Aber da hatte sie ihren Satz schon fertig. Am Telefon verliert keiner das Gesicht, es schaut ja niemand zu. Kommt nur ein „Aha“, reicht das. Er hat es gehört. (Wer dir Angst macht, bekommt keinen Anruf.)
 
 ## Eine Woche vorher: ein Zettel
 
@@ -132,7 +132,7 @@ Feiert mittags statt abends, stellt früh Essen hin und den Schnaps in den Schra
 
 ## Der Stuhl: Dieses Jahr, halb drei
 
-Noch einmal zurück, zwei Stunden bevor es geklingelt hat. Abgemacht war drei. Peter steht um halb drei in Gerdas Straße, wie immer. Nur auf der anderen Seite.
+Noch einmal zurück. Warum es erst um Viertel vor fünf geklingelt hat, weiß am Tisch bis heute keiner. Abgemacht war drei. Peter steht um halb drei in Gerdas Straße, wie immer. Nur auf der anderen Seite.
 
 Unter dem Arm hat er den Stollen. Es ist sein dritter. Die ersten zwei liegen daheim auf dem Balkon, für die Vögel. Die Vögel waren noch nicht da.
 

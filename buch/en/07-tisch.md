@@ -10,7 +10,7 @@ When researchers looked at phone location data from Thanksgiving 2016, right aft
 
 So say it ahead of time: "The table's a politics-free zone today. If you want to debate, the porch is ten degrees and all yours."
 
-If cable news is blaring, put the Lions on and let everybody yell at the same thing for once. If somebody shows up in the hat, say nothing. It was put on for your reaction.
+If cable news is blaring, put the Lions on and let everybody yell at the same thing for once. If somebody shows up in a hat with an opinion on it, say nothing. It was put on for your reaction.
 
 Pete, for all his faults, will eventually take a hint. Uncle Ray won't:
 
@@ -60,7 +60,7 @@ Ten minutes later, the whole table knows Brian's cholesterol, both numbers. Afte
 
 On the drive home, his wife says, "That first line was really good."
 
-It was. All Brian had to do after that was chew. A good line almost always gets one more question, and that question is the real test. A few answers that leave nothing to grab:
+It was. All Brian had to do after that was chew. A good line almost always gets one more question. Here are a few answers that leave nothing to grab:
 
 - **Seconds:** "It was delicious, and I'm full." The "delicious" matters. Often somebody just wants to know if anyone noticed the work.
 - **A drink:** "No thanks, none for me." That's all you owe anyone. Pregnancy, medication, recovery, not in the mood: nobody's business.
@@ -72,7 +72,7 @@ Easy for me to say. Somebody at the table once asked me why I wasn't eating ever
 
 That wasn't a boundary. It was a health inspection.
 
-**For everybody else at the table:** If you see someone being pushed, slide the water over and change the subject. And if you know what somebody eats, put it in front of them, and leave it there. I have my reasons for bringing this up.
+**For everybody else at the table:** If you see someone being pushed, slide the water over and change the subject. And if you know what somebody eats, put it in front of them, and leave it there.
 
 ## 4 to 6. Babies, Parenting, Grandma's House
 

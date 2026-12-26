@@ -46,7 +46,7 @@ Und vielleicht holt dir keiner Hausschuhe. Dann stehst du eben noch eine Weile i
 
 ## Wenn du auf eine Entschuldigung wartest
 
-Manche Menschen entschuldigen sich mit Worten, manche mit einem Teller Suppe und manche nie.
+Manche Menschen entschuldigen sich mit Worten, manche mit einem Geschirrtuch und manche nie.
 
 Sag einmal klar, was du brauchst: „Was du am Tisch gesagt hast, hat mich verletzt. Mach das bitte nicht mehr.“ Mehr kannst du nicht tun. Ob und wann du verzeihst, entscheidest du, auch wenn „doch Weihnachten ist“. Und man kann jemandem verzeihen und trotzdem nicht mehr neben ihm sitzen.
 

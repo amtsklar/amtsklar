@@ -60,7 +60,7 @@ Will deiner weder Soße noch Wein, dann lass es gut sein. Dann ist er Gast, und 
 
 ## Falls du die Märtyrerin bist
 
-Du machst es selbst, weil es sonst nicht passiert, und weil es passiert, glaubt jeder, es geht von allein. In jeder Firma gibt es so jemanden. Wer es ist, merken die anderen an seinem ersten Urlaubstag.
+Du machst es selbst, weil es sonst nicht passiert, und weil es passiert, glaubt jeder, es geht von allein. Was du alles machst, würden die anderen erst merken, wenn du einmal mit Grippe im Bett liegst.
 
 Der Kreis reißt nur an einer Stelle: **Es muss einmal etwas wirklich nicht passieren.**
 
