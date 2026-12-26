@@ -16,7 +16,7 @@ One more word on question 1, from the stock market. An option is the right to do
 
 ## The Conversation That Has to Happen First
 
-Some things belong neither on the table nor under the rug. The inheritance. Caring for Mom and Dad. The loan. The thing from 2009.
+Some things belong neither on the table nor under the rug. The inheritance. Caring for Mom and Dad. The loan. The thing at the lake.
 
 If you know something like that is in the room, take it out of the holiday:
 
@@ -101,18 +101,6 @@ Fish and visitors stink in three days, said Benjamin Franklin, and he never shar
 - **Schedule an errand a day.** Costco, a run, "I promised I'd see a friend." You'll come back nicer. So will they.
 - **Book the flight home before you book the flight there.** "Our flight's at eleven" ends every goodbye discussion.
 
-## The Driveway: The Night Before
-
-Back up one day. It's the Wednesday before Thanksgiving, almost dark. Linda is on her knees in the driveway with a bucket of sidewalk chalk.
-
-She's thought it through. KIA goes up by the garage, with STRAIGHT underlined twice. Then the minivan. Then GREG, with a line around the lawn and an X through the lawn. And down at the end, right by the street, where nobody can get behind him, she writes PETE. She makes that one bigger than the others. She draws an arrow next to it, pointing out.
-
-"Is he coming?" the neighbor calls over the hedge.
-
-"There's a spot," says Linda.
-
-That night it rains. In the morning, the whole plan is a pale blue puddle by the garage. Only the arrow is left.
-
 ## The Seating Chart: A Kitchen Drama
 
 If you're hosting, don't try to change the people. Change the setup. Then it's ten at night, and two of you are at the kitchen table with a stack of Post-its.
@@ -125,7 +113,7 @@ If you're hosting, don't try to change the people. Change the setup. Then it's t
 >
 > **Your better half:** "Then we've got immigration by two, but louder."
 >
-> **You:** "Same side, three people in between. He'd have to lean over the turkey to fight."
+> **You:** "Same side, one person in between. They can't fight if they can't see each other."
 >
 > **Your better half:** "And who sits in between?"
 >

@@ -1,5 +1,19 @@
 # The TAME Formula
 
+## The Driveway: The Night Before Thanksgiving
+
+Wednesday, almost dark. Linda is on her knees in the driveway with a bucket of sidewalk chalk.
+
+She's thought it through. KIA goes up by the garage, with STRAIGHT underlined twice. Then the minivan. Then GREG, with a line around the lawn and an X through the lawn. And down at the end, right by the street, where nobody can get behind him, she writes PETE. She makes that one bigger than the others. She draws an arrow next to it, pointing out.
+
+"Is he coming?" the neighbor calls over the hedge.
+
+"There's a spot," says Linda.
+
+That night it rains. In the morning, the whole plan is a pale blue puddle by the garage. Only the arrow is left.
+
+## Four Steps, Twenty Seconds
+
 You don't need twenty techniques. You need one that still works when your pulse is at 120 and somebody just said "at your age."
 
 > **T**ake a beat
@@ -9,8 +23,6 @@ You don't need twenty techniques. You need one that still works when your pulse 
 > **M**ake your line clear
 >
 > **E**xit the topic (or the room)
-
-Four steps, about twenty seconds total.
 
 ## T: Take a Beat
 
@@ -33,7 +45,7 @@ Acknowledging does **not** mean agreeing. It means showing that you heard.
 - "You're worried, huh?"
 - "It was simpler back then, no question."
 
-Talk like yourself. The minute you sound like a training video, you've lost.
+Talk like yourself. Nobody has ever been calmed down by a training video.
 
 This feels wrong, because you happen to be right. Do it anyway. People who don't feel heard get louder.
 
@@ -67,9 +79,9 @@ Your line leaves a hole in the conversation. Don't leave it open, or someone wil
 
 ## The Driveway: This Year, 4:40 p.m.
 
-Let's fast-forward. This year, Thanksgiving, back at Linda's. At a quarter to two, a pickup rolled past the house, slowly. Then it rolled past again. Five minutes later, Pete came up the sidewalk on foot, carrying a homemade pecan pie and no explanation. The pie had seen better days. Megan opened the door. "You're early," she said. "It's pie," said Pete, and handed it to her. That's all they've said to each other so far. Now it's 4:40, the food has finally hit the table, late again, and he says across it to Megan: "Nobody makes a living from writing. Get a real job."
+Thanksgiving, back at Linda's. At a quarter to two, a pickup rolled past the house, slowly. Then it rolled past again. Five minutes later, Pete came up the sidewalk on foot, carrying a homemade pecan pie and no explanation. The pie had seen better days. Megan opened the door. "You're early," she said. "It's pie," said Pete, and handed it to her. That's all they've said to each other so far. Now it's 4:40, the food has finally hit the table, late again, and he says across it to Megan: "Nobody makes a living from writing. Get a real job."
 
-**T:** *Water. Feet. Okay, Megan, you're mad.*
+**T:** *Water. Feet. The one thing I asked him on the phone. He made it almost three hours. Okay, Megan, you're mad.*
 
 **A:** "I know you worry about me."
 
@@ -91,7 +103,7 @@ It would be nice if everyone gave up after two sentences. It could also have gon
 
 **Megan:** "Maybe. I'm not discussing my job today."
 
-**Pete** *(to the whole table)*: "Kids today can't take anything!"
+**Pete** *(to the whole table)*: "Kids today can't take a joke!"
 
 **Megan:** *(stands up, takes two plates)* "I'll be in the kitchen. Who wants coffee?"
 

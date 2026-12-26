@@ -24,7 +24,7 @@ So ging es letztes Jahr zu, kurz bevor der Stuhl fiel. Lena bringt den Kartoffel
 
 Zwei Leute, die sich beide klein fühlen. Und beide sind sicher, dass der andere gerade der Große ist.
 
-Damit ist nicht alles gleich verteilt. Peter hat angefangen, und sein Spruch war gemein. Aber wenn du weißt, dass in dem lauten Menschen vielleicht ein beschämter sitzt, hast du eine halbe Sekunde Vorsprung, und die reicht oft.
+Quitt sind sie deshalb nicht. Peter hat angefangen, und sein Spruch war gemein. Aber wer ahnt, dass in dem Lauten ein Beschämter sitzt, hat eine halbe Sekunde Vorsprung. Die reicht oft.
 
 ## Was unter dem Kartoffelsalat liegt
 

@@ -158,8 +158,6 @@ Er fährt nach Plan, und jeder in der Familie kennt die Haltestellen:
 - **21.15** erzählt dir „jetzt mal die Wahrheit“
 - **22.00** weint oder wird gemein, je nach Gleis
 
-Die Wahrheit ist das um 21.15 Uhr übrigens nicht. Es ist das, was gerade am lautesten war.
-
 Und du? Zählst Gläser und hörst auf die Tonlage, während du so tust, als würdest du Salat essen. Wer mit so jemandem aufgewachsen ist, macht das oft, ohne es zu merken. Heute hat jemand anders Dienst, oder keiner.
 
 **Futter:** Diskutieren nach 20 Uhr.
@@ -190,7 +188,7 @@ Wenn das Trinken jedes Jahr den Abend bestimmt, hilft kein Satz mehr. Suchtberat
 
 Sie hat ein perfektes Fest im Kopf, und ihr seid alle falsch besetzt. (Den Onkel Regisseur gibt es übrigens auch. Er dirigiert die Autos in der Einfahrt.)
 
-Du willst aus reinem Trotz die Serviette falsch falten. Schau vorher noch einmal auf den Drehplan. Oft ist es ein Fest von früher, das sie nachdrehen möchte, und jemand aus der Originalbesetzung sitzt nicht mehr am Tisch.
+Du willst aus reinem Trotz die Serviette falsch falten. Warte noch. Oft ist es ein Fest von früher, das sie nachdrehen möchte, und jemand aus der Originalbesetzung sitzt nicht mehr am Tisch.
 
 **Futter:** Sabotage. Und der Satz „Jetzt entspann dich doch mal“.
 
@@ -210,7 +208,7 @@ Du willst aus reinem Trotz die Serviette falsch falten. Schau vorher noch einmal
 >
 > Auf seinen Namen antwortet er mit „Gleich“. Das war um 17 Uhr. Sachdienliche Hinweise bitte an die Küche, dort wird jemand zum Abtrocknen gesucht.
 
-Von außen sieht es aus, als wären wir ihm alle egal. Frag ihn, bevor du es glaubst. Manche machen zu, wenn es zu laut wird, zu eng und zu viele Fragen auf einmal kommen. Manche sind auch einfach bequem, und mit neunzehn weiß man oft selbst nicht, was von beidem es gerade ist.
+Vielleicht sind wir ihm alle egal. Vielleicht ist es ihm nur zu laut. Mit neunzehn weiß man das oft selbst nicht, also frag ihn, bevor du es glaubst.
 
 **Futter:** Öffentliche Kommentare. „Schau, der Herr Sohn ist auch noch da!“
 
@@ -251,7 +249,7 @@ Wichtig bei Punkt 3: **Futter ist nicht Schuld.** Verantwortlich für eine Gemei
 
 ## Der Stuhl: Lenas Feldnotiz
 
-Lena schreibt *Peter* oben auf das Blatt und füllt die vier Zeilen aus.
+Anfang Dezember schreibt Lena *Peter* oben auf ein Blatt und füllt die vier Zeilen aus.
 
 *Er macht meine Arbeit klein.*
 

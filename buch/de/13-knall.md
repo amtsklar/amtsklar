@@ -12,6 +12,22 @@ Sag aber dazu, **dass du wiederkommst:** „Ich brauch eine Pause. In einer halb
 
 Und bitte: keine Sprachnachricht. Kein Familienchat. Nichts, was man nachts um drei an elf Leute weiterleiten kann.
 
+## Die Schiebetür
+
+Zweiter Feiertag. Katrin ist so wütend auf ihre Schwester, dass sie eine Tür zuknallen will. Zur Verfügung steht nur die Schiebetür zur Terrasse. Es dauert vier Sekunden, macht *schhhhh*, und am Ende rollt sie wieder einen Spalt auf.
+
+Jetzt steht Katrin in Socken auf der Terrasse, und durch den Spalt hört sie, wie drinnen alle nicht lachen.
+
+Nach zehn Minuten ist ihr kalt. Nach zwanzig hat sie in allem recht, und ihr ist sehr kalt. Nach einer halben Stunde klopft sie, denn drinnen hat jemand die Tür zugemacht. Es hat gezogen.
+
+Ihre Schwester macht auf.
+
+„Ich hab dich vor den Kindern angeschrien“, sagt Katrin. „Das war falsch. Nächstes Mal geh ich raus, bevor ich schreie.“
+
+„Nächstes Mal mit Schuhen“, sagt ihre Schwester und hält ihr ein Paar Hausschuhe hin.
+
+Nimm die Hausschuhe.
+
 ## Der Kamerablick
 
 Wenn du dich beruhigt hast, probier Folgendes: Stell dir den Streit so vor, wie ihn eine neutrale Person gesehen hätte, die allen Beteiligten das Beste wünscht. Was hätte sie gesehen? Was hätte sie an dir verstanden, was an deinem Gegenüber?
@@ -29,6 +45,8 @@ Eine gute Entschuldigung hat vier Teile und dauert fünfzehn Sekunden:
 3. **Ohne Ausrede:** „Das war falsch.“
 4. **Was jetzt anders wird:** „Nächstes Mal geh ich raus, bevor ich laut werde.“
 
+Katrin hat das meiste davon in Socken geschafft.
+
 Diese hier funktionieren **nicht:**
 
 - „Tut mir leid, **wenn** du dich verletzt fühlst.“ (Du entschuldigst dich für die Gefühle des anderen.)
@@ -36,22 +54,6 @@ Diese hier funktionieren **nicht:**
 - „Ich hab mich doch schon entschuldigt!“
 
 Und dann musst du aushalten, dass der andere nicht sofort sagt: „Schon gut.“ Eine Entschuldigung ist kein Pfandautomat. Manchmal blinkt nur das Lämpchen, und du stehst da mit deiner leeren Flasche.
-
-## Die Schiebetür
-
-Zweiter Feiertag. Katrin ist so wütend auf ihre Schwester, dass sie eine Tür zuknallen will. Zur Verfügung steht nur die Schiebetür zur Terrasse. Es dauert vier Sekunden, macht *schhhhh*, und am Ende rollt sie wieder einen Spalt auf.
-
-Jetzt steht Katrin in Socken auf der Terrasse, und durch den Spalt hört sie, wie drinnen alle nicht lachen.
-
-Nach zehn Minuten ist ihr kalt. Nach zwanzig hat sie in allem recht, und ihr ist sehr kalt. Nach einer halben Stunde klopft sie, denn drinnen hat jemand die Tür zugemacht. Es hat gezogen.
-
-Ihre Schwester macht auf.
-
-„Ich hab dich vor den Kindern angeschrien“, sagt Katrin. „Das war falsch. Nächstes Mal geh ich raus, bevor ich schreie.“
-
-„Nächstes Mal mit Schuhen“, sagt ihre Schwester und hält ihr ein Paar Hausschuhe hin.
-
-Nimm die Hausschuhe.
 
 ## Wenn du auf eine Entschuldigung wartest
 
@@ -98,5 +100,7 @@ In meinem Beruf darf man über niemanden schreiben, dass er unerträglich war. M
 > Das Arbeitsverhältnis endete auf eigenen Wunsch. Der Mantel kann abgeholt werden.
 >
 > Wir wünschen ihm für die Zukunft alles Gute und vor allem Gesundheit.
+
+Das Zeugnis vom Jahr darauf hat nur einen Satz: „Hat abgetrocknet.“
 
 Und falls du mutig bist, stell dir selbst eines aus.

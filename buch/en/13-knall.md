@@ -6,11 +6,27 @@ This chapter is for fights between equals. If someone got hit or threatened, if 
 
 ## The First Half Hour
 
-Don't talk now. You're running on pure adrenaline, and you've never said anything wise in that condition. Go outside, walk around the block, wash some glasses.
+Don't talk now. You're running on pure adrenaline, and you've never said anything wise in that condition. Go outside, walk around the block, do some dishes.
 
 But do say **that you're coming back:** "I need a break. I'll be back in half an hour." The return time is the difference between taking a break and running away.
 
 And please: no voice memos. No family group chat. Nothing that can be forwarded at three in the morning.
+
+## The Sliding Door
+
+Christmas night. Rachel is so mad at her sister that she wants to slam a door. The only one available is the slider to the deck. It takes her four seconds, it goes *shhhhhh*, and at the end it bounces back open two inches.
+
+So now she's standing on the deck in her socks, in December, and through the gap she can hear everybody not laughing.
+
+After ten minutes she's cold. After twenty, she's right about everything and very cold. After half an hour she knocks, because the door that wouldn't close now won't open.
+
+Her sister opens it. The screen sticks, too. It takes both of them.
+
+"I yelled at you in front of the kids," says Rachel. "That was wrong. Next time I'll go out before I yell."
+
+"Next time take shoes," says her sister, and holds out a pair of slippers.
+
+Take the slippers.
 
 ## The Camera Angle
 
@@ -18,7 +34,7 @@ Once you've calmed down, try this: picture the fight the way a neutral person wo
 
 I do this, too. In my head, I step outside, look at the whole thing through the window, and ask: Is this worth my energy? Mostly it isn't. So I let it go. I only get so many Thursdays.
 
-In a study of 120 married couples, half of them spent three seven-minute sessions during the second year of the study writing about a fight from exactly that point of view. Their satisfaction stopped sinking. The other couples' kept going down.[^camera] Those were spouses, not cousins. But twenty-one minutes is worth a shot.
+One study followed 120 married couples for two years. In the second year, half of them wrote about a fight from exactly that point of view: three times, seven minutes each. Their satisfaction stopped sinking. The other couples' kept going down.[^camera] Those were spouses, not cousins. But twenty-one minutes is worth a shot.
 
 ## An Apology That Works
 
@@ -37,23 +53,7 @@ These do **not** work:
 
 And then you have to live with the fact that the other person doesn't say "It's fine" right away. An apology is a delivery. You leave it at the door. You don't wait around for a signature.
 
-Don't learn this part from me. Learn it from Rachel.
-
-## The Sliding Door
-
-Christmas night. Rachel is so mad at her sister that she wants to slam a door. The only one available is the slider to the deck. It takes her four seconds, it goes *shhhhhh*, and at the end it bounces back open two inches.
-
-So now she's standing on the deck in her socks, in December, and through the gap she can hear everybody not laughing.
-
-After ten minutes she's cold. After twenty, she's right about everything and very cold. After half an hour she knocks, because the door that wouldn't close now won't open.
-
-Her sister opens it. The screen sticks, too. It takes both of them.
-
-"I yelled at you in front of the kids," says Rachel. "That was wrong. Next time I'll go out before I yell."
-
-"Next time take shoes," says her sister, and holds out a pair of slippers.
-
-Take the slippers.
+Don't learn this part from me. Learn it from Rachel. She got most of it done in her socks.
 
 ## If You're Waiting for an Apology
 
@@ -100,5 +100,7 @@ In a performance review, nobody ever writes that a person was unbearable. You wr
 > **Goals for next year:** Street parking.
 >
 > **Overall:** Meets expectations.
+
+Last year's review is one line long: "Did the dishes."
 
 

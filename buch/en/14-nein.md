@@ -91,7 +91,7 @@ If you're celebrating alone, plan it like a visit with someone you like: a good 
 
 ## The Driveway: In March
 
-On a Tuesday in March, Pete's phone rings. He picks up on the first ring.
+On March 9, a Tuesday, Pete's phone rings. He picks up on the first ring.
 
 "I'm in the kitchen," says Megan. "How long does it go if I do it at 325?"
 

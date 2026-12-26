@@ -28,8 +28,6 @@ Die letzte Frage kann Tränen bringen, meistens die guten.
 - **Das Resteessen am 27.:** Jogginghose, keine Deko, keine Erwartungen. In vielen Familien heimlich der schönste Tag.
 - **Das Fest im Juli:** Gleiche Leute, Grillwürstchen, null Bedeutung. Wer sich nicht nur an den aufgeladensten Tagen des Jahres sieht, muss an denen auch nicht alles unterbringen.
 
-Bis Juli ist es dir zu lang? Das Telefon funktioniert das ganze Jahr.
-
 ## Und wenn er sich nie ändert?
 
 Er wird nicht ewig da sein. Das ist kein Grund, sich alles gefallen zu lassen, und wer dir wirklich geschadet hat, ist hier nicht gemeint.

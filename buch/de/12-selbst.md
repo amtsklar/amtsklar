@@ -6,7 +6,7 @@ Du hast bis hierher bei jeder Seite an jemand Bestimmten gedacht. Jetzt eine kur
 
 **Vorweg:** Wenn in deiner Familie ohnehin immer du an allem schuld bist, überspring diesen Test. Grenzen setzen, Abstand halten und verletzt sein macht niemanden zum Arschloch.
 
-Für alle anderen: Zähl, wie oft du „Ja, eigentlich schon“ denkst. Das ist kein wissenschaftlicher Test, nur ein Spiegel mit schlechtem Licht.
+Für alle anderen: Zähl, wie oft du „Ja, eigentlich schon“ denkst. Das ist kein wissenschaftlicher Test, eher der Spiegel in einer Umkleidekabine.
 
 1. Ich habe schon „War doch nur Spaß“ gesagt, während der andere nicht gelacht hat.
 2. Ich weiß bei mindestens zwei Verwandten genau, was sie falsch machen, und sage es ihnen auch.

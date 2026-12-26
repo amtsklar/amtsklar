@@ -76,7 +76,7 @@ Das vergessen fast alle: Die ganze Familie redet **über** Onkel Peter, und kein
 
 > „Peter, ich freu mich auf dich. Eine Bitte: Politik halt ich dieses Jahr nicht aus. Bringst du dafür den Kindern Pokern bei?“
 
-Eine Freude, eine Bitte, eine Aufgabe. So hat es auch Lena in Kapitel 4 gemacht. Gestichelt hat er trotzdem, wie du weißt. Aber er stand mit einem Stollen vor der Tür, und sie hatte ihren Satz schon fertig. Und am Telefon verliert keiner das Gesicht, denn es schaut keiner zu. (Das gilt für Nervensägen. Wer dir Angst macht, bekommt keinen Anruf.)
+Eine Freude, eine Bitte, eine Aufgabe. So hat es auch Lena in Kapitel 4 gemacht. Gestichelt hat er trotzdem. Aber er stand mit einem Stollen vor der Tür, und sie hatte ihren Satz schon fertig. Am Telefon verliert auch keiner das Gesicht, es schaut ja keiner zu. (Das gilt für Nervensägen. Wer dir Angst macht, bekommt keinen Anruf.)
 
 ## Eine Woche vorher: Wenn-dann-Sätze
 
@@ -93,20 +93,6 @@ Diese Bauart ist gut untersucht und schlägt den bloßen Vorsatz deutlich.[^wenn
 In Amerika ist Weihnachten nach einem Tag vorbei. Wir haben zweieinhalb. Klärt für Heiligabend vorher diese eine Frage, denn am Tisch sitzen zwei Familien, und jede hält ihre Reihenfolge für ein Naturgesetz. Einfachste Regel: Wer einlädt, entscheidet. Außer es sind kleine Kinder da. Dann entscheiden die.
 
 Für den ersten Feiertag plant ihr den Spaziergang ein, und zwar bevor es dunkel wird, also ungefähr um elf. Am zweiten sind alle satt und keiner will noch. Da reicht Kaffee und Kuchen, von drei bis fünf.
-
-## Der Stuhl: Drei Tage vorher
-
-Noch einmal zurück: Peter hat noch nicht geklingelt, und bis Heiligabend sind es drei Tage. Gerda hängt Peters alten Mantel hinaus an die Wäscheleine. Ein Jahr Garderobe, der riecht nach allen anderen Mänteln.
-
-Vorher leert sie die Taschen. Ein Hustenbonbon. Ein Einkaufschip. Ein Umschlag vom Finanzamt, schon aufgerissen. Sie hat ihn halb im Altpapier, da sieht sie, dass hinten etwas draufsteht. Es ist nicht Peters Schrift.
-
-Sie liest es im Stehen. Dann liest sie es im Sitzen.
-
-Am Nachmittag geht sie noch einmal los und kauft Kartoffeln. Sie hat schon Kartoffeln.
-
-„Kriegen wir so viel Besuch?“, fragt Oma.
-
-„Nein“, sagt Gerda.
 
 ## Die Sitzordnung: Ein Küchendrama
 

@@ -4,7 +4,7 @@ You chose your friends because you fit together. And when you stop fitting, you 
 
 So why do they do what they do? Usually it isn't malice so much as something they're protecting.
 
-**Two warnings before you read on:** You can't see inside anyone's head. These are possibilities, not diagnoses. And: understanding isn't excusing. You understand why a wasp stings.
+**Two warnings before you read on:** You can't see inside anyone's head, so these are possibilities, not diagnoses. And understanding isn't excusing. You understand why a wasp stings.
 
 ## Ego: Big and Thin-Skinned
 

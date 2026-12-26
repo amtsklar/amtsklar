@@ -1,5 +1,21 @@
 # Die ZAHM-Formel
 
+## Der Stuhl: Drei Tage vor Heiligabend
+
+Gerda hängt Peters alten Mantel hinaus an die Wäscheleine. Ein Jahr Garderobe, der riecht nach allen anderen Mänteln.
+
+Vorher leert sie die Taschen. Ein Hustenbonbon. Ein Einkaufschip. Ein Umschlag vom Finanzamt, schon aufgerissen. Sie hat ihn halb im Altpapier, da sieht sie, dass hinten etwas draufsteht. Es ist nicht Peters Schrift.
+
+Sie liest es im Stehen. Dann liest sie es im Sitzen.
+
+Am Nachmittag geht sie noch einmal los und kauft Kartoffeln. Sie hat schon Kartoffeln.
+
+„Kriegen wir so viel Besuch?“, fragt Oma.
+
+„Nein“, sagt Gerda.
+
+## Vier Schritte, zwanzig Sekunden
+
 Du brauchst keine zwanzig Techniken. Du brauchst eine, die noch funktioniert, wenn dein Puls bei 120 ist und jemand gerade „in deinem Alter“ gesagt hat.
 
 > **Z**eit nehmen
@@ -9,8 +25,6 @@ Du brauchst keine zwanzig Techniken. Du brauchst eine, die noch funktioniert, we
 > **H**altung zeigen
 >
 > **M**ach weiter
-
-Vier Schritte, zusammen etwa zwanzig Sekunden.
 
 ## Z: Zeit nehmen
 
@@ -33,7 +47,7 @@ Anerkennen heißt **nicht** zustimmen. Es heißt: zeigen, dass du gehört hast.
 - „Du machst dir Sorgen, oder?“
 - „Früher war das einfacher, stimmt.“
 
-Rede dabei wie du. Sobald du klingst wie eine Fortbildung, hast du verloren.
+Rede dabei wie du. Eine Fortbildung hat noch nie jemanden beruhigt.
 
 Das fühlt sich falsch an, weil du gerade recht hast. Mach es trotzdem. Wer sich nicht gehört fühlt, wird lauter.
 
@@ -67,7 +81,7 @@ Nach deinem Satz entsteht ein Loch. Lass es nicht offen, sonst fällt jemand hin
 
 ## Der Stuhl: Dieses Jahr, 19.40 Uhr
 
-Spulen wir vor. Dieses Jahr, Heiligabend, wieder bei Gerda. Abgemacht war drei. Um Viertel vor fünf klingelt es, und im Wohnzimmer wird es still. Lena geht aufmachen. Vor der Tür steht Peter mit einem Christstollen. Selbst gebacken. Man sieht es ihm an.
+Heiligabend, wieder bei Gerda. Abgemacht war drei. Um Viertel vor fünf klingelt es, und im Wohnzimmer wird es still. Lena geht aufmachen. Vor der Tür steht Peter mit einem Christstollen. Selbst gebacken. Man sieht es ihm an.
 
 „Kalt heute“, sagt Lena.
 
@@ -75,7 +89,7 @@ Spulen wir vor. Dieses Jahr, Heiligabend, wieder bei Gerda. Abgemacht war drei. 
 
 Mehr reden die zwei nicht, drei Stunden lang. Dann ist es 19.40 Uhr, und er sagt quer über den Tisch zu Lena: „Vom Schreiben kann man doch nicht leben. Such dir was Richtiges.“
 
-**Z:** *Wasser. Füße. Okay, Lena, du bist sauer.*
+**Z:** *Wasser. Füße. Genau darum hatte ich ihn am Telefon gebeten. Knapp drei Stunden hat er durchgehalten. Okay, Lena, du bist sauer.*
 
 **A:** „Du machst dir Sorgen um mich. Weiß ich.“
 
@@ -122,6 +136,6 @@ Ob die zwei zur Familie gehören, hat mich keiner gefragt. Ob ich ihnen beim nä
 
 ## Und wenn es nicht klappt?
 
-Dann hat die Formel trotzdem etwas gebracht: Du hast nichts gesagt, was du am 27. Dezember zurücknehmen musst.
+Dann hat die Formel trotzdem etwas gebracht: Die Geschichte, die nächstes Jahr alle erzählen, handelt nicht von dir.
 
 Üb den Satz vorher laut. Im Auto, unter der Dusche, vor der Katze. Ein Satz, den dein Mund schon kennt, kommt auch heraus, wenn der Kopf gerade brennt.

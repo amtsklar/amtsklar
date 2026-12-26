@@ -69,7 +69,7 @@ It sounds unfair. *They* were mean, and *you're* supposed to go easy on them? No
 
 Josh, Megan's husband, has a new car. His older brother, Greg, walks around it in the driveway like a TSA agent.
 
-**Greg** *(later, at the table, loudly)*: "Joshy needs something to show off with. The guy couldn't even fix a bike."
+**Greg** *(later, at the table, loudly)*: "Joshy's gotta have something to show off. The guy couldn't even fix a bike."
 
 Josh's first thought: *You're just jealous.* His second: *At least mine starts.* Both are good. Both will cost him the evening.
 
@@ -77,7 +77,7 @@ Josh's first thought: *You're just jealous.* His second: *At least mine starts.*
 
 Silence. Greg was braced for a counterpunch, and now he's sitting there with his fists up, facing a compliment.
 
-**Josh:** "Now lay off the showing-off stuff, okay? That one stings. Want to take it for a drive later?"
+**Josh:** "Now lay off the car, okay? That one stings. Want to take it for a drive later?"
 
 **Greg:** "…Does it have heated seats?"
 

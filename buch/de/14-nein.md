@@ -45,7 +45,7 @@ Schuldgefühle sind dabei normal. Sie kommen auch, wenn du alles richtig machst.
 
 ## Wenn der Kontakt ganz abbricht
 
-Das ist häufiger, als an Festtagen zugegeben wird. In einer deutschen Langzeitstudie hatte jedes fünfte erwachsene Kind im Lauf der Zeit eine Phase der Entfremdung vom Vater, etwa jedes elfte von der Mutter. Gemeint ist dabei nicht nur völlige Funkstille, sondern auch große innere Distanz. Viele näherten sich später wieder an: 62 Prozent an die Mutter, 44 Prozent an den Vater.[^entfremdung] Du bist damit also nicht allein, und es muss nicht für immer sein, auch wenn es das sein darf.
+Das ist häufiger, als an Festtagen zugegeben wird. In einer deutschen Langzeitstudie war jedes fünfte erwachsene Kind irgendwann dem Vater entfremdet, etwa jedes elfte der Mutter. Das heißt nicht immer Funkstille, manchmal ist man sich nur sehr fern. Zur Mutter fanden später 62 Prozent wieder zurück, zum Vater 44.[^entfremdung] Es muss also nicht für immer sein. Es darf aber.
 
 Ein Kontaktabbruch ist manchmal der gesündeste Weg und manchmal eine Tür, die man lieber angelehnt hätte. Beides weiß man oft erst später. Wenn du darüber nachdenkst, sprich vorher mit jemandem, der nicht zur Familie gehört: einer Freundin, einer Beratungsstelle, einer Therapeutin.
 
@@ -91,7 +91,7 @@ Wenn du allein feierst, plan es wie einen Besuch bei jemandem, den du magst: ein
 
 ## Der Stuhl: Im März
 
-An einem Dienstag im März klingelt bei Peter das Telefon. Er hat heute noch mit niemandem gesprochen.
+Am 9. März, einem Dienstag, klingelt bei Peter das Telefon. Er hat heute noch mit niemandem gesprochen.
 
 „Ich steh in der Küche“, sagt Lena. „Die Kartoffeln sind durch. Wie heiß muss die Brühe sein?“
 

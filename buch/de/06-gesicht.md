@@ -60,7 +60,7 @@ Das klingt ungerecht. *Er* war gemein, und *du* sollst ihn schonen? Nicht ihm zu
 
 - **Lass ihm einen Ausgang.** „Vielleicht hast du es anders gemeint.“ Schau, wie schnell er zugreift: „Nein, nein, ich mein ja nur die *Farbe*.“ Du musst es nicht glauben. Du lässt ihm nur die Tür offen. Kommt derselbe Spruch wieder, ist die Tür zu.
 - **Triff den Satz, nicht den Menschen.** „Der Spruch war daneben“ kann man schlucken. „Du bist unmöglich“ nicht.
-- **Unter vier Augen.** Dieselbe Kritik ist im Flur ein Hinweis und am Tisch eine Hinrichtung. Im Beruf lernt man: loben vor allen, kritisieren hinter geschlossener Tür.
+- **Unter vier Augen.** Dieselbe Kritik ist im Flur ein Hinweis und am Tisch eine Hinrichtung.
 - **Kein Triumph.** Wenn er einlenkt, sag „Danke“ und reich ihm den Salat. Nicht: „Na also!“
 
 ## Zwei Brüder und ein Auto

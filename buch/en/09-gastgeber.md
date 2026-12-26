@@ -108,7 +108,7 @@ They're on the counter, coiled up, with a twist tie around them. He looks at the
 
 He dries the glass some more. It's been dry for a while.
 
-It'll be three years in March since she died. There's still an index card on his refrigerator, in her handwriting. *325. Do NOT keep opening the oven, Pete.*
+On March 9, it'll be three years since she died. There's still an index card on his refrigerator, in her handwriting. *325. Do NOT keep opening the oven, Pete.*
 
 "Does Megan know that?" asks Linda.
 

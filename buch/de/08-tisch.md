@@ -39,43 +39,41 @@ In einer Umfrage von 2023 sagten 27 Prozent: „In meiner Familie können wir ü
 >
 > **Jürgen:** „Also, Dieter, da muss ich jetzt schon sagen …“
 
-Und schon steht Jürgen im Ring, jemand weint, und jemand anders sagt „Verfassung“. Du hast nichts falsch gemacht. Nimm die Kinder, den Hund und den Nachtisch und verleg das Fest ins Nebenzimmer. Du wirst staunen, wie schnell eine Debatte stirbt, wenn der Kuchen den Raum verlässt.
+Und schon steht Jürgen im Ring, und der neue Freund der Cousine sagt zum ersten Mal an diesem Tag etwas. Es ist das Wort „Verfassung“. Du hast nichts falsch gemacht. Nimm die Kinder, den Hund und den Nachtisch und verleg das Fest ins Nebenzimmer. Du wirst staunen, wie schnell eine Debatte stirbt, wenn der Kuchen den Raum verlässt.
 
 **Wenn du wirklich reden willst:** Stell eine Frage, deren Antwort du nicht kennst. „Wann ist dir das so wichtig geworden?“ bringt dich weiter als jeder Faktencheck. Und zwar zu zweit, nicht vor Publikum.
 
 **Die Ausnahme:** Wenn jemand am Tisch wegen Herkunft, Religion, Geschlecht oder Liebe heruntergemacht wird, ist das keine Meinungsverschiedenheit mehr. Dann sag etwas. „So reden wir hier nicht über Menschen“ genügt. Wer gemeint war, hört das Schweigen lauter als den Spruch.
 
-## 2. Dein Körper und dein Teller
+## 2 und 3. Dein Teller und dein Gehalt
 
-„Na, dir schmeckt's aber.“ „Du bist ja nur noch Haut und Knochen.“ „Eine Portion geht doch noch!“ Alle drei Sätze kommen am selben Abend von derselben Person.
+Diese zwei kommen gern vom selben Menschen, nämlich von dem, der gerade nachschenkt. Nehmen wir den Schwiegervater.
 
-**Satz:** „Über meinen Körper reden wir nicht. Gibst du mir das Salz?“
-
-**Bei vegan oder vegetarisch:** „Da ist doch nur ein bisschen Speck drin.“ Satz: „Ich hab mir was mitgebracht. Es reicht auch für dich.“ An alle anderen: Niemand nimmt euch die Gans weg. Und an alle, die gern bekehren: Die Gans hört euch nicht mehr.
-
-Und wenn du weißt, was jemand isst, dann stell es ihm hin und lass es dort stehen. Ich schreibe das aus gegebenem Anlass.
-
-**Bei Nötigung zum Essen:** „Es war sehr gut, und ich bin satt.“ Wiederholen, bis die Schüssel weiterzieht. Das „sehr gut“ ist wichtig. Oft geht es nur darum, ob jemand die Arbeit gesehen hat.
-
-**Bei Alkohol:** „Nein danke, für mich nicht.“ Mehr musst du nicht erklären. Schwangerschaft, Medikamente, Entzug, keine Lust: geht niemanden etwas an. Und wenn du siehst, dass jemand anders bedrängt wird, schieb das Wasser rüber und wechsle das Thema.
-
-## 3. Dein Beruf und dein Gehalt
-
-Der Schwiegervater schenkt sich nach. „Und, verdienst du inzwischen was?“
-
-Hinter dem Spruch steckt manchmal eine Sorge: Ist meine Tochter versorgt? Und manchmal steckt gar nichts dahinter, außer dass es letztes Jahr so gut funktioniert hat.
-
+> **Er:** „Na, dir schmeckt's aber.“
+>
+> **Du:** „Über meinen Körper reden wir nicht. Gibst du mir das Salz?“
+>
+> *(Zwei Minuten später.)*
+>
+> **Er:** „Was, du isst nichts mehr? Eine Portion geht doch noch!“
+>
+> **Du:** „Es war sehr gut, und ich bin satt.“ *(Das „sehr gut“ ist wichtig. Oft will jemand nur wissen, ob man die Arbeit gesehen hat.)*
+>
+> **Er:** „Aber ein Schnäpschen!“
+>
+> **Du:** „Nein danke, für mich nicht.“ *(Mehr nicht. Schwangerschaft, Medikamente, Entzug, keine Lust: geht niemanden etwas an.)*
+>
+> **Er:** „Und, verdienst du inzwischen was?“
+>
 > **Du:** „Reicht für die Würstchen.“
 >
-> **Er:** „Mein Nachbar, der hat ja studiert.“
->
-> **Du:** „Schön für ihn. Gibst du mir den Senf?“
->
-> **Er:** „Empfindlich ist er auch noch!“
+> **Er:** „Empfindlich auch noch!“
 >
 > **Du:** „Bei dem Thema schon. Ich hol noch Brot.“
 
-Nächstes Jahr hilft ein Anruf vorher: siehe Kapitel 7 und 10.
+Vier Antworten, null Auskünfte. Und nächstes Jahr ruft ihn vorher jemand an, am besten sein eigenes Kind. Wie das geht, steht in Kapitel 10.
+
+**Für alle anderen am Tisch:** Wird jemand bedrängt, schieb das Wasser rüber und wechsle das Thema. Und wenn du weißt, was jemand isst, dann stell es ihm hin und lass es dort stehen. Ich schreibe das aus gegebenem Anlass.
 
 ## Aus meiner Ehe: Das Tauschgeschäft
 
@@ -143,7 +141,7 @@ Manchmal geht es um gar nichts. Zum Beispiel darum, wie man die Spülmaschine ri
 
 ## Bonus: „Wir schenken uns dieses Jahr nichts“
 
-Das ist kein Beschluss. Das ist eine Falle, und sie schnappt jedes Jahr zu. Zwei halten sich daran, drei haben „nur eine Kleinigkeit“, und Tante Gerda hat für alle gestrickt.
+Das klingt wie ein Beschluss und ist eine Falle. Zwei halten sich daran, drei haben „nur eine Kleinigkeit“, und Tante Gerda hat für alle gestrickt.
 
 Frag deshalb einmal nach: „Wirklich nichts? Auch keine Kleinigkeit?“ Lautet die Antwort „Na ja, vielleicht eine Kleinigkeit“, dann wichtelt. Und falls du mit leeren Händen dastehst: „Wir hatten nichts gesagt, und ich hab's geglaubt. Danke, ich freu mich.“
 

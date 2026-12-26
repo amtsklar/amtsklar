@@ -18,7 +18,7 @@ And the line that does **not** work: "You know how she is, she doesn't mean it."
 
 ## Kim and the Part-Time Joke
 
-Christmas at the in-laws'. Kim works twenty-five hours a week. The rest is two kids, laundry, and the PTA, which is a job with cupcakes. Her father-in-law raises his glass in her direction.
+Christmas at the in-laws'. Kim works twenty-five hours a week. The rest is two kids, laundry, and the PTA. Her father-in-law raises his glass in her direction.
 
 "So, Kim. Enjoying your time off?"
 

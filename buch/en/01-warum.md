@@ -34,7 +34,7 @@ None of these is terrible by itself, but nobody ever serves just one.
 
 It usually goes like this:
 
-> Someone takes a dig. → You defend yourself. → They feel attacked. → They double down. → You get loud. → And in the end, everyone says **you** ruined Thanksgiving.
+> Someone gets a dig in. → You defend yourself. → They feel attacked. → They double down. → You get loud. → And in the end, everyone says **you** ruined Thanksgiving.
 
 The whole time, everyone at the table feels like they're only **reacting**. The other person always started it.
 
@@ -64,7 +64,7 @@ In early November, Linda texts the family group chat: *Thanksgiving at my place,
 
 For four hours, silence. This is a group that once produced sixty-one messages about a lost Tupperware lid.
 
-Pete's reading glasses are still on Linda's windowsill, next to the African violets, where he left them that day. He went to Walgreens and bought another pair rather than ask. He hasn't spoken to his niece Megan since. She texted him on his birthday. He sent back a thumbs-up. Eli, the one who asked about the driveway, is her son. Her dad, the third sibling, could step in, but he moved to Arizona and sends a fruit basket. Smart man.
+Pete's reading glasses are still on Linda's windowsill, next to the African violets, where he left them that day. He went to Walgreens and bought another pair rather than ask. He hasn't spoken to his niece Megan since. She texted him on his birthday. He sent back a thumbs-up. Eli, the one who asked about the driveway, is her son. Megan's dad, Pete and Linda's brother, could step in, but he moved to Arizona and sends a fruit basket. Smart man.
 
 At 5:40, Greg answers. He's Megan's brother-in-law, and he's come along every year since his divorce. *I'm in. I'll park on the lawn.*
 

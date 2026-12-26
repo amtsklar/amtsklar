@@ -154,8 +154,6 @@ He's been flying this route for years, and he's never once been delayed:
 - **7:15** "You want to know the truth?"
 - **8:00** weepy or mean, and they never announce which
 
-What you hear at 7:15 isn't the truth, by the way. It's just the loudest passenger on board.
-
 And you? You're counting glasses and listening for the change in tone while you pretend to eat salad. People who grew up with someone like that often do it without noticing. Tonight, let somebody else take the shift.
 
 **Food:** arguing after six.
@@ -184,7 +182,7 @@ If the drinking runs the show every single year, no line will fix it. There's su
 
 She has a perfect holiday in her head, and none of you got the script. There's an Uncle Director, too. He's out front in a reflective vest he bought for this, waving in cars that were already parking.
 
-Out of pure spite, you want to fold the napkin wrong. Take another look at the call sheet first. Often it's a holiday from long ago that she's trying to reshoot, and somebody from the original cast isn't at the table anymore.
+Out of pure spite, you want to fold the napkin wrong. Hold off a second. Often it's a holiday from long ago that she's trying to reshoot, and somebody from the original cast isn't at the table anymore.
 
 **Food:** sabotage. Also the sentence "Would you just relax?"
 
@@ -208,7 +206,7 @@ Out of pure spite, you want to fold the napkin wrong. Take another look at the c
 
 Last year it was leggings. The year before that, essential oils. Her brother does the same thing with crypto, minus the hearts. Somewhere between the pie and the coffee, there will be an opportunity, and you're it. (I trade options myself, so I know what a pitch feels like from the inside. It feels like doing everybody a favor. That's the warning sign.)
 
-She may be in for more money than she's told anyone, with a garage full of inventory to prove it. The more exclamation points, the worse the month. She's selling to family because family is who's left. Knowing that makes you feel cheap for saying no, and feeling cheap is how people end up with forty dollars' worth of lavender.
+The more exclamation points, the worse the month. She's selling to family because family is who's left.
 
 **Food:** buying one to be nice. You didn't close the sale. You opened an account.
 
@@ -227,7 +225,7 @@ She may be in for more money than she's told anyone, with a garage full of inven
 
 He's never on the list himself. That's probably how it started: getting laughs was his ticket in once, and the guy who picks the target never has to be it.
 
-You laughed along even though it hurt, and now you're ashamed of both. You didn't betray yourself. That was your appease program. Next time, it's enough to just not laugh.
+You laughed along even though it hurt, and now you're ashamed of both. You didn't betray yourself. You were getting through dinner. Next time, it's enough to just not laugh.
 
 **Food:** applause. Polite laughter counts.
 
@@ -250,7 +248,7 @@ About number 3: **food is not fault.** The person responsible for a mean remark 
 
 ## The Driveway: Megan's Field Notes
 
-Megan writes *Pete* at the top of the page and fills in the four lines.
+One evening in November, Megan writes *Pete* at the top of a page and fills in the four lines.
 
 *He runs down my work.*
 

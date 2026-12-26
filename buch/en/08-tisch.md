@@ -40,7 +40,7 @@ When researchers looked at phone location data from Thanksgiving 2016, right aft
 >
 > **Your cousin:** "Well, actually, Ray…"
 
-And now your cousin's in the ring, somebody's crying, and somebody else says "Constitution." You did nothing wrong. Take the kids, the dog, and the pie, and move the party one room over. You'd be amazed how fast a debate dies when dessert leaves the room.
+And now your cousin's in the ring, and somebody's new boyfriend says his first word of the day. It's "Constitution." You did nothing wrong. Take the kids, the dog, and the pie, and move the party one room over. You'd be amazed how fast a debate dies when dessert leaves the room.
 
 **If you really want to talk:** Ask a question you don't know the answer to. "When did this get so important to you?" gets you further than any fact-check. One-on-one, not in front of an audience.
 
@@ -48,35 +48,35 @@ And now your cousin's in the ring, somebody's crying, and somebody else says "Co
 
 **And religion?** Same rules. If you don't pray, sit quietly while others do; it takes thirty seconds and costs you nothing. If you do pray, keep grace a blessing and not a sermon aimed at the third chair on the left. And if someone won't come because your son is bringing his boyfriend: "He's invited. So are you. We eat at one."
 
-## 2. Your Body and Your Plate
+## 2 and 3. Your Plate and Your Paycheck
 
-"Well, somebody's hungry!" "You're nothing but skin and bones." "Oh, come on, one more helping!" All three come from the same person, on the same day.
+These two usually come from the same person, the one doing the pouring. Let's say it's your father-in-law.
 
-**Line:** "I came for the food, not the review. Could you pass the salt?"
-
-**When someone doesn't eat something:** Put what they do eat in front of them, and leave it there. I have my reasons for bringing this up.
-
-**When they push food:** "It was delicious, and I'm full." Repeat until the bowl moves along. The "delicious" matters. Often it's just about whether anyone noticed the work.
-
-**When they push drinks:** "No thanks, none for me." You don't owe anyone more than that. Pregnancy, medication, recovery, not in the mood: nobody's business. And if you see someone else being pressured, slide the water over and change the subject.
-
-## 3. Your Job and Your Paycheck
-
-Your father-in-law tops off his glass. "So, are you making any money yet?"
-
-Sometimes there's a worry behind the crack: Is my daughter going to be okay? And sometimes there's nothing behind it, except that it worked so well last year.
-
+> **Him:** "Well, somebody's hungry!"
+>
+> **You:** "I came for the food, not the review. Could you pass the salt?"
+>
+> *(Two minutes later.)*
+>
+> **Him:** "That's all you're having? Oh, come on, one more helping!"
+>
+> **You:** "It was delicious, and I'm full." *(The "delicious" matters. Often somebody just wants to know if anyone noticed the work.)*
+>
+> **Him:** "A real drink, then."
+>
+> **You:** "No thanks, none for me." *(That's all you owe anyone. Pregnancy, medication, recovery, not in the mood: nobody's business.)*
+>
+> **Him:** "So, are you making any money yet?"
+>
 > **You:** "Enough to bring the pie."
->
-> **Him:** "My neighbor's boy, now, he went to college."
->
-> **You:** "Good for him. Could you pass the gravy?"
 >
 > **Him:** "Touchy, too!"
 >
-> **You:** "About this, yes. I'm getting more rolls."
+> **You:** "Extremely. I'm getting more rolls."
 
-Next year, a phone call beforehand helps: see Chapters 7 and 10.
+Four answers, zero information. And next year, somebody calls him beforehand, ideally his own kid. Chapter 10 covers how.
+
+**For everybody else at the table:** If you see someone being pushed, slide the water over and change the subject. And if you know what somebody eats, put it in front of them, and leave it there. I have my reasons for bringing this up.
 
 ## From My Marriage: The Trade-In
 
@@ -92,7 +92,7 @@ Fifteen people laughed. I looked for a comeback. I'm still looking.
 
 You should know that my wife is the quiet one. She can go a whole evening without saying much. She's not being shy. She's reloading.
 
-The thing is, I loved it. We've been together sixteen years. So only try this with people who love you, and only if you can laugh when it comes back. With Uncle Pete, it costs you a dinner.
+The thing is, I loved it. We've been together sixteen years. So only try this with people who love you, and only if you can laugh when it comes back.
 
 ## 4 to 6. Babies, Parenting, Money: Minutes of a Main Course
 
@@ -128,7 +128,7 @@ These three travel in a pack. A main course takes twenty-two minutes, which is p
 
 **Re: 5:39.** If somebody scolds your child, get down on their level and talk to your child first. Then, to the adult: "If there's a problem, tell me. I'll handle it."
 
-**Re: 5:48.** In families, money is rarely just money. Usually somebody's working out who was loved more. So the inheritance gets its own date, its own agenda, and, if needed, a lawyer or a mediator. What it doesn't get is pie. As for gifts, "Thank you for thinking of me" is enough. It's true even when it's your third air fryer.
+**Re: 5:48.** In families, money is rarely just money. Usually somebody's working out who was loved more. So the inheritance gets its own date, its own agenda, and, if needed, a lawyer or a mediator. As for gifts, "Thank you for thinking of me" is enough. It's true even when it's your third air fryer.
 
 ## 7. "Remember When You…?"
 
@@ -174,7 +174,7 @@ There are two American ways to leave a family dinner, and you should know both.
 
 Eli shrieks with laughter. Grandma says it was cider. She was there. Pete wasn't born yet.
 
-It's been twelve minutes since Pete made the crack about writing, phone call or no phone call. Twelve minutes since Megan said her line, twice, and then asked about the turkey. Her heart is still pounding.
+It's been twelve minutes since Pete made the crack about writing. Twelve minutes since Megan said her line, twice, and then asked about the turkey. Her heart is still pounding.
 
 Then Eli, who's six now, looks out the window, at the driveway, at all the cars, and does some thinking.
 
