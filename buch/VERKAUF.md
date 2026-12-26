@@ -75,7 +75,7 @@ Weihnachten 2026 ist vorbei. Sinnvoll: jetzt hochladen und mit echten Lesern tes
 > - Zwölf Sätze für alle Fälle, ein Logbuch und eine Notfallkarte fürs Klo
 > - Und der peinliche Test: Bist vielleicht du das Arschloch?
 >
-> Mit einer Geschichte, die sich durch das ganze Buch zieht: Lena, Onkel Peter, ein umgefallener Stuhl und die Frage, ob in den Kartoffelsalat Brühe gehört. Mit 14 Karikaturen. Rechtzeitig vor dem nächsten Fest.
+> Mit einer Geschichte, die sich durch das ganze Buch zieht: Lena, Onkel Peter, ein umgefallener Stuhl und die Frage, ob in den Kartoffelsalat Brühe gehört. Mit 14 Karikaturen.
 
 **English**
 
@@ -92,6 +92,14 @@ Weihnachten 2026 ist vorbei. Sinnvoll: jetzt hochladen und mit echten Lesern tes
 > - Twelve lines for every occasion, a logbook, and an emergency card for the bathroom
 > - And the awkward test: Are you the asshole?
 >
-> With a story that runs through the whole book: Uncle Pete, a slammed storm door, and a pickup that's blocked in by three cars. With 17 cartoons. Just in time for the next holiday.
+> With a story that runs through the whole book: Uncle Pete, a slammed storm door, and a pickup that's blocked in by three cars. With 17 cartoons.
 
-**Kategorien:** Ratgeber/Familie & Beziehungen, Humor · **Suchbegriffe:** Familienstreit, Weihnachten Stress, Schwiegereltern, Grenzen setzen, schwierige Verwandte, Geschenk Weihnachten lustig · family holidays, difficult relatives, setting boundaries, in-laws, Thanksgiving survival, funny gift
+**Suchbegriffe Deutsch (7 Felder):** Weihnachten mit der Familie · schwierige Schwiegereltern · Grenzen setzen Familie · Streit an Feiertagen · schlagfertig antworten · lustiges Weihnachtsgeschenk Erwachsene · toxische Verwandte Umgang
+
+**Suchbegriffe Englisch (7 Felder):** dealing with difficult family · setting boundaries with in-laws · Thanksgiving family drama · Christmas gag gift for adults · toxic family members · holiday stress relief · funny advice for women and men
+
+**Kategorien (je 3, Bezeichnung im KDP-Menü kann leicht abweichen):** Humor/Familie · Familienbeziehungen, Schwiegereltern · Konflikte, Kommunikation
+
+**KDP-Antworten:** sexuell eindeutig: Nein · KI: Text Ja, Bilder Ja, Übersetzung Nein, Werkzeug Claude · Rechte weltweit · KDP Select Nein · 70 % · 3,99
+
+**Rechnung (KDP-Regeln, geprüft 26.12.2026):** Amazon.de rund 2,55 €, Amazon.com rund 2,70 $ pro Stück, vor Steuern
