@@ -32,6 +32,26 @@ Dann hast du nicht dein Gesicht verloren, sondern kurz deine Nerven. Es kommt da
 
 Eine Entschuldigung für den Ton ist kein Rückzug in der Sache. Wer zurückkommt und das sagen kann, steht am Ende besser da als der, der nie laut wurde und seit Mai schmollt.
 
+## Aus meinem Beruf: Der Mann in der Badehose
+
+Sommer 2003, die große Hitze. Ein Bewerber hatte ein paar Tage vorher angerufen und einen Termin ausgemacht. Er hatte also Zeit, sich etwas zu überlegen. Zum Beispiel ein T-Shirt.
+
+Die Tür geht auf, und da steht er: barfuß, in der Badehose. Sonst nichts. Keine Unterlagen, wo hätte er sie auch hintun sollen. Neben ihm seine Freundin, auch barfuß, im knappen Bikini.
+
+„Servus“, sagt er. „Ich hab ein Bewerbungsgespräch.“
+
+Mein damaliger Kollege schaut ihn an, von oben bis unten. Das geht schnell. „Was ist denn das für eine Art?“
+
+Der Mann überlegt kurz.
+
+„Wissen Sie was? Leckt mich am Arsch.“
+
+Dreht sich um und geht. Die Freundin auch.
+
+Ich führe solche Gespräche seit vielen Jahren, und es war das schrägste von allen. Aber eins muss ich ihm lassen: Er hatte kein Hemd, keine Schuhe und keine Unterlagen, und trotzdem hat er sein Gesicht nicht verloren. Es war das Einzige, was er dabeihatte.
+
+Genau so machen es alle, auch die mit Hemd. Wer vor Publikum gefragt wird, was das für eine Art ist, zieht sich nicht um. Er sagt etwas, das mit „Arsch“ aufhört, und geht. Darum das Nächste.
+
 ## Sein Gesicht: Bau ihm eine Brücke
 
 Das klingt ungerecht. *Er* war gemein, und *du* sollst ihn schonen? Nicht ihm zuliebe. Dir zuliebe. Ein Mensch, der aus einer Sache noch halbwegs elegant herauskommt, geht heraus. Einer in der Ecke beißt.

@@ -90,4 +90,6 @@ Der Feiertag gehört dem Kind, nicht der Rechnung zwischen euch. (Das gilt für 
 
 Wenn jemand neu dazukommt, ob als neuer Partner, Stiefkind oder Freundin der Tochter: Gib ihm vorab drei Informationen (wer ist wer, was ist das heikle Thema, wo ist das Klo) und eine Aufgabe. Das ist wie am ersten Arbeitstag: Alle sind nett, und keiner sagt dir, wo du sitzt. Mit einem Stapel Teller in der Hand gehörst du sofort dazu.
 
+Übertreib es aber nicht gleich. Wir hatten einmal einen, der hat den Arbeitsvertrag unterschrieben und die komplette Ausstattung bekommen: Arbeitskleidung, Schutzkleidung, nagelneue Schuhe, Regenschirm, Sonnenbrille. Am nächsten Tag war er weg, zurück über die Grenze, und ward nie mehr gesehen. Aber für jedes Wetter gerüstet. Seitdem finde ich: Selbst gestrickte Socken mit Namen gibt es für den neuen Freund der Tochter erst im zweiten Jahr.
+
 Und bitte kein Verhör zur Begrüßung. Das kommt früh genug. Siehe Art Nummer 3.

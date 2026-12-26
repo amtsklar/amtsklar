@@ -16,6 +16,8 @@ Und bitte: keine Sprachnachricht. Kein Familienchat. Nichts, was man nachts um d
 
 Wenn du dich beruhigt hast, probier Folgendes: Stell dir den Streit so vor, wie ihn eine neutrale Person gesehen hätte, die allen Beteiligten das Beste wünscht. Was hätte sie gesehen? Was hätte sie an dir verstanden, was an deinem Gegenüber?
 
+Ich mache das auch. Ich gehe innerlich einen Schritt hinaus, schaue mir das Ganze von außen an und frage mich: Ist es das wert, dass ich da Energie hineinstecke? Meistens nicht. Dann lasse ich es bleiben, denn es ist schade um die Lebenszeit. (Bei der Quiche war ich leider noch drinnen.)
+
 In einer Studie mit 120 Ehepaaren schrieb die Hälfte im zweiten Jahr dreimal sieben Minuten lang über einen Streit aus genau dieser Sicht. Bei ihnen hörte die Zufriedenheit auf zu sinken, bei den anderen sank sie weiter.[^kamera] Das waren Paare, keine Cousins. Aber einundzwanzig Minuten sind ein kleiner Einsatz.
 
 ## Eine Entschuldigung, die funktioniert

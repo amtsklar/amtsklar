@@ -16,6 +16,8 @@ And please: no voice memos. No family group chat. Nothing that can be forwarded 
 
 Once you've calmed down, try this: picture the fight the way a neutral person would have seen it, someone who wants the best for everyone involved. What would they have seen? What would they have understood about you, and about the other person?
 
+I do this, too. In my head, I step outside, look at the whole thing through the window, and ask: Is this worth my energy? Mostly it isn't. So I let it go. I only get so many Thursdays. (At the quiche, unfortunately, I was still indoors.)
+
 In a study of 120 married couples, half of them spent three seven-minute sessions during the second year of the study writing about a fight from exactly that point of view. Their satisfaction stopped sinking. The other couples' kept going down.[^camera] Those were spouses, not cousins. But twenty-one minutes is worth a shot.
 
 ## An Apology That Works

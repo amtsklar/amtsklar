@@ -18,6 +18,8 @@ Der erste Satz, der dir einfällt, ist fast immer der falsche. Er ist nur leider
 
 Also kauf dir Zeit. Trink einen Schluck Wasser. Stell beide Füße auf den Boden. Atme langsam aus, länger als ein. Und sag dir im Kopf, was gerade los ist: *Ich bin wütend.* Oder: *Das hat wehgetan.*
 
+Auf dem Boot heißt das Beidrehen. Man stellt das Vorsegel absichtlich falsch herum in den Wind, legt das Ruder dagegen, und das Boot steht fast still, mitten im Sturm. Man kann in Ruhe nachdenken oder ein Brot essen. Ich habe es auch schon falsch gemacht. Dann steht man nicht still. Am Tisch ist es genauso: Es sieht leicht aus, und üben sollte man es vorher.
+
 Klingt albern, kostet nichts: Sprich dich dabei mit deinem Namen an. Nicht „Warum trifft mich das immer?“, sondern „Ruhig, Markus.“ Oder: „Okay, Sabine, was ist jetzt klug?“ Du redest dann mit dir wie mit einem Freund, und zu Freunden ist man meistens klüger.
 
 Beides ist im Labor untersucht: Gefühle zu benennen und sich selbst beim Namen zu nennen kann den inneren Alarm leiser stellen.[^label]^,^[^name] Im Labor saß zwar kein Onkel Peter. Aber der Versuch kostet dich zwei Sekunden.

@@ -32,6 +32,26 @@ Then you didn't lose face. You lost your temper for a minute. What counts is wha
 
 Apologizing for your tone isn't backing down on the substance. Someone who can come back and say that ends up looking better than the person who never raised their voice and has been sulking since May.
 
+## From My Day Job: The Man in the Swim Trunks
+
+Summer of 2003, a brutal heat wave. A candidate had called a few days ahead and set up an interview. So he'd had time to think about what to wear.
+
+The door opens, and there he is: barefoot, in swim trunks. That's it. No shirt. No résumé, but then, where would he have put it? Next to him, his girlfriend. Also barefoot. Very small bikini.
+
+"Hey," he says. "I've got a job interview."
+
+The man I worked with back then looks him up and down. It doesn't take long. "What kind of way is that to show up?"
+
+The candidate thinks it over.
+
+"You know what? Kiss my ass."
+
+He turns around and leaves. So does the bikini.
+
+I've done this job for a lot of years, and that's still the strangest interview I've ever had. But I'll give him this: he had no shirt, no shoes, and no résumé, and he still didn't lose face. It was the only thing he'd brought.
+
+People with shirts do the same thing. Ask a man in front of an audience what kind of way that is to show up, and he won't go home and change. He'll say something that ends in "ass," and he'll go. Which brings us to the next part.
+
 ## Their Face: Build Them a Bridge
 
 It sounds unfair. *They* were mean, and *you're* supposed to go easy on them? Not for their sake. For yours. A person who can still get out of something semi-gracefully will get out. A person in a corner bites.

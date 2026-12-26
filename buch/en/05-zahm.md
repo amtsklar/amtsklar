@@ -18,6 +18,8 @@ The first comeback that pops into your head is almost always the wrong one. Unfo
 
 So buy yourself some time. Take a sip of water. Put both feet on the floor. Breathe out slowly, longer than you breathe in. And tell yourself, silently, what's going on: *I'm angry.* Or: *That hurt.*
 
+Sailors call this heaving to. You set the front sail against the wind on purpose, turn the rudder against it, and the boat all but stops, right in the middle of the storm. You can think. You can have a sandwich. I've also done it wrong. Then you don't stop. It's the same at the table: it looks easy, and you'll want to practice first.
+
 It sounds silly and it's free: use your own name when you do it. Not "Why does this always get to me?" but "Easy, Mark." Or: "Okay, Sarah, what's the smart move here?" Now you're talking to yourself the way you'd talk to a friend, and most of us are wiser with our friends.
 
 Both have been tested in the lab: putting feelings into words and calling yourself by name can turn the inner alarm down.[^label]^,^[^name] Granted, the lab wasn't a dinner table. But trying it costs you two seconds.
