@@ -10,7 +10,7 @@ I work with people for a living. In hiring, to be exact. That job keeps coming b
 
 Families skip the interview. Nobody ever asked Uncle Pete where he sees himself in five years. He sees himself at your table, at the head of it.
 
-I know what I'm talking about. I married in. Ever since, I've spent the holidays at a table with people who went to college and bring it up. They think they're highly intelligent. It bothers me mostly because I am.
+I know what I'm talking about. I married in. Ever since, I've spent the holidays at a table with people who went to college and act like they ate wisdom with a soup ladle. I've got nothing against smart people. I'm no dummy myself. But these two think they're better than everybody else. That's not just me talking. The whole family says so.
 
 In my free time, I like to sail. A boat teaches you two things that also apply around a Christmas tree. One: yelling at the wind does nothing. Two: it's cramped, nobody can leave, and somebody always knows a better way to dock.
 

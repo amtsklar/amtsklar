@@ -10,7 +10,7 @@ Beruflich habe ich mit Menschen zu tun, genauer gesagt mit Personal. Dort geht e
 
 In der Familie gibt es kein Vorstellungsgespräch. Niemand hat Onkel Peter gefragt, wo er sich in fünf Jahren sieht. Er sieht sich an deinem Tisch, am Kopfende.
 
-Ich weiß, wovon ich rede. Ich habe eingeheiratet. Seitdem sitze ich an Feiertagen mit Leuten am Tisch, die studiert haben und das auch erwähnen. Sie halten sich für hochintelligent. Das ärgert mich vor allem deshalb, weil ich es bin.
+Ich weiß, wovon ich rede. Ich habe eingeheiratet. Seitdem sitze ich an Feiertagen mit Leuten am Tisch, die studiert haben und glauben, sie hätten die Weisheit mit dem Schöpflöffel gegessen. Gegen gescheite Leute habe ich nichts, ich bin selbst nicht auf den Kopf gefallen. Aber die beiden halten sich für was Besseres. Das sage nicht nur ich, das sagt die ganze Familie.
 
 In der Freizeit segle ich gern. Auf einem Boot lernt man zwei Dinge, die auch unterm Weihnachtsbaum gelten. Erstens: Wer den Sturm anschreit, hat trotzdem Sturm. Zweitens: Es ist eng, keiner kann weg, und irgendwer weiß immer besser, wie man anlegt.
 

@@ -113,20 +113,22 @@ Und dann ich, künftiger Verfasser der ZAHM-Formel:
 
 „Hör auf mit dem Scheiß.“
 
-Jetzt meldet sich ihr Mann. Das sei ja so was von primitiv, sagt er, und mit Arschlöchern wolle er nichts zu tun haben.
+Jetzt meldet sich ihr Mann. Das sei ja so was von primitiv, was wir da machen.
 
-Er hat es bei dem einen Satz belassen. Ich habe ein Buch daraus gemacht.
+„Mit Arschlöchern“, sage ich, „will ich nichts zu tun haben.“
+
+Dann habe ich ein ganzes Buch über sie geschrieben.
 
 Hier meine Auswertung:
 
 - **Z:** ausgelassen.
 - **A:** auch ausgelassen. Dabei hatte sie in einem Punkt recht: Es gab noch jemanden ohne Speck.
 - **H:** vorhanden. Im Ton noch Luft nach oben.
-- **M:** hat ihr Mann übernommen.
+- **M:** Fehlanzeige. Ich bin in die Verlängerung gegangen.
 
 Mit Formel hätte es so geklungen: „Stimmt, wir sind zu zweit. Stell sie doch in die Mitte. Und red bitte normal mit mir.“ Drei Sätze, und wir hätten beide Quiche gehabt.
 
-Bereue ich meinen Satz? Nein. Empfehle ich ihn? Auch nicht.
+Bereue ich meine Sätze? Nein. Empfehle ich sie? Auch nicht.
 
 ## Und wenn es nicht klappt?
 

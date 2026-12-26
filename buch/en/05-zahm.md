@@ -113,16 +113,18 @@ And then me, future author of the TAME formula:
 
 "Cut the crap."
 
-Now her husband weighs in. This is just primitive, he says, and he wants nothing to do with assholes.
+Now her husband weighs in. This is just primitive, he says, the way we're acting.
 
-He left it at one sentence. I got a book out of it.
+"I want nothing to do with assholes," I say.
+
+Then I went and wrote a whole book about them.
 
 Here's my scorecard:
 
 - **T:** skipped.
 - **A:** also skipped. And she had a point, too: there was somebody else at the table who didn't eat bacon.
 - **M:** present. Tone needs work.
-- **E:** handled by her husband.
+- **E:** missed it. I went into overtime.
 
 With the formula, it would have gone like this: "Right, that makes two of us. Let's put it in the middle. And please talk to me like a normal person." Three sentences, and we both would've had quiche.
 
