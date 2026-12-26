@@ -16,6 +16,9 @@ for l in T['sub']: sub+=f'<text x="800" y="{y}" font-size="64" font-weight="700"
 for l in T['tag']: sub+=f'<text x="800" y="{y}" font-size="{64 if lang=="en" else 54}" font-weight="{700 if lang=="en" else 500}" fill="#FFF6E5" text-anchor="middle">{l}</text>'; y+=(80 if lang=="en" else 70)
 flakes=''.join(f'<circle cx="{(i*i*137+i*211)%1600}" cy="{(i*509)%2500}" r="{5+i%4*3}" fill="#fff" opacity=".22"/>' for i in range(46))
 a = '' if autor.startswith('[') else html.escape(autor)
+# Der Kaktus sagt etwas (Spruch kommt auch im Buch vor)
+spruch = {'de':['Ich sag','ja nur.'],'en':['I’m just','saying.']}[lang]
+extra = '<g><path d="M1085 1390 L1000 1545 L1195 1400 z" fill="#FFF6E5"/><rect x="1030" y="1150" width="460" height="270" rx="70" fill="#FFF6E5"/>'+''.join(f'<text x="1260" y="{1268+k*96}" font-size="88" font-weight="800" fill="#14251D" text-anchor="middle">{w}</text>' for k,w in enumerate(spruch))+'</g>'
 svg=f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 2560" width="1600" height="2560" font-family="Inter, sans-serif">
 <rect width="1600" height="2560" fill="#A3182B"/>{flakes}
 <g id="kaktus" transform="translate(120 420) scale(.85)">
@@ -34,6 +37,6 @@ svg=f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 2560" width="1
  <rect x="600" y="2085" width="400" height="92" rx="10" fill="#FFF6E5"/><text x="800" y="2148" font-size="50" font-weight="800" fill="#14251D" text-anchor="middle">{T["name"]}</text>
 </g>
 {title}{sub}
-<g transform="rotate(-10 1330 1560)"><circle cx="1330" cy="1560" r="160" fill="#FFD23F"/><text x="1330" y="1570" font-size="130" font-weight="900" fill="#14251D" text-anchor="middle">{14 if lang=="de" else 17}</text><text x="1330" y="1630" font-size="44" font-weight="800" fill="#14251D" text-anchor="middle">{'Karikaturen' if lang=='de' else 'cartoons'}</text></g>
+{extra}
 <text x="800" y="2480" font-size="76" font-weight="700" fill="#FFF6E5" text-anchor="middle">{a}</text></svg>'''
 open(out,'w').write(svg)
