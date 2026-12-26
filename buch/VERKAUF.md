@@ -61,7 +61,7 @@ Weihnachten 2026 ist vorbei. Sinnvoll: jetzt hochladen und mit echten Lesern tes
 > - Wenn einer ausflippt: was in ihm passiert, was in dir passiert und was dann hilft
 > - Die ZAHM-Formel: vier Schritte in zwanzig Sekunden
 > - Wie du dein Gesicht wahrst, auch wenn dir die Ohren glühen
-> - Acht Minenfelder von Politik bis Erbe, mit fertigen Antworten
+> - Acht Minenfelder von Politik bis Spülmaschine, mit fertigen Antworten
 > - Zwölf Sätze für alle Fälle, ein Logbuch und eine Notfallkarte fürs Klo
 > - Und der peinliche Test: Bist vielleicht du das Arschloch?
 >
@@ -78,7 +78,7 @@ Weihnachten 2026 ist vorbei. Sinnvoll: jetzt hochladen und mit echten Lesern tes
 > - When somebody blows up: what happens in them, what happens in you, and what helps
 > - The TAME formula: four steps, twenty seconds
 > - How to save face even when your ears are burning
-> - Eight minefields, from politics to inheritance, with ready-made answers
+> - Eight minefields, from politics to the dishwasher, with ready-made answers
 > - Twelve lines for every occasion, a logbook, and an emergency card for the bathroom
 > - And the awkward test: Are you the asshole?
 >

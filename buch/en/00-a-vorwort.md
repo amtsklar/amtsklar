@@ -4,7 +4,7 @@ So you know who's talking. This one really happened. All I've disguised is the f
 
 I married in. In our family, the holidays rotate, and every time it's somebody else's turn to host. The Christmas in question, we're at an aunt's house. Also invited: two people who think they're better than everybody else. That's not just me talking. The whole family says so. Minus two.
 
-There are two quiches on the table, one with bacon, one with feta and olives. I don't eat bacon. People know that, so somebody puts the feta one right in front of me. The holiday should have ended right there.
+There are two quiches on the table, one with bacon, one with feta and olives. I don't eat bacon. People know that, so somebody puts the feta one right in front of me. That should have been the end of it.
 
 Then one of the two comes along, picks it up, and puts it somewhere else.
 
@@ -12,7 +12,7 @@ Then one of the two comes along, picks it up, and puts it somewhere else.
 
 "You're not the only one here! You're not the only one who doesn't eat bacon!"
 
-She's not even wrong. But she says it like she's looking down from a balcony, and what it means is: Shut your mouth, you don't get a say here.
+She's not even wrong. But she says it like she's looking down from a balcony, and what it means is: Pipe down, nobody asked you.
 
 My wife tells her there's a nicer way to put that. We're not in grade school.
 

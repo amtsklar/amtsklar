@@ -52,7 +52,7 @@ It means five hundred dollars.
 
 "I thought we said no gifts," says Greg.
 
-That's why there's a number in your message. One per kid. Even Linda can't hear anything else in that.
+That's why there's a number in your message: one per kid. Linda will still hear nine.
 
 ## Meanwhile, in the Group Text
 

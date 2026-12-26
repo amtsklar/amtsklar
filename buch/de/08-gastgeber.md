@@ -130,7 +130,7 @@ Er schaut. Der Stuhl steht da wie ein Stuhl. Dann nimmt Peter ein Geschirrtuch v
 
 „Ich weiß“, sagt Peter. „Fragen wollt ich nicht.“ Nach einer Weile sagt er: „Hab ich geschmeckt.“
 
-Am neunten März werden es drei Jahre, dass Renate gestorben ist. Den Ehering trägt er noch. Gerda nimmt den Zettel vom Kühlschrank und legt ihn neben die Gläser. Ein Briefumschlag vom Finanzamt, hinten beschrieben. *Brühe heiß drüber, nicht warm. HEISS, Peter.*
+Am neunten März werden es drei Jahre, dass Renate gestorben ist. Gerda nimmt den Zettel vom Kühlschrank und legt ihn neben die Gläser. Ein Briefumschlag vom Finanzamt, hinten beschrieben. *Brühe heiß drüber, nicht warm. HEISS, Peter.*
 
 Gerda spült. Peter trocknet ab.
 

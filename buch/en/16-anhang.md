@@ -46,7 +46,8 @@
 - **Uncle Pete:** her brother. Always early. Owns jumper cables.
 - **Megan:** Pete's niece. Her dad is the one who got away.
 - **Josh, Eli, Greg:** Megan's husband, their son, and Josh's divorced brother.
-- **Cousin Barb:** makes the marshmallow thing.
+- **Carol:** Pete's wife. Maintains that socks aren't a gift.
+- **Cousin Barb:** makes the marshmallow thing. Drives the Kia.
 
 # Where to Get Help
 

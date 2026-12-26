@@ -56,7 +56,7 @@ Um elf fährt Jürgen heim. Hinter dem Ortsschild winkt ihn die Polizei heraus.
 
 „Die hab ich verschenkt“, sagt Jürgen.
 
-Darum steht in deiner Nachricht eine Zahl. Eins pro Kind. Darunter kann sich sogar Gerda nichts anderes vorstellen.
+Darum steht in deiner Nachricht eine Zahl. Eins pro Kind.
 
 ## „Wir schlafen im Hotel“
 

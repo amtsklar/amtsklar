@@ -12,7 +12,7 @@ Dabei bleibt es. Die zwei treffe ich jetzt mindestens zwei Jahre nicht. Nächste
 
 Und wenn den beiden das nicht passt, ist das ihr Problem, nicht unseres. Angeblich gibt es acht bis neun Milliarden Menschen. Nachgezählt habe ich nicht. Ich mag sie alle. Aber ich muss nicht mit jedem auskommen. Bei zweien habe ich es probiert.
 
-Ganz vorne in diesem Buch steht, ich möchte zu Weihnachten weiterhin eingeladen werden. Das stimmt auch. Von Hingehen steht da nichts. Dort vorne steht auch, dass man das Arschloch nicht loswird. Das stimmt ebenfalls. Aber man muss nicht mit ihm essen.
+Ganz vorne in diesem Buch steht, ich möchte zu Weihnachten weiterhin eingeladen werden. Das stimmt auch. Von Hingehen steht da nichts. Und dass man das Arschloch nicht loswird, stimmt ebenfalls. Aber man muss nicht mit ihm essen.
 
 Es geht ja nur um zwei Leute. Die anderen am Tisch können nichts dafür. Meine Frau hat zu mir gehalten, und irgendwer hat mir extra die Quiche ohne Speck hingestellt. Mit solchen Leuten kann man sich auch an einem anderen Tag treffen. Es gibt noch dreihundertzweiundsechzig.
 

@@ -74,7 +74,7 @@ Pick a quiet day like that yourself, and call instead of texting. Then put the h
 
 ## The Performance Review
 
-In a performance review, nobody ever writes that a person was unbearable. You write that they were "passionate." Everybody knows what it means, and nobody gets sued. I think every family needs this. Fill one out after the holiday, for your eyes only, and put it in a drawer.
+In a performance review, nobody ever writes that a person was unbearable. You write that they were "passionate." Everybody knows what it means, and nobody gets sued. Families should have this. Fill one out after the holiday, for your eyes only, and put it in a drawer.
 
 > **Annual Review: Uncle Pete**
 >

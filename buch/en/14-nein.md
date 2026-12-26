@@ -14,7 +14,7 @@ And if those two don't like it, that's their problem, not ours. There are eight 
 
 At the start of this book, I said I'd like to keep getting invited to Christmas. That's still true. I didn't say anything about going. I also told you that you can't get rid of the asshole. Also true. But you don't have to eat with him.
 
-Still, this is about two people. The rest of the table didn't do anything. My wife stuck up for me, and somebody made a point of putting the no-bacon quiche in front of me. You can always see those people on a different day.
+Still, this is about two people. The rest of the table didn't do anything. My wife stuck up for me, and somebody made a point of putting the feta one in front of me. You can always see those people on a different day.
 
 ## Before You Cancel
 
@@ -115,6 +115,6 @@ For a while there's nothing. Then a chair scrapes.
 
 Megan takes her hand off the oven door.
 
-He calls back at noon to check on it. He calls back at two. The third time, neither of them mentions the turkey for quite a while.
+He calls back at noon to check on it. He calls back at one. He calls back at two, and that time neither of them mentions the turkey for quite a while.
 
 He doesn't ask why today. She doesn't say.

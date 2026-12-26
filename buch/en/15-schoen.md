@@ -24,7 +24,7 @@ Maybe he'll be a man who talks too loud right to the end. But maybe he's also th
 
 And maybe nothing happens at all. The two from the quiche story have never once pleasantly surprised me. Some people don't change. I'd settle for quiche.
 
-On the drive home, I think: Man, those two have a lot to learn. It's a wonderful feeling, being above it all. You can check it on the speedometer. People who are truly above it all don't do ninety-five.
+On the drive home, I think: Man, those two have a lot to learn. It's a wonderful feeling, being above it all. People who really are above it all, of course, don't write a book about it.
 
 ## Your Goals for Next Year
 

@@ -67,7 +67,7 @@ It sounds unfair. *They* were mean, and *you're* supposed to go easy on them? No
 
 ![Two brothers stand on either side of a red car.](bilder/{L}/brueder.png)
 
-Easter Sunday. Josh, Megan's husband, has a new car. His older brother, Greg, walks around it in the driveway like a TSA agent.
+Easter Sunday, a few months after the Turkey Thing. Josh, Megan's husband, has a new car. His older brother, Greg, walks around it in the driveway like a TSA agent.
 
 **Greg** *(later, at the table, loudly)*: "Joshy's gotta have something to show off. The guy couldn't even fix a bike."
 

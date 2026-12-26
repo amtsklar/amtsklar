@@ -68,7 +68,7 @@ Dann ändert er sich eben nicht. Aber er wird auch nicht ewig da sein. Das ist k
 
 Vielleicht bleibt er bis zum Schluss ein Mann, der zu laut redet. Vielleicht ist er auch der Einzige, der noch weiß, wie dein Großvater gelacht hat. Frag ihn danach.
 
-Meine zwei von der Quiche haben mich bis heute kein einziges Mal positiv überrascht.
+So weit die versöhnliche Fassung. Meine zwei von der Quiche haben mich bis heute kein einziges Mal positiv überrascht.
 
 Auf der Heimfahrt habe ich mir gedacht: Mensch. Die haben noch viel zu lernen im Leben. Das ist ein herrliches Gefühl, so ganz über den Dingen. Wer wirklich drübersteht, schreibt darüber natürlich kein Buch.
 
