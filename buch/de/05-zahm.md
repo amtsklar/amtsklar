@@ -99,15 +99,17 @@ Dreimal reicht. Danach redest du nicht mehr, du **bewegst** dich. Wer weitermach
 
 Damit du nicht glaubst, hier schreibt ein Heiliger. Diese Geschichte ist passiert. Verkleidet habe ich nur das Essen und die Beteiligten.
 
-Weihnachten bei der Familie meiner Frau. Auf dem Tisch stehen zwei Quiches, eine mit Speck, eine mit Schafskäse und Oliven. Speck esse ich nicht. Die mit Schafskäse steht genau vor mir. Es gibt also doch einen Gott.
+Die Feste gehen bei uns reihum, jedes Mal ist eine andere Familie dran. Dieses Weihnachten sind es die zwei, die sich für was Besseres halten. Auf dem Tisch stehen zwei Quiches, eine mit Speck, eine mit Schafskäse und Oliven. Speck esse ich nicht. Das weiß man, und darum stellt mir jemand die mit Schafskäse extra hin. Es gibt also doch einen Gott.
 
-Da kommt eine Verwandte, nimmt sie und trägt sie ans andere Ende vom Tisch.
+Dann kommt die Gastgeberin, nimmt sie und stellt sie woandershin.
 
-„Die ist doch für mich gedacht“, sage ich. „Die andere ess ich ja nicht.“
+„Ich glaub, die ist für mich“, sage ich. „Darum steht sie ja da.“
 
-„Du bist hier nicht allein!“, fährt sie mich an. „Andere essen das auch nicht!“
+„Du bist hier nicht allein! Andere essen das auch!“
 
-Meine Frau sagt, das gehe auch in einem anderen Ton. Wir seien ja keine Schuljungen.
+Der Satz ist nicht einmal falsch. Aber der Ton kommt von ganz oben und heißt: Halt den Mund, du hast hier nichts zu melden.
+
+Meine Frau sagt, das gehe auch schöner. Wir seien ja keine Schuljungen.
 
 Und dann ich, künftiger Verfasser der ZAHM-Formel:
 
@@ -115,24 +117,28 @@ Und dann ich, künftiger Verfasser der ZAHM-Formel:
 
 Jetzt mischt sich ihr Mann ein und verteidigt sie. Ich säße ja nur da und ließe mich bewirten.
 
-Fürs Protokoll: Ich hatte Teller hingetragen, Teller abgeräumt und bei den Getränken geholfen. Nur dagesessen hatte einer. Er.
+Fürs Protokoll: Zu Ostern, bei meinen Schwiegereltern, habe ich freiwillig die kompletten Getränke gemacht. Wein, Bier, Gläser hin, Gläser weg, und abgeräumt habe ich auch. Heute bin ich eingeladen. Eingeladene sitzen. Das ist das Konzept.
 
-„Das ist so was von primitiv, was ihr da macht“, sage ich. „Mit Arschlöchern will ich nichts zu tun haben.“
+Sie grinst mir ins Gesicht. Es gibt ein Grinsen, bei dem man versteht, warum Boxen eine Sportart ist.
+
+„Ihr seid so was von primitiv“, sage ich. „Mit Arschlöchern will ich nichts zu tun haben.“
 
 Dann habe ich ein ganzes Buch über sie geschrieben.
 
 Hier meine Auswertung:
 
 - **Z:** ausgelassen.
-- **A:** auch ausgelassen. Dabei hatte sie in einem Punkt recht: Es gab noch jemanden ohne Speck.
+- **A:** auch ausgelassen. Dabei stimmte es ja, es gab noch jemanden ohne Speck.
 - **H:** vorhanden. Im Ton noch Luft nach oben.
 - **M:** Fehlanzeige. Ich bin in die Verlängerung gegangen.
 
-Und merk dir den Trick mit dem Bewirten, bei uns kommt er jedes Mal. Eben ging es noch um ihren Ton. Einen Satz später geht es darum, ob ich faul bin. Der Spieß ist umgedreht, und wer jetzt seine Teller aufzählt, hat schon verloren. (Ich weiß. Ich hab sie gerade aufgezählt.) Besser: „Darüber können wir gern reden. Gerade ging es um den Ton.“
+Und merk dir den Trick mit dem Bewirten. Eben ging es noch um ihren Ton. Einen Satz später geht es darum, ob ich faul bin. Der Spieß ist umgedreht, und wer jetzt seine Weingläser aufzählt, hat schon verloren. (Ich weiß. Ich hab sie gerade aufgezählt.) Besser: „Darüber können wir gern reden. Gerade ging es um den Ton.“
 
 Mit Formel hätte schon der Anfang anders geklungen: „Stimmt, wir sind zu zweit. Stell sie doch in die Mitte. Und red bitte normal mit mir.“ Drei Sätze, und wir hätten beide Quiche gehabt.
 
 Bereue ich meine Sätze? Nein. Empfehle ich sie? Auch nicht.
+
+Es trifft übrigens nicht nur mich. Bei jedem Fest ist irgendwer dran. Freunde kann man sich aussuchen, die Verwandtschaft leider Gottes nicht. Aber ob man beim nächsten Mal wieder hingeht, das kann man sich aussuchen. Dazu kommen wir in Kapitel 14.
 
 ## Und wenn es nicht klappt?
 

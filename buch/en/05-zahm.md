@@ -99,40 +99,46 @@ Three times is enough. After that you don't talk anymore, you **move**. If he ke
 
 In case you think a saint is writing this. This one really happened. All I've disguised is the food and the people.
 
-Christmas with my wife's family. There are two quiches on the table, one with bacon, one with feta and olives. I don't eat bacon. The feta one is sitting right in front of me. There is a God.
+In our family, the holidays rotate. Every time, it's somebody else's turn to host. This Christmas, it's the two who think they're better than everybody else. There are two quiches on the table, one with bacon, one with feta and olives. I don't eat bacon. People know that, so somebody puts the feta one right in front of me. There is a God.
 
-Then one of the relatives comes along, picks it up, and carries it to the far end of the table.
+Then the hostess comes along, picks it up, and puts it somewhere else.
 
-"I think that one's meant for me," I say. "I don't eat the other one."
+"I think that one's for me," I say. "That's why it was here."
 
-"You're not the only one here!" she snaps. "Other people don't eat it, either!"
+"You're not the only one here! Other people eat that, too!"
 
-My wife says there's a nicer way to say that. We're not in grade school.
+She's not even wrong. But the tone comes from way up high, and what it says is: Shut your mouth, you don't get a say here.
+
+My wife says there's a nicer way to put that. We're not in grade school.
 
 And then me, future author of the TAME formula:
 
 "Cut the crap."
 
-Now her husband jumps in to defend her. All I ever do, he says, is sit there and get waited on.
+Now her husband jumps in to defend her. All I do, he says, is sit there and get waited on.
 
-For the record: I had carried plates in, carried plates out, and helped with the drinks. Only one person had been just sitting there. Him.
+For the record: at Easter, at my in-laws', I volunteered to handle all the drinks. Wine, beer, glasses in, glasses out, and I cleared the table, too. Today I'm a guest. Guests sit. That's the concept.
 
-"This is so primitive, what you two are doing," I say. "I want nothing to do with assholes."
+She grins right in my face. There's a kind of grin that makes you understand why boxing is a sport.
+
+"You two are so primitive," I say. "I want nothing to do with assholes."
 
 Then I went and wrote a whole book about them.
 
 Here's my scorecard:
 
 - **T:** skipped.
-- **A:** also skipped. And she had a point, too: there was somebody else at the table who didn't eat bacon.
+- **A:** also skipped. And it was true, too: there was somebody else at the table who didn't eat bacon.
 - **M:** present. Tone needs work.
 - **E:** missed it. I went into overtime.
 
-And remember that move with the getting waited on. In our family, it shows up every time. A second ago, we were talking about her tone. One sentence later, we're talking about whether I'm lazy. The tables have been turned, and if you start listing your plates now, you've already lost. (I know. I just listed mine.) Better: "Happy to talk about that. Right now we were talking about the tone."
+And remember that move with the getting waited on. A second ago, we were talking about her tone. One sentence later, we're talking about whether I'm lazy. The tables have been turned, and if you start listing your wineglasses now, you've already lost. (I know. I just listed mine.) Better: "Happy to talk about that. Right now we were talking about the tone."
 
 With the formula, even the beginning would have sounded different: "Right, that makes two of us. Let's put it in the middle. And please talk to me like a normal person." Three sentences, and we both would've had quiche.
 
 Do I regret what I said? No. Do I recommend it? Also no.
+
+It's not just me, by the way. Every holiday, it's somebody's turn. You can pick your friends, but God help you, you can't pick your relatives. What you can pick is whether you show up next time. We'll get to that in Chapter 14.
 
 ## What If It Doesn't Work?
 
