@@ -88,3 +88,33 @@ Um sechs klingelt ihre Nachbarin, die auch allein ist, mit einem Kuchen, der in 
 Einsam sein kann man auch zwischen zwölf Verwandten.
 
 Wenn du allein feierst, plan es wie einen Besuch bei jemandem, den du magst: ein gutes Essen, etwas Schönes zum Anschauen, einmal hinaus an die Luft, ein fest verabredeter Anruf. Viele Kirchengemeinden und Vereine machen offene Feste oder suchen Helfer. Und wenn der Abend schwer wird: Die Telefonseelsorge ist auch dann da, wenn „nichts Schlimmes“ ist.
+
+## Der Stuhl: Im März
+
+An einem Dienstag im März klingelt bei Peter das Telefon. Er hat heute noch mit niemandem gesprochen.
+
+„Ich steh in der Küche“, sagt Lena. „Die Kartoffeln sind durch. Wie heiß muss die Brühe sein?“
+
+„Welche Kartoffeln?“
+
+„Ich mach Kartoffelsalat.“
+
+„Im März?“
+
+„Im März.“
+
+Lange nichts. Dann hört sie, wie ein Stuhl gerückt wird.
+
+„Hast du sie schon geschnitten?“
+
+„Ja.“
+
+„Dann bist du zu spät dran. Die muss sofort drüber. Kochst du die gerade? Ich hör nichts kochen.“
+
+Sie hält das Telefon über den Topf.
+
+„Gut“, sagt Peter. „Jetzt drüber. Alles. Und nicht rühren wie ein Betonmischer, die zerfallen dir.“
+
+Er bleibt dran, bis die Schüssel voll ist. Es dauert vierzig Minuten, und über den Kartoffelsalat reden sie davon vielleicht zehn.
+
+Er fragt nicht, warum heute. Sie sagt es auch nicht.

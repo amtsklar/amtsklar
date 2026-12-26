@@ -4,7 +4,7 @@ You chose your friends because you fit together. And when you stop fitting, you 
 
 So why do they do what they do? Usually it isn't malice so much as something they're protecting.
 
-**Two warnings before you read on:** You can't see inside anyone's head. These are possibilities, not diagnoses. And: understanding isn't excusing. You understand why a wasp stings. You still don't hold out your arm.
+**Two warnings before you read on:** You can't see inside anyone's head. These are possibilities, not diagnoses. And: understanding isn't excusing. You understand why a wasp stings.
 
 ## 1. Ego: Big and Thin-Skinned
 
@@ -14,7 +14,7 @@ Back in the nineties, researchers went through the studies on aggression and cam
 
 **How to spot it:** He can laugh at anything except himself.
 
-**What helps:** Don't poke it in front of an audience. You don't have to flatter him. You just have to stop proving him wrong in front of everyone. Let him be wrong about the capital of Australia. Australia can take it.
+**What helps:** Don't poke it in front of an audience. You don't have to flatter him. You just have to stop proving him wrong in front of everyone.
 
 ## 2. Envy: It Starts Close to Home
 

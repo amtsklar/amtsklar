@@ -62,7 +62,7 @@ Dreh es einmal um. Gib Jürgen einen Stau. Und frag dich bei dir selbst nicht, w
 
 ## „So bin ich halt“
 
-Nein. So **machst** du halt. Eine Schuhgröße hat man. Unterbrechen tut man.
+Nein. So **machst** du halt.
 
 ## Falls dir jemand dieses Buch geschenkt hat
 
@@ -84,7 +84,7 @@ Eine Ausnahme gibt es: Kommt es von jemandem, der dich seit Jahren kleinmacht, d
 
 ## Der Stuhl: Im Januar
 
-*(Direkt hierhergeblättert? Diese Geschichte beginnt auf der ersten Seite, mit einem Stuhl. Lies sie von dort.)*
+*(Neu hier? Die Geschichte beginnt auf der ersten Seite.)*
 
 Im Januar klingelt bei Lena das Telefon. Kein Fernseher im Hintergrund.
 

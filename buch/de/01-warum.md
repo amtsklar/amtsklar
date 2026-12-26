@@ -22,7 +22,7 @@ Man kann das auch umgekehrt lesen: Die Mehrheit meldet keinen Streit. Frag dort 
 
 **5. Alte Rollen.** Du bist 43, führst ein Team und zahlst einen Kredit ab. Dann gehst du durch die Haustür deiner Eltern und bist innerhalb von neun Sekunden vierzehn.
 
-**6. Seltenheit.** Wer sich nur zwei-, dreimal im Jahr sieht, kennt den anderen in einer veralteten Version. Tante Gerda redet mit der Person, die du 2014 warst. Und du mit der Gerda von damals.
+**6. Seltenheit.** Wer sich nur zwei-, dreimal im Jahr sieht, kennt den anderen in einer veralteten Version. Tante Gerda redet mit der Person, die du 2014 warst.
 
 Jede dieser Zutaten ist für sich harmlos, aber einzeln werden sie nie serviert.
 
@@ -62,7 +62,7 @@ Im November schreibt Gerda in den Familienchat: *Heiligabend wie immer bei mir?*
 
 Vier Stunden lang antwortet niemand. Man sieht nur, wer es gelesen hat. Alle haben es gelesen.
 
-Peters Mantel hängt noch immer in Gerdas Garderobe. Er hat sich im Januar lieber einen neuen gekauft. Der Stuhl steht in der Ecke des Esszimmers, weil er seit damals wackelt, und Gerda stapelt Zeitungen darauf, damit sich keiner hinsetzt. Lena ist seine Nichte. Ihr Vater ist der dritte von den Geschwistern und verbringt Weihnachten auf Teneriffa. Der Mann weiß, was er tut. Nichte und Onkel haben seither nicht miteinander gesprochen. Zu Peters Geburtstag hat Lena geschrieben. Er hat einen Daumen geschickt.
+Peters Mantel hängt noch immer in Gerdas Garderobe. Er hat sich im Januar lieber einen neuen gekauft. Der Stuhl steht in der Ecke des Esszimmers, weil er seit damals wackelt, und Gerda stapelt Zeitungen darauf, damit sich keiner hinsetzt. Mit Lena, seiner Nichte, hat er seither nicht gesprochen. Zu seinem Geburtstag hat sie ihm geschrieben. Er hat einen Daumen geschickt. Vermitteln könnte Lenas Vater, der dritte von den Geschwistern. Aber der verbringt Weihnachten auf Teneriffa. Der Mann weiß, was er tut.
 
 Um 17.40 Uhr schreibt Jürgen, der Bruder von Lenas Mann, der seit seiner Scheidung immer mitkommt: *Passt.*
 

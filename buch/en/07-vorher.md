@@ -18,9 +18,9 @@ One more word on question 1, from the stock market. An option is the right to do
 
 Fuzzy expectations are the best fuel for a fight. So send a short message while everyone is still sober:
 
-> Looking forward to Thanksgiving! We'll get there at noon and head out at five. We're bringing dessert and drinks. For Christmas, let's do gifts for the kids only, one per kid.
+> Looking forward to Thanksgiving! We'll get there at noon and head out at five. We're bringing dessert and drinks. For Christmas, how about gifts for the kids only, one per kid?
 
-Notice what's missing: an apology, an explanation, and the question of whether that works for everyone.
+Notice what's missing: an apology and an explanation. The gifts are a question, because they're everybody's business. When you leave is not.
 
 **Sleep somewhere else if you can.** A hotel room costs money. Lying on an air mattress next to the furnace at midnight, winning the dinner argument in your head, costs more. The line for this: "We got a hotel, so everyone has more room."
 
@@ -58,7 +58,7 @@ Notice what's missing: an apology, an explanation, and the question of whether t
 
 **Pete:** How do I take it off
 
-Forty-one messages, and nobody's in charge of the potatoes. In hiring, you learn this early: a job that belongs to everybody is a vacancy. So don't ask the group who's bringing what. Send a list with names on it, and leave Greg the chips.
+Forty-one messages, and the potatoes are still an open position. So don't ask the group who's bringing what. Send a list with names on it, and leave Greg the chips.
 
 ## Two Weeks Out: Find Your Allies
 
@@ -103,7 +103,7 @@ Three-day visits are where good intentions go to die. A few rules from people wh
 
 ## The Driveway: The Night Before
 
-Wednesday, almost dark. Linda is on her knees in the driveway with a bucket of sidewalk chalk.
+Back up one day. It's the Wednesday before Thanksgiving, almost dark. Linda is on her knees in the driveway with a bucket of sidewalk chalk.
 
 She's thought it through. KIA goes up by the garage, with STRAIGHT underlined twice. Then the minivan. Then GREG, with a line around the lawn and an X through the lawn. And down at the end, right by the street, where nobody can get behind him, she writes PETE. She makes that one bigger than the others. She draws an arrow next to it, pointing out.
 
@@ -147,7 +147,7 @@ The other four fixes are quicker. **The time:** lunch instead of dinner. **The a
 
 ## The Day Of
 
-- Eat something before you leave. On an empty stomach, everybody is a difficult relative.
+- Eat something before you leave.
 - Park where nobody can block you in. This is the most important practical advice in this book, and Uncle Pete paid full price for it.
 - Sit in the car for two minutes. Read your note. Then go in and hug the people you like first.
 

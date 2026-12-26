@@ -16,7 +16,7 @@ Which leaves the fights nobody polls about. Who's hosting. Who hosted last time.
 
 **1. Expectation.** No other time of year comes with its own genre of music telling us how to feel. On a Tuesday in February, a grumpy father is a grumpy father. Next to a Christmas tree, he's a scandal.
 
-**2. Close quarters.** Ten people, one bathroom, and a thermostat set to seventy-eight by the only person wearing a cardigan. Somebody turns it down to seventy. Ten minutes later it's at seventy-nine, with interest. By four o'clock, three different people have gone to "look at the family photos" in that hallway, your brother-in-law is eating his pie on the back steps in a T-shirt, and the cardigan announces that there's a draft. An entire war has been fought, and nobody has said a word about it. They'll say it later, about something else.
+**2. Close quarters.** Ten people, one bathroom, and a thermostat set to seventy-eight by the only person wearing a cardigan. Somebody turns it down to seventy. Ten minutes later it's at seventy-nine, with interest. By four o'clock, three different people have gone to "look at the family photos" in that hallway, your brother-in-law is eating his pie on the back steps in a T-shirt, and the cardigan announces that there's a draft. An entire war has been fought without a word. They'll say it later, about something else.
 
 **3. Exhaustion.** You flew in on the busiest travel day of the year with a toddler and a connection in Charlotte. Now you're supposed to glow.
 
@@ -24,7 +24,7 @@ Which leaves the fights nobody polls about. Who's hosting. Who hosted last time.
 
 **5. Old roles.** You're 43, you run a team, you have a mortgage. Then you walk through your parents' front door, and within nine seconds you're fourteen.
 
-**6. Rarity.** If you see each other two or three times a year, you only know an outdated version of each other. Aunt Linda is talking to the person you were in 2014. And you're talking to 2014 Linda.
+**6. Rarity.** If you see each other two or three times a year, you only know an outdated version of each other. Aunt Linda is talking to the person you were in 2014.
 
 None of these is terrible by itself, but nobody ever serves just one.
 

@@ -36,9 +36,7 @@ Ganz unten liegt **Scham.** Wer sich bloßgestellt fühlt, will verschwinden. Un
 
 **Wenn die Reaktion größer ist als der Anlass, geht es selten um den Anlass.**
 
-Den Chef schreit er nicht an. Die Kassiererin auch nicht, nur euch.
-
-Der Chef kann kündigen. Eine Familie, so hofft er, kann das nicht. Fühl dich trotzdem nicht geehrt. Wer sich beim Chef beherrschen kann, **kann** sich beherrschen. Merk dir das für den Moment, in dem jemand sagt: „Ich bin halt so.“
+Den Chef schreit er übrigens nicht an. Wer sich beim Chef beherrschen kann, **kann** sich beherrschen. Merk dir das für den Moment, in dem jemand sagt: „Ich bin halt so.“
 
 ## In dir: Dein Alarm geht mit los
 
@@ -71,12 +69,7 @@ Der gute Satz fällt dir deshalb erst unter der Dusche ein. Da hat die Professor
 4. **Platz lassen.** Nicht in den Weg stellen, nicht am Arm nehmen, nicht nachlaufen. (Hat er getrunken und den Autoschlüssel in der Hand, bietet ihm jemand, den er mag, ein Taxi oder das Sofa an. Fährt er trotzdem, ruft ihr die Polizei.)
 5. **Nie sagen:** „Beruhig dich!“ Darauf hat noch nie jemand geantwortet: „Stimmt, danke.“
 
-**Bei dir:**
-
-1. **Füße.** Spür beide auf dem Boden.
-2. **Ausatmen,** länger als einatmen. Dreimal.
-3. **Benennen:** *Das ist mein Alarm. Brennt es wirklich, oder ist er nur laut?*
-4. **Raus, wenn du merkst, dass der böse Satz schon auf der Zunge liegt.** Das Klo ist der einzige Raum, in den dir keiner nachkommt. Außer Kindern.
+**Bei dir** reichen drei Dinge: beide Füße auf den Boden, dreimal länger aus- als einatmen und die Frage, ob es wirklich brennt oder nur laut ist. Liegt der böse Satz schon auf der Zunge, geh aufs Klo. Das ist der einzige Raum, in den dir keiner nachkommt, es sei denn, du hast Kinder.
 
 Und wenn es doch brennt, wenn also jemand droht, wirft, schlägt, dir den Weg versperrt oder du Angst vor ihm hast: Dann gilt dein Alarm. Bring dich und die Kinder in Sicherheit und hol Hilfe. Kapitel 14 und die Nummern am Ende sind dafür da.
 
@@ -111,13 +104,11 @@ Du liegst im Bett und spielst die Szene noch einmal durch. Diesmal sagst du den 
 
 Fühlt sich an wie Verarbeiten. Aber wer grübelt, wird danach schneller bei Kleinigkeiten wütend.[^gruebeln] Die Kleinigkeit ist am nächsten Morgen dein Partner, der die falschen Brötchen geholt hat.
 
-Besser: Schreib es einmal auf und leg den Zettel weg. Erzähl es einer Person, nicht sieben. (Außer es ging um Drohungen oder Gewalt. Dann erzähl es, bis dir jemand hilft.) Danach eine Serie, möglichst eine dumme.
+Besser: Schreib es einmal auf, leg den Zettel weg und erzähl es einer Person statt sieben. (Außer es ging um Drohungen oder Gewalt. Dann erzähl es, bis dir jemand hilft.)
 
 ## Und wenn du selbst der bist, der ausflippt?
 
-Dann kennst du das: Erst wird es heiß, dann laut, dann still. Und dann kommt die Scham.
-
-Such dir dein **Frühzeichen.** Fast jeder hat eines. Der Kiefer. Die heißen Ohren. Die Stimme, die eine Stufe höher rutscht. Der Satz „Jetzt reicht's aber“ im Kopf. An dieser Stelle hast du noch die Wahl, zehn Sekunden später kaum mehr.
+Dann such dir dein **Frühzeichen.** Fast jeder hat eines: der Kiefer, die heißen Ohren, die Stimme, die eine Stufe höher rutscht. An dieser Stelle hast du noch die Wahl, zehn Sekunden später kaum mehr.
 
 Sag dann laut: „Ich merk, ich werd gerade laut. Ich geh kurz raus und komm wieder.“ Der zweite Teil ist wichtig. Wer nur geht, lässt die anderen mit dem umgefallenen Stuhl allein.
 

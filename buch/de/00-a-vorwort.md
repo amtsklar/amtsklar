@@ -38,7 +38,7 @@ Seitdem weiß ich:
 
 > **Du wirst das Arschloch nicht los. Aber du kannst aufhören, es zu füttern.**
 
-Der Rest dieses Buches ist die Speisekarte.
+Der Rest dieses Buches handelt davon, wie man das durchhält, wenn er grinst.
 
 ## Und wer ist Noel Truce?
 
@@ -48,7 +48,7 @@ Ich. Es ist ein Künstlername, denn ich möchte zu Weihnachten weiterhin eingela
 
 Beruflich suche ich Leute aus. Man schaut sich einen Menschen an, redet mit ihm, denkt nach, und wenn es nicht passt, sagt man freundlich ab. In der Familie gibt es kein Vorstellungsgespräch. Niemand hat Onkel Peter gefragt, wo er sich in fünf Jahren sieht. Er sieht sich an deinem Tisch, am Kopfende.
 
-In der Freizeit segle ich. Auch da ist es eng, keiner kann weg, und irgendwer weiß immer besser, wie man anlegt. Und wer den Sturm anschreit, hat trotzdem Sturm.
+In der Freizeit segle ich. Auch da ist es eng, keiner kann weg, und irgendwer weiß immer besser, wie man anlegt.
 
 Aus beidem kommt meine Überzeugung, dass die meisten Menschen nicht böse sind. Sie sind müde, gekränkt, neidisch, unsicher oder hungrig. Angenehmer macht sie das nicht, aber berechenbarer.
 

@@ -87,4 +87,36 @@ At six, her neighbor rings the bell. She's alone tonight, too, and she's holding
 
 You can be plenty lonely sitting between twelve relatives.
 
-If you're celebrating alone, plan it like a visit with someone you like: a good meal, something great to watch, some time outside, one phone call that's already on the calendar. Many churches, community centers, and food banks host free holiday dinners or need volunteers. And if the evening gets heavy, you can call or text 988 even if "nothing terrible" happened.
+If you're celebrating alone, plan it like a visit with someone you like: a good meal, something great to watch, some time outside, one phone call that's already on the calendar. Many churches, community centers, and food banks host free holiday dinners or need volunteers. And if the night gets hard, you can call or text 988 even if "nothing terrible" happened.
+
+## The Driveway: In March
+
+On a Tuesday in March, Pete's phone rings. He hasn't talked to anybody yet today.
+
+"I'm in the kitchen," says Megan. "How long does it go if I do it at 325?"
+
+"How long does what go?"
+
+"I'm making a turkey."
+
+"It's March."
+
+"I know it's March."
+
+For a while there's nothing. Then she hears a chair scrape.
+
+"How many pounds?"
+
+"Twelve."
+
+"Three and a half hours. Get a thermometer in the thigh, I don't care what the little plastic thing says." She can hear him getting a pen. "What's it doing now?"
+
+"I'll look."
+
+"Don't *look*," says Pete. "Every time you look, you're cooking the kitchen."
+
+Megan takes her hand off the oven door.
+
+He calls back at noon to check on it. He calls back at two. The third time, neither of them mentions the turkey for quite a while.
+
+He doesn't ask why today. She doesn't say.

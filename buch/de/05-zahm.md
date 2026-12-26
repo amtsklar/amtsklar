@@ -35,7 +35,7 @@ Anerkennen heißt **nicht** zustimmen. Es heißt: zeigen, dass du gehört hast.
 
 Rede dabei wie du. Sobald du klingst wie eine Fortbildung, hast du verloren.
 
-Das fühlt sich falsch an, weil du gerade recht hast. Mach es trotzdem. Wer sich nicht gehört fühlt, wird lauter. Wer sich gehört fühlt, muss nicht mehr schreien.
+Das fühlt sich falsch an, weil du gerade recht hast. Mach es trotzdem. Wer sich nicht gehört fühlt, wird lauter.
 
 Wer erkennbar auf die andere Seite eingeht, gilt als angenehmerer Gesprächspartner und wirkt sogar überzeugender.[^offen] Recht haben allein überzeugt niemanden. Frag jeden, der schon einmal recht hatte.
 

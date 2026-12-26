@@ -38,7 +38,7 @@ So here's what I know now:
 
 > **You can't get rid of the asshole. But you can stop catering.**
 
-The rest of this book is the menu.
+The rest of this book is about how to stick to that while he's grinning.
 
 ## So Who's Noel Truce?
 
@@ -48,7 +48,7 @@ It's also what I'm after: a Christmas truce. There really was one. In December 1
 
 I work in hiring. You look at a person, you talk to them, you think it over, and if it isn't a fit, you send a friendly no. Families skip the interview. Nobody ever asked Uncle Pete where he sees himself in five years. He sees himself at your table, at the head of it.
 
-On weekends, I'd rather be sailing. Same problem, less gravy: it's cramped, nobody can leave, and somebody always knows a better way to dock. And yelling at the wind does nothing.
+On weekends, I'd rather be sailing. Same problem, less gravy: it's cramped, nobody can leave, and somebody always knows a better way to dock.
 
 Between the job and the water, I've come to believe that most people aren't mean. They're tired, hurt, envious, insecure, or hungry. That doesn't make them any more pleasant. But it does make them more predictable.
 

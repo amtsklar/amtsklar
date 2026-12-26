@@ -17,7 +17,7 @@ Viele machen deshalb vorher einen Bogen: In einer Umfrage von 2023 wollten 30 Pr
 - *Der Fernseher läuft, und alle regen sich auf:* „Ich schalt das jetzt aus. Ihr überlebt das.“
 - *„Ihr seid ja alle gleich“:* „Hier sitzt kein ‚ihr‘. Hier sitze nur ich.“
 - *Das Video im Familienchat:* Stumm schalten. Kein Kommentar, kein Daumen nach unten.
-- *„Und, wen hast du gewählt?“:* „Wahlgeheimnis. Gilt auch bei Gans.“
+- *„Und, wen hast du gewählt?“:* „Das ist geheim. Steht im Grundgesetz. Noch Rotkohl?“
 
 **Wenn die Formel nicht reicht.** Dafür brauchen wir einen anderen Onkel, sagen wir Dieter. Neben Dieter ist Peter ein Kurkonzert:
 
@@ -149,7 +149,7 @@ Fünfzehn Leute haben gelacht. Ich habe nach einer Antwort gesucht. Ich suche no
 
 Man muss dazu wissen: Meine Frau ist die Ruhigere von uns beiden. Sie sagt lange nichts. Sie lädt.
 
-Gefallen hat es mir trotzdem, sogar sehr. Wir sind seit sechzehn Jahren zusammen. Nachmachen bitte nur bei Leuten, die dich gernhaben. Bei Onkel Peter fliegt dafür ein Stuhl.
+Gefallen hat es mir trotzdem, sogar sehr. Wir sind seit sechzehn Jahren zusammen. Nachmachen bitte nur bei Leuten, die dich gernhaben. Bei Onkel Peter fällt dafür ein Stuhl um.
 
 ## Wenn andere streiten
 
@@ -215,4 +215,4 @@ Als er geht, hält Gerda ihm den alten Mantel hin. Er zieht ihn über den neuen.
 
 „Gut war er.“
 
-Erst im Auto fällt Lena auf, dass er zu dem anderen Satz nichts gesagt hat.
+Erst im Auto fällt Lena auf, dass er zu dem Satz über das Schreiben nichts mehr gesagt hat.

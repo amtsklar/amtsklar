@@ -64,7 +64,7 @@ Du sagst seit Jahren, was du brauchst. Keiner hört es. Also machst du es selbst
 
 Der Kreis reißt nur an einer Stelle: **Es muss einmal etwas wirklich nicht passieren.**
 
-Such dir dafür etwas, das man überlebt. Jürgen bringt die Getränke? Dann erinnerst du ihn einmal, und du kaufst keine Reserve. Kommt er ohne, dann gibt es Leitungswasser, und du sagst freundlich: „Die Getränke hat Jürgen.“ Kein Seufzen, kein Vortrag. Das Leitungswasser redet.
+Such dir dafür etwas, das man überlebt. Jürgen bringt die Getränke? Dann erinnerst du ihn einmal, und du kaufst keine Reserve. Kommt er ohne, dann gibt es Leitungswasser, und du sagst freundlich: „Die Getränke hat Jürgen.“ Kein Seufzen, kein Vortrag.
 
 **Mit dem Menschen, der mit dir wohnt,** redest du anders. Nicht am 24., sondern Anfang Dezember, im Sitzen: „Ich will, dass wir das Fest gemeinsam machen. Du übernimmst Einkauf und Abwasch, komplett, auch das Drandenken. Wenn dir das zu viel ist, machen wir ein kleineres Fest. Allein mach ich es nicht mehr.“
 
@@ -86,7 +86,7 @@ Du darfst nach zehn, zwanzig oder dreißig Jahren aufhören. Mach es schriftlich
 >
 > Die Dienstkleidung liegt gewaschen in der Küche. Die Soßenflecken sind von euch.
 
-Dann wird es still im Familienchat. Elf Leute haben das gelesen. Der Erste schreibt nach zwei Stunden, und zwar: „Und wer macht jetzt den Rotkohl?“ Antworte nicht. Du arbeitest dort nicht mehr.
+Dann wird es still im Familienchat. Elf Leute haben das gelesen. Der Erste schreibt nach zwei Stunden, und zwar: „Und wer macht jetzt den Rotkohl?“ Antworte nicht.
 
 Und falls sich gar keiner findet: Ein ruhiger Abend mit den Menschen, die du wirklich sehen willst, ist auch ein Fest.
 

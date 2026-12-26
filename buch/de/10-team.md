@@ -44,7 +44,7 @@ Gegen neun rutscht ihm dann doch etwas raus, über Kitas. Aber diesmal legt Mark
 
 „Papa.“
 
-Mehr sagt er nicht. Sandra hat ihren Mann selten so gut aussehend gefunden.
+Mehr sagt er nicht. Der Schwiegervater schaut in seine Suppe.
 
 ## „Lass doch gut sein“
 
@@ -69,27 +69,22 @@ Punkt 3 ist Gold wert. Viele Paare streiten auf der Heimfahrt nicht über die Sc
 
 ## Zu wem fahren wir?
 
-Gerecht wird es nie. Drei Modelle, die trotzdem funktionieren:
-
-- **Abwechseln:** gerade Jahre dort, ungerade Jahre hier. Der Vorteil: Man muss nie wieder verhandeln.
-- **Aufteilen:** Heiligabend hier, am zweiten Feiertag dort. Nur wenn die Strecke kurz ist. Sonst habt ihr am Ende das Kamener Kreuz länger gesehen als beide Mütter.
-- **Selbst einladen:** Dann fahren die anderen. Wie du danach die Küche überlebst, steht in Kapitel 9.
+Gerecht wird es nie, aber klar kann es sein. Gerade Jahre dort, ungerade Jahre hier, dann müsst ihr nie wieder verhandeln. Heiligabend hier und am zweiten Feiertag dort geht nur, wenn die Strecke kurz ist. Sonst habt ihr am Ende das Kamener Kreuz länger gesehen als beide Mütter.
 
 Entscheidet zuerst zu zweit, dann teilt es mit. „Wir haben entschieden“ ist ein kompletter Satz. „Stefan will nicht“ ist Verrat.
 
-## Mit dem Ex-Partner
+## Übergabe, 14 Uhr, vor der Haustür
 
-Der Feiertag gehört dem Kind, nicht der Rechnung zwischen euch. (Das gilt für Ex-Partner, die nur anstrengend sind. Wenn du oder dein Kind Angst habt, dann mach keine Übergabe allein. Beratungsstellen wissen, wie es sicher geht.)
+Der Ex steht da, das Kind steht da, und der Rucksack steht auch da. Jetzt wäre Gelegenheit für die Sache mit dem Unterhalt.
 
-- Regelt Übergabezeit und Ort **schriftlich** und früh. Weit weg vom Dezember ist man großzügiger.
-- Haltet Übergaben kurz und freundlich. „Hallo, hier ist der Rucksack, schöne Feiertage“ reicht.
-- Frag das Kind nicht aus. „War's schön?“ genügt. „Und, hat er wieder den ganzen Tag telefoniert?“ macht aus einem Kind einen Zeugen.
-- Sag deinem Kind, dass es sich auf den anderen Elternteil freuen darf. Das merkt es sich.
+Sag: „Hallo, hier ist der Rucksack, schöne Feiertage.“ Zeit und Ort habt ihr im Oktober schriftlich geklärt, da war Dezember noch weit weg und ihr wart großzügiger. Und wenn dein Kind zurückkommt, frag: „War's schön?“ Mehr nicht. „Und, hat er wieder den ganzen Tag telefoniert?“ macht aus einem Kind einen Zeugen.
+
+Sag ihm vorher, dass es sich auf den anderen Elternteil freuen darf. Das merkt es sich.
+
+(Das gilt für Ex-Partner, die nur anstrengend sind. Wenn du oder dein Kind Angst habt, dann mach keine Übergabe allein. Beratungsstellen wissen, wie es sicher geht.)
 
 ## Neue im Rudel
 
 Wenn jemand neu dazukommt, ob als neuer Partner, Stiefkind oder Freundin der Tochter: Gib ihm vorab drei Informationen (wer ist wer, was ist das heikle Thema, wo ist das Klo) und eine Aufgabe. Das ist wie am ersten Arbeitstag: Alle sind nett, und keiner sagt dir, wo du sitzt. Mit einem Stapel Teller in der Hand gehörst du sofort dazu.
 
 Übertreib es aber nicht gleich. Wir hatten einmal einen, der hat den Arbeitsvertrag unterschrieben und die komplette Ausstattung bekommen: Arbeitskleidung, nagelneue Schuhe, Helm, Kappe, Regenschirm, Sonnenbrille. Am nächsten Tag war er weg. Handy tot, das Bett in der Unterkunft unberührt. Vermutlich saß er noch am selben Abend im Zug nach Hause, für jedes Wetter gerüstet. Wir haben ihn nie wieder gesehen. Den Regenschirm auch nicht.
-
-Und bitte kein Verhör zur Begrüßung. Das übernimmt Art Nummer 3 schon früh genug.

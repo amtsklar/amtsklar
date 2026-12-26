@@ -12,16 +12,39 @@ A child gets to decide who they hug. Even if someone brought presents. They're g
 
 If your child suddenly steers clear of one particular person, ask about it later, when it's quiet. If they tell you something, believe them, don't quiz them, and keep them away from that person. Then call the Childhelp hotline. The number is in the back. You can also call if your child says nothing and you still have a bad feeling.
 
-## Needs Before Schedule
+## Thanksgiving, from Three Feet Up
 
-- **Food when they're hungry.** If dinner's called for two, make them a sandwich at two. You know when dinner's going to be.
-- **A place to retreat.** A room, a blanket, an audiobook. Also suitable for introverted adults.
-- **Outside.** Half an hour, whatever the weather.
-- **An end.** "The kids are exhausted" is the best exit line there is. Use it while they're small.
+*As told by Chloe, age five, to a grown-up with a pen.*
 
-## Gifts Without the Meltdown
+> **11:00.** The parade is on. A giant dog flies past a building. This is the best part, and it's over before anybody gets here.
+>
+> **12:30.** I have to wear the tights.
+>
+> **1:00.** A lady says look how big you are. I don't know this lady. She says she used to change my diaper. I don't have anything to say to that.
+>
+> **2:00.** Dinner is at two.
+>
+> **2:30.** Dinner is not at two. I can't have a snack, because dinner is any minute.
+>
+> **3:30.** Any minute.
+>
+> **3:45.** My cousin has a tablet. He says I can watch him play it.
+>
+> **4:15.** Mom and Grandma are talking very quietly in the kitchen. I like it better when they're loud.
+>
+> **5:00.** Dinner! First everybody has to say what they're thankful for. There are eleven people. I say Goldfish. I meant the crackers. Everybody says aww.
+>
+> **5:20.** The gravy touched the corn.
+>
+> **5:25.** I'm under the table. It's nice down here. Uncle Rob doesn't have his shoes on. I'm not going to tell.
+>
+> **5:40.** Everybody says I'm overtired. I'm not overtired. I'm crying because of the corn.
 
-One at a time, with breaks. Talk beforehand about what to say if you don't like something: "Thank you for thinking of me." And if you still get the honest "I already have that," laugh. You thought the same thing about the scented candle.
+It isn't the corn. Chloe needed a sandwich at two, half an hour outside, and a room with a blanket and an audiobook in it. If dinner's called for two, feed the kids at two. You know when dinner's going to be.
+
+Gifts work the same way, so practice beforehand: "Thank you for thinking of me." If you still get an honest "I already have that," laugh. You thought the same thing about the scented candle.
+
+And around six, you say, "The kids are exhausted." It's the best exit line there is. Use it while they're small.
 
 ## When the Grown-Ups Fight
 

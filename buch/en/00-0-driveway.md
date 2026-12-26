@@ -20,10 +20,10 @@ Eli, the youngest, was five, and he asked the only sensible question of the day.
 
 "Does Uncle Pete live in the driveway now?"
 
-It took eleven minutes. Then Greg stood up without a word, collected three sets of keys, and went outside to play Tetris. Nobody waved.
+It took eleven minutes. Then Greg stood up without a word, collected three sets of keys, and went outside to play Tetris.
 
-Megan, Pete's niece, was still holding the carving knife. It was her turkey that had started it.
+Megan, Pete's niece, had cooked the turkey. It was the turkey that had started it.
 
-So why does a grown man walk out on a turkey? What could Megan have done differently, and what could Pete? And how do you sit down at that table again a year later, when everybody can see the driveway from their chair?
+So why does a grown man walk out on a turkey? And how do you sit down at that table again a year later, when everybody can see the driveway from their chair?
 
 That's what this book is about, along with parking.

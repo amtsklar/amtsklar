@@ -69,7 +69,7 @@ A few days later, pick a quiet moment and call. Don't text, call. Three question
 2. "What was the worst part for you?"
 3. "What do we do differently next time?"
 
-One agreement is enough. Nobody works through thirty years in one phone call.
+One agreement is enough. Thirty years won't fit into one phone call.
 
 ## Debriefing Yourself
 
@@ -99,6 +99,6 @@ In a performance review, nobody ever writes that a person was unbearable. You wr
 >
 > **Goals for next year:** Street parking.
 >
-> **Overall:** Meets expectations. That's the problem.
+> **Overall:** Meets expectations.
 
 

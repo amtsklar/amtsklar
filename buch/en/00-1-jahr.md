@@ -12,7 +12,7 @@
 
 **September.** Pumpkin spice is back. So is that feeling in your stomach.
 
-**October.** The group text lights up: "So what are we doing this year?" Three days of silence. Then Aunt Linda sends a turkey.
+**October.** The group text lights up: "So what are we doing this year?" Three days of silence. Then somebody sends a pumpkin.
 
 **The fourth Thursday in November.** You're on the porch, holding a pie. Inside, somebody's laughing too loud, and you know exactly who. "We could still make a run for it," says your spouse, and rings the bell.
 

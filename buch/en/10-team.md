@@ -69,22 +69,19 @@ If you only get through one, make it number 3. On the drive home, a lot of coupl
 
 ## Whose House This Year?
 
-You can't be perfectly fair, but you can be clear. Three models that work:
-
-- **Alternate:** Thanksgiving there, Christmas here, and swap next year. The upside: you never have to negotiate again.
-- **Split the day:** Only if it's a short drive. Nobody's favorite Christmas memory is a Wendy's off I-71.
-- **Host it yourself:** Everyone's invited. Nobody's subpoenaed.
+You can't be perfectly fair, but you can be clear. Thanksgiving there, Christmas here, and swap next year: now you never have to negotiate again. Doing both in one day only works if it's a short drive. Otherwise your kids will remember a rest stop off I-71.
 
 Decide as a couple first, then announce it. "We've decided" is a complete sentence. "Josh doesn't want to" is throwing Josh under the bus.
 
-## With Your Ex
+## Handoff, 2 p.m., in the Driveway
 
-The holiday belongs to the kid, not to the score between the two of you. (This is for exes who are merely annoying. If you or your child is afraid of yours, get advice from a hotline or a lawyer before any handoff.)
+There's your ex, there's your kid, and there's the backpack. It would be such a good moment to bring up the orthodontist bill.
 
-- Settle handoff times and places **in writing** and early. People are more generous when December is far away.
-- Keep handoffs short and friendly. "Hi, here's the backpack, happy holidays" will do.
-- Don't debrief the child. "Did you have fun?" is plenty. "So, was he on his phone all day again?" turns a kid into a witness.
-- Tell your child it's okay to look forward to seeing the other parent. They'll remember you said it.
+Say, "Hi, here's the backpack, happy holidays." You settled the time and the place in writing back in October, when December was far away and you were both still generous. And when your kid comes home, ask, "Did you have fun?" That's plenty. "So, was he on his phone all day again?" turns a kid into a witness.
+
+Beforehand, tell them it's okay to look forward to seeing the other parent. They'll remember you said it.
+
+(This is for exes who are merely annoying. If you or your child is afraid of yours, get advice from a hotline or a lawyer before any handoff.)
 
 ## New to the Pack
 

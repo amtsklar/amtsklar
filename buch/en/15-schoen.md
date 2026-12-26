@@ -6,7 +6,7 @@ So far we've been preventing the worst. That's necessary. But nobody irons a shi
 
 For every get-together, plan on **one** good conversation with **one** person. That's it. With the cousin you only ever talk to while saying goodbye. With your grandfather, before it's too late.
 
-If that one conversation happened, the holiday was a success. No matter what Pete said. Maybe it was even the one with Pete.
+If that one conversation happened, the holiday was a success. No matter what Pete said.
 
 ## Questions That Open Doors
 
@@ -16,8 +16,6 @@ Write them on slips of paper, put them in a bowl, everybody draws one:
 - What food tastes like childhood to you?
 - When did you laugh the hardest this year?
 - What did you get away with as a kid that nobody knows about? (Grandma may answer. Brace yourself.)
-- Which decision would you make exactly the same way again?
-- What are you really good at that nobody ever asks you about?
 - Who do you wish the kids could have met?
 
 The last one may make people cry, usually the good kind of crying.
@@ -29,26 +27,24 @@ The last one may make people cry, usually the good kind of crying.
 - **The family recording:** One person asks, the phone records, Grandma tells the story. Get permission first. In twenty years you'll be fighting over who gets it.
 - **Leftovers day:** Sweatpants, no decorations, no expectations. In a lot of families, secretly the best day of all.
 
-If you only meet on holidays, the whole year has to fit on one table, and there's already a turkey on it. Call in March, too.
+If you only meet on holidays, the whole year has to fit on one table, and there's already a turkey on it. The phone works in the off-season, too.
 
-## One Last Word About Uncle Pete
+## What If He Never Changes?
 
 He won't be around forever. That's no reason to put up with everything, and none of this applies to anyone who truly harmed you.
 
-Maybe he'll be a man who talks too loud right to the end. But maybe he's also the only one left who knows how your grandfather laughed. Ask him before dessert, because he gets loud after.
+Maybe he'll be a man who talks too loud right to the end. But maybe he's also the only one left who knows how your grandfather laughed. Ask him about it.
 
-And if none of that ever happens at your house: it hasn't at mine, either. The two from the quiche story have yet to pleasantly surprise me even once. Some people you don't change. I'd settle for quiche.
+And maybe nothing happens at all. The two from the quiche story have yet to pleasantly surprise me even once. Some people you don't change. I'd settle for quiche.
 
 On the drive home, I think: Man. Those two still have a lot to learn in life. It's a wonderful feeling, being above it all. You can check it on the speedometer, by the way. People who are truly above it all don't do ninety-five.
 
 ## Your Goals for Next Year
 
-A good meeting ends with somebody writing down what happens next. Otherwise it was just a nice chat. So what are you taking home, besides leftovers?
-
 If you only remember five things from this whole book, make it these:
 
 1. **Call ahead.** One sentence on the phone saves you ten at the table.
-2. **Take a sip of water** before you answer. The funniest line can wait. Write it down. You might get a book out of it.
+2. **Take a sip of water** before you answer. The funniest line can wait.
 3. **One line, no footnotes.** Then go back to your potatoes.
 4. **Ask somebody a question nobody asks them.** Then listen to the answer, even if it's a long one.
 5. **Leave while it's still nice.**
@@ -69,7 +65,7 @@ The last line is the hard one. If nothing comes to mind, ask the person next to 
 
 ## And Then Comes Next Year
 
-Here's the good thing about the holidays: they come back. You don't have to get it all done in one. Give it five years. There's a logbook in the back, so you can keep track.
+You don't have to get it all done in one holiday. Give it five years. There's a logbook in the back.
 
 **Year one.** You change one line. One. Nobody notices. You do.
 
@@ -81,7 +77,7 @@ Here's the good thing about the holidays: they come back. You don't have to get 
 
 **Year five.** Your cousin's new boyfriend is at the table. He's pale. He corners you by the coats and whispers, "How do you *do* this?"
 
-Hand him the book.
+Ask him where he parked.
 
 ## The Driveway: The Fourth of July
 
@@ -106,10 +102,6 @@ Josh gets the cooler out of the trunk. Eli's already around the back of the hous
 "This way you can get out whenever you want," he says.
 
 She stays for the fireworks.
-
-## Now It's Your Turn
-
-Your Pete will start in again, probably before the rolls. Your left eyelid is allowed to twitch. You know where the door is now.
 
 ![The cactus from the cover is smiling and wearing a flower.](bilder/{L}/kaktus.png)
 

@@ -12,22 +12,35 @@ Ein Kind darf entscheiden, wen es umarmt. Das ist nicht unhöflich, sondern etwa
 
 Macht dein Kind um eine bestimmte Person plötzlich einen Bogen, frag später in Ruhe nach. Wenn es etwas erzählt, glaub ihm, frag es nicht aus, lass es mit dieser Person nicht mehr allein und hol dir Rat beim Hilfe-Telefon Sexueller Missbrauch oder einer Beratungsstelle. Die Nummer steht hinten. Du kannst dort auch anrufen, wenn dein Kind nichts sagt und du trotzdem ein ungutes Gefühl hast.
 
-## Das Gedicht vor der Bescherung
+## Heiligabend, aus einem Meter Höhe
 
-Zwischen dem Kind und den Geschenken stehen elf Erwachsene und erwarten Blockflöte. Manche Kinder lieben das. Andere verstummen, und dann sagt jemand: „Gestern konnte er's noch.“
+*Protokoll: Mia, fünf. Sie kann noch nicht schreiben. Sie hat diktiert.*
 
-Vorspielen ist ein Angebot, und Geschenke sind keine Gage. Frag vorher, unter vier Augen: „Willst du heute was vorspielen?“ Ein Nein gilt. Und wenn die Verwandtschaft unbedingt eine Darbietung braucht: Onkel Peter kann bestimmt auch ein Gedicht.
+> **14 Uhr.** Ich muss die Schuhe anziehen, die nur für Weihnachten sind. Mama sagt, letztes Jahr haben sie gepasst.
+>
+> **15 Uhr.** Eine Frau sagt, ich bin aber groß geworden. Ich kenne die Frau nicht. Sie sagt, sie hat mich schon auf dem Arm gehabt. Ich glaube, sie will das wieder.
+>
+> **16 Uhr.** Es gibt Plätzchen.
+>
+> **16.30 Uhr.** Es gibt keine Plätzchen mehr, weil ich sonst keinen Hunger habe. Ich habe aber Hunger. Darum wollte ich ja die Plätzchen.
+>
+> **17 Uhr.** Ich soll Blockflöte spielen. Elf Leute schauen mich an. Papa sagt, gestern konnte sie's noch.
+>
+> **17.30 Uhr.** Geschenke! Ich hab den Bagger schon. Ich sage, dass ich den Bagger schon hab. Alle schauen Mama an. Mama kann nichts dafür, der Bagger ist von Onkel Rolf.
+>
+> **18 Uhr.** Mama und Oma reden in der Küche ganz leise. Laut wäre mir lieber.
+>
+> **19 Uhr.** Jetzt gibt es Essen. Jetzt hab ich keinen Hunger. Oma sagt, das kommt von den Plätzchen.
+>
+> **19.10 Uhr.** Ich bin unterm Tisch. Hier ist es schön. Onkel Rolf hat zwei verschiedene Socken an. Ich sag das keinem.
+>
+> **19.30 Uhr.** Alle sagen, ich bin müde. Ich bin nicht müde. Ich weine nur, weil die Gabel falsch ist.
 
-## Bedürfnisse vor Programm
+An der Gabel liegt es nicht. Mia hätte um halb fünf ein Butterbrot gebraucht, zwischendurch eine halbe Stunde draußen und irgendwo ein Zimmer mit einer Decke und einem Hörspiel. Vorspielen ist ein Angebot. Frag vorher, unter vier Augen, und nimm ein Nein als Nein. Wenn die Verwandtschaft unbedingt eine Darbietung braucht: Onkel Peter kann bestimmt auch ein Gedicht.
 
-- **Essen, wenn sie Hunger haben.** Ein Butterbrot um fünf rettet das Festmahl um sieben.
-- **Ein Rückzugsort.** Ein Zimmer, eine Decke, ein Hörspiel. Klopf an, bevor du reingehst. Vielleicht liegt da schon der Schwiegersohn.
-- **Raus.** Eine halbe Stunde draußen, bei jedem Wetter.
-- **Ein Ende.** „Die Kinder sind müde“ ist der beste Abschiedssatz, den es gibt. Nutz ihn, solange sie klein sind.
+Den Bagger kann man üben. „Danke, dass du an mich gedacht hast“ geht mit fünf so gut wie mit fünfzig. Und wenn es trotzdem herausrutscht, lach, denn ehrlicher wird der Abend nicht mehr.
 
-## Geschenke ohne Kernschmelze
-
-Eins nach dem anderen, mit Pausen. Besprich vorher, was man sagt, wenn einem etwas nicht gefällt. „Danke, dass du an mich gedacht hast“ geht mit sechs Jahren genauso gut wie mit sechzig. Und falls doch das ehrliche „Das hab ich schon“ kommt, lach. Es ist der wahrste Satz des ganzen Abends.
+Um halb acht sagst du dann: „Die Kinder sind müde.“ Einen besseren Abschiedssatz gibt es nicht. Nutz ihn, solange sie klein sind.
 
 ## Wenn die Großen streiten
 
@@ -45,7 +58,7 @@ Und wenn du dich danach mit Peter verträgst, lass das Kind das ruhig sehen. Str
 
 ## Teenager
 
-Behandle einen Teenager wie eine Fachkraft, die jederzeit woanders unterkommt: Verlang keine Begeisterung, verhandle die Arbeitszeit. „Zwei Stunden mit uns am Tisch, ohne Handy. Danach bist du frei.“ Zwei echte Stunden sind mehr, als mancher Erwachsene liefert.
+Behandle einen Teenager wie eine Fachkraft, die jederzeit woanders unterkommt: Verlang keine Begeisterung, verhandle die Arbeitszeit. „Zwei Stunden mit uns am Tisch, ohne Handy. Danach bist du frei.“
 
 ## Der Stuhl: Zwischen den Jahren
 
@@ -59,7 +72,7 @@ Peter sucht einen Stift. Da fehlt ein N.
 
 Er findet einen, schraubt die Kappe ab und schaut das Bild noch einmal an. Dann schraubt er die Kappe wieder zu.
 
-An seinem Kühlschrank ist genau ein Magnet. Unter dem hängt schon der Umschlag vom Finanzamt, den Gerda ihm wieder in den Mantel gesteckt hat. *HEISS, Peter.*
+An seinem Kühlschrank ist genau ein Magnet. Unter dem hängt schon der Umschlag vom Finanzamt, den Gerda ihm am ersten Feiertag mitgegeben hat. *HEISS, Peter.*
 
 *DÜN* passt noch daneben.
 

@@ -36,9 +36,7 @@ At the very bottom there's **shame.** People who feel exposed want to disappear.
 
 **When the reaction is bigger than the reason, it's rarely about the reason.**
 
-He doesn't yell at his boss. He doesn't yell at the cashier, just at you people.
-
-A boss can fire you. A family, he hopes, can't. Some people will tell you that's a sign of trust. Don't frame it. Anyone who can control himself around his boss **can** control himself. Hang on to that for the moment somebody says, "That's just how I am."
+He doesn't yell at his boss, by the way. Anyone who can control himself around his boss **can** control himself. Hang on to that for the moment somebody says, "That's just how I am."
 
 ## In You: Your Alarm Goes Off, Too
 
@@ -67,16 +65,11 @@ That's why the good line comes to you in the shower. The professor's back on dut
 
 1. **Don't explain.** The professor can't come to the phone. Every argument goes to the guard, and to him it's an attack.
 2. **Get quieter, get slower.** Short sentences. "I hear you." "Let's take a break."
-3. **Break up the audience.** "Kids, who wants to help me in the kitchen?" With nobody watching, there's less to defend.
+3. **Break up the audience.** "Kids, who wants to help me in the kitchen?" Without an audience, there's less to defend.
 4. **Give him room.** Don't block his way, don't grab his arm, don't follow him. (If he's been drinking and he's got his keys, somebody he likes offers him a ride. If he drives anyway, call 911.)
 5. **Never say:** "Calm down!" Anybody calm enough to take that advice doesn't need it.
 
-**With yourself:**
-
-1. **Feet.** Feel both of them on the floor.
-2. **Breathe out** longer than you breathe in. Three times.
-3. **Name it:** *This is my alarm. Is something really on fire, or is it just loud?*
-4. **Get out when the mean line's already on the tip of your tongue.** The bathroom works. So does the garage fridge. Nobody has ever questioned a trip to the garage fridge.
+**With yourself,** three things are enough: both feet on the floor, three breaths that are longer going out than coming in, and the question of whether something's really on fire or just loud. If the mean line's already on the tip of your tongue, go to the garage fridge. In the history of the American family, no trip to the garage fridge has ever been questioned.
 
 And if something is on fire, meaning somebody threatens, throws things, hits, blocks your way, or scares you: then your alarm is right. Get yourself and the kids to safety and get help. That's what Chapter 14 and the numbers in the back are for.
 
@@ -105,7 +98,7 @@ It works for couples, too. One of you mumbles "two," and the other one gets the 
 
 (Threatening, hitting, and throwing things aren't on the scale. That's not weather. That's somebody doing it.)
 
-And when is the storm over? Later than anybody thinks. After five minutes you're both talking nicely again, and you're both still loaded. You can be back in your chair in ten minutes. Give the topic a good half hour, or better yet, the whole evening. Nobody has to have a heart-to-heart at 5:05. At 5:05, the most anybody has to do is move a car.
+And when is the storm over? Later than anybody thinks. After five minutes you're both talking nicely again, and you're both still loaded. You can be back in your chair in ten minutes. Give the topic a good half hour, or better yet, the whole evening. The heart-to-heart can wait. At 5:05, the most anybody has to do is move a car.
 
 ## Three in the Morning: The Replay
 
@@ -113,13 +106,11 @@ You're in bed, running the scene again. This time you deliver the perfect line. 
 
 It feels like processing. But people who brood get mad faster at the next little thing.[^brooding] The next little thing is your spouse, at breakfast, who bought the wrong coffee creamer.
 
-So write it down once and put the paper away. Tell one person, not seven. (Unless there were threats or violence. Then keep telling people until somebody helps.) After that, put on a show, preferably a dumb one.
+So write it down once, put the paper away, and tell one person instead of seven. (Unless there were threats or violence. Then keep telling people until somebody helps.)
 
 ## What If You're the One Who Blows Up?
 
-Then you know how it goes: first it gets hot, then loud, then quiet. And then comes the shame.
-
-Find your **early sign.** Almost everyone has one. The jaw. The hot ears. The voice that slides up a notch. The words "okay, that's it" in your head. At that point you still have a choice, and ten seconds later you barely do.
+Then find your **early sign.** Almost everyone has one: the jaw, the hot ears, the voice that slides up a notch. At that point you still have a choice, and ten seconds later you barely do.
 
 So say it out loud: "I can tell I'm getting loud. I'm going to step out for a minute, and I'll be back." The second part matters. If you just leave, everybody else is still sitting there in your headlights.
 

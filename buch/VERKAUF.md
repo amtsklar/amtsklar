@@ -65,7 +65,7 @@ Weihnachten 2026 ist vorbei. Sinnvoll: jetzt hochladen und mit echten Lesern tes
 > - 33 Sätze für alle Fälle, Checkliste, Notfallkarte fürs Klo
 > - Und der peinliche Test: Bist vielleicht du das Arschloch?
 >
-> Mit einer Geschichte, die sich durch das ganze Buch zieht: Lena, Onkel Peter, ein umgefallener Stuhl und die Frage, ob in den Kartoffelsalat Brühe gehört. Mit 18 Karikaturen. Rechtzeitig vor dem nächsten Fest.
+> Mit einer Geschichte, die sich durch das ganze Buch zieht: Lena, Onkel Peter, ein umgefallener Stuhl und die Frage, ob in den Kartoffelsalat Brühe gehört. Mit 17 Karikaturen. Rechtzeitig vor dem nächsten Fest.
 
 **English**
 
@@ -82,6 +82,6 @@ Weihnachten 2026 ist vorbei. Sinnvoll: jetzt hochladen und mit echten Lesern tes
 > - 33 lines for every occasion, a checklist, and an emergency card for the bathroom
 > - And the awkward test: Are you the asshole?
 >
-> With a story that runs through the whole book: Uncle Pete, a slammed storm door, and a pickup that's blocked in by three cars. With 18 cartoons. Just in time for the next holiday.
+> With a story that runs through the whole book: Uncle Pete, a slammed storm door, and a pickup that's blocked in by three cars. With 17 cartoons. Just in time for the next holiday.
 
 **Kategorien:** Ratgeber/Familie & Beziehungen, Humor · **Suchbegriffe:** Familienstreit, Weihnachten Stress, Schwiegereltern, Grenzen setzen, schwierige Verwandte, Geschenk Weihnachten lustig · family holidays, difficult relatives, setting boundaries, in-laws, Thanksgiving survival, funny gift

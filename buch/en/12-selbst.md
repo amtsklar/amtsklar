@@ -62,7 +62,7 @@ Flip it around for once. Assume Greg hit traffic, too. And with yourself, skip h
 
 ## "That's Just Who I Am"
 
-No. That's just what you **do**. You can't help your shoe size. You can help interrupting.
+No. That's just what you **do**.
 
 ## If Somebody Gave You This Book
 
@@ -84,7 +84,7 @@ There's one exception: if it comes from someone who's been cutting you down for 
 
 ## The Driveway: In January
 
-*(Skipped straight here? This story starts on page one, in a driveway. Read it from there. He's not going anywhere.)*
+*(New here? The story starts on page one.)*
 
 In January, Megan's phone rings. No game in the background.
 

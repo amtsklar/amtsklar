@@ -123,9 +123,10 @@
 
 - **Grandma:** mother of Linda, Pete, and one who got away. Hears everything, unless you need something.
 - **Aunt Linda:** has hosted since 1994.
-- **Uncle Pete:** her brother. Was married to Carol.
+- **Uncle Pete:** her brother. Always early. Owns jumper cables.
 - **Megan:** Pete's niece. Her dad is the one who got away.
 - **Josh, Eli, Greg:** Megan's husband, their son, and Josh's divorced brother.
+- **Cousin Barb:** makes the marshmallow thing.
 
 # Where to Get Help
 

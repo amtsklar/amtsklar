@@ -12,7 +12,7 @@
 
 **September.** Im Supermarkt liegen die Lebkuchen. Du gehst schneller.
 
-**Oktober.** Jemand schreibt in die Familiengruppe: „Wie machen wir's denn dieses Jahr?“ Drei Tage lang antwortet niemand. Dann schickt Tante Gerda einen Tannenbaum.
+**Oktober.** Jemand schreibt in die Familiengruppe: „Wie machen wir's denn dieses Jahr?“ Drei Tage lang antwortet niemand. Dann schickt jemand einen Kürbis.
 
 **24. Dezember, 17 Uhr.** Du stehst vor der Tür, eine Flasche Wein in der Hand. Drinnen lacht jemand zu laut. Du weißt, wer. „Noch können wir umdrehen“, sagt dein Partner und klingelt.
 

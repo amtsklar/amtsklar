@@ -38,9 +38,9 @@ When researchers looked at phone location data from Thanksgiving 2016, right aft
 >
 > **You:** "Dana's my friend. We don't talk about people that way here."
 >
-> **Greg:** "Well, actually, Ray…"
+> **Your cousin:** "Well, actually, Ray…"
 
-And now Greg's in the ring, somebody's crying, and somebody else says "Constitution." You did nothing wrong. Take the kids, the dog, and the pie, and move the party one room over. You'd be amazed how fast a debate dies when dessert leaves the room.
+And now your cousin's in the ring, somebody's crying, and somebody else says "Constitution." You did nothing wrong. Take the kids, the dog, and the pie, and move the party one room over. You'd be amazed how fast a debate dies when dessert leaves the room.
 
 **If you really want to talk:** Ask a question you don't know the answer to. "When did this get so important to you?" gets you further than any fact-check. One-on-one, not in front of an audience.
 
@@ -140,7 +140,7 @@ For half the table, this is the nicest part of the day. For the other half, it's
 
 The dumb joke at the table doesn't always come from Uncle Pete. Once, it came from me.
 
-We were celebrating somebody's birthday, or something like it. Fifteen people at the table. My wife was closing in on thirty, and I was on a roll.
+It was somebody's birthday, or something like that. Fifteen people at the table. My wife was closing in on thirty, and I was on a roll.
 
 > **Me**, loud enough for everyone: "When she gets old, I'm trading her in for a younger one."
 >

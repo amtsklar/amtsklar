@@ -40,7 +40,7 @@ If you're a guest and you get to pick: take the drinks. I do it at Easter. Every
 
 ## Less Holiday
 
-Ask everyone: "If we only did three things this year, which ones matter to you?" Maybe nobody is attached to the seven side dishes. Maybe everyone is attached to a different one. In that case, everyone can bring their own.
+Ask everyone: "If we only did three things this year, which ones matter to you?" Maybe nobody is attached to the seven side dishes. Maybe everyone is attached to a different one.
 
 You officially have permission for:
 
@@ -58,7 +58,7 @@ You've been saying what you need for years. Nobody hears it. So you do it yourse
 
 The cycle only breaks in one place: **just once, something has to actually not get done.**
 
-Pick something people will survive. Greg's bringing the drinks? Remind him once, and don't buy a backup. If he shows up empty-handed, there's tap water, and you say pleasantly, "Greg's got the drinks." Then you drink your tap water.
+Pick something people will survive. Greg's bringing the drinks? Remind him once, and don't buy a backup. If he shows up empty-handed, there's tap water, and you say pleasantly, "Greg's got the drinks."
 
 **With the person you live with,** have a different talk. Not on the day itself but weeks ahead, sitting down: "I want us to do this holiday together. You take the shopping and the dishes, all of it, including the remembering. If that's too much, we'll have a smaller holiday. I'm not doing it alone anymore."
 
@@ -80,7 +80,7 @@ You're allowed to stop after ten, twenty, or thirty years. Do it in writing, do 
 >
 > I'm happy to train my replacement on the gravy.
 
-Then the family chat will go quiet. Eleven people have seen it. After two hours the first reply comes in, and it says, "So who's making the stuffing?" Don't answer. You don't work there anymore.
+Then the family chat will go quiet. Eleven people have seen it. After two hours the first reply comes in, and it says, "So who's making the stuffing?" Don't answer.
 
 ## House Rules for Grown-Ups
 
@@ -92,7 +92,7 @@ If someone ignores that, it works like any office. First the private talk ("Hey,
 
 ## The Driveway: The Morning After
 
-Friday, nine o'clock. Half of America is fighting over televisions. Linda's in her bathrobe, up to her elbows in the roasting pan, when there's a knock at the back door.
+Friday, nine o'clock. Half of America is standing in line at a mall. Linda's in her bathrobe, up to her elbows in the roasting pan, when there's a knock at the back door.
 
 "Forgot my jumper cables," says Pete.
 

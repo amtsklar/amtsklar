@@ -8,7 +8,7 @@ Die wichtigste Regel dazu: **Wer sein Gesicht zu verlieren droht, gibt selten na
 
 ## Dein Gesicht: sieben Wege, würdevoll zu bleiben
 
-**1. Werd langsamer, nicht lauter.** Wer eine Pause aushält, wirkt sicher. Auch wenn du innen gerade ganz anders klingst.
+**1. Werd langsamer, nicht lauter.** Wer eine Pause aushält, wirkt sicher.
 
 **2. Sag weniger.** Nach dem dritten Satz verteidigst du dich. Bei der Quiche hätte ich nach „Ich glaub, die ist für mich“ den Mund halten können. Dann wäre das Fest ruhiger gewesen und dieses Buch dünner.
 
@@ -58,7 +58,7 @@ Das klingt ungerecht. *Er* war gemein, und *du* sollst ihn schonen? Nicht ihm zu
 
 - **Lass ihm einen Ausgang.** „Vielleicht hast du es anders gemeint.“ Schau, wie schnell er zugreift: „Nein, nein, ich mein ja nur die *Farbe*.“ Du musst es nicht glauben. Du lässt ihm nur die Tür offen. Kommt derselbe Spruch wieder, ist die Tür zu.
 - **Triff den Satz, nicht den Menschen.** „Der Spruch war daneben“ kann man schlucken. „Du bist unmöglich“ nicht.
-- **Unter vier Augen.** Dieselbe Kritik ist im Flur ein Hinweis und am Tisch eine Hinrichtung. Im Beruf lernt man: loben vor allen, kritisieren hinter geschlossener Tür. In Familien macht man es gern umgekehrt.
+- **Unter vier Augen.** Dieselbe Kritik ist im Flur ein Hinweis und am Tisch eine Hinrichtung. Im Beruf lernt man: loben vor allen, kritisieren hinter geschlossener Tür.
 - **Kein Triumph.** Wenn er einlenkt, sag „Danke“ und reich ihm den Salat. Nicht: „Na also!“
 
 ## Zwei Brüder und ein Auto

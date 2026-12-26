@@ -18,7 +18,7 @@ The first comeback that pops into your head is almost always the wrong one and, 
 
 So buy yourself some time. Take a sip of water. Put both feet on the floor. Breathe out slowly, longer than you breathe in. And tell yourself, silently, what's going on: *I'm angry.* Or: *That hurt.*
 
-Sailors call this heaving to. You set the front sail against the wind on purpose, turn the rudder against it, and the boat all but stops, right in the middle of the storm. You can think. You can have a sandwich. I've also done it wrong. Then you don't stop. You've still got the storm, and now you've got no sandwich. It's the same at the table: practice before the weather turns.
+Sailors call this heaving to. You back the jib, meaning you set the front sail on the wrong side on purpose, you turn the rudder against it, and the boat all but stops, right in the middle of the storm. You can think. You can have a sandwich. I've also done it wrong. Then you don't stop. You've still got the storm, and now you've got no sandwich. It's the same at the table: practice before the weather turns.
 
 This next part sounds silly, but nobody can hear it: use your own name. Not "Why does this always get to me?" but "Easy, Mark." Or: "Okay, Sarah, what's the smart move here?" Now you're talking to yourself the way you'd talk to a friend, and most of us are wiser with our friends.
 
@@ -35,7 +35,7 @@ Acknowledging does **not** mean agreeing. It means showing that you heard.
 
 Talk like yourself. The minute you sound like a training video, you've lost.
 
-This feels wrong, because you happen to be right. Do it anyway. People who don't feel heard get louder. People who feel heard don't have to shout.
+This feels wrong, because you happen to be right. Do it anyway. People who don't feel heard get louder.
 
 It even helps your case: people who show they're taking the other side seriously are easier to talk to, and more persuasive.[^open]
 

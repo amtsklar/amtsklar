@@ -123,9 +123,10 @@
 
 - **Oma:** Mutter von Gerda, Peter und Lenas Vater. Hört alles, außer man will was von ihr.
 - **Tante Gerda:** Gastgeberin seit 1994.
-- **Onkel Peter:** ihr Bruder. War mit Renate verheiratet.
+- **Onkel Peter:** ihr Bruder. Zwanzig Minuten zu Fuß.
 - **Lena:** Peters Nichte. Ihr Vater ist auf Teneriffa.
 - **Tom, Emil, Jürgen:** Lenas Mann, ihr Sohn und Toms geschiedener Bruder.
+- **Cousine Birgit:** macht den Schichtsalat.
 
 # Hier bekommst du Hilfe
 

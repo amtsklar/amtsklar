@@ -106,7 +106,7 @@ Du sitzt inzwischen mit deinem Kaffee da und fühlst dich wie ein Dieb. Aus der 
 
 **Futter:** „Jetzt setz dich doch endlich mal hin!“ Von Leuten, die seit dem Mittagessen sitzen.
 
-**Zähmsatz:** Nicht „Kann ich helfen?“, denn eine Frage kann man ablehnen. Sag „Ich mach jetzt den Abwasch, du bekommst einen Kaffee“, und dreh dabei schon das Wasser auf. Gegen einen Menschen mit nassen Händen hat sie kein Formular.
+**Zähmsatz:** Nicht „Kann ich helfen?“, denn eine Frage kann man ablehnen. Sag „Ich mach jetzt den Abwasch, du bekommst einen Kaffee“, und dreh dabei schon das Wasser auf. Dafür hat ihr Stundenzettel keine Zeile.
 
 ## 5. Die Brandstifterin
 
@@ -158,7 +158,7 @@ Er fährt nach Plan, und jeder in der Familie kennt die Haltestellen:
 - **21.15** erzählt dir „jetzt mal die Wahrheit“
 - **22.00** weint oder wird gemein, je nach Gleis
 
-Die Wahrheit ist das um 21.15 Uhr übrigens nicht. Es ist das, was gerade am lautesten war. Die Bremse ist schon um 18.30 Uhr ausgestiegen.
+Die Wahrheit ist das um 21.15 Uhr übrigens nicht. Es ist das, was gerade am lautesten war.
 
 Und du? Zählst Gläser und hörst auf die Tonlage, während du so tust, als würdest du Salat essen. Wer mit so jemandem aufgewachsen ist, macht das oft, ohne es zu merken. Heute hat jemand anders Dienst, oder keiner.
 
@@ -166,7 +166,7 @@ Und du? Zählst Gläser und hörst auf die Tonlage, während du so tust, als wü
 
 **Zähmsatz:** Den sagst du, bevor er trinkt: „Wir essen um eins und fahren um fünf.“ Um 21.15 Uhr sitzt du dann schon auf deinem eigenen Sofa.
 
-Will er noch selbst fahren, wird nicht diskutiert: Taxi oder Sofa. Setzt er sich trotzdem ans Steuer, ruf die Polizei. Er darf morgen sauer auf dich sein. Hauptsache, morgen sind noch alle da.
+Will er noch selbst fahren, wird nicht diskutiert: Taxi oder Sofa. Setzt er sich trotzdem ans Steuer, ruf die Polizei. Er darf morgen sauer auf dich sein.
 
 Wenn das Trinken jedes Jahr den Abend bestimmt, hilft kein Satz mehr. Suchtberatungsstellen beraten auch Angehörige. Und wenn er betrunken bedrohlich wird, lies Kapitel 14.
 
@@ -224,7 +224,7 @@ Von außen sieht es aus, als wären wir ihm alle egal. Frag ihn, bevor du es gla
 
 *Gastspiel im Wohnzimmer, seit 2006 unverändert im Programm*
 
-Der Künstler tritt in der Mitte des Raumes auf und beherrscht vier Witze. In dreien kommst du vor. Die Zielscheibe wechselt gelegentlich, aber sie ist nie er selbst. Das Publikum lacht höflich, was er für einen Erfolg hält. Ein Ende der Spielzeit ist nicht bekannt.
+Der Künstler tritt in der Mitte des Raumes auf und beherrscht vier Witze. In dreien kommst du vor. Die Zielscheibe wechselt gelegentlich, aber sie ist nie er selbst. Das Publikum lacht höflich, was er für einen Erfolg hält.
 
 *Hinter den Kulissen:* Lachen war vermutlich einmal seine Eintrittskarte. Wer witzig ist, darf dableiben, und wer das Ziel aussucht, wird selbst keines.
 

@@ -2,7 +2,7 @@
 
 Die meisten Feiertagskatastrophen sind keine Überraschungen. Es sind Wiederholungen. Und was sich wiederholt, kann man planen.
 
-Auf dem Boot bespricht man das Anlegen, bevor man im Hafen ist. Wer welche Leine nimmt, wer springt, wer den Mund hält. Die Paare, die sich am Steg anschreien, erkennt man daran, dass sie das Gespräch auf später verschoben haben. Heiligabend ist der Steg.
+Auf dem Boot bespricht man das Anlegen, bevor man im Hafen ist. Wer welche Leine nimmt, wer springt, wer den Mund hält. Die Paare, die sich am Steg anschreien, erkennt man daran, dass sie das Gespräch auf später verschoben haben.
 
 ## Vier Wochen vorher: drei ehrliche Fragen
 
@@ -18,9 +18,9 @@ Zu Frage 1 noch ein Wort von der Börse. Eine Option ist das Recht, etwas zu tun
 
 Unklare Erwartungen sind das beste Futter für Streit. Schreib deshalb eine kurze Nachricht, solange noch alle nüchtern sind:
 
-> Wir freuen uns auf den 25.! Wir kommen um 12 und fahren um 17 Uhr. Wir bringen Nachtisch und Getränke mit. Geschenke bitte nur für die Kinder, eins pro Kind.
+> Wir freuen uns auf den 25.! Wir kommen um 12 und fahren um 17 Uhr. Wir bringen Nachtisch und Getränke mit. Geschenke nur für die Kinder, eins pro Kind, was meint ihr?
 
-Beachte, was fehlt: eine Entschuldigung, eine Begründung und die Frage, ob das für alle passt.
+Beachte, was fehlt: eine Entschuldigung und eine Begründung. Die Geschenke sind eine Frage, denn die gehen alle an. Wann du fährst, nicht.
 
 **Schlaf nach Möglichkeit woanders.** Ein Hotelzimmer kostet Geld. Um Mitternacht auf der Luftmatratze neben dem Heizungskeller zu liegen und innerlich die Diskussion vom Abendessen zu gewinnen, kostet mehr. Der Satz dazu: „Wir schlafen im Hotel, dann haben alle mehr Platz.“
 
@@ -98,7 +98,7 @@ In Amerika ist Weihnachten nach einem Tag vorbei. Wir haben zweieinhalb, und jed
 
 ## Der Stuhl: Drei Tage vorher
 
-Gerda hängt Peters alten Mantel hinaus an die Wäscheleine. Ein Jahr Garderobe, der riecht nach allen anderen Mänteln.
+Noch einmal zurück, drei Tage vor Heiligabend. Gerda hängt Peters alten Mantel hinaus an die Wäscheleine. Ein Jahr Garderobe, der riecht nach allen anderen Mänteln.
 
 Vorher leert sie die Taschen. Ein Hustenbonbon. Ein Einkaufschip. Ein Umschlag vom Finanzamt, schon aufgerissen. Sie hat ihn halb im Altpapier, da sieht sie, dass hinten etwas draufsteht. Es ist nicht Peters Schrift.
 

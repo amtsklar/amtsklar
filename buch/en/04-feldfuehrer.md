@@ -1,6 +1,6 @@
 # The Field Guide: Ten Species and How Not to Feed Them
 
-Nobody is just one species. Most people are mutts, and many of them are perfectly fine the rest of the year. The field guide helps with the part that matters most: spotting the pattern **before** you're in it.
+Purebreds are rare. Most people are mutts, and many of them are perfectly fine the rest of the year. The field guide helps with the part that matters most: spotting the pattern **before** you're in it.
 
 Every species comes with two things: its **food** (what makes the behavior bigger) and a **taming line** (what makes it smaller). You say the taming line calmly, you don't explain it, and then you help yourself to some mashed potatoes. Whatever I say about what's behind the behavior is a guess. It's not a diagnosis, and it's not an excuse.
 
@@ -12,7 +12,7 @@ Every species comes with two things: its **food** (what makes the behavior bigge
 
 **Habitat:** the head of the table, the grill, the comments section.
 
-He watched a video, and now he has a lecture. He knows how to fix the climate, the traffic, and your furnace. It's the same solution all three times.
+He watched a video, and now he has a lecture. He knows how to fix the climate, the traffic, and your furnace.
 
 **What may be behind it:** Maybe people used to line up at his desk for advice. Then he retired, and the phone went quiet. Being right is the replacement. So he doesn't hear disagreement as another opinion. He hears, "We don't need you anymore."
 
@@ -224,7 +224,7 @@ She may be in for more money than she's told anyone, with a garage full of inven
 
 *Live from the living room. Unchanged since 2006.*
 
-The artist performs in the middle of the room and has a repertoire of four jokes. You appear in three of them. The target rotates from time to time but is never the artist himself. The audience laughs politely, which he has mistaken for a hit. No closing date has been announced.
+The artist performs in the middle of the room and has a repertoire of four jokes. You appear in three of them. The target rotates from time to time but is never the artist himself. The audience laughs politely, which he has mistaken for a hit.
 
 *Backstage:* Getting laughs was probably his ticket in once. If you're funny, you get to stay, and the guy who picks the target never has to be it.
 
