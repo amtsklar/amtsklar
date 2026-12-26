@@ -2,7 +2,7 @@
 
 Most holiday disasters are reruns, and you can plan for a rerun.
 
-On a boat, you talk through the docking before you're in the harbor. Who takes which line, who jumps, who keeps quiet. The couples screaming at the dock are the ones who put that talk off until later.
+On a boat, you talk through the docking before you're in the harbor. Who takes which line, who jumps, who keeps quiet. The couples you hear screaming at the dock are having that talk now.
 
 ## Four Weeks Out: Three Honest Questions
 
@@ -104,7 +104,7 @@ One nice thing, one request, one job. The job matters most, because that's the t
 
 "This year I'll stay calm" lasts until somebody takes your coat. A plan with a trigger works better: **If** Uncle Pete starts in on my job, **then** I'll say my one line and take some mashed potatoes. **If** my voice gets louder, **then** I'll step outside for ten minutes. This format is well studied and clearly beats good intentions alone.[^ifthen] Two or three will fit on a note, and the note will fit in your pocket.
 
-And if you're flying in, **rent the car.** Yes, your dad offered to pick you up. A person without a car leaves when Dad's done with his coffee. Day one is for hugging, day two is for the holiday, and day three is for leaving. By day four, somebody will bring up your haircut.
+And if you're flying in, **rent the car.** Yes, your dad offered to pick you up. A person without a car leaves when Dad's done with his coffee. Day one is for hugging, day two is for the holiday, and day three is for leaving.
 
 ## The Seating Chart: A Kitchen Drama
 

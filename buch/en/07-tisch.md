@@ -96,9 +96,9 @@ When they get back to the table, there's a slice of pie at Erin's place. It's th
 
 **Parenting** sounds like this: "We never let our kids eat with their fingers." You say, "We do." Don't say, "But the pediatrician says," or it's the pediatrician until dessert. If somebody scolds your child directly, get down on their level and talk to your child first. Then, to the adult: "If there's a problem, tell me. I'll handle it."
 
-**Money** sounds like this: "We just closed on a little place at the lake." You say, "Good for you." Then stop. Every follow-up question adds a room to the house.
+**The house question** usually starts with somebody else's house: "We just closed on a little place at the lake." You say, "Good for you." Then stop. Every follow-up question adds a room to the house.
 
-**And then there's Grandma's house.** "Speaking of houses, who's getting this one?" Grandma is sitting right there. Grandma hears just fine.
+Then it comes. "Speaking of houses, who's getting this one?" Grandma is sitting right there. Grandma hears just fine.
 
 "Let's pick another day for that," you say, "and get everybody together who needs to be there."
 

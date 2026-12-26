@@ -1,6 +1,6 @@
 # The Awkward Part: Are You the Asshole?
 
-So far, you've had somebody specific in mind on every page. Now for a short, unpleasant thought: maybe someone else in your family is reading this book right now. Who are they picturing?
+So far, you've had somebody specific in mind on every page. Now for an unpleasant thought: maybe someone else in your family is reading this book right now. Who are they picturing?
 
 ## The Honest Self-Test
 
@@ -67,7 +67,7 @@ Pete would never say that last one, of course, so you'd have to go first.
 
 ## Why We Don't See Ourselves
 
-With other people, we see the behavior. With ourselves, we see the intention. When Greg is late, he's inconsiderate. When you're late, there was traffic. That's been studied, too: we give ourselves more credit for what we meant to do than we give other people, and so we come out ahead, at least in our own eyes.[^intent]
+With other people, we see the behavior. With ourselves, we see the intention. When Greg is late, he's inconsiderate. When you're late, there was traffic. That's been studied, too: we tend to give ourselves credit for what we meant to do, and other people a lot less of it. Guess who comes out ahead.[^intent]
 
 Try it the other way around. Assume Greg hit traffic, too. And with yourself, skip how you meant it and ask how it landed.
 
@@ -137,7 +137,7 @@ Nothing, for a long time. Just the clock.
 
 "Yeah."
 
-He blows his nose. It sounds like a truck downshifting.
+He blows his nose. It takes a while.
 
 "That was good," says Pete.
 

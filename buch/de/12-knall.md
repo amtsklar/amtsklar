@@ -42,7 +42,7 @@ Schau dir noch einmal an, was Katrin in Socken gesagt hat. Was sie getan hat, vo
 
 Bei „Tut mir leid, **wenn** du dich verletzt fühlst“ entschuldigst du dich für die Gefühle des anderen. Bei „Tut mir leid, **aber** du hast angefangen“ gar nicht.
 
-Und dann musst du aushalten, dass vielleicht keiner Hausschuhe holt. Dann stehst du eben noch eine Weile in Socken da.
+Und vielleicht holt dir keiner Hausschuhe. Dann stehst du eben noch eine Weile in Socken da.
 
 ## Wenn du auf eine Entschuldigung wartest
 
@@ -52,7 +52,7 @@ Sag einmal klar, was du brauchst: „Was du am Tisch gesagt hast, hat mich verle
 
 ## Der Donnerstagsanruf
 
-Ein paar Tage später ruft Katrin an. Vor ihr liegt ein Zettel mit drei Fragen.
+Am Donnerstag darauf ruft Katrin an. Vor ihr liegt ein Zettel mit drei Fragen.
 
 „Wie war's für dich?“
 

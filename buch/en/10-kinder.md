@@ -1,6 +1,6 @@
 # Kids at the Table: The Only Ones with a Good Reason for a Meltdown
 
-They're overtired, full of sugar, they've been wearing shoes that pinch for hours, and now they're supposed to kiss a great-aunt they last saw when they had no teeth.
+They're overtired, they're full of sugar, their shoes have been pinching since noon, and now they're supposed to kiss a great-aunt who last saw them when they had no teeth.
 
 ## No Mandatory Kisses
 

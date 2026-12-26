@@ -10,7 +10,7 @@ Auf dem Boot bespricht man das Anlegen, bevor man im Hafen ist. Wer welche Leine
 2. **Was wäre für mich ein gutes Fest?** Ein Satz. „Mit Papa spazieren gehen und keinen Streit mit Jürgen“ ist ein gutes Ziel. „Harmonie“ ist keines, da müssten zehn andere mitmachen.
 3. **Wie viele Stunden schaffe ich, ohne unausstehlich zu werden?** Diese Zahl ist deine Aufenthaltsdauer.
 
-Zu Frage 1: Das Recht, etwas zu tun, ohne die Pflicht dazu, heißt an der Börse Option. In der Familie heißt es Einladung. Beide darf man verfallen lassen. An der Börse ruft danach nur keiner an und fragt, ob man sauer ist.
+Zu Frage 1: Das Recht, etwas zu tun, ohne die Pflicht dazu, heißt an der Börse Option. In der Familie heißt es Einladung. Beide darf man verfallen lassen. Aber nur bei einer ruft danach deine Mutter an.
 
 Und zu Frage 3: Kürzer ist oft besser. Niemand hat je gesagt: „Schön war's, aber wir hätten uns ruhig noch einen Tag länger anschweigen können.“
 
@@ -150,7 +150,7 @@ Um vier kommt der Dackel wieder vorbei. Er begrüßt Peter wie einen alten Bekan
 
 „Ja“, sagt Peter.
 
-Es wird dunkel. Der neue Mantel geht vorne nicht zu, er hat ihn allein gekauft. Darum hält er den Stollen davor. Drüben geht im Flur das Licht an, und durch die Scheibe sieht man die Garderobe. Da hängt etwas, das kennt er.
+Es wird dunkel. Der neue Mantel geht vorne nicht zu. Darum hält er den Stollen davor. Drüben geht im Flur das Licht an, und durch die Scheibe sieht man die Garderobe. Da hängt etwas, das kennt er.
 
 Die Frau schaut hinüber. Dann schaut sie auf den Stollen.
 

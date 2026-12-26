@@ -58,10 +58,6 @@ Next year he gets the gravy again. And a deadline.
 
 And if yours turns down both the gravy and the wine, let it go. Then he's a guest, and guests get Chapter 5.
 
-## Do Less
-
-Soup and bread is a holiday. Store-bought pie on a nice plate is homemade. And you're allowed to celebrate on Saturday, when everyone's calmer. (Void in Ohio and Michigan, where that's the day of The Game.)
-
 ## If You're the Martyr
 
 You do it yourself, because otherwise it doesn't happen, and because it always happens, everyone thinks it happens by itself. Every company has somebody like that. You find out who it is on their first day of vacation.
@@ -80,7 +76,7 @@ Pick something people will survive. Greg's drinks, for instance. Remind him once
 
 No sigh, no lecture. Next year, Greg shows up with four coolers.
 
-**With the person you live with,** have the talk weeks ahead, sitting down: "You take the shopping and the dishes, all of it, including the remembering. If that's too much, we'll have a smaller holiday. I'm not doing it alone anymore." And if all you get is "Yeah, yeah," it's soup and bread this year.
+**With the person you live with,** have the talk weeks ahead, sitting down: "You take the shopping and the dishes, all of it, including the remembering. If that's too much, we'll have a smaller holiday. I'm not doing it alone anymore." And if all you get is "Yeah, yeah," it's soup and bread this year. That's a holiday, too.
 
 And one question only you can answer: What if nobody needed you anymore and they all came anyway? Some people never hand anything over because they're afraid of exactly that answer. I can't tell you how it would turn out at your house. Stay in your chair for once and find out.
 

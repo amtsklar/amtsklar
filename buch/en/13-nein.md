@@ -10,11 +10,11 @@ After the quiche Christmas, I told my wife, "I don't need them. I don't depend o
 
 And I am. I won't be seeing those two for at least two years. Next Christmas we won't even be home. We'll be traveling.
 
-And if those two don't like it, that's their problem, not ours. They say there are eight or nine billion people in the world. I haven't counted. I like all of them. I just don't have to get along with every single one. With two of them, I tried.
+And if those two don't like it, that's their problem, not ours. They say there are eight or nine billion people in the world. I like all of them. I just don't have to get along with every single one. With two of them, I tried.
 
 At the start of this book, I said I'd like to keep getting invited to Christmas. That's still true. I didn't say anything about going. I also told you that you can't get rid of the asshole. Also true. But you don't have to eat with him.
 
-But this is about two people. The rest of the table didn't do anything. My wife stuck up for me, and somebody made a point of putting the no-bacon quiche in front of me. People like that, you can see on a different day. There are 364 that aren't Christmas.
+Still, this is about two people. The rest of the table didn't do anything. My wife stuck up for me, and somebody made a point of putting the no-bacon quiche in front of me. People like that, you can see on a different day.
 
 ## Before You Cancel
 
@@ -28,6 +28,8 @@ Ask yourself:
 I've taken the test myself. Have I said clearly what bothers me? You could say that. Did anything change? He grinned.
 
 If you feel awful every time and talking changed nothing, try the smaller dose first. If that's no good, either, stay home. And if you never said what bothers you, start there, once. Apparently it can be done without the word "asshole."
+
+**What if you can't get away,** because you share a house, or you're somebody's caregiver? Then look for distance in hours instead of miles: a door that closes, one afternoon a week that's yours, and somebody who covers for you that day. Ask your local Area Agency on Aging about respite care. That's the official word for it, and it's a good one.
 
 ## How to Say No
 

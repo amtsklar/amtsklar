@@ -32,7 +32,7 @@ He's quickest when you're being **judged in front of other people** and can't do
 
 Pete never yelled at his boss, by the way. So the guard can be trained. Hang on to that for the moment somebody says, "That's just who I am."
 
-Everyone at Linda's had one. Megan's attacked. Pete's ran, as far as Greg's Subaru. Linda's offered stuffing. The rest froze, forks in the air, in the headlights. Except Eli's. Eli was five, and he had a question.
+Everyone at Linda's had a guard on duty. Megan's attacked. Pete's ran, as far as Greg's Subaru. Linda's offered stuffing. The rest froze, forks in the air, in the headlights. Except Eli's. Eli was five, and he had a question.
 
 Ever frozen like that? You didn't decide to. Your body hit the brakes without asking.[^freeze] The good line shows up later, in the shower, and at three in the morning you're giving the perfect speech. Pete is speechless. Even Grandma nods. It feels like practice. Mostly it keeps you mad.[^brooding]
 

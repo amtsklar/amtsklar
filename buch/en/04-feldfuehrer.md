@@ -198,11 +198,11 @@ He's got four jokes. You're in three of them. He's in none.
 >
 > **Grandma:** "I didn't get it last year, either."
 
-If you've always laughed along even though it hurt, so has practically everybody.
+If you've always laughed along even though it hurt, welcome. It's a big club.
 
 He runs on applause, and polite laughter counts. "I don't think that's funny" is all you need. Your voice is allowed to shake. Just skip the lecture. If the target is someone else, even better: "Leave her alone, Pete."
 
-If he's good with kids, give him the kids' table, within earshot, on one condition: no jokes about kids. It's the most honest audience in America. When something isn't funny, they say, "That wasn't funny."
+If he's good with kids, give him the kids' table, within earshot, on one condition: no jokes about kids. It's the most honest audience in America. They don't do polite laughter.
 
 I've been this one, too, by the way. For exactly one joke. My wife handled it, and you'll get to watch in Chapter 11.
 

@@ -65,7 +65,7 @@ Don't give reasons. Every reason is something to argue with. "Because I'm on a d
 
 If they keep digging, say **the same line again.** Same words, same volume. After the third time, it gets boring for everyone.
 
-**A boundary is not a demand.** "Stop it!" is a demand, and whether it's met is up to the other person. "If we stay on this topic, I'm taking a walk" is a boundary, because it describes what **you** will do. You can still ask: "Please drop it." Just know what you'll do if they don't. Most of the time, your line is enough by itself. Save the boundary for whoever still isn't listening the third time.
+**A boundary is not a demand.** "Stop it!" is a demand, and whether it's met is up to the other person. "If we stay on this topic, I'm taking a walk" is a boundary, because it describes what **you** will do. You can still ask: "Please drop it." Just know what you'll do if they don't. So here's the order: your line, up to three times. Then the boundary, once. Then you actually take the walk.
 
 ## E: Exit the Topic (or the Room)
 
@@ -123,9 +123,11 @@ It's true. It's a very good story. Uncle Pete tells it better than Grandma, and 
 
 ## What If Pete Won't Quit?
 
-Not everybody gives up after two sentences. So you say your line a third time, and after that you don't talk anymore, you **move**. "I'll be in the kitchen. Who wants coffee?" If he keeps going, he keeps going without you.
+Not everybody gives up after two sentences. So you say your line a third time, and then: "If we stay on this, I'll be in the kitchen." He stays on it. So you **move**. "Who wants coffee?"
 
 If it starts all over after coffee, get your coat, say thank you, and go home. If your partner wants to stay, one of you goes now and the other one follows. Work that out beforehand, including who's staying sober to drive. And let Pete have the last word. You have the car keys.
+
+And if Pete's the host? Then it's his house, his turkey, and your departure time. Bring something, announce when you're leaving while you're still taking your coat off, and sleep somewhere else.
 
 ## Two Brothers and a Car
 
@@ -149,7 +151,7 @@ Silence. Greg was braced for a counterpunch, and now he's sitting there with his
 
 It does. Half an hour later, two grown men are sitting in a parked car in the driveway, going nowhere, comparing level two to level three.
 
-The true part first, then the line, then somewhere to go. If the same crack comes back next year, the door's closed. And if somebody humiliates you year after year, there's no door at all. "No, not like this" is plenty, and then you leave.
+The true part first, then the line, then somewhere to go. If he makes the same crack next year, skip the compliment and go straight to your line. And if somebody humiliates you year after year, you don't owe them a way out. "I'm not doing this again" is plenty, and then you leave.
 
 ## The Quiche Again, This Time with the Formula
 

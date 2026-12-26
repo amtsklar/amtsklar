@@ -67,7 +67,7 @@ Begründe ihn nicht. Jede Begründung ist ein Haken, an dem der andere seine Geg
 
 Wird trotzdem nachgebohrt, sag **denselben Satz noch einmal.** Gleiche Worte, gleiche Lautstärke. Nach dem dritten Mal wird es für alle langweilig.
 
-**Eine Grenze ist keine Forderung.** „Hör auf damit!“ ist eine Forderung, und ob sie erfüllt wird, entscheidet der andere. „Wenn das Thema weitergeht, geh ich eine Runde raus“ ist eine Grenze, denn sie beschreibt, was **du** tust. Bitten darfst du trotzdem: „Lass das bitte.“ Du brauchst nur einen Plan für den Fall, dass er es nicht lässt. Meistens reicht dein Satz allein. Den Zusatz hebst du dir für den auf, der beim dritten Mal immer noch nicht zuhört.
+**Eine Grenze ist keine Forderung.** „Hör auf damit!“ ist eine Forderung, und ob sie erfüllt wird, entscheidet der andere. „Wenn das Thema weitergeht, geh ich eine Runde raus“ ist eine Grenze, denn sie beschreibt, was **du** tust. Bitten darfst du trotzdem: „Lass das bitte.“ Du brauchst nur einen Plan für den Fall, dass er es nicht lässt. Die Reihenfolge ist also: dein Satz, bis zu dreimal. Dann einmal die Grenze. Und dann gehst du wirklich.
 
 ## M: Mach weiter
 
@@ -125,15 +125,17 @@ Versetzung um 19.41 Uhr. Er hat nichts gemerkt.
 
 ## Und wenn Peter nicht aufhört?
 
-Nicht jeder gibt nach zwei Sätzen Ruhe. Dann sagst du deinen Satz ein drittes Mal, und danach redest du nicht mehr, du **bewegst** dich. „Ich bin kurz in der Küche. Wer mag Kaffee?“ Wer weitermacht, macht es ohne dich.
+Nicht jeder gibt nach zwei Sätzen Ruhe. Dann sagst du deinen Satz ein drittes Mal, und danach: „Wenn das weitergeht, bin ich in der Küche.“ Es geht weiter. Also **bewegst** du dich. „Wer mag Kaffee?“
 
 Geht es nach dem Kaffee von vorn los: Jacke, danke, tschüss. Will dein Partner noch bleiben, fährt einer, und der andere kommt nach. Das macht ihr vorher aus, auch wer nichts trinkt. Und Peter lässt du das letzte Wort. Du hast den Autoschlüssel.
+
+Und wenn Peter der Gastgeber ist? Dann gilt sein Haus, sein Braten und deine Uhrzeit. Komm mit etwas in der Hand, sag schon beim Mantelausziehen, wann ihr fahrt, und schlaf woanders.
 
 ## Zwei Brüder und ein Auto
 
 ![Zwei Brüder stehen links und rechts von einem roten Auto.](bilder/{L}/brueder.png)
 
-Vielleicht willst du den Abend aber retten, oder sogar den Menschen behalten. Dann hilft dir ein Soziologe: Erving Goffman hat schon 1955 beschrieben, dass am Tisch jeder auf sein „Gesicht“ aufpasst, auf das Bild, das die anderen von ihm haben sollen.[^gesicht] **Wer es zu verlieren droht, gibt selten nach. Meistens legt er nach.** Also lass ihm eine Tür offen. Nicht ihm zuliebe. Einer in der Ecke beißt.
+Vielleicht willst du den Abend aber retten, oder sogar den Menschen behalten. Dann hilft dir ein Soziologe: Erving Goffman hat schon 1955 beschrieben, dass am Tisch jeder auf sein „Gesicht“ aufpasst, auf das Bild, das die anderen von ihm haben sollen.[^gesicht] **Wer es zu verlieren droht, gibt selten nach. Meistens legt er nach.** Also lass ihm eine Tür offen. Nicht ihm zuliebe. Wer in der Ecke steht, beißt.
 
 Ostern. Tom hat ein neues Auto. Jürgen, sein älterer Bruder, umrundet es in der Einfahrt zweimal und tritt gegen einen Reifen. Warum, weiß er selbst nicht.
 
@@ -151,7 +153,7 @@ Stille. Jürgen hat mit einem Gegenschlag gerechnet und steht jetzt mit erhobene
 
 Hat er. Eine halbe Stunde später sitzen zwei erwachsene Männer in der Einfahrt im Auto, fahren nirgendwohin und vergleichen Stufe zwei mit Stufe drei.
 
-Erst der wahre Teil, dann die Bitte, dann ein Ausgang. Kommt derselbe Spruch nächstes Jahr wieder, ist die Tür zu. Und wer dich Jahr für Jahr erniedrigt, bekommt gar keine Tür. Da reicht „Nein, so nicht“, und dann gehst du.
+Erst der wahre Teil, dann die Bitte, dann ein Ausgang. Kommt derselbe Spruch nächstes Jahr wieder, sparst du dir das Kompliment und sagst gleich deinen Satz. Und wer dich Jahr für Jahr erniedrigt, dem schuldest du gar keinen Ausgang. „Nein, so nicht“, und dann gehst du.
 
 ## Noch einmal die Quiche, diesmal mit Formel
 
@@ -160,7 +162,7 @@ Du erinnerst dich: zwei Quiches, ein Grinsen, ein Wort, das jetzt auf einem Umsc
 - **Z:** ausgelassen.
 - **A:** auch ausgelassen. Dabei stimmte es ja, es gab noch jemanden ohne Speck.
 - **H:** vorhanden, aber streng genommen eine Forderung und keine Grenze. Und dass „Arschloch“ in diesem Buch ein Verhalten ist und keine Person, hätte ich dazusagen können.
-- **M:** Weitergemacht habe ich. So war das M nur nicht gemeint. Nach zwei Sätzen wäre ich ein souveräner Mann ohne Quiche gewesen. Danach kamen noch drei.
+- **M:** Weitergemacht habe ich, nur leider mit Reden. Nach zwei Sätzen wäre ich ein souveräner Mann ohne Quiche gewesen. Danach kamen noch drei.
 
 Und merk dir den Trick mit dem Bewirten. Eben ging es noch um ihren Ton. Einen Satz später geht es darum, ob ich faul bin. Wer jetzt seine Weingläser aufzählt, hat schon verloren. (Ich weiß. Du hast die Liste ja gelesen.) Besser: „Darüber können wir gern reden. Gerade ging es um den Ton.“
 

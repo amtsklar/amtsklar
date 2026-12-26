@@ -10,7 +10,7 @@ Nach dem Weihnachten mit der Quiche habe ich zu meiner Frau gesagt: „Ich brauc
 
 Dabei bleibt es. Die zwei treffe ich jetzt mindestens zwei Jahre nicht. Nächstes Weihnachten sind wir gar nicht daheim, da sind wir unterwegs.
 
-Und wenn den beiden das nicht passt, ist das ihr Problem, nicht unseres. Angeblich gibt es acht bis neun Milliarden Menschen. Nachgezählt habe ich nicht. Ich mag sie alle. Aber ich muss nicht mit jedem auskommen. Bei zweien habe ich es probiert.
+Und wenn den beiden das nicht passt, ist das ihr Problem, nicht unseres. Angeblich gibt es acht bis neun Milliarden Menschen. Ich mag sie alle. Aber ich muss nicht mit jedem auskommen. Bei zweien habe ich es probiert.
 
 Ganz vorne in diesem Buch steht, ich möchte zu Weihnachten weiterhin eingeladen werden. Das stimmt auch. Von Hingehen steht da nichts. Und dass man das Arschloch nicht loswird, stimmt ebenfalls. Aber man muss nicht mit ihm essen.
 
@@ -28,6 +28,8 @@ Frag dich:
 Ich habe den Test selbst gemacht. Habe ich klar gesagt, was mich stört? Das kann man so sagen. Hat sich etwas geändert? Er hat gegrinst.
 
 Geht es dir jedes Mal schlecht, und Reden hat nichts geändert, dann probier zuerst die kleinere Dosis. Reicht auch die nicht, bleib daheim. Und hast du es noch nie gesagt, dann fang damit an, einmal. Angeblich geht das auch ohne das Wort „Arschloch“.
+
+**Und wenn du gar nicht wegkannst,** weil ihr im selben Haus wohnt oder du jemanden pflegst? Dann such keinen Abstand in Kilometern, sondern in Stunden: eine Tür, die zugeht, ein fester freier Nachmittag und jemand, der dich an dem Tag ablöst. Frag bei der Pflegeberatung nach. Die kennt das.
 
 ## Wie man absagt
 

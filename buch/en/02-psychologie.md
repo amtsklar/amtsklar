@@ -36,9 +36,7 @@ Hardly anyone is truly envious of the billionaire on TV, and he has a boat that 
 
 Envy also comes in two varieties.[^envy] One says, *I want to get there, too.* The other says, *They shouldn't have that.* The first one starts saving. The second one says at dinner, "Well, must be nice to have that kind of money."
 
-What if it's your boat? Then don't shrink. You don't have to apologize for things going well. But three sentences about it will do, and after that, ask him about something he's good at, because you want to know.
-
-But never say, "You're just jealous." Nobody has ever answered, "You know what? I am."
+Just never say, "You're just jealous." Nobody has ever answered, "You know what? I am."
 
 **What about your own envy?**
 
@@ -114,8 +112,6 @@ She'd been waiting almost forty years for that. (Only say it if you mean it. And
 
 The gravy boat went to Goodwill. They drove it over there together. She drove.
 
-**If you've got kids yourself:** "Your sister calls every Sunday" won't get you a second phone call. It'll get you another gravy boat.
-
 ## The Pecking Order, and "Oh Yeah? Watch Me"
 
 For forty years, Dad has run the grill. This year his son-in-law brought a meat thermometer that talks to his phone.
@@ -124,9 +120,7 @@ For forty years, Dad has run the grill. This year his son-in-law brought a meat 
 
 Dad does not sit down. Dad is now going to stand next to that grill until Labor Day.
 
-Two things just happened at once. First, everybody needs to belong somewhere,[^belong] and families rearrange themselves. Kids become bosses, parents get old, new people show up with their own equipment. And somebody's left standing there, wondering if he's still needed.
-
-Second, somebody told him what to do. Psychologists call it reactance: we push back when we feel somebody's taking away our freedom.[^reactance] It's also why "Would you shut up about politics!" gets you politics straight through dessert.
+Everybody needs to belong somewhere,[^belong] and Dad's wondering if he's still needed here. On top of that, somebody told him what to do. Psychologists call it reactance: we push back when we feel somebody's taking away our freedom.[^reactance] It's also why "Would you shut up about politics!" gets you politics straight through dessert.
 
 Two lines would have saved the burgers. Beforehand: "Dad, would you show Kevin how you do it?" And if he's already dug in, a real choice: "You want the grill or the cooler?"
 
@@ -144,4 +138,4 @@ So post a different one. A man who's carving the turkey is in no position to com
 - **He has to be better at it than you are.** Otherwise it's detention.
 - **You stay out of it.** Even if the slices come out like paperbacks.
 
-This isn't a reward for bad behavior. A mean remark gets a boundary, and that's Chapter 5. But an amazing number of annoying people are just in the wrong job.
+This isn't a reward for bad behavior. A mean remark still gets an answer, and that's Chapter 5. But an amazing number of annoying people are just in the wrong job.

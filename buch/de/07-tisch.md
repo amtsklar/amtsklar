@@ -135,7 +135,7 @@ Der Teller steht jetzt hinten.
 Du darfst helfen, du musst nicht. Drei Dinge, die gehen:
 
 - **Trennen:** „Papa, hilfst du mir kurz mit dem Auto?“
-- **Benennen:** „Das wird grad ziemlich laut. Die Kinder sind nebenan.“
+- **Benennen:** „Das wird grad ziemlich laut. Oma hat schon die Gabel weggelegt.“
 - **Beenden:** Aufstehen, abräumen, Fenster auf. Nach zehn Sekunden fragt jemand, ob wir jetzt für draußen heizen, und dann streiten alle darüber.
 
 Wird jemand handgreiflich, geh nicht dazwischen. Bring die Kinder hinaus und ruf die Polizei.
@@ -146,7 +146,7 @@ Und eines geht selten gut: in einem alten Streit Partei ergreifen. Die Vorgeschi
 
 Du brauchst für den Abgang keine Ausrede. Hände auf die Schenkel, aufstehen, und dann: „So.“
 
-Das erste „So“ ist nur die Vorwarnung. Zwischen ihm und dem Auto liegen noch drei Prüfungen:
+Das erste „So“ ist nur die Vorwarnung. Bis du daheim bist, kommen noch drei Prüfungen:
 
 - **Die Tupperdose.** Nimm sie. Widerstand kostet zehn Minuten, und den Salat bekommst du trotzdem.
 - **Der Flur.** Hier fallen die schlimmsten Sätze, weil alle schon die Jacke anhaben und glauben, es zählt nicht mehr. Zieh die Schuhe an und rede vom Wetter.

@@ -34,13 +34,11 @@ Samstag, 15 Uhr. Deine Schwester hat eine neue Küche. Du bist eingeladen, sie z
 >
 > **Du:** „Viel zu putzen halt.“
 
-Da war er. Auf den Milliardär im Fernsehen ist kaum jemand richtig neidisch. Der soll seine Schubladen ruhig haben. Der Psychologe Abraham Tesser hat das gut erklärt: Der Erfolg eines anderen tut dann besonders weh, wenn der andere uns **nahesteht** und wenn er ausgerechnet in dem gut ist, **was uns selbst wichtig ist.**[^naehe] Ist dir Kochen egal, freust du dich für deine Schwester. War Kochen immer *deine* Sache, hasst du eine Schublade.
+Da war er. Auf den Milliardär im Fernsehen ist kaum jemand richtig neidisch. Der Psychologe Abraham Tesser hat das gut erklärt: Der Erfolg eines anderen tut dann besonders weh, wenn der andere uns **nahesteht** und wenn er ausgerechnet in dem gut ist, **was uns selbst wichtig ist.**[^naehe] Ist dir Kochen egal, freust du dich für deine Schwester. War Kochen immer *deine* Sache, hasst du eine Schublade.
 
 Neid gibt es außerdem in zwei Sorten.[^neid] Die eine sagt: *Das will ich auch schaffen.* Die andere sagt: *Das soll er nicht haben.* Die erste kauft sich ein Kochbuch. Die zweite sagt bei Tisch: „Na ja, wenn man das Geld dafür hat.“
 
-Und wenn du die mit der Küche bist? Mach dich nicht klein, du musst dich für dein Glück nicht entschuldigen. Aber nach dem Dampfgarer ist die Führung zu Ende. Frag lieber nach etwas, das der andere kann, und zwar, weil du es wissen willst.
-
-Nur eines sag nie: „Du bist ja nur neidisch.“ Vor allem dann nicht, wenn es stimmt.
+Sag nur nie: „Du bist ja nur neidisch.“ Vor allem dann nicht, wenn es stimmt.
 
 **Und dein eigener Neid?**
 
@@ -114,8 +112,6 @@ Darauf hat sie über vierzig Jahre gewartet. (Sag so etwas nur, wenn du es ehrli
 
 Die Uhr wollte am Ende immer noch keiner. Sie hängt jetzt in Mamas neuer Wohnung und geht falsch.
 
-**Falls du selbst Kinder hast:** „Deine Schwester ruft jeden Sonntag an“ bringt dir keinen zweiten Anruf, sondern zwei Rivalinnen.
-
 ## Die Rangordnung und der Trotz: ein Braten, zwei Messer
 
 Vierzig Jahre lang hat Vater den Braten angeschnitten. Jetzt steht der Schwiegersohn mit dem elektrischen Messer da und meint es gut.
@@ -124,9 +120,7 @@ Vierzig Jahre lang hat Vater den Braten angeschnitten. Jetzt steht der Schwieger
 
 Vater setzt sich nicht hin. Vater wird sich heute überhaupt nicht mehr hinsetzen.
 
-Da sind zwei Dinge auf einmal passiert. Das erste: Jeder Mensch muss irgendwo dazugehören,[^dazu] und Familien sortieren sich um. Kinder werden Chefs, Eltern werden alt, neue Leute bringen ihr eigenes Messer mit. Und einer steht da und fragt sich, ob man ihn hier noch braucht.
-
-Das zweite ist der Trotz. Psychologen nennen ihn Reaktanz: Wir wehren uns, wenn wir das Gefühl haben, jemand nimmt uns die Freiheit.[^trotz] Darum macht auch „Hör endlich auf mit der Politik!“ oft alles schlimmer.
+Jeder Mensch muss irgendwo dazugehören,[^dazu] und Vater fragt sich gerade, ob man ihn hier noch braucht. Dazu kommt der Trotz. Psychologen nennen ihn Reaktanz: Wir wehren uns, wenn wir das Gefühl haben, jemand nimmt uns die Freiheit.[^trotz] Darum macht auch „Hör endlich auf mit der Politik!“ oft alles schlimmer.
 
 Zwei Sätze hätten den Braten gerettet. Vorher: „Schneidest du an? Keiner kann das wie du.“ Und wenn der Trotz schon da ist, eine echte Wahl: „Willst du schneiden oder den Wein aufmachen?“
 

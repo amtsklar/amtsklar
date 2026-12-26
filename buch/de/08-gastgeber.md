@@ -58,10 +58,6 @@ Nächstes Jahr bekommt er wieder die Soße. Und eine Uhrzeit.
 
 Will deiner weder Soße noch Wein, dann lass es gut sein. Dann ist er Gast, und für Gäste gilt Kapitel 5.
 
-## Weniger Fest
-
-Suppe und Brot sind auch ein Fest. Gekaufte Plätzchen auf Omas gutem Teller sind erlaubt, solange die Packung in der Gelben Tonne ganz unten liegt. Und am 28. sind es dieselben Leute, nur ausgeschlafen, und die Lebkuchen kosten die Hälfte.
-
 ## Falls du die Märtyrerin bist
 
 Du machst es selbst, weil es sonst nicht passiert, und weil es passiert, glaubt jeder, es geht von allein. In jeder Firma gibt es so jemanden. Wer es ist, merken die anderen an seinem ersten Urlaubstag.
@@ -76,11 +72,11 @@ Such dir dafür etwas, das man überlebt. Zum Beispiel Jürgens Getränke. Du er
 >
 > **Jürgen:** „…“
 >
-> *(Es gibt Leitungswasser. Zehn Leute stoßen damit an. Oma sagt, nach dem Krieg war das auch so.)*
+> *(Es gibt Leitungswasser. Zehn Leute stoßen damit an. Oma fragt, welcher Jahrgang das ist.)*
 
 Kein Seufzen, kein Vortrag. Im Jahr darauf kommt Jürgen mit neun Kisten. Acht davon sind Wasser.
 
-**Mit dem Menschen, der mit dir wohnt,** redest du Anfang Dezember, im Sitzen: „Du übernimmst Einkauf und Abwasch, komplett, auch das Drandenken. Wenn dir das zu viel ist, machen wir ein kleineres Fest. Allein mach ich es nicht mehr.“ Kommt darauf nur „Ja, ja“, dann gibt es Suppe und Brot.
+**Mit dem Menschen, der mit dir wohnt,** redest du Anfang Dezember, im Sitzen: „Du übernimmst Einkauf und Abwasch, komplett, auch das Drandenken. Wenn dir das zu viel ist, machen wir ein kleineres Fest. Allein mach ich es nicht mehr.“ Kommt darauf nur „Ja, ja“, dann gibt es Suppe und Brot. Das ist auch ein Fest.
 
 Und eine Frage, die nur du beantworten kannst: Was wäre, wenn dich keiner mehr bräuchte und trotzdem alle kämen? Manche geben nichts ab, weil sie Angst vor genau dieser Antwort haben. Ich weiß nicht, wie sie bei dir ausfällt. Du erfährst es nur, wenn du einmal sitzen bleibst.
 

@@ -24,7 +24,7 @@ An ruhigen Tagen leitet die Professorin den Betrieb. Unter Stress wird genau der
 
 ![Im Kopf übernimmt der Wachmann das Steuer, die Vernunft sitzt gefesselt daneben.](bilder/{L}/zentrale.png)
 
-Meinen kennst du schon. Er hat im Vorwort den Satz mit den Arschlöchern gesagt. Die Professorin hatte etwas über Weingläser vorbereitet.
+Meinen kennst du schon. Er hat im Vorwort den Satz mit den Arschlöchern gesagt. Die Professorin suchte noch nach einer höflichen Formulierung.
 
 Besonders schnell ist er, wenn man **vor anderen beurteilt wird** und nichts dagegen tun kann.[^bewertung] In meinem Beruf heißt das Vorstellungsgespräch. Bei Peter heißt es Kartoffelsalat. Er hört nicht „keine Ahnung von Kartoffelsalat“. Er hört „keine Ahnung“, und der ganze Tisch hört mit. Er schämt sich, und Scham kommt bei vielen als Groll heraus.[^scham]
 
@@ -32,7 +32,7 @@ Besonders schnell ist er, wenn man **vor anderen beurteilt wird** und nichts dag
 
 Seinen Chef hat Peter übrigens nie angeschrien. Den Wachmann kann man also erziehen. Merk dir das für den Moment, in dem jemand sagt: „Ich bin halt so.“
 
-An Gerdas Tisch hatte jeder einen. Der von Lena griff an. Der von Peter flüchtete, ohne Mantel. Der von Gerda bot Würstchen an. Die anderen erstarrten und sahen eine Garderobe an, bis auf Emil, der war fünf und wollte etwas wissen.
+An Gerdas Tisch hatte jeder seinen eigenen Wachmann. Der von Lena griff an. Der von Peter flüchtete, ohne Mantel. Der von Gerda bot Würstchen an. Die anderen erstarrten und sahen eine Garderobe an, bis auf Emil, der war fünf und wollte etwas wissen.
 
 Bist du auch einmal erstarrt? Du hast das nicht beschlossen. Dein Körper stand auf der Bremse.[^starre] Der gute Satz kommt dann unter der Dusche, und nachts um drei hältst du die perfekte Rede. Peter ist sprachlos, und sogar Oma nickt. Ruhiger wirst du davon nicht, Grübeln hält den Ärger warm.[^gruebeln]
 

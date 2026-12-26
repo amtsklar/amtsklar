@@ -12,9 +12,7 @@ In meiner Quiche-Geschichte war es meine Frau, die als Erste etwas gegen den Ton
 
 Und der Satz, der **nicht** geht: „Du kennst sie ja, sie meint es nicht so.“ Übersetzt heißt das: Ich habe es gesehen, und du stehst allein.
 
-**Und wenn dein Partner das Problem nicht sieht?** Lass den Charakter seiner Eltern weg. Eine Szene, eine Bitte: „Letztes Jahr hat dein Vater mich vor allen aufgezogen. Du hast nichts gesagt, und das war schlimmer als der Spruch. Ruf ihn bitte vorher an.“
-
-**Und wenn dein Partner nicht anrufen will?** Dann sag vorher, was **du** tust: „Kommt der Spruch wieder, geh ich eine Runde raus. Bleib ruhig sitzen. Aber lach nicht mit.“
+**Und wenn dein Partner das Problem nicht sieht?** Lass den Charakter seiner Eltern weg. Eine Szene, eine Bitte: „Letztes Jahr hat dein Vater mich vor allen aufgezogen. Du hast nichts gesagt, und das war schlimmer als der Spruch. Ruf ihn bitte vorher an.“ Will er nicht anrufen, dann sag vorher, was **du** tust: „Kommt der Spruch wieder, geh ich eine Runde raus. Bleib ruhig sitzen. Aber lach nicht mit.“
 
 ## Sandra und der Teilzeitwitz
 
@@ -70,11 +68,9 @@ Dasselbe gilt für die Frage, zu wem ihr überhaupt fahrt. Gerade Jahre dort, un
 
 Der Spruch vom Onkel tut weh. Schlimmer ist, wenn deine Mutter danach zu **dir** kommt: „Du weißt doch, wie er ist. Musstest du das jetzt sagen?“
 
-Bei ihm ist der Stuhl umgefallen, und du sollst leiser sitzen. Das ist kein Zufall. Du bist die Vernünftige, und bei dir ist die Chance größer, dass es klappt.
+Bei ihm ist der Stuhl umgefallen, und du sollst leiser sitzen. Denn du bist die Vernünftige, und bei dir ist die Chance größer, dass es klappt.
 
 Sag ihr: „Mama, ich hab nicht angefangen. Wenn du Ruhe willst, red mit ihm.“ Und wenn sie traurig schaut: „Ich weiß, du sitzt dazwischen. Ich will dich da raushaben.“
-
-Vielleicht redet sie nie mit ihm. Deine Aufgabe wird es trotzdem nicht.
 
 ## Übergabe, 14 Uhr, vor der Haustür
 
@@ -100,12 +96,10 @@ Miriam hätte da noch ein paar Fragen. Zum Beispiel, ob er wieder den ganzen Tag
 
 „Danke“, sagt Miriam.
 
-Zeit und Ort hatten die beiden schon im Oktober schriftlich geklärt. Da war Dezember noch weit weg, und sie waren großzügiger.
-
-(Das gilt für Ex-Partner, die nur anstrengend sind. Wenn du oder dein Kind Angst habt, dann mach keine Übergabe allein. Beratungsstellen wissen, wie es sicher geht.)
+(Zeit und Ort hatten die beiden schon im Oktober schriftlich geklärt. Das gilt für Ex-Partner, die nur anstrengend sind. Wenn du oder dein Kind Angst habt, dann mach keine Übergabe allein. Beratungsstellen wissen, wie es sicher geht.)
 
 ## Neue im Rudel
 
-Wenn jemand neu dazukommt, ob als neuer Partner, Stiefkind oder Freundin der Tochter: Gib ihm vorab drei Informationen (wer ist wer, was ist das heikle Thema, wo ist das Klo) und eine Aufgabe. Sonst ist es wie am ersten Arbeitstag: Alle sind nett, und keiner sagt dir, wo du sitzt. Wer einen Stapel Teller in der Hand hat, gehört sofort dazu.
+Wenn jemand neu dazukommt, ob als neuer Partner, Stiefkind oder Freundin der Tochter: Gib ihm vorab drei Informationen (wer ist wer, was ist das heikle Thema, wo ist das Klo) und eine Aufgabe. Wer einen Stapel Teller in der Hand hat, gehört sofort dazu.
 
 Eine Garantie ist das nicht. Bei uns in der Arbeit hatten wir einmal einen, der hat den Arbeitsvertrag unterschrieben und die komplette Ausstattung bekommen: Arbeitskleidung, nagelneue Schuhe, Helm, Kappe, Regenschirm, Sonnenbrille. Am nächsten Tag war er weg. Handy tot, das Bett in der Unterkunft unberührt. Vermutlich saß er noch am selben Abend im Zug nach Hause. Wir haben ihn nie wieder gesehen. Den Regenschirm auch nicht.
