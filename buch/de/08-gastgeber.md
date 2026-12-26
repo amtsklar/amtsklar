@@ -30,7 +30,7 @@ Du wartest zehn Minuten. Dann fragst du nicht mehr, ob. Du fragst, was. „Soße
 
 Bernd nimmt die Soße.
 
-Um eins ist der Braten fertig. Um halb zwei steht Bernd immer noch am Herd, hat vier Töpfe in Gebrauch und lässt keinen probieren. Um zwei essen elf Leute kalten Braten mit einer hervorragenden Soße.
+Um eins ist der Braten fertig. Um halb zwei steht Bernd immer noch am Herd, hat vier Töpfe in Gebrauch und lässt keinen probieren. Um zwei essen alle kalten Braten mit einer hervorragenden Soße.
 
 Und zum ersten Mal seit Jahren gibt Bernd keine Note. Er hat keine Zeit. Er muss schauen, ob bei jemandem etwas auf dem Teller bleibt.
 

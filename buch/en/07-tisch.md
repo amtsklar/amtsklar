@@ -6,7 +6,7 @@ You could type up the agenda in October. It's the same eight items every year. H
 
 You're not going to convince anyone today. You didn't convince anyone last time, either. And yet every year two people get back in the ring while everyone else holds on to the gravy boat.
 
-When researchers looked at phone location data from Thanksgiving 2016, right after the presidential election, dinners that mixed guests from politically opposing precincts were 30 to 50 minutes shorter.[^turkey] You can find that sad or you can find it efficient.
+When researchers looked at phone location data from Thanksgiving 2016, right after the presidential election, dinners that mixed guests from politically opposing precincts were 30 to 50 minutes shorter.[^turkey]
 
 So say it ahead of time: "The table's a politics-free zone today. If you want to debate, the porch is ten degrees and all yours."
 
@@ -24,7 +24,7 @@ Pete, for all his faults, will eventually take a hint. Uncle Ray won't:
 >
 > **Uncle Ray:** "Because you've got nothing!"
 >
-> **You:** *(help yourself to mashed potatoes)*
+> **You:** *(pass the rolls)*
 >
 > **Uncle Ray** *(turning to the rest of the table)*: "And that friend of yours, Dana? She's exactly the kind of person I'm talking about."
 >
@@ -34,7 +34,7 @@ Pete, for all his faults, will eventually take a hint. Uncle Ray won't:
 
 And now your cousin's in the ring, and somebody's new boyfriend says his first word of the day. It's "Constitution."
 
-You did nothing wrong. Ray didn't want to be understood, he wanted to win. Acknowledging won't help with that. Another room will. Take the kids, the dog, and the pie, and move the party one room over. Fifteen minutes later, your cousin will turn up in the doorway, still red in the face, asking if there's any pie left. Ray's still making his point. The turkey isn't buying it.
+You did nothing wrong. Ray didn't want to be understood, he wanted to win. Acknowledging won't help with that. Another room will. Take the kids, the dog, and the pie, and move the party one room over. Fifteen minutes later, your cousin will turn up in the doorway, still red in the face, asking if there's any pie left. Ray's still making his point. To the turkey.
 
 **But never skip the line about Dana.** When someone gets put down for where they come from, their religion, their gender, or who they love, it's no longer a difference of opinion. To the person it's aimed at, your silence is louder than the remark. And if it's your house and he says it again, he doesn't get pie. He gets his coat.
 
@@ -92,7 +92,7 @@ Erin turns off the water.
 
 "They always asked me, too. I had a joke I used to tell." Peggy looks for a dry spot on the towel. "It was a pretty good joke. Yours is better, and it isn't even funny."
 
-When they get back to the table, there's a slice of pie at Erin's place. It's the size of a phone book. Jim is looking very hard at the football game.
+When they get back to the table, there's a slice of pie at Erin's place. It's the size of a phone book. Nobody says who cut it.
 
 **Parenting** is mostly about fingers.
 
@@ -104,7 +104,7 @@ Technically, he had the pediatrician on his side, too. He leaves her out of it.
 
 Eli considers Grandma. Grandma considers the drumstick in her fist.
 
-"I'm past eighty," she says.
+"I'm eighty-four," she says.
 
 If somebody scolds your child directly, get down on their level and talk to your child first. Then, to the adult: "If there's a problem, tell me. I'll handle it."
 

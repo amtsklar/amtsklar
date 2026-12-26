@@ -98,11 +98,7 @@ Miriam hätte da noch ein paar Fragen. Zum Beispiel, ob er wieder den ganzen Tag
 
 (Zeit und Ort hatten die beiden schon im Oktober schriftlich geklärt. Das gilt für Ex-Partner, die nur anstrengend sind. Wenn du oder dein Kind Angst habt, dann mach keine Übergabe allein. Beratungsstellen wissen, wie es sicher geht.)
 
-## Neue im Rudel
-
-Im Betrieb bekommt ein Neuer am ersten Tag Schuhe, eine Einweisung und jemanden, der ihm alles zeigt. In der Familie bekommt er den Stuhl an der Tischecke und soll selber dahinterkommen. Dabei braucht er nur drei Informationen (wer ist wer, was ist das heikle Thema, wo ist das Klo) und einen Stapel Teller in die Hand. Dann gehört er dazu.
-
-Ein Stiefkind braucht noch etwas mehr: Es muss niemanden Oma nennen, bekommt nicht das kleinere Geschenk und darf vom anderen Elternteil erzählen, ohne dass es am Tisch still wird.
+Ein Stiefkind muss übrigens niemanden Oma nennen. Es bekommt nicht das kleinere Geschenk, und es darf vom anderen Elternteil erzählen, ohne dass es am Tisch still wird.
 
 ## Der Stuhl: Zweiter Feiertag
 

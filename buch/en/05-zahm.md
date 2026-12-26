@@ -61,7 +61,7 @@ Now you're both doing math. You'll be doing math all afternoon, and you'll win. 
 >
 > **You:** "You'd like to see us more."
 >
-> *(He straightens the salt shaker. It was straight.)*
+> *(Pause.)*
 >
 > **Your dad:** "Your mother would, too."
 
@@ -101,7 +101,7 @@ Three reasons in, you've got a condition, the name of a wonderful doctor in Scot
 >
 > **You:** "Not today, thanks."
 >
-> *(She takes a hard look at the pie.)*
+> *(That's it. That's the whole conversation.)*
 
 If they keep digging, say **the same line again.** Same words, same volume. After the third time, it gets boring for everyone.
 
@@ -179,7 +179,7 @@ Josh's first thought: *You're just jealous.* His second: *At least mine starts.*
 
 **Josh** *(pause, sip of water)*: "That's true. You're the one who fixed my bike."
 
-Silence. Greg was braced for a counterpunch, and now he's sitting there with his fists up, facing a compliment.
+Greg was braced for a counterpunch. Now he's sitting there with his fists up, facing a compliment.
 
 **Josh:** "Now lay off the car, okay? That one stings. Want to take it for a drive later?"
 

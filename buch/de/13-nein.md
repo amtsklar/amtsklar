@@ -63,20 +63,6 @@ Kommt ein schwererer Satz, etwa „Du zerstörst die Familie“, dann genauso ku
 
 Schuldgefühle sind normal. Sie kommen auch, wenn du alles richtig machst.
 
-**Wenn du an Feiertagen arbeitest:** „Ich hab Dienst“ reicht als Erklärung. Such dir ein eigenes Datum. Und falls du dich heimlich freiwillig für den Dienst gemeldet hast: Schau auf die Liste. Du bist nicht der Einzige.
-
-## Nora fährt nicht hin
-
-Heiligabend, 16 Uhr. Um diese Zeit steht Nora sonst im Flur ihrer Mutter und hört: „So gehst du auf die Straße?“ Dieses Jahr steht sie in ihrer eigenen Küche und schneidet Zwiebeln.
-
-Um halb fünf kommt die Nachricht ihres Bruders. *Mama weint. Bist du jetzt zufrieden?*
-
-Nora setzt sich hin. Es sticht, genau da, wo es immer sticht. Sie schreibt: *Ich weiß, dass das für dich gerade schwer ist. Ich komme heute nicht. Frohe Weihnachten.* Dann legt sie das Handy in die Schublade mit den Geschirrtüchern.
-
-Danach weint sie zehn Minuten.
-
-Um sechs klingelt ihre Nachbarin, die auch allein ist, mit einem Kuchen, der in der Mitte eingefallen ist. Sie essen ihn trotzdem. Niemand sagt etwas über Noras Pullover. Um neun fällt Nora auf, dass ihre Schultern unten sind. Sie hatte gar nicht gewusst, dass sie sonst oben sind.
-
 ## Wenn der Kontakt ganz abbricht
 
 Das ist häufiger, als an Festtagen zugegeben wird. In einer deutschen Langzeitstudie war jedes fünfte erwachsene Kind irgendwann dem Vater entfremdet, etwa jedes elfte der Mutter. Das heißt nicht immer Funkstille, manchmal ist man sich nur sehr fern. Zur Mutter fanden später 62 Prozent wieder zurück, zum Vater 44.[^entfremdung] Es muss also nicht für immer sein. Es darf aber. Wer zurückwill, fängt klein an.
@@ -147,4 +133,4 @@ Sie hält das Telefon über den Topf.
 
 Er bleibt dran, bis der Salat durchgezogen ist. Es dauert vierzig Minuten, und über den Kartoffelsalat reden sie davon vielleicht zehn.
 
-Er fragt nicht, warum heute. Sie sagt es auch nicht.
+Das mit der Brühe hat er ihr im Januar schon gesagt. Er erwähnt es nicht. Er fragt auch nicht, warum heute. Sie sagt es auch nicht.

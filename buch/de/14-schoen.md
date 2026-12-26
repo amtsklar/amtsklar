@@ -74,7 +74,7 @@ Auf der Heimfahrt habe ich mir gedacht: Mensch. Die haben noch viel zu lernen im
 
 ## Deine Zielvereinbarung
 
-Gute Vorsätze halten bis Mitte Januar. Aufgeschriebene auch, aber die kann dir jemand vorlesen. Bitte ausfüllen:
+Gute Vorsätze halten bis Mitte Januar. Aufgeschriebene auch, aber bei denen gibt es Beweise. Bitte ausfüllen:
 
 > Beim nächsten Fest sage ich zu ______________ nicht mehr: „______________“
 >

@@ -98,11 +98,7 @@ Laura has follow-up questions. Whether he was on his phone all weekend, for one.
 
 (They'd settled the time and place in writing back in October. This is for exes who are merely annoying. If you or your child is afraid of yours, get advice from a hotline or a lawyer before any handoff.)
 
-## New to the Pack
-
-At work, a new hire gets boots, an orientation, and somebody to show them around. In a family, they get the folding chair, and they're supposed to figure it out. All they need is three pieces of information (who's who, what's the touchy subject, where's the bathroom) and a stack of plates to carry. Then they belong.
-
-A stepkid needs a little more than that: nobody they have to call Grandma, a present that isn't the small one, and a table that doesn't go quiet when they mention their other parent.
+A stepkid, by the way, doesn't have to call anybody Grandma. The present shouldn't be the small one, and the table shouldn't go quiet when they mention their other parent.
 
 ## The Driveway: Leftovers
 

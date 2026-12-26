@@ -63,7 +63,7 @@ Im Feldführer fehlt noch jemand. Stell dir vor, Onkel Peter hätte diesen Eintr
 
 **Zähmsatz:** „Schön, dass du da bist.“
 
-Den letzten Satz würde Peter nie laut sagen. Einer muss anfangen.
+Den letzten Satz würde Peter nie laut sagen.
 
 ## Warum wir uns selbst nicht sehen
 

@@ -62,7 +62,7 @@
 - **Grandma:** mother of Linda, Pete, and Megan's dad. Hears everything, unless you need something.
 - **Aunt Linda:** has hosted since 1994.
 - **Uncle Pete:** her brother. Always early. Owns jumper cables.
-- **Carol:** Pete's wife. Keeps an eye on the turkey and on his phone.
+- **Carol:** Pete's wife. Turkey at 325.
 - **Megan:** Pete's niece. Her dad is the one who got away.
 - **Josh, Eli, Greg:** Megan's husband, their son, and Josh's divorced brother. Greg also turns up at tables in this book where he has no relatives. He heard there was food.
 - **Cousin Barb:** makes the marshmallow thing.

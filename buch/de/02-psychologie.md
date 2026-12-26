@@ -20,7 +20,7 @@ Warum also tun sie, was sie tun? Meistens steckt keine Bosheit dahinter, sondern
 >
 > **Onkel:** „Das hat sich nicht durchgesetzt.“
 
-Wer immer recht haben muss, wirkt, als hätte er zu viel Selbstbewusstsein. Oft ist es eher eines, das wackelt. Um Ankara geht es dem Onkel nicht. Es haben nur gerade elf Leute das Handy gesehen.
+Wer immer recht haben muss, wirkt, als hätte er zu viel Selbstbewusstsein. Oft ist es eher eines, das wackelt. Um Ankara geht es dem Onkel nicht. Es hat nur gerade der ganze Tisch das Handy gesehen.
 
 Forscher haben schon in den Neunzigern die Studien zu Aggression durchgesehen: Heikel ist weniger ein kleines Selbstwertgefühl als ein **aufgeblasenes, an dem jemand kratzt**.[^ego] Dort ging es um echte Gewalt und nicht um Hauptstädte. Aber das Muster kommt einem bekannt vor.
 

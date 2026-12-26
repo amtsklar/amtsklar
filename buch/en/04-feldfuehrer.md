@@ -82,7 +82,7 @@ I ask people questions for a living, so I know the look on the other side of the
 
 **Taming line:** "If there's news, you'll hear it. What about you?" From there on, you're running the interview.
 
-**New job:** Sit him next to Grandma, and if they're both fine with it, set a phone on the table and hit record. Finally somebody's asking her everything, and she's got dates.
+**New job:** Sit him next to Grandma, and if they're both fine with it, set a phone on the table and hit record. Finally somebody's asking her everything, and she remembers every date.
 
 ## 4. The Martyr
 
@@ -168,7 +168,7 @@ Somewhere between the pie and the coffee, there will be an opportunity, and you'
 >
 > **Your sister:** "I don't think that's funny."
 >
-> *(Somebody salts something that was already salted.)*
+> *(You can hear the refrigerator.)*
 >
 > **Grandma:** "I didn't get it last year, either."
 >
@@ -182,7 +182,14 @@ I've been this one, too, by the way. For exactly one joke. My wife handled it, a
 
 **7:15.** "You want to know the truth?" he asks somebody. It isn't your sister. She announced at the door that she was leaving at six, and at six she left.
 
-**8:00.** Weepy or mean, and he won't announce which. We're packing up.
+**8:00.** Weepy or mean, and he won't announce which. We're packing up. Before we go, here's what's hard to write down behind a couch:
+
+| Species | Food | What makes it smaller | New job |
+|---|---|---|---|
+| **Drinker** | Arguments after dark | Eat early, leave early | None. He's off duty. |
+| **Accountant** | Counterclaims | The item he can't say out loud | Treasurer for the group gift |
+| **Side Hustler** | Polite interest | "But how are *you* doing?" | Selling the raffle tickets |
+| **Comedian** | Courtesy laughs | "I don't think that's funny." | The kids' table |
 
 You can stop whispering now. If he's been drinking and reaches for his keys, offer a ride, offer the couch, lose the keys in a casserole dish. If he drives off, call 911. He can be mad at you tomorrow. And if the drinking runs the show every single year, no line will fix it, and no job will, either. There's support for families, too. It's called Al-Anon, and it's listed in the back. If he gets threatening when he drinks, go to Chapter 13.
 

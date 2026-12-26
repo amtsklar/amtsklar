@@ -2,7 +2,7 @@
 
 Kein Mensch ist nur eine Art. Die meisten sind Mischformen, und viele sind den Rest des Jahres ganz in Ordnung. Der Feldführer hilft dir beim Wichtigsten: das Muster zu erkennen, **bevor** du drinsteckst.
 
-Auf drei Dinge kommt es an: das **Futter** (was das Verhalten größer macht), der **Zähmsatz** (was es kleiner macht) und die **neue Stelle** (wo dieselbe Eigenschaft nützlich wäre). Bei den ersten vier steht es dabei. Bei den anderen legen wir uns auf die Lauer. Was hinter dem Verhalten steckt, ist geraten. Den Zähmsatz sagst du ruhig, ohne Begründung, und dann nimmst du dir Kartoffelsalat.
+Auf drei Dinge kommt es an: das **Futter** (was das Verhalten größer macht), der **Zähmsatz** (was es kleiner macht) und die **neue Stelle** (wo dieselbe Eigenschaft nützlich wäre). Bei den ersten vier steht es dabei. Bei den anderen legen wir uns auf die Lauer. Den Zähmsatz sagst du ruhig, ohne Begründung, und dann nimmst du dir Kartoffelsalat. Und was hinter dem Verhalten steckt, ist immer nur geraten.
 
 ## 1. Der Welterklärer
 
@@ -170,7 +170,14 @@ Ich war übrigens auch schon einer. Einen Witz lang. Meine Frau hat das geregelt
 
 **21.15 Uhr.** Er erzählt jemandem „jetzt mal die Wahrheit“. Deine Schwester hört das nicht mehr. Sie hat schon beim Kommen gesagt, dass sie um acht fährt, und um acht ist sie gefahren.
 
-**22.00 Uhr.** Endstation. Er weint, oder er wird gemein. Wir packen zusammen.
+**22.00 Uhr.** Endstation. Er weint, oder er wird gemein. Wir packen zusammen. Hier noch, was man hinter einem Sofa schlecht mitschreiben kann:
+
+| Art | Futter | Was es kleiner macht | Neue Stelle |
+|---|---|---|---|
+| **Trinker** | Diskussionen nach acht | Früh essen, früh fahren | Keine. Er hat frei. |
+| **Buchhalter** | Gegenrechnungen | Der Posten, den er nicht ausspricht | Kasse fürs Gemeinschaftsgeschenk |
+| **Handtuch** | Zurufe vor Publikum | Eine echte Bitte, leise | Technischer Dienst bei Oma |
+| **Witzbold** | Höfliches Mitlachen | „Ich find's nicht lustig.“ | Kindertisch |
 
 Hier hört das Flüstern auf. Will er noch selbst fahren: Taxi oder Sofa. Setzt er sich trotzdem ans Steuer, ruf die Polizei. Er darf morgen sauer auf dich sein. Und wenn das Trinken jedes Jahr den Abend bestimmt, hilft kein Satz und keine Aufgabe. Suchtberatungsstellen beraten auch Angehörige. Wird er betrunken bedrohlich, lies Kapitel 13.
 

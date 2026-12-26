@@ -10,11 +10,11 @@ After the quiche Christmas, I told my wife, "I don't need them. I don't depend o
 
 And I am. I won't be seeing those two for at least two years. Next Christmas we won't even be home. We'll be traveling.
 
-And if those two don't like it, that's their problem, not ours. Supposedly, there are eight or nine billion people in the world. I like all of them. I just don't have to get along with every single one. With two of them, I tried.
+And if those two don't like it, that's their problem, not ours. There are eight or nine billion people in the world, depending on who's counting. I like all of them. I just don't have to get along with every single one. With two of them, I tried.
 
 At the start of this book, I said I'd like to keep getting invited to Christmas. That's still true. I didn't say anything about going. I also told you that you can't get rid of the asshole. Also true. But you don't have to eat with him.
 
-Still, this is about two people. The rest of the table didn't do anything. My wife stuck up for me, and somebody made a point of putting the no-bacon quiche in front of me. People like that, you can see on a different day.
+Still, this is about two people. The rest of the table didn't do anything. My wife stuck up for me, and somebody made a point of putting the no-bacon quiche in front of me. You can always see those people on a different day.
 
 ## Before You Cancel
 
@@ -62,20 +62,6 @@ With Mom, you'll have to do it by phone.
 If it gets heavier, "You're tearing this family apart," it's the same move: "I'm not coming this year. That's all."
 
 Feeling guilty is normal. It shows up even when you're doing everything right.
-
-**If you're working the holiday:** "I'm working" is all the explanation anyone needs. Pick your own date: Thanksgiving on Saturday tastes exactly the same. And if you secretly volunteered for that shift, look at the sign-up sheet. You weren't the first.
-
-## Nicole Stays Home
-
-Christmas Eve, 4 p.m. This is usually when Nicole's standing in her mother's hallway, hearing, "You went out in that?" This year she's in her own kitchen, chopping onions.
-
-At four thirty, her brother texts. *Mom's crying. Happy now?*
-
-Nicole sits down. It stings, right where it always stings. She writes: *I know this is hard on you. I'm not coming today. Merry Christmas.* Then she puts her phone in the drawer with the dish towels.
-
-After that, she cries for ten minutes.
-
-At six, the bell rings. It's her neighbor, also alone tonight, holding a cake that has collapsed in the middle. They eat it anyway. Nicole's sweater goes unreviewed. Around nine, she notices that her shoulders are down. She'd never realized they were usually up.
 
 ## When Contact Ends Completely
 

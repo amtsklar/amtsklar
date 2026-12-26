@@ -2,7 +2,7 @@
 
 Most holiday disasters are reruns, and you can plan for a rerun.
 
-On a boat, you talk through the docking before you're in the harbor. Who takes which line, who jumps, who keeps quiet. The couples you hear screaming at the dock are having that talk now.
+On a boat, you talk through the docking before you're in the marina. Who takes which line, who jumps, who keeps quiet. The couples you hear screaming at the dock are having that talk now.
 
 ## Four Weeks Out: Three Honest Questions
 
@@ -100,7 +100,7 @@ Forty-one messages, and the potatoes are still an open position. So don't ask th
 
 > "Pete, I'm looking forward to seeing you. One favor: I can't do politics this year. Would you teach the kids poker instead?"
 
-One nice thing, one request, one job. The job matters most, because that's the transfer from Chapter 2, and it goes through before he's even clocked in. That's the call Megan made in Chapter 4. It didn't stop the crack. It did get you the pie. (Someone who scares you doesn't get a call.)
+One nice thing, one request, one job. The job matters most, because that's the transfer from Chapter 2, and it goes through before he's even clocked in. That's the call Megan made in Chapter 4. It didn't stop the crack. It did get her a pie. (Someone who scares you doesn't get a call.)
 
 ## One Week Out: One Note
 

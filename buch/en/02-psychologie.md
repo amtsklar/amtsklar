@@ -116,8 +116,6 @@ In a study of 708 adult children from 274 American families, siblings were less 
 >
 > **Him:** "You got blamed for a lot."
 
-She'd been waiting almost forty years for that.
-
 The gravy boat went to Goodwill. They drove it over there together. She drove.
 
 ## The Pecking Order, and "Oh Yeah? Watch Me"

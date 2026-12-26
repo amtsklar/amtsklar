@@ -30,7 +30,7 @@ Besonders schnell ist er, wenn man **vor anderen beurteilt wird** und nichts dag
 
 **Wenn die Reaktion größer ist als der Anlass, geht es selten um den Anlass.**
 
-Seinen Chef hat Peter übrigens nie angeschrien. Den Wachmann kann man also erziehen.
+Den Wachmann kann man übrigens erziehen. Nur nicht, während er brüllt.
 
 An Gerdas Tisch hatte jeder seinen eigenen Wachmann. Der von Lena griff an. Der von Peter flüchtete, ohne Mantel. Der von Gerda bot Würstchen an. Die anderen erstarrten und sahen eine Garderobe an, bis auf Emil, der war fünf und wollte etwas wissen.
 

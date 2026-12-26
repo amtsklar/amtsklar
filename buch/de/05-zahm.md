@@ -63,7 +63,7 @@ Jetzt rechnet ihr. Ihr werdet bis zum Abendbrot rechnen, und du wirst gewinnen. 
 >
 > **Du:** „Du hättest uns gern öfter da.“
 >
-> *(Er stellt den Salzstreuer gerade. Er stand schon gerade.)*
+> *(Pause.)*
 >
 > **Vater:** „Deine Mutter auch.“
 

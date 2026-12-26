@@ -23,7 +23,7 @@ For everybody else: Count every one that makes you think, "Okay, guilty." This i
 
 **3 to 6:** You're a relative. Pick one item and drop it this year.
 
-**7 to 10:** You counted honestly, and most people with your score can't. Pick one item and start there.
+**7 to 10:** You counted honestly, and most people with your score can't. Pick the one that stung the most, and find the person it happened to. Chapter 12 has the apology. It takes ten seconds.
 
 I didn't think of myself on number 10, either, by the way. I thought of two people.
 
@@ -67,7 +67,7 @@ Pete would never say that last one out loud. Somebody has to go first.
 
 ## Why We Don't See Ourselves
 
-With other people, we see the behavior. With ourselves, we see the intention. When Greg is late, he's inconsiderate. When you're late, there was traffic. That's been studied, too: we give ourselves credit for what we meant to do. Other people get a lot less of it. Guess who comes out ahead.[^intent]
+With other people, we see the behavior. With ourselves, we see the intention. When Greg is late, he's inconsiderate. When you're late, there was traffic. That's been studied, too: we give ourselves credit for what we meant to do. Other people get a lot less of it.[^intent]
 
 Try it the other way around. Assume Greg hit traffic, too. And with yourself, skip how you meant it and ask how it landed.
 
