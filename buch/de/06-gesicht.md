@@ -10,11 +10,11 @@ Meine wichtigste Regel für dieses Kapitel: **Wer sein Gesicht zu verlieren droh
 
 **1. Werd langsamer, nicht lauter.** Wer eine Pause aushält, wirkt sicher. Auch wenn innen gerade die Feuerwehr ausrückt.
 
-**2. Sag weniger.** Nach dem dritten Satz verteidigst du dich. Bei der Quiche hätte ich nach „Ich glaub, die ist für mich“ den Mund halten können. Dann hätte dieses Buch ein Kapitel weniger.
+**2. Sag weniger.** Nach dem dritten Satz verteidigst du dich. Bei der Quiche hätte ich nach „Ich glaub, die ist für mich“ den Mund halten können. Dann wäre das Fest ruhiger gewesen und dieses Buch dünner.
 
 **3. Gib den wahren Teil zu.** „Stimmt, ich komm immer zu spät.“ Damit ist die Luft raus. Über etwas, das du selbst schon gesagt hast, kann dich keiner mehr stolpern lassen.
 
-**4. Lach über dich, nicht über ihn.** „Kochen kann ich wirklich nicht. Bei mir ist sogar Toast Ansichtssache.“ Aber nur bei Dingen, die dir nicht wehtun. Du musst nicht der Hofnarr sein.
+**4. Lach über dich, nicht über ihn.** „Kochen kann ich wirklich nicht. Mein bestes Gericht hat eine Telefonnummer.“ Aber nur bei Dingen, die dir nicht wehtun. Du musst nicht der Hofnarr sein.
 
 **5. Benenn es, wenn man es dir ansieht.** Rot geworden? Tränen? „Das hat mich jetzt erwischt. Ich hol mir ein Wasser.“ Du verlierst dein Gesicht nicht, weil du etwas fühlst.
 

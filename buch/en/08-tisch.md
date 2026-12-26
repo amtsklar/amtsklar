@@ -53,7 +53,7 @@ And now Greg's in the ring, somebody's crying, and somebody else says "Constitut
 
 "Well, somebody's hungry!" "You're nothing but skin and bones." "Oh, come on, one more helping!"
 
-**Line:** "My body's not on the menu. Could you pass the salt?"
+**Line:** "I came for the food, not the review. Could you pass the salt?"
 
 **When someone doesn't eat something:** Put what they do eat in front of them, and leave it there. I have my reasons for bringing this up.
 
@@ -99,7 +99,7 @@ And if he keeps going?
 >
 > **You:** "About this, yes. I'm getting more rolls."
 
-He won't run out of cracks. Eventually you'll run out of rolls. Next year, a phone call beforehand helps: see Chapter 10.
+He won't run out of cracks. Eventually you'll run out of rolls. Next year, a phone call beforehand helps: see Chapters 7 and 10.
 
 ## 5. Parenting
 

@@ -21,7 +21,7 @@ If your child suddenly steers clear of one particular person, ask about it later
 
 ## Gifts Without the Meltdown
 
-One at a time, with breaks. Talk beforehand about what to say if you don't like something: "Thank you for thinking of me." And if you still get the honest "I already have that," laugh. It's the most honest thing anyone's said all evening.
+One at a time, with breaks. Talk beforehand about what to say if you don't like something: "Thank you for thinking of me." And if you still get the honest "I already have that," laugh. You thought the same thing about the scented candle.
 
 ## When the Grown-Ups Fight
 

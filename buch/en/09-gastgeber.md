@@ -64,7 +64,7 @@ Then the family chat will go quiet. Eventually somebody will write. And if nobod
 
 If you do the inviting, you get to set the frame. Say it ahead of time, kindly, and the same for everyone:
 
-> "We're so glad you're coming. Two requests: politics stays outside, and smoking's on the patio. We'll wrap up around five. The kids turn into pumpkins."
+> "We're so glad you're coming. Two requests: politics stays outside, and smoking's on the patio. We'll wrap up around five. At five fifteen, I start vacuuming."
 
 If someone ignores that, go step by step:
 

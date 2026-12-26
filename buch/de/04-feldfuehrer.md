@@ -24,7 +24,7 @@ Er hat ein Video gesehen, und jetzt hat er einen Vortrag. Er kennt die Lösung f
 
 **Warum das wirkt:** Er bekommt Beachtung für etwas, das er wirklich kann. Stell die Frage nur, wenn du die Antwort hören willst. Gespieltes Interesse merkt er.
 
-Ein Geständnis: Ich handle in meiner Freizeit mit Optionen. Ich weiß also, wie sich ein Vortrag von innen anfühlt. Wer am Tisch „Optionen“ sagt und danach Luft holt, sollte sie einfach wieder ausatmen.
+Ein Geständnis: Ich handle in meiner Freizeit mit Optionen. Falls du dazu eine Frage hast: Bitte nicht. Ich würde antworten.
 
 ## 2. Die Stichlerin
 
@@ -150,7 +150,7 @@ Diesen Fahrplan hält er seit Jahren ein. Als Einziger in Deutschland:
 - **21.15** erzählt dir „jetzt mal die Wahrheit“
 - **22.00** weint oder wird gemein, je nach Gleis
 
-Die Wahrheit ist das um 21.15 Uhr übrigens nicht. Es ist das, was gerade am lautesten war, ohne die Bremse.
+Die Wahrheit ist das um 21.15 Uhr übrigens nicht. Es ist das, was gerade am lautesten war. Die Bremse ist schon um 18.30 Uhr ausgestiegen.
 
 Und du? Zählst Gläser und hörst auf die Tonlage, während du so tust, als würdest du Salat essen. Wer mit so jemandem aufgewachsen ist, macht das oft, ohne es zu merken. Du darfst Feierabend machen.
 
@@ -188,7 +188,7 @@ Sie hat ein perfektes Fest im Kopf, mit echter Blockflöte, und ihr seid alle fa
 
 **Lebensraum:** Sofa, hinter einem Handy. Der Platz ist seit 16 Uhr reserviert, wie die Liege am Pool.
 
-Kommt spät, hilft nicht, sagt nichts, geht früh. Kein Arschloch durch Tat, sondern durch Unterlassung. Oder jemand, dem das alles gerade viel zu viel ist. Von außen sieht beides gleich aus.
+Kommt, liegt, hilft nicht, sagt nichts, geht früh. Kein Arschloch durch Tat, sondern durch Unterlassung. Oder jemand, dem das alles gerade viel zu viel ist. Von außen sieht beides gleich aus.
 
 **Was dahinterstecken kann:** Manche machen zu, wenn es zu viel wird: zu laut, zu eng, zu viele Fragen. Was wie Gleichgültigkeit aussieht, ist oft Selbstschutz. Und manchmal, ganz ehrlich, ist es Bequemlichkeit.
 

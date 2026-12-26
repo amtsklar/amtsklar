@@ -99,7 +99,7 @@ Three times is enough. After that you don't talk anymore, you **move**. If he ke
 
 In case you think a saint is writing this. This one really happened. All I've disguised is the food and the people.
 
-In our family, the holidays rotate. Every time, it's somebody else's turn to host. This Christmas, we're at an aunt's house. Also invited: the two who think they're better than everybody else. There are two quiches on the table, one with bacon, one with feta and olives. I don't eat bacon. People know that, so somebody puts the feta one right in front of me. There is a God.
+In our family, the holidays rotate. Every time, it's somebody else's turn to host. The Christmas in question, we're at an aunt's house. Also invited: the two who think they're better than everybody else. There are two quiches on the table, one with bacon, one with feta and olives. I don't eat bacon. People know that, so somebody puts the feta one right in front of me. There is a God.
 
 Then one of the two comes along, picks it up, and puts it somewhere else.
 
@@ -117,7 +117,7 @@ And then me, future author of the TAME formula:
 
 Now the other one of the two, the quiche mover's husband, jumps in to defend her. All I do, he says, is sit there and get waited on.
 
-For the record: at Easter, at my in-laws', I volunteered to handle all the drinks. Wine, beer, glasses in, glasses out, and I cleared the table, too. And I've been helping out tonight, too, even though I'm a guest. He's also a guest. He's sitting. Right across from me, in fact.
+For the record: at Easter, at my in-laws', I volunteered to handle all the drinks. Wine, beer, glasses in, glasses out, and I cleared the table, too. And tonight I've been helping out again, even though I'm a guest. He's also a guest. He's sitting. Right across from me, in fact.
 
 And grinning in my face. There's a kind of grin that makes you understand why boxing is a sport.
 
@@ -129,7 +129,7 @@ Here's my scorecard:
 
 - **T:** skipped.
 - **A:** also skipped. And she had a point: there was somebody else at the table who didn't eat bacon.
-- **M:** present. Tone needs work. And I could have mentioned that in this book, "asshole" is a behavior, not a person.
+- **M:** present. Tone needs work. Also, this book defines "asshole" as a behavior, not a person. The behavior was sitting across from me, grinning.
 - **E:** missed it. I went into overtime.
 
 And remember that move with the getting waited on. A second ago, we were talking about her tone. One sentence later, we're talking about whether I'm lazy. The tables have been turned, and if you start listing your wineglasses now, you've already lost. (I know. I just listed mine.) Better: "Happy to talk about that. Right now we were talking about the tone."

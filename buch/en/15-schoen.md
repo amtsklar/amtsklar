@@ -15,7 +15,7 @@ Write them on slips of paper, put them in a bowl, everybody draws one:
 - What was your first job, and what did you do with your first paycheck?
 - What food tastes like childhood to you?
 - When did you laugh the hardest this year?
-- What did you get away with as a kid that nobody knows about? (Statute of limitations guaranteed.)
+- What did you get away with as a kid that nobody knows about? (Grandma may answer. Brace yourself.)
 - Which decision would you make exactly the same way again?
 - What are you really good at that nobody ever asks you about?
 - Who do you wish the kids could have met?
@@ -38,9 +38,11 @@ He won't be around forever. That's no reason to put up with everything, and none
 
 Maybe he'll be a man who talks too loud right to the end. But maybe he's also the only one left who knows how your grandfather laughed. Ask him before dessert. He gets loud after.
 
-And if none of that ever happens at your house: it hasn't at mine, either. The two from the quiche story have yet to pleasantly surprise me even once. Some people you don't change. Then again, you don't have to live with them. You just have to know where you parked.
+And if none of that ever happens at your house: it hasn't at mine, either. The two from the quiche story have yet to pleasantly surprise me even once. I'd settle for quiche. But some people you don't change.
 
 And then, on the drive home, you think: Man. Those two still have a lot to learn in life. It's a wonderful feeling, being above it all. While you're up there, take a quick look at the speedometer. People who are truly above it all don't do ninety-five.
+
+And in the car behind you, those two are probably saying the exact same thing about you.
 
 ## The Driveway: The Fourth of July
 

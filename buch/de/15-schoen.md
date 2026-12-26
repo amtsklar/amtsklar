@@ -38,9 +38,11 @@ Er wird nicht ewig da sein. Das ist kein Grund, sich alles gefallen zu lassen, u
 
 Vielleicht bleibt er bis zum Schluss ein Mann, der zu laut redet. Vielleicht ist er auch der Einzige, der noch weiß, wie dein Großvater gelacht hat. Frag ihn vor dem Nachtisch. Danach wird er laut.
 
-Und falls bei dir nichts davon passiert: Bei mir auch nicht. Die zwei von der Quiche haben mich bis heute kein einziges Mal positiv überrascht. Manche Leute änderst du nicht. Du musst ja auch nicht mit ihnen leben. Du musst nur wissen, wo dein Auto steht.
+Und falls bei dir nichts davon passiert: Bei mir auch nicht. Die zwei von der Quiche haben mich bis heute kein einziges Mal positiv überrascht. Eine Quiche würde mir schon reichen. Aber manche Leute änderst du nicht.
 
 Und auf der Heimfahrt denkst du dir dann: Mensch. Die haben noch viel zu lernen im Leben. Das ist ein herrliches Gefühl, so ganz über den Dingen. Schau dabei kurz auf den Tacho. Wer wirklich drübersteht, fährt nicht hundertsechzig.
+
+Und im Auto hinter dir sitzen die zwei und sagen vermutlich genau dasselbe über dich.
 
 ## Der Stuhl: Im Juli
 

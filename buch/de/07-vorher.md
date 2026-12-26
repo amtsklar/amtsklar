@@ -62,7 +62,7 @@ Es gibt in jeder Familie mindestens eine Person, die an derselben Stelle die Aug
 
 Vereinbart drei Dinge:
 
-- **Ein Codewort** für „Rette mich“. Unauffällig, aber eindeutig. „Hast du den Schlüssel gesehen?“ ist gut. „Mayday“ ist weniger gut.
+- **Ein Codewort** für „Rette mich“. Unauffällig, aber eindeutig. „Hast du den Schlüssel gesehen?“ ist gut. „Ist noch Senf da?“ ist schlecht. Dann bekommst du Senf.
 - **Wer springt ein,** wenn es dich trifft? Es ist viel leichter, jemand anderen zu verteidigen als sich selbst.
 - **Wo steigt ihr beide nicht ein,** egal was kommt?
 

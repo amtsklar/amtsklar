@@ -28,7 +28,7 @@ Two people laugh. Mark, her husband, studies his mashed potatoes like there's go
 
 "Half days!" says her father-in-law, to the room. "My wife never would've gotten away with it."
 
-"I've got a job and two kids, Walt. That joke doesn't work for me." She passes the green beans. Her hand shakes a little. The green beans notice.
+"I've got a job and two kids, Walt. That joke doesn't work for me." She passes the green beans. Her hand shakes a little.
 
 Nobody says anything until the turnpike. Then Mark says, "You know how he is."
 

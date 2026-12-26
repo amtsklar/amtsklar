@@ -1,6 +1,6 @@
 # It Blew Up: Repair, Don't Reload
 
-It happened. Someone yelled, someone cried, someone tried to slam a sliding door. Maybe it was you.
+It happened. Someone yelled, someone cried, someone left and took the pie. Maybe it was you.
 
 This chapter is for fights between equals. If someone got hit or threatened, if you're afraid of the other person, or if you're the one who gets all the blame every time, there's nothing here for you to repair. Go to Chapter 14 instead.
 

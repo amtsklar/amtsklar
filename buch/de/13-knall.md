@@ -35,7 +35,7 @@ Diese hier funktionieren **nicht:**
 
 Und dann musst du aushalten, dass der andere nicht sofort sagt: „Schon gut.“ Eine Entschuldigung ist ein Geschenk. Man steht nicht daneben und wartet auf das Gegengeschenk.
 
-Ich bin für dieses Kapitel ein schlechtes Vorbild. Ich bereue nichts, das steht schon in Kapitel 5. Nimm lieber Katrin.
+Aus der Quiche-Geschichte kann ich an dieser Stelle leider nichts beisteuern. Nimm Katrin.
 
 ## Die Schiebetür
 
@@ -43,7 +43,7 @@ Zweiter Feiertag. Katrin ist so wütend auf ihre Schwester, dass sie eine Tür z
 
 Jetzt steht Katrin in Socken auf der Terrasse, und durch den Spalt hört sie, wie drinnen alle nicht lachen.
 
-Nach zehn Minuten ist ihr kalt. Nach fünfzehn hat sie in allem recht, und ihr ist sehr kalt. Nach zwanzig klopft sie, denn der Wind hat die Tür inzwischen doch zugeschoben.
+Nach zehn Minuten ist ihr kalt. Nach fünfzehn hat sie in allem recht, und ihr ist sehr kalt. Nach zwanzig klopft sie, denn drinnen hat jemand die Tür zugemacht. Es hat gezogen.
 
 Ihre Schwester macht auf.
 

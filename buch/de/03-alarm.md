@@ -77,7 +77,7 @@ Damit ist nicht alles gleich verteilt. Peter hat angefangen, und sein Spruch war
 2. **Leiser werden, langsamer werden.** Kurze Sätze. „Ich hör dich.“ „Wir machen eine Pause.“
 3. **Das Publikum auflösen.** „Kinder, wer hilft mir in der Küche?“ Ohne Zuschauer gibt es weniger zu verteidigen.
 4. **Platz lassen.** Nicht in den Weg stellen, nicht am Arm nehmen, nicht nachlaufen. (Hat er getrunken und den Autoschlüssel in der Hand, bietet ihm jemand, den er mag, ein Taxi oder das Sofa an. Fährt er trotzdem, ruft ihr die Polizei.)
-5. **Nie sagen:** „Beruhig dich!“ Es wirkt wie Benzin.
+5. **Nie sagen:** „Beruhig dich!“ Darauf hat noch nie jemand geantwortet: „Stimmt, danke.“
 
 **Bei dir:**
 

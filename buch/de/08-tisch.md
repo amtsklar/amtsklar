@@ -17,7 +17,7 @@ Viele machen deshalb vorher einen Bogen: In einer Umfrage von 2023 wollten 30 Pr
 - *Der Fernseher läuft, und alle regen sich auf:* „Ich schalt das jetzt aus. Ihr überlebt das.“
 - *„Ihr seid ja alle gleich“:* „Hier sitzt kein ‚ihr‘. Hier sitze nur ich.“
 - *Das Video im Familienchat:* Stumm schalten. Kein Kommentar, kein Daumen nach unten.
-- *„Und, wen hast du gewählt?“:* „Wahlgeheimnis. Eine der besten Erfindungen überhaupt.“
+- *„Und, wen hast du gewählt?“:* „Wahlgeheimnis. Das haben sie extra für Weihnachten erfunden.“
 - *„Die Wahrheit hältst du halt nicht aus“:* „Wahrscheinlich. Nachtisch halt ich aus.“
 
 **Wenn die Formel nicht reicht.** Stell dir vor, du sitzt Peter gegenüber, und es ist kein guter Abend:
@@ -98,7 +98,7 @@ Und wenn er nachlegt?
 >
 > **Du:** „Bei dem Thema schon. Ich hol noch Brot.“
 
-Die Sprüche gehen ihm nicht aus. Dir geht nur irgendwann das Brot aus. Nächstes Jahr hilft ein Anruf vorher: siehe Kapitel 10.
+Die Sprüche gehen ihm nicht aus. Dir geht nur irgendwann das Brot aus. Nächstes Jahr hilft ein Anruf vorher: siehe Kapitel 7 und 10.
 
 ## 5. Erziehung
 

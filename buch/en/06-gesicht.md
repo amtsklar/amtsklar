@@ -10,7 +10,7 @@ My most important rule for this chapter: **People who are about to lose face rar
 
 **1. Get slower, not louder.** If you can sit through a pause, you look confident. Even if there's a five-alarm fire inside.
 
-**2. Say less.** By the third sentence, you're defending yourself. At the quiche, I could have stopped after "I think that one's for me." This book would be one chapter shorter.
+**2. Say less.** By the third sentence, you're defending yourself. At the quiche, I could have stopped after "I think that one's for me." Six words, and I was winning.
 
 **3. Admit the true part.** "It's true, I'm always late." That takes the air right out of it. Nobody can trip you with something you already said yourself.
 

@@ -21,7 +21,7 @@ Vorspielen ist ein Angebot und keine Maut. Frag vorher, unter vier Augen: „Wil
 ## Bedürfnisse vor Programm
 
 - **Essen, wenn sie Hunger haben.** Ein Butterbrot um fünf rettet das Festmahl um sieben.
-- **Ein Rückzugsort.** Ein Zimmer, eine Decke, ein Hörspiel. Auch für introvertierte Erwachsene geeignet.
+- **Ein Rückzugsort.** Ein Zimmer, eine Decke, ein Hörspiel. Klopf an, bevor du reingehst. Vielleicht liegt da schon der Schwiegersohn.
 - **Raus.** Eine halbe Stunde draußen, bei jedem Wetter.
 - **Ein Ende.** „Die Kinder sind müde“ ist der beste Abschiedssatz, den es gibt. Nutz ihn, solange sie klein sind.
 

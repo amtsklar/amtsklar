@@ -99,7 +99,7 @@ Dreimal reicht. Danach redest du nicht mehr, du **bewegst** dich. Wer weitermach
 
 Damit du nicht glaubst, hier schreibt ein Heiliger. Diese Geschichte ist passiert. Verkleidet habe ich nur das Essen und die Beteiligten.
 
-Die Feste gehen bei uns reihum, jedes Mal ist eine andere Familie dran. Dieses Weihnachten sind wir bei einer Tante. Eingeladen sind auch die zwei, die sich für was Besseres halten. Auf dem Tisch stehen zwei Quiches, eine mit Speck, eine mit Schafskäse und Oliven. Speck esse ich nicht. Das weiß man, und darum stellt mir jemand die mit Schafskäse extra hin. Es gibt also doch einen Gott.
+Die Feste gehen bei uns reihum, jedes Mal ist eine andere Familie dran. An dem Weihnachten, um das es geht, sind wir bei einer Tante. Eingeladen sind auch die zwei, die sich für was Besseres halten. Auf dem Tisch stehen zwei Quiches, eine mit Speck, eine mit Schafskäse und Oliven. Speck esse ich nicht. Das weiß man, und darum stellt mir jemand die mit Schafskäse extra hin. Hier hätte das Fest aufhören sollen.
 
 Dann kommt die eine von den zweien, nimmt sie und stellt sie woandershin.
 

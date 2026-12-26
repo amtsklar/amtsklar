@@ -28,7 +28,7 @@
 15. "That's how we do it at our house."
 16. "I see it differently, and that's okay."
 17. "Tell me about it later. Right now I want to eat."
-18. "Do you want to be right, or do you want pie?" *(Only for people with a sense of humor.)*
+18. "You could be right. You could also be eating pie." *(Only for people with a sense of humor.)*
 
 **When it gets loud**
 

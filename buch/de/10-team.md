@@ -8,7 +8,7 @@ Wenn deine Mutter stichelt, redest **du** mit ihr. Nicht dein Partner. Aus dem M
 
 Der Satz dafür: „Mama, wenn du Jana kritisierst, kritisierst du mich. Bitte lass das.“
 
-In meiner Quiche-Geschichte aus Kapitel 5 war es meine Frau, die als Erste etwas gegen den Ton gesagt hat. Zu ihrer eigenen Verwandtschaft, vor allen. Danach hätte mir der Rest egal sein können. Wie gut mir das gelungen ist, hast du gelesen. Das ist überhaupt der Vorteil am Einheiraten: Du musst nur mit einer davon leben.
+In meiner Quiche-Geschichte aus Kapitel 5 war es meine Frau, die als Erste etwas gegen den Ton gesagt hat. Zu ihrer eigenen Verwandtschaft, vor allen. Danach hätte mir der Rest egal sein können. Wie gut mir das gelungen ist, hast du gelesen. Das Gute am Einheiraten: Von der ganzen Verwandtschaft musst du nur mit einer leben. Und die sitzt neben dir.
 
 Und der Satz, der **nicht** geht: „Du kennst sie ja, sie meint es nicht so.“ Übersetzt heißt das: Ich habe es gesehen, und du stehst allein.
 
