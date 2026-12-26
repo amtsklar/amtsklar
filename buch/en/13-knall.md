@@ -83,7 +83,7 @@ Put the note in the box with the holiday decorations. You'll find it again exact
 
 ## The Performance Review
 
-I work in hiring, and in my line of work nobody ever writes that a person was unbearable. You write that they were "passionate." Everybody knows what it means, and nobody gets sued. I think every family needs this. Fill one out after the holiday, for your eyes only, and put it in a drawer.
+In a performance review, nobody ever writes that a person was unbearable. You write that they were "passionate." Everybody knows what it means, and nobody gets sued. I think every family needs this. Fill one out after the holiday, for your eyes only, and put it in a drawer.
 
 > **Annual Review: Uncle Pete**
 >
@@ -93,7 +93,7 @@ I work in hiring, and in my line of work nobody ever writes that a person was un
 >
 > **Communication:** Clear. Also clear next door.
 >
-> **Teamwork:** Shows great respect for people who do dishes. Has been observed watching them for up to an hour.
+> **Teamwork:** Got three cars moved in eleven minutes without lifting a finger.
 >
 > **Attendance:** Left early. Was unable to leave.
 >

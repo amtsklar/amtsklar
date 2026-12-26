@@ -8,7 +8,7 @@ If your mother is the one needling, **you** talk to her. Not your partner. Comin
 
 The line for this: "Mom, when you criticize Jenna, you're criticizing me. Please stop."
 
-In my quiche story from Chapter 5, my wife was the first one to call out the tone. To her own relatives, in front of everybody. After that, I could have let it go. You've read how well that went. That's the beauty of marrying in: you only have to live with one of them.
+In my quiche story from Chapter 5, my wife was the first one to call out the tone. To her own relatives, in front of everybody. After that, I could have let it go. You've read how well that went. She handled it like family. I handled it like a man who'd lost a quiche.
 
 And the line that does **not** work: "You know how she is, she doesn't mean it." Translated: I saw it, and you're on your own.
 

@@ -44,7 +44,7 @@ And then, on the drive home, you think: Man. Those two still have a lot to learn
 
 ## Your Goals for Next Year
 
-In my line of work, a good meeting ends with somebody writing down what happens next. Otherwise it was just a nice chat. So what are you taking home, besides leftovers?
+A good meeting ends with somebody writing down what happens next. Otherwise it was just a nice chat. So what are you taking home, besides leftovers?
 
 If you only remember five things from this whole book, make it these:
 
@@ -90,7 +90,7 @@ Josh gets the cooler out of the trunk. Eli's already around the back of the hous
 
 "This way you can get out whenever you want," he says.
 
-She stays till the fireworks.
+She stays for the fireworks.
 
 ## Now It's Your Turn
 

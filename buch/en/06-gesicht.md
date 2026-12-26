@@ -14,7 +14,7 @@ My most important rule for this chapter: **People who are about to lose face rar
 
 **3. Admit the true part.** "It's true, I'm always late." That takes the air right out of it. Nobody can trip you with something you already said yourself.
 
-**4. Laugh at yourself, not at them.** "I really can't cook. The smoke alarm is my timer." But only about things that don't hurt. You don't have to be the court jester.
+**4. Laugh at yourself, not at them.** "I really can't cook. The fire department has a key." But only about things that don't hurt. You don't have to be the court jester.
 
 **5. If it shows, say so.** Turned red? Tears? "Wow, that one got me. I'm going to get some water." You don't lose face by having feelings.
 
@@ -75,7 +75,7 @@ Josh's first thought: *You're just jealous.* His second: *At least mine starts.*
 
 Silence. Greg was braced for a counterpunch, and now he's sitting there with his fists up, facing a compliment.
 
-**Josh:** "But lay off the showing-off stuff, okay? That one stings. Want to take it for a drive later?"
+**Josh:** "Now lay off the showing-off stuff, okay? That one stings. Want to take it for a drive later?"
 
 **Greg:** "…Does it have heated seats?"
 

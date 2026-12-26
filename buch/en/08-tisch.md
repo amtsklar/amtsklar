@@ -115,7 +115,7 @@ In families, money is rarely just money. It's love, with receipts.
 
 **Gifts:** Settle it beforehand (Secret Santa, a spending limit, kids only). For a misfire, "Thank you for thinking of me" is enough. It's true even when it's your third air fryer.
 
-**Bragging:** "Good for you, I'm happy for you." There's nothing to say after that. That's the beauty of it.
+**Bragging:** "Good for you." Then stop. Every follow-up question adds a room to the house.
 
 **Inheritance:** "Let's sit down with everyone it affects and set a separate date." And then really do it, with its own date, its own agenda, and if needed a lawyer or a mediator. Never over pie.
 

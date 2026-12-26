@@ -235,7 +235,7 @@ Megan writes *Pete* at the top of the page and fills in the four lines.
 
 *He runs down my work.*
 
-*Around the second helping. Always when everyone's listening. Never when it's just us.*
+*Right when the food finally hits the table. Always when everyone's listening. Never when it's just us.*
 
 She gets stuck on that last part. When was it last just them?
 

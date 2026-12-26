@@ -16,7 +16,7 @@ In my free time, I like to sail. A boat teaches you two things that also apply a
 
 Between the job and the water, I've come to believe that most people aren't mean. They're tired, hurt, envious, insecure, or hungry. That doesn't make them any more pleasant. But it does make them more predictable.
 
-This isn't a textbook, and it isn't therapy. Where I lean on research, the notes in the back tell you which. And the stories about Pete, Megan, Greg, and Aunt Linda are made up. The one about the quiche, in Chapter 5, is real. Unfortunately. So is the man in the swim trunks, in Chapter 6. Fortunately.
+This isn't a textbook, and it isn't therapy. Where I lean on research, the notes in the back tell you which. And Pete, Megan, Greg, Aunt Linda, and everybody else who goes by a first name in here are made up. The one about the quiche, in Chapter 5, is real. Unfortunately. So is the man in the swim trunks, in Chapter 6. Fortunately.
 
 If you recognize somebody anyway: so do I.
 
