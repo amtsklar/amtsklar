@@ -8,7 +8,7 @@ It's rarely about the casserole.
 
 In late November 2024, 72 percent of American adults in a national poll said they hoped to avoid discussing politics with family over the holidays. Thirty-eight percent said they were avoiding relatives they disagree with.[^politics]
 
-Two years later, another poll asked people whether they expected an actual political argument at their Thanksgiving. Ten percent did.[^yougov] Different polls, different years, but it looks like a lot of us are ducking a punch that hardly anybody's expecting.
+Two years later, another poll asked people whether they expected an actual political argument at their Thanksgiving. Ten percent did.[^yougov] Different polls, different years, different questions. But maybe the ducking works.
 
 Which leaves the fights the pollsters don't ask about. Who's hosting. Who hosted last time. What "I'll bring something" means. Whether two o'clock means two o'clock.
 
@@ -74,7 +74,7 @@ The left column is what we talk about for the entire drive there. The right colu
 
 "I just need to let it out!" sounds healthy. The research says otherwise: things that **calm** the body, like breathing and relaxation, bring anger down. Things that rev it up, on average, don't.[^steam]
 
-Anger is a stray cat. Feed it once, and it's on the porch again tomorrow.
+Yell at a lawn mower for an hour, and you don't come out calm. You come out hoarse, and you hate the lawn mower.
 
 ## The Driveway: Eleven Months Later
 

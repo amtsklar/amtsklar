@@ -10,7 +10,7 @@ On a boat, you talk through the docking before you're in the harbor. Who takes w
 2. **What would make this a good holiday for me?** One sentence. "Take a walk with Dad and not fight with Greg" is a good goal. "Everybody finally loves each other" is not. You've met everybody.
 3. **How many hours can I do before I become unbearable?** That number is the length of your visit.
 
-About question 1, a word from the stock market. An option is the right to do something, not the obligation. So is an invitation. And both lose value by the hour. By eleven at night, you're only holding on because you're hoping for a rebound. There is no rebound. There's cold coffee and somebody saying, "While I've got you all here."
+About question 1, a word from the stock market. An option is the right to do something, not the obligation. So is an invitation. And both lose value by the hour. By eleven at night, all that's left is cold coffee and somebody saying, "While I've got you all here."
 
 Which brings us to question 3: shorter is often better. Nobody has ever said, "That was lovely, but I wish we'd had one more day of not speaking to each other."
 
@@ -98,7 +98,7 @@ Forty-one messages, and the potatoes are still an open position. So don't ask th
 
 > "Pete, I'm looking forward to seeing you. One favor: I can't do politics this year. Would you teach the kids poker instead?"
 
-One nice thing, one request, one job. That's how Megan did it, too, back in Chapter 4. As you've read, it didn't stop the crack. It got him to the door with a pie, and it meant she had her line ready. (Someone who scares you doesn't get a call.)
+One nice thing, one request, one job. The job matters most, because that's the transfer from Chapter 2, and it goes through before he's even clocked in. That's how Megan did it, too, back in Chapter 4. As you've read, it didn't stop the crack. It got him to the door with a pie, and it meant she had her line ready. (Someone who scares you doesn't get a call.)
 
 ## One Week Out: One Note
 
@@ -140,7 +140,7 @@ Serve at one instead of five, put out snacks and good nonalcoholic drinks from t
 
 Back up a few hours, to before the pie got anywhere near the porch. Linda said two. It's eleven thirty, and Pete is four minutes from her house, in the Kroger parking lot, with the engine off.
 
-The pie is in the passenger seat. It's wearing the seat belt. It's his third. The first two are out behind his garage, for the raccoons. The raccoons have passed.
+The pie is in the passenger seat. Nobody's sat there in a while. It's wearing the seat belt. It's his third. The first two are out behind his garage, for the raccoons. The raccoons have passed.
 
 "Happy Thanksgiving," Pete says to the windshield. It comes out like a complaint. He tries it again, a little higher.
 

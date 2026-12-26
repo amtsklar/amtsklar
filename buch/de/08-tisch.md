@@ -1,6 +1,6 @@
 # Am Tisch: Acht Minenfelder und wie man heil durchkommt
 
-Die Themen wechseln erstaunlich wenig. Hier sind die acht Klassiker, jeweils mit Sätzen zum Mitnehmen.
+Familien wechseln die Tapete, das Auto und manchmal den Ehepartner. Die Themen bleiben. Hier sind die acht Klassiker, mit Sätzen zum Mitnehmen.
 
 ## 1. Politik
 

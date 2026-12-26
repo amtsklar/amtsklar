@@ -18,7 +18,7 @@ And see each other when it's not a holiday. If you only meet on holidays, the wh
 
 ## What If He Never Changes?
 
-He won't be around forever. That's no reason to put up with everything, and none of this applies to anyone who truly harmed you.
+Then he never changes. But he won't be around forever, either. That's no reason to put up with everything, and none of this applies to anyone who truly harmed you.
 
 Maybe he'll be a man who talks too loud right to the end. But maybe he's also the only one left who knows how your grandfather laughed. Ask him about it.
 
@@ -30,7 +30,7 @@ On the drive home, I think: Man, those two have a lot to learn. It's a wonderful
 
 If you only remember five things from this whole book, make it these:
 
-1. **Call ahead.** One sentence on the phone saves you ten at the table.
+1. **Call ahead, and hand out a job.** People with something to do have less to say.
 2. **Take a sip of water** before you answer. The funniest line can wait.
 3. **One line, no footnotes.** Then go back to your potatoes.
 4. **Ask somebody a question they never get asked.** Then listen to the answer, even if it's a long one.
@@ -43,6 +43,8 @@ Now fill this out. Use a pen. By October you'll want to erase it.
 > Instead, I'll say: "______________"
 >
 > Before that, I'm calling ______________.
+>
+> ______________ is being transferred, effective immediately, to ______________.
 >
 > I'm leaving at ______. I mean it.
 >

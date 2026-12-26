@@ -26,11 +26,7 @@ Two people, one turkey, and each of them is sure the other one's winning.
 
 That doesn't make it fifty-fifty. Pete started it, and his crack was mean. But if you know there may be an embarrassed person inside the loud one, you've got a half-second head start.
 
-## What Was Already There
-
-Not enough sleep, not enough lunch, and in plenty of families, too much bourbon.[^sleep]^,^[^hunger]^,^[^myopia] (Pete, for the record, was on coffee. Greg wouldn't have moved the cars otherwise.) A two o'clock dinner that's served at five is a safety hazard.
-
-And then there's **shame.** People who feel exposed want to disappear. If they can't, the shame easily turns into a grudge against whoever was watching.[^shame] You hear a remark about a turkey. He hears something else entirely, and he's not going to tell you what.
+Under all that noise, there's often **shame.** People who feel exposed want to disappear. If they can't, the shame easily turns into a grudge against whoever was watching.[^shame] You hear a remark about a turkey. He hears something else entirely, and he's not going to tell you what.
 
 **When the reaction is bigger than the reason, it's rarely about the reason.**
 
@@ -42,9 +38,9 @@ Now for you. You didn't throw anything, and you didn't yell at anyone. Your hear
 
 Alarm is contagious. In one experiment, people simply watched somebody else being put under pressure. In about a quarter of them, the stress hormone went up, too. With their own partner, it was 40 percent.[^contagion] If other people's fights make you sick to your stomach, you're not oversensitive. You're related.
 
-At Linda's last year, you could see everything a body has on offer at a moment like that. Megan went with **fight.** Pete went with **flight,** as far as Greg's Subaru. Linda tried to **appease** everybody with stuffing. And the rest of the table **froze,** forks in the air, in the headlights.
+At Linda's last year, you could see every setting a body has for a moment like that. Megan went with **fight.** Pete went with **flight,** as far as Greg's Subaru. Linda tried to **appease** everybody with stuffing. And the rest of the table **froze,** forks in the air, in the headlights.
 
-You don't get to pick. Freezing is the one people hold against themselves: "Why didn't I say anything?" Because your body was standing on the brake.[^freeze]
+You don't get to pick your first reaction. You do get to pick the second one, and so does Pete. Freezing is the one people hold against themselves: "Why didn't I say anything?" Because your body hit the brakes, and nobody asked you.[^freeze]
 
 That's why the good line comes to you in the shower. The professor's back on duty. Unfortunately, she doesn't clock out. At three in the morning you're giving the perfect speech, Pete is speechless, and even Grandma nods. It feels like processing, but people who brood get mad faster at the next little thing.[^brooding] The next little thing is your spouse, at breakfast, who bought the wrong coffee creamer. Better to tell one person once than the ceiling seven times.
 

@@ -2,7 +2,7 @@
 
 Purebreds are rare. Most people are mutts, and many of them are perfectly fine the rest of the year. The field guide helps with the part that matters most: spotting the pattern **before** you're in it.
 
-Every species comes with two things: its **food** (what makes the behavior bigger) and a **taming line** (what makes it smaller). You say the taming line calmly, you don't explain it, and then you help yourself to some mashed potatoes. What's behind the behavior is, as always, my best guess.
+Every species comes with three things: its **food** (what makes the behavior bigger), a **taming line** (what makes it smaller), and a **new job** (where the same trait would come in handy). You say the taming line calmly, you don't explain it, and then you help yourself to some mashed potatoes. What's behind the behavior is, as always, my best guess.
 
 ## 1. The Explainer
 
@@ -16,13 +16,11 @@ He watched a video, and now he has a lecture. He can fix the climate, the traffi
 
 **What may be behind it:** Maybe people used to line up at his desk for advice. Then he retired, and the phone went quiet. Being right is the replacement. So he doesn't hear disagreement as another opinion. He hears, "We don't need you anymore."
 
-**What it does to you:** You get small and stubborn, like you're twelve and it's about homework. Your pulse goes up with every "Now listen." And suddenly you're defending a number you couldn't have cared less about ten minutes ago.
-
 **Food:** counterevidence. Every statistic you cite adds twenty minutes to the evening.
 
 **Taming line:** "No politics today. But I've got a question about our roof."
 
-**Why it works:** He gets attention for something he's really good at. Only ask if you want to hear the answer, because he can smell fake interest.
+**New job:** roof inspector. The inspection takes place on site, which is to say, outside.
 
 ## 2. The Needler
 
@@ -50,9 +48,11 @@ She probably never learned to say straight out what bothers her, or it never got
 >
 > **Her:** "…The color's nice on you."
 
-A dig survives by never being said out loud. If she has to explain it, she has to either own it or back off.
+A dig only works as long as nobody asks what it means. Once somebody does, she has to either own it or back off.
 
-**And if she says "Oh, don't be so sensitive!":** "About this, I am. Please drop it." Being hurt is not a mistake you have to justify.
+**And if she says "Oh, don't be so sensitive!":** "About this, I am. Please drop it."
+
+**New job:** final inspection, before the guests get there. She can spot a smudge on a wineglass from the hallway. Let her find it while it's still on the glass and not on you.
 
 ## 3. The Interrogator
 
@@ -80,6 +80,8 @@ Let him think. Nobody's asked him in years.
 
 **Taming line:** "If there's news, you'll hear it. What about you?" From there on, you're running the interview.
 
+**New job:** Sit him next to Grandma and set a phone between them, recording. Finally somebody's asking her everything, and she's got dates.
+
 ## 4. The Martyr
 
 ![A woman with a halo balances a towering stack of plates.](bilder/{L}/maertyrerin.png)
@@ -104,6 +106,8 @@ Meanwhile you're sitting there with your coffee, feeling like a thief. Guilt tur
 
 **Taming line:** Not "Can I help?" because a question can be turned down. Say "I'm doing the dishes, you're having some coffee," and have the water running before you finish the sentence.
 
+**New job:** management. She says what goes where, and she doesn't touch a thing. The first half hour will be agony for her.
+
 ## 5. The Arsonist
 
 ![A woman with popcorn cheerfully flicks a burning match.](bilder/{L}/brandstifterin.png)
@@ -115,6 +119,8 @@ She tosses a topic into the room the way other people toss a match, leans back, 
 **Food:** your red face.
 
 **Taming line:** "Not today." Smile. "Who needs a refill?"
+
+**New job:** candles, fireplace, sparklers. I'm serious.
 
 That's all I'm going to say about her. She'd enjoy it too much.
 
@@ -148,6 +154,8 @@ Look at the last line. That's the one. He can't say it out loud, so he bills you
 
 **Taming line:** "I can tell that still bugs you. I'll call you Sunday and we'll really talk about it." Then actually call on Sunday. Otherwise you're the next line.
 
+**New job:** treasurer for the group gift. Nobody in this family has ever been paid back so fast.
+
 ## 7. The Drinker at Cruising Altitude
 
 ![A man with a red nose next to a thermometer that's about to max out.](bilder/{L}/trinker.png)
@@ -168,7 +176,7 @@ And you? You're counting glasses and listening for the change in tone while you 
 
 **Taming line:** You say it before he's had any: "We're eating at one and heading out at five." By 7:15 you're on your own couch. And line up his ride before dinner, not in the driveway. If he's been drinking and reaches for his keys anyway, forget the taming line. Offer the ride, offer the couch, lose the keys in a casserole dish. If he drives off, call 911. He can be mad at you tomorrow.
 
-If the drinking runs the show every single year, no line will fix it. There's support for families, too, not only for the person drinking. And if he gets threatening when he drinks, go to Chapter 14.
+**New job:** none, not here. If the drinking runs the show every single year, no line will fix it, and no job will, either. There's support for families, too, not only for the person drinking. And if he gets threatening when he drinks, go to Chapter 14.
 
 ## 8. The Director
 
@@ -196,6 +204,8 @@ Out of pure spite, you want to fold the napkin wrong. Hold off a second. Often i
 
 **Taming line:** "What matters most to you today? Let's make that happen. The rest we'll play by ear."
 
+**New job:** one scene. All hers, with a rehearsal and lighting. Then she's off for the night.
+
 ## 9. The Side Hustler
 
 ![A beaming woman presents a table full of little bottles and a chart shaped like a pyramid.](bilder/{L}/neun.png)
@@ -220,6 +230,8 @@ The more exclamation points, the worse the month. She's selling to family becaus
 
 **Taming line:** "I don't mix family and money. But how are *you* doing?" Then wait, because the second half is the real question.
 
+**New job:** getting eleven people to commit to a date for next year. If anybody can close that, it's Tammy.
+
 ## 10. The Comedian at Your Expense
 
 ![A man in a jester's hat laughs loudly and points his finger at someone.](bilder/{L}/witzbold.png)
@@ -228,7 +240,7 @@ He's got four jokes. You're in three of them. He's in none.
 
 > **Him:** "Careful, everybody. She made it herself this year!"
 >
-> *(Two people laugh. He waits for the rest.)*
+> *(One person laughs. He waits for the rest.)*
 >
 > **Him:** "Herself! With the oven!"
 >
@@ -246,7 +258,9 @@ Getting laughs was probably his ticket in once, and the guy who picks the target
 
 **Food:** applause. Polite laughter counts.
 
-**Taming line:** See above. No trembling, no lecture. If the target is someone else, even better: "Leave her alone, Pete." Four words. He'll still be inhaling.
+**Taming line:** See above. No trembling, no lecture. If the target is someone else, even better: "Leave her alone, Pete."
+
+**New job:** the kids' table. Kids love to laugh. And when it isn't funny, they'll tell him.
 
 ## What If He Never Used to Be Like This?
 

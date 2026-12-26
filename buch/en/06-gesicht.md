@@ -48,7 +48,7 @@ Then you lost your temper for a minute. It happens. What counts is what you do n
 
 (That's enough if only the volume was wrong. If the words were wrong, too, drop the last sentence and see Chapter 13.)
 
-Apologizing for your tone isn't backing down on the substance. Someone who can come back and say that ends up looking better than the person who never raised their voice and has been sulking since May.
+Apologizing for your tone isn't backing down on the substance. Come back and say that, and you'll look better than the person who never raised their voice and has been sulking since May.
 
 ## Their Face: Build Them a Bridge
 

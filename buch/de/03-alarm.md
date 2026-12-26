@@ -26,11 +26,7 @@ Zwei Leute, die sich beide klein fühlen. Und beide sind sicher, dass der andere
 
 Quitt sind sie deshalb nicht. Peter hat angefangen, und sein Spruch war gemein. Aber wer ahnt, dass in dem Lauten ein Beschämter sitzt, hat eine halbe Sekunde Vorsprung.
 
-## Was schon vorher da war
-
-Zu wenig Schlaf, zu wenig im Magen und zu viel im Glas.[^schlaf]^,^[^hunger]^,^[^tunnel] Das bringen die meisten schon mit.
-
-Und dann ist da noch die **Scham.** Wer sich bloßgestellt fühlt, will verschwinden. Und wenn das nicht geht, kann aus der Scham Groll werden, oft ein stiller, auf die, die zugeschaut haben.[^scham] Du hörst einen Satz über Mayonnaise. Er hört etwas ganz anderes, und er sagt dir nicht, was.
+Unter der Lautstärke liegt oft **Scham.** Wer sich bloßgestellt fühlt, will verschwinden. Und wenn das nicht geht, kann aus der Scham Groll werden, oft ein stiller, auf die, die zugeschaut haben.[^scham] Du hörst einen Satz über Mayonnaise. Er hört etwas ganz anderes, und er sagt dir nicht, was.
 
 **Wenn die Reaktion größer ist als der Anlass, geht es selten um den Anlass.**
 
@@ -44,7 +40,7 @@ Alarm steckt an. In einem Versuch sahen Menschen nur zu, wie jemand anders unter
 
 Was der Körper dann im Angebot hat, war an Gerdas Tisch vollständig zu besichtigen. Lena hat **angegriffen.** Peter ist **geflüchtet,** ohne Mantel. Gerda hat **beschwichtigt,** mit Würstchen. Und der Rest ist **erstarrt** und hat eine Garderobe angeschaut.
 
-Du suchst es dir nicht aus. Gerade das Erstarren nehmen sich viele übel: „Warum hab ich nichts gesagt?“ Weil dein Körper auf der Bremse stand.[^starre]
+Die erste Reaktion suchst du dir nicht aus. Die zweite schon, du genauso wie Peter. Gerade das Erstarren nehmen sich viele übel: „Warum hab ich nichts gesagt?“ Weil dein Körper auf der Bremse stand.[^starre]
 
 Der gute Satz fällt dir deshalb erst unter der Dusche ein. Da hat die Professorin den Schlüssel gefunden. Leider hört sie dann nicht mehr auf. Nachts um drei hältst du die perfekte Rede, Peter ist sprachlos, und sogar Oma nickt. Das fühlt sich an wie Verarbeiten, aber wer grübelt, wird danach schneller bei Kleinigkeiten wütend.[^gruebeln] Die Kleinigkeit ist am nächsten Morgen dein Partner, der die falschen Brötchen geholt hat. Erzähl die Sache lieber einmal einer Person statt siebenmal der Zimmerdecke.
 

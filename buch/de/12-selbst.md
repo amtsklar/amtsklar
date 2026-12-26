@@ -43,6 +43,8 @@ Im Feldführer fehlt noch jemand. Stell dir vor, Onkel Peter hätte diesen Eintr
 
 **Futter:** „Hast du das aus einem Buch?“
 
+**Neue Stelle:** Kann mit mir an den Grill.
+
 **Zähmsatz:** „Schön, dass du da bist.“
 
 Den letzten Satz würde Peter natürlich nie sagen, also müsstest du damit anfangen.
@@ -77,6 +79,7 @@ Das erklärt es. Es entschuldigt nicht, wenn du jemandem wehtust. Aber man kann 
 1. **Frag die Person, die dir das Buch geschenkt hat:** „Welche Seite hast du gemeint?“ Dann hör zu, ohne dich zu verteidigen. Danach darfst auch du eine Seite aussuchen.
 2. **Erzähl statt zu erklären.** Deine Meinung zur Weltlage kennen alle. Wie dein erster Arbeitstag war, weiß vermutlich keiner.
 3. **Sag, was du brauchst.** „Ruft mich öfter an“ ist ein Satz, auf den vielleicht jemand wartet.
+4. **Bewirb dich intern.** „Was kann ich übernehmen?“ Erst wird es sehr still. Dann bekommst du die Getränke.
 
 Und noch etwas: Man verschenkt so ein Buch selten an Leute, die einem egal sind.
 

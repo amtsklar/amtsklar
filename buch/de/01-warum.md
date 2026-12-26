@@ -70,7 +70,7 @@ Die linke Spalte ist die, über die wir auf der ganzen Anreise reden. Die rechte
 
 „Das muss einmal raus!“ klingt gesund. Die Forschung sieht es anders: Was den Körper **herunterfährt**, etwa Atmen und Entspannen, senkt die Wut. Was ihn aufdreht, hilft im Schnitt nicht.[^dampf]
 
-Wut ist eher ein Lagerfeuer als ein Dampfkessel, und wer weiterschimpft, legt Holz nach.
+Wer eine Stunde lang den Rasenmäher anbrüllt, ist danach nicht ruhig. Er ist heiser und hasst den Rasenmäher.
 
 ## Der Stuhl: Elf Monate später
 

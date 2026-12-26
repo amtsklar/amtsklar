@@ -134,7 +134,7 @@ Bereue ich meine Sätze? Nein. Empfehle ich sie? Auch nicht.
 
 Ob die zwei zur Familie gehören, hat mich keiner gefragt. Ob ich ihnen beim nächsten Mal wieder gegenübersitze, entscheide ich, und wie man das macht, steht in Kapitel 14.
 
-## Und wenn es nicht klappt?
+## Falls es schiefgeht
 
 Dann hat die Formel trotzdem etwas gebracht: Die Geschichte, die nächstes Jahr alle erzählen, handelt nicht von dir.
 

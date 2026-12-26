@@ -43,6 +43,8 @@ Somebody's missing from the field guide. Imagine Uncle Pete had written it.
 
 **Food:** "Did you get that out of a book?"
 
+**New job:** Can come stand by the grill with me.
+
 **Taming line:** "I'm glad you're here."
 
 Pete would never say that last one, of course, so you'd have to go first.
@@ -77,6 +79,7 @@ That explains it. It doesn't excuse hurting someone. But you can do something wi
 1. **Ask the person who gave you the book:** "Which page did you mean?" Then listen without defending yourself. After that, you get to pick a page, too.
 2. **Tell stories instead of explaining.** Everyone knows your opinion on the state of the world. Probably no one knows what your first day at work was like.
 3. **Say what you need.** "Call me more often." Somebody may be waiting to hear it.
+4. **Apply for an internal transfer.** "What can I take off your hands?" It'll get very quiet. Then you'll be on drinks.
 
 And one more thing: people rarely give a book like this to someone they don't care about.
 

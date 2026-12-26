@@ -30,15 +30,15 @@ Wer vor Publikum gefragt wird, was das für eine Art ist, zieht sich nicht um. E
 
 Bei der Quiche hätte ich nach „Ich glaub, die ist für mich“ den Mund halten können. Dann wäre das Fest ruhiger gewesen und dieses Buch dünner. Wer eine Pause aushält, wirkt sicher. Ab dem dritten Satz verteidigst du dich.
 
-Und wenn man es dir ansieht, weil du rot wirst oder dir die Tränen kommen, dann sag es dazu: „Das hat mich jetzt erwischt. Ich hol mir ein Wasser.“ Danach reden die anderen leiser. Geh, bevor du musst. Wer erst nach dem Brüllen geht, vergisst den Mantel.
+Und wenn man es dir ansieht, weil du rot wirst oder dir die Tränen kommen, dann sag es dazu: „Das hat mich jetzt erwischt. Ich hol mir ein Wasser.“ Dann muss keiner raten, und du hast einen Grund, aufzustehen. Geh, bevor du musst. Wer erst nach dem Brüllen geht, vergisst den Mantel.
 
 **Der Nächstes-Jahr-Test:** Stell dir vor, dein Satz wird beim nächsten Fest nacherzählt. Willst du dann der sein, der ihn gesagt hat? Falls ja: raus damit. Falls nein: Kartoffelsalat.
 
-## Und wenn du der bist, der laut wird?
+## Falls du der bist, der laut wird
 
 Dann such dir dein **Frühzeichen.** Fast jeder hat eines: der Kiefer, die heißen Ohren, die Stimme, die eine Stufe höher rutscht. Da hast du noch die Wahl, zehn Sekunden später kaum mehr. Sag also: „Ich merk, ich werd laut. Ich geh kurz raus und komm wieder.“ Der zweite Teil ist wichtig. Wer nur geht, lässt die anderen mit dem umgefallenen Stuhl allein.
 
-Passiert es öfter, haben andere Angst vor dir oder erschreckst du dich selbst: Hol dir Hilfe. Mit Wut umgehen kann man lernen, und Beratungsstellen helfen dabei.
+Wenn das öfter passiert, wenn andere Angst vor dir haben oder du über dich selbst erschrickst: Hol dir Hilfe. Mit Wut umgehen kann man lernen, und Beratungsstellen helfen dabei.
 
 ## Und wenn du schon explodiert bist?
 
@@ -84,4 +84,4 @@ Hast du gerade kein Auto da, geht auch: „Vielleicht hast du es anders gemeint.
 
 Du musst nicht lächeln, während dich jemand kleinmacht. „Nein, so nicht“ sagen und gehen reicht völlig.
 
-Und bei jemandem, der dich systematisch erniedrigt, brauchst du keine Brücke zu bauen. Da darfst du einfach gehen.
+Und wer dich systematisch erniedrigt, bekommt keine Brücke.

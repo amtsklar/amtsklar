@@ -107,9 +107,6 @@ One popular claim is missing on purpose, because it didn't hold up: that every e
 [^intent]: Kruger, J., & Gilovich, T. (2004). Actions, Intentions, and Self-Assessment. *Personality and Social Psychology Bulletin* 30(3), 328–339.
 [^prefrontal]: Arnsten, A. F. T. (2009). Stress Signalling Pathways That Impair Prefrontal Cortex Structure and Function. *Nature Reviews Neuroscience* 10(6), 410–422.
 [^judged]: Dickerson, S. S., & Kemeny, M. E. (2004). Acute Stressors and Cortisol Responses. *Psychological Bulletin* 130(3), 355–391. A review of 208 lab studies.
-[^sleep]: Krizan, Z., & Hisler, G. (2019). Sleepy Anger. *Journal of Experimental Psychology: General* 148(7), 1239–1250. 142 participants.
-[^hunger]: Swami, V., et al. (2022). Hangry in the Field. *PLoS ONE* 17(7), e0269629. A correlation, not proof of cause.
-[^myopia]: Steele, C. M., & Josephs, R. A. (1990). Alcohol Myopia. *American Psychologist* 45(8), 921–933.
 [^shame]: Tangney, J. P., et al. (1992). Shamed Into Anger? *Journal of Personality and Social Psychology* 62(4), 669–675. The participants were college students; the link was with indirect, not direct, hostility.
 [^contagion]: Engert, V., et al. (2014). Cortisol Increase in Empathic Stress. *Psychoneuroendocrinology* 45, 192–201. 211 observers; 40 percent among couples, 10 percent among strangers.
 [^freeze]: Roelofs, K. (2017). Freeze for Action. *Philosophical Transactions of the Royal Society B* 372, 20160206.

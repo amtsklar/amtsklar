@@ -34,7 +34,7 @@ Pete, for all his faults, will eventually take a hint. Some uncles won't. Let's 
 
 And now your cousin's in the ring, and somebody's new boyfriend says his first word of the day. It's "Constitution."
 
-You did nothing wrong. Take the kids, the dog, and the pie, and move the party one room over. Fifteen minutes later, Ray and your cousin will turn up in the doorway, still red in the face, with one joint question: whether there's any pie left.
+You did nothing wrong. Take the kids, the dog, and the pie, and move the party one room over. Fifteen minutes later, Ray and your cousin will turn up in the doorway, still red in the face, and finally agreed on something: they'd like to know if there's any pie left.
 
 **But never skip the line about Dana.** When someone gets put down for where they come from, their religion, their gender, or who they love, it's no longer a difference of opinion. To the person it's aimed at, your silence is louder than the remark.
 
@@ -220,4 +220,4 @@ When the Subaru's running, Linda comes down the steps with his old reading glass
 
 "It was good."
 
-It isn't until they're on the interstate that Megan notices he only meant the turkey.
+It isn't until they're on the interstate that Megan realizes he was only talking about the turkey.

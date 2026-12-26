@@ -10,7 +10,7 @@ Auf dem Boot bespricht man das Anlegen, bevor man im Hafen ist. Wer welche Leine
 2. **Was wäre für mich ein gutes Fest?** Ein Satz. „Mit Papa spazieren gehen und keinen Streit mit Jürgen“ ist ein gutes Ziel. „Harmonie“ ist keines, da müssten zehn andere mitmachen.
 3. **Wie viele Stunden schaffe ich, ohne unausstehlich zu werden?** Diese Zahl ist deine Aufenthaltsdauer.
 
-Zu Frage 1: Das Recht, etwas zu tun, ohne die Pflicht dazu, heißt an der Börse Option. In der Familie heißt es Einladung. Beide verlieren mit jeder Stunde an Wert. Um elf Uhr nachts hältst du nur noch, weil du auf eine Erholung hoffst. Es kommt keine. Es kommt Onkel Peter mit dem Eierlikör.
+Zu Frage 1: Das Recht, etwas zu tun, ohne die Pflicht dazu, heißt an der Börse Option. In der Familie heißt es Einladung. Beide verlieren mit jeder Stunde an Wert. Um elf Uhr nachts bekommst du dafür nur noch Onkel Peter mit dem Eierlikör.
 
 Womit wir bei Frage 3 wären: Kürzer ist oft besser. Niemand hat je gesagt: „Schön war's, aber wir hätten uns ruhig noch einen Tag länger anschweigen können.“
 
@@ -94,7 +94,7 @@ Einundvierzig Nachrichten, und keiner ist für die Getränke zuständig. Frag al
 
 > „Peter, ich freu mich auf dich. Eine Bitte: Politik halt ich dieses Jahr nicht aus. Bringst du dafür den Kindern Pokern bei?“
 
-Eine Freude, eine Bitte, eine Aufgabe. So hat es auch Lena in Kapitel 4 gemacht. Gestichelt hat er trotzdem. Aber er stand mit einem Stollen vor der Tür, und sie hatte ihren Satz schon fertig. Am Telefon verliert auch keiner das Gesicht, es schaut ja keiner zu. Und wenn nur ein „Aha“ kommt: Das reicht. Er hat es gehört. (Wer dir Angst macht, bekommt keinen Anruf.)
+Eine Freude, eine Bitte, eine Aufgabe. Die Aufgabe ist das Wichtigste, denn das ist die Versetzung aus Kapitel 2, und zwar noch vor Dienstantritt. So hat es auch Lena in Kapitel 4 gemacht. Gestichelt hat er trotzdem. Aber er stand mit einem Stollen vor der Tür, und sie hatte ihren Satz schon fertig. Am Telefon verliert auch keiner das Gesicht, es schaut ja keiner zu. Und wenn nur ein „Aha“ kommt: Das reicht. Er hat es gehört. (Wer dir Angst macht, bekommt keinen Anruf.)
 
 ## Eine Woche vorher: ein Zettel
 
@@ -150,7 +150,7 @@ Um vier kommt der Dackel wieder vorbei. Er begrüßt Peter wie einen alten Bekan
 
 „Ja“, sagt Peter.
 
-Es wird dunkel. Der neue Mantel geht vorne nicht zu, darum hält er den Stollen davor. Drüben geht im Flur das Licht an, und durch die Scheibe sieht man die Garderobe. Da hängt etwas, das kennt er.
+Es wird dunkel. Der neue Mantel geht vorne nicht zu, er hat ihn allein gekauft. Darum hält er den Stollen davor. Drüben geht im Flur das Licht an, und durch die Scheibe sieht man die Garderobe. Da hängt etwas, das kennt er.
 
 Die Frau schaut hinüber. Dann schaut sie auf den Stollen.
 

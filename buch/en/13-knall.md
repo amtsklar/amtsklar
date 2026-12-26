@@ -42,7 +42,7 @@ Go back and look at what Rachel said in her socks. What she did, who was there, 
 
 With "I'm sorry **if** you feel hurt," you're apologizing for the other person's feelings. With "I'm sorry, **but** you started it," you're not apologizing.
 
-And then you have to live with it if nobody goes to get the slippers. An apology is a delivery. You leave it at the door. You don't wait around for a signature.
+And sometimes nobody goes to get the slippers. You apologize anyway, and you go home with cold feet.
 
 ## If You're Waiting for an Apology
 

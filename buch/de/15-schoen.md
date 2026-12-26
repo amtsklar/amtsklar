@@ -30,7 +30,7 @@ Auf der Heimfahrt denke ich mir dann: Mensch. Die haben noch viel zu lernen im L
 
 Wenn du dir aus dem ganzen Buch nur fünf Dinge merkst, dann diese:
 
-1. **Ruf vorher an.** Ein Satz am Telefon erspart dir zehn am Tisch.
+1. **Ruf vorher an, und vergib eine Stelle.** Wer etwas zu tun hat, hat weniger zu sagen.
 2. **Trink einen Schluck Wasser,** bevor du antwortest. Der lustigste Satz kann warten.
 3. **Ein Satz, eine Grenze.** Dann iss weiter.
 4. **Frag einen, den sonst keiner fragt.** Und hör dir die Antwort an, auch wenn sie lang ist.
@@ -43,6 +43,8 @@ Und jetzt bitte ausfüllen. Mit Kugelschreiber, das wirkt ernster:
 > Stattdessen sage ich: „______________“
 >
 > Ich rufe vorher ______________ an.
+>
+> ______________ wird versetzt und ist ab sofort zuständig für ______________
 >
 > Ich fahre um ______ Uhr. Wirklich.
 >

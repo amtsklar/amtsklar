@@ -126,9 +126,6 @@ Eine beliebte Behauptung fehlt absichtlich, weil sie sich nicht belegen ließ: d
 [^absicht]: Kruger, J. & Gilovich, T. (2004): Actions, Intentions, and Self-Assessment. *Personality and Social Psychology Bulletin* 30(3), 328–339.
 [^stirn]: Arnsten, A. F. T. (2009): Stress Signalling Pathways That Impair Prefrontal Cortex Structure and Function. *Nature Reviews Neuroscience* 10(6), 410–422.
 [^bewertung]: Dickerson, S. S. & Kemeny, M. E. (2004): Acute Stressors and Cortisol Responses. *Psychological Bulletin* 130(3), 355–391. Auswertung von 208 Laborstudien.
-[^schlaf]: Krizan, Z. & Hisler, G. (2019): Sleepy Anger. *Journal of Experimental Psychology: General* 148(7), 1239–1250. 142 Teilnehmende.
-[^hunger]: Swami, V. u. a. (2022): Hangry in the Field. *PLoS ONE* 17(7), e0269629. Zusammenhang, kein Beweis für Ursache.
-[^tunnel]: Steele, C. M. & Josephs, R. A. (1990): Alcohol Myopia. *American Psychologist* 45(8), 921–933.
 [^scham]: Tangney, J. P. u. a. (1992): Shamed Into Anger? *Journal of Personality and Social Psychology* 62(4), 669–675. Befragt wurden Studierende; der Zusammenhang galt für indirekte, nicht für offene Feindseligkeit.
 [^mitstress]: Engert, V. u. a. (2014): Cortisol Increase in Empathic Stress. *Psychoneuroendocrinology* 45, 192–201. 211 Zuschauende; bei Paaren 40 Prozent, bei Fremden 10 Prozent.
 [^starre]: Roelofs, K. (2017): Freeze for Action. *Philosophical Transactions of the Royal Society B* 372, 20160206.

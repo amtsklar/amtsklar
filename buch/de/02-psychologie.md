@@ -44,7 +44,7 @@ Nur eines sag nie: „Du bist ja nur neidisch.“ Vor allem dann nicht, wenn es 
 
 ## Das Vorstellungsgespräch, das nie stattgefunden hat
 
-Von Berufs wegen kann ich das nicht so stehen lassen. Wir holen es hiermit nach.
+Uns alle hat nie jemand gefragt, warum wir in dieser Familie arbeiten wollen. Von Berufs wegen kann ich das nicht so stehen lassen. Mit Onkel Peter holen wir es hiermit nach.
 
 > **Ich:** „Herr Peter, warum möchten Sie in unserer Familie arbeiten?“
 >
@@ -126,17 +126,23 @@ Das zweite ist der Trotz. Psychologen nennen ihn Reaktanz: Wir wehren uns, wenn 
 
 Zwei Sätze hätten den Braten gerettet. Vorher: „Schneidest du an? Keiner kann das wie du.“ Und wenn der Trotz schon da ist, eine echte Wahl: „Willst du schneiden oder den Wein aufmachen?“
 
-## Das kleine Übersetzungsbüro
+## Kündigen geht nicht. Versetzen schon.
 
-Keine Garantie, aber oft einen Versuch wert:
+In vielen Betrieben gibt es einen, der am falschen Platz alle wahnsinnig macht. Sagen wir, er sitzt am Empfang und mag keine Menschen. Ein schlechter Chef redet ihm jahrelang ins Gewissen. Ein guter gibt ihm das Lager. Einen Monat später steht dort alles in Reih und Glied, und im Haus heißt es, der habe sich aber geändert.
 
-| Gesagt | Vielleicht gemeint | Deine Antwort |
-|---|---|---|
-| „Na, ihr habt's ja.“ | Ich komme gerade nicht mit. | „Wir haben lang gespart. Und wie geht's euch?“ |
-| „Mich fragt ja keiner.“ | Fragt mich bitte. | „Ich frag dich jetzt. Was meinst du?“ |
-| „Lass nur, ich mach das schon.“ | Seht ihr, was ich tue? | „Ich seh, was du alles machst. Rutsch rüber.“ |
+Hat er nicht. Er hat nur eine andere Stelle.
 
-Manchmal steckt auch nichts dahinter, und jemand hat sich einfach nur schlecht benommen. Dann brauchst du keine Übersetzung, sondern eine Grenze, und die kommt in Kapitel 5.
+Onkel Peter kannst du nicht kündigen. Aber sieh dir einmal an, was er bei euch macht: Er sitzt am Kopfende und beurteilt, was andere gekocht, gekauft und studiert haben. Eingestellt hat ihn dafür keiner. Es war nur nichts anderes frei.
+
+Also schreib etwas anderes aus. Wer den Braten schneidet, kann schlecht über den Braten schimpfen. Drei Bedingungen gibt es:
+
+- **Die Arbeit muss echt sein.** Wer zum Schein beschäftigt wird, merkt das nach vier Minuten.
+- **Er muss sie besser können als du.** Sonst ist es Nachsitzen.
+- **Du redest ihm nicht hinein.** Auch nicht, wenn die Scheiben zu dick werden.
+
+Das ist keine Belohnung für schlechtes Benehmen. Eine Gemeinheit bekommt eine Grenze, und die kommt in Kapitel 5. Wer dir Angst macht, bekommt auch keine neue Stelle, sondern Kapitel 14. Aber bei erstaunlich vielen, die nerven, ist einfach die Stelle falsch.
+
+Im Feldführer steht deshalb bei jeder Art, wohin man sie versetzen könnte.
 
 ## Und dein eigener Neid?
 

@@ -8,7 +8,7 @@ So why do they do what they do? Usually it isn't malice so much as something the
 
 ## Ego: Big and Thin-Skinned
 
-Someone who constantly brags, lectures, and has to be right looks like a person with too much confidence. Often it's the wobbly kind.
+Someone who constantly brags, lectures, and has to be right looks like a person with too much confidence. Often he's one correction away from having none.
 
 Back in the nineties, researchers went through the studies on aggression and came to a surprising conclusion: the touchy case isn't so much low self-esteem as **inflated self-esteem that somebody just poked**.[^ego] They were looking at real violence, not dinner conversation. But the pattern sounds familiar.
 
@@ -124,21 +124,27 @@ Dad does not sit down. Dad is now going to stand next to that grill until Labor 
 
 Two things just happened at once. First, everybody needs to belong somewhere,[^belong] and families rearrange themselves. Kids become bosses, parents get old, new people show up with their own equipment. And somebody's left standing there, wondering if he's still needed.
 
-Second, somebody told him what to do. Psychologists call it reactance: we push back when we feel somebody's taking away our freedom.[^reactance] It's also why "Would you shut up about politics!" gets you forty more minutes of politics.
+Second, somebody told him what to do. Psychologists call it reactance: we push back when we feel somebody's taking away our freedom.[^reactance] It's also why "Would you shut up about politics!" gets you politics straight through dessert.
 
 Two lines would have saved the burgers. Beforehand: "Dad, would you show Kevin how you do it?" And if he's already dug in, a real choice: "You want the grill or the cooler?"
 
-## The Family Phrasebook
+## You Can't Fire Him. You Can Transfer Him.
 
-No guarantees, but often worth a try:
+A lot of companies have that one guy who drives everybody nuts because he's in the wrong chair. Say he's at the front desk, and he hates people. A bad boss spends years talking to him about his attitude. A good boss gives him the stockroom. A month later there's a label on every shelf, and the whole building's saying, "Wow, he's really changed."
 
-| What they say | What they may mean | What you can say |
-|---|---|---|
-| "Must be nice." | I'm falling behind right now. | "We saved for a long time. How are you guys doing?" |
-| "Nobody asks me." | Please ask me. | "I'm asking you. What do you think?" |
-| "No, no, sit. I'll do it." | Do you see what I do? | "I see everything you're doing. Scoot over." |
+He hasn't. He's got a different job.
 
-And sometimes there's nothing behind it, and somebody just behaved badly. Then you don't need a translation, you need a boundary, and that's in Chapter 5.
+You can't fire Uncle Pete. But take a look at what he does all day at your place. He sits at the head of the table and evaluates what other people cooked, bought, and majored in. Nobody hired him for that. It was just the only opening.
+
+So post a different one. A man who's carving the turkey is in no position to complain about the turkey. There are three conditions:
+
+- **The work has to be real.** People can smell busywork in four minutes.
+- **He has to be better at it than you are.** Otherwise it's detention.
+- **You stay out of it.** Even if the slices come out like paperbacks.
+
+This isn't a reward for bad behavior. A mean remark gets a boundary, and that's Chapter 5. Somebody who scares you doesn't get a new job, either. He gets Chapter 14. But an amazing number of annoying people are just in the wrong job.
+
+So in the field guide, every species comes with a suggested transfer.
 
 ## What About Your Own Envy?
 

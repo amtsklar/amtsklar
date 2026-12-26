@@ -76,7 +76,7 @@ Vielleicht redet sie nie mit ihm. Deine Aufgabe wird es trotzdem nicht.
 
 ## Zu wem fahren wir?
 
-Gerecht wird es nie, aber klar kann es sein. Gerade Jahre dort, ungerade Jahre hier, dann müsst ihr nie wieder verhandeln. Heiligabend hier und am zweiten Feiertag dort geht nur, wenn die Strecke kurz ist. Sonst habt ihr am Ende die Raststätte länger gesehen als beide Mütter.
+Gerecht wird es nie, aber klar kann es sein. Gerade Jahre dort, ungerade Jahre hier, dann müsst ihr nie wieder verhandeln. Mittags hier und abends dort geht nur, wenn die Strecke kurz ist. Sonst habt ihr am Ende die Raststätte länger gesehen als beide Mütter.
 
 Entscheidet zuerst zu zweit, dann teilt es mit. „Wir haben entschieden“ ist ein kompletter Satz. „Stefan will nicht“ ist Verrat.
 

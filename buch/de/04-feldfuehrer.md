@@ -2,7 +2,7 @@
 
 Kein Mensch ist nur eine Art. Die meisten sind Mischformen, und viele sind den Rest des Jahres ganz in Ordnung. Der Feldführer hilft dir beim Wichtigsten: das Muster zu erkennen, **bevor** du drinsteckst.
 
-Zwei Dinge stehen bei jeder Art: das **Futter** (was das Verhalten größer macht) und der **Zähmsatz** (was es kleiner macht). Den Zähmsatz sagst du ruhig, ohne Begründung, und dann nimmst du dir Kartoffelsalat. Was hinter dem Verhalten steckt, ist geraten.
+Drei Dinge stehen bei jeder Art: das **Futter** (was das Verhalten größer macht), der **Zähmsatz** (was es kleiner macht) und die **neue Stelle** (wo dieselbe Eigenschaft nützlich wäre). Den Zähmsatz sagst du ruhig, ohne Begründung, und dann nimmst du dir Kartoffelsalat. Was hinter dem Verhalten steckt, ist geraten.
 
 ## 1. Der Welterklärer
 
@@ -16,13 +16,11 @@ Er hat ein Video gesehen, und jetzt hat er einen Vortrag. Er kennt die Lösung f
 
 **Was dahinterstecken kann:** Vielleicht haben ihn sein halbes Leben lang Leute um Rat gefragt. Dann kam der Ruhestand, und das Telefon blieb still. Recht zu haben ist der Ersatz dafür. Widerspruch hört er deshalb nicht als andere Meinung, sondern als „Dich brauchen wir nicht mehr“.
 
-**Was es in dir macht:** Du wirst klein und trotzig, wie damals bei den Hausaufgaben. Dein Puls steigt bei jedem „Pass auf“. Und plötzlich verteidigst du eine Zahl, die dir vor zehn Minuten noch egal war.
-
 **Futter:** Gegenbeweise. Jede Zahl, die du nennst, verlängert den Abend um zwanzig Minuten.
 
 **Zähmsatz:** „Politik halt ich heute nicht aus. Wie hättest du eigentlich das mit unserem Dach gemacht?“
 
-**Warum das wirkt:** Er bekommt Beachtung für etwas, das er wirklich kann. Stell die Frage aber nur, wenn du die Antwort hören willst, denn gespieltes Interesse merkt er.
+**Neue Stelle:** Gutachter für das Dach. Die Besichtigung findet vor Ort statt, also draußen.
 
 Ein Geständnis: Ich handle in meiner Freizeit mit Optionen. Falls du dazu eine Frage hast: Bitte nicht. Ich würde antworten.
 
@@ -52,7 +50,9 @@ Vermutlich hat sie nie gelernt, offen zu sagen, was sie stört, oder es hat nie 
 
 Eine Stichelei lebt davon, dass niemand sie ausspricht. Wer sie erklären muss, steht entweder dazu oder rudert zurück.
 
-**Und wenn sie sagt „Sei doch nicht so empfindlich!“:** „Doch, bei dem Thema schon. Lass es bitte.“ Verletzt zu sein ist kein Fehler, den du begründen musst.
+**Und wenn sie sagt „Sei doch nicht so empfindlich!“:** „Doch, bei dem Thema schon. Lass es bitte.“
+
+**Neue Stelle:** Schlusskontrolle, bevor die Gäste kommen. Sie sieht jeden Fleck auf jedem Glas. Lass sie ihn finden, solange er noch auf dem Glas ist und nicht auf dir.
 
 ## 3. Der Verhörspezialist
 
@@ -80,6 +80,8 @@ Lass ihn überlegen.
 
 **Zähmsatz:** Steht schon im Protokoll. Wichtig sind die drei Wörter „Und bei dir?“. Ab da führst du die Vernehmung.
 
+**Neue Stelle:** Setz ihn neben Oma und leg ein Handy daneben, das aufnimmt. Endlich fragt jemand sie alles, und sie hat Antworten mit Datum.
+
 ## 4. Die Märtyrerin
 
 ![Eine Frau mit Heiligenschein balanciert einen turmhohen Stapel Teller.](bilder/{L}/maertyrerin.png)
@@ -104,6 +106,8 @@ Du sitzt inzwischen mit deinem Kaffee da und fühlst dich wie ein Dieb. Aus der 
 
 **Zähmsatz:** Nicht „Kann ich helfen?“, denn eine Frage kann man ablehnen. Sag „Ich mach jetzt den Abwasch, du bekommst einen Kaffee“, und dreh dabei schon das Wasser auf.
 
+**Neue Stelle:** Beförderung in die Leitung. Sie sagt an, was wohin gehört, und fasst selbst nichts an. Die erste halbe Stunde wird für sie furchtbar.
+
 ## 5. Die Brandstifterin
 
 ![Eine Frau mit Popcorn schnippt vergnügt ein brennendes Streichholz.](bilder/{L}/brandstifterin.png)
@@ -116,11 +120,13 @@ Sie wirft ein Thema in die Runde, lehnt sich zurück und schaut, wer zuerst rot 
 
 **Zähmsatz:** „Heute nicht.“ Lächeln. „Wer möchte noch Würstchen?“
 
+**Neue Stelle:** Kerzen, Kamin, Wunderkerzen. Im Ernst.
+
 Mehr gibt es zu ihr nicht zu sagen. Sonst freut sie sich.
 
 ## Kurze Kaffeepause
 
-Nach fünf Bewerbern macht man eine Pause, sonst verwechselt man sie.
+Fünf Bewerber hatten wir, fünf sitzen noch auf dem Flur.
 
 Zwischenstand: Hast du bisher bei jeder Art an dieselbe Person gedacht, dann buch ein Hotel. Hast du bei einer Art kurz an dich gedacht, dann sag es keinem. Das klären wir in Kapitel 12, unter uns.
 
@@ -148,6 +154,8 @@ Schau auf die letzte Zeile. Um die geht es. Weil er sie nicht ausspricht, rechne
 
 **Zähmsatz:** „Das ärgert dich noch immer. Ich ruf dich am Donnerstag an, dann reden wir in Ruhe.“ Und dann ruf am Donnerstag auch an. Sonst stehst du in der nächsten Zeile.
 
+**Neue Stelle:** Kassenwart für das gemeinsame Geschenk. Keiner in der Familie hat je so pünktlich überwiesen.
+
 ## 7. Der Trinker auf Betriebstemperatur
 
 ![Ein Mann mit roter Nase, neben ihm ein Thermometer kurz vor dem Anschlag.](bilder/{L}/trinker.png)
@@ -170,7 +178,7 @@ Und du? Zählst Gläser und hörst auf die Tonlage, während du so tust, als wü
 
 Will er noch selbst fahren, wird nicht diskutiert: Taxi oder Sofa. Setzt er sich trotzdem ans Steuer, ruf die Polizei. Er darf morgen sauer auf dich sein.
 
-Wenn das Trinken jedes Jahr den Abend bestimmt, hilft kein Satz mehr. Suchtberatungsstellen beraten auch Angehörige. Und wenn er betrunken bedrohlich wird, lies Kapitel 14.
+**Neue Stelle:** Hier keine. Wenn das Trinken jedes Jahr den Abend bestimmt, hilft kein Satz und keine Aufgabe. Suchtberatungsstellen beraten auch Angehörige. Und wenn er betrunken bedrohlich wird, lies Kapitel 14.
 
 ## 8. Die Regisseurin
 
@@ -196,17 +204,21 @@ Du willst aus reinem Trotz die Serviette falsch falten. Warte noch. Oft will sie
 
 **Zähmsatz:** „Was ist dir heute das Allerwichtigste? Das machen wir. Beim Rest lassen wir's laufen.“
 
+**Neue Stelle:** Eine einzige Szene, die dafür ganz, mit Probe und Licht. Den übrigen Abend hat sie frei.
+
 ## 9. Das Handtuch
 
 ![Ein junger Mann hängt wie ein Handtuch über der Sofalehne und starrt aufs Telefon.](bilder/{L}/handtuch.png)
 
-Seit vier liegt auf dem Sofa ein Neffe, neunzehn Jahre, eins fünfundachtzig, das Gesicht bläulich beleuchtet. Um fünf hat ihn jemand gerufen. „Gleich“, hat er gesagt. Um sechs hat Gerda um ihn herum den Tisch gedeckt, und er hat ein Bein gehoben.
+Seit vier liegt auf dem Sofa ein Neffe, neunzehn Jahre, eins fünfundachtzig, das Gesicht bläulich beleuchtet. Um fünf hat ihn jemand gerufen. „Gleich“, hat er gesagt. Um sechs hat jemand um ihn herum gesaugt, und er hat ein Bein gehoben.
 
 Vielleicht sind wir ihm alle egal. Vielleicht ist es ihm nur zu laut. Mit neunzehn weiß man das oft selbst nicht, also frag ihn, bevor du es glaubst.
 
 **Futter:** Öffentliche Kommentare. „Schau, der Herr Sohn ist auch noch da!“
 
 **Zähmsatz:** Unter vier Augen und mit klarem Auftrag: „Ich brauch dich zehn Minuten. Holst du mit mir die Getränke aus dem Keller?“ Nebeneinander tragen ist leichter als gegenüber sitzen.
+
+**Neue Stelle:** Omas Handy. Er braucht dafür elf Minuten, und danach sind die beiden eine Bande.
 
 ## 10. Der Witzbold auf fremde Kosten
 
@@ -216,7 +228,7 @@ Er hat vier Witze. In dreien kommst du vor, in keinem er.
 
 > **Er:** „Vorsicht, Leute, heute hat sie selbst gekocht!“
 >
-> *(Zwei lachen. Er wartet auf die anderen.)*
+> *(Einer lacht. Er wartet auf die anderen.)*
 >
 > **Er:** „Selbst! Gekocht!“
 >
@@ -235,6 +247,8 @@ Vermutlich war Lachen einmal seine Eintrittskarte. Wer witzig ist, darf dableibe
 **Futter:** Applaus. Dazu zählt auch höfliches Mitlachen.
 
 **Zähmsatz:** Steht oben, ohne Zittern, ohne Vortrag. Trifft es jemand anderen, noch besser: „Lass sie in Ruhe, Peter.“
+
+**Neue Stelle:** Der Kindertisch. Kinder lachen gern. Und wenn es nicht lustig war, sagen sie es ihm.
 
 ## Und wenn er früher ganz anders war?
 
