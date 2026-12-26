@@ -66,6 +66,12 @@ It was. All Brian had to do after that was chew. A good line almost always gets 
 - **A drink:** "No thanks, none for me." That's all you owe anyone. Pregnancy, medication, recovery, not in the mood: nobody's business.
 - **Your salary:** "Why, are you hiring?" I ask people what they make for a living. But I do it by appointment, with the door closed, and I have a job to offer.
 
+Easy for me to say. Somebody at the table once asked me why I wasn't eating everything. "I'm good, thanks" would have covered it. Here's what I said:
+
+"I watch what I eat. I look after my body. I'm not going to shovel in every kind of garbage with poison in it."
+
+That was honest. It just wasn't a boundary. It was a health inspection. They'd asked about my plate, and I answered for the whole table.
+
 **For everybody else at the table:** If you see someone being pushed, slide the water over and change the subject. And if you know what somebody eats, put it in front of them, and leave it there. I have my reasons for bringing this up.
 
 ## 4 to 6. Babies, Parenting, Money

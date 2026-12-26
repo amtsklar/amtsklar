@@ -8,9 +8,11 @@ Du darfst. Es steht in keinem Gesetz, dass erwachsene Menschen Feiertage mit Leu
 
 Nach dem Weihnachten mit der Quiche habe ich zu meiner Frau gesagt: „Ich brauch die nicht. Ich bin nicht auf sie angewiesen. Den Scheiß mach ich nicht mehr mit.“
 
-Ganz vorne in diesem Buch steht, ich möchte zu Weihnachten weiterhin eingeladen werden. Das stimmt auch. Ich würde nur gern bei der Sitzordnung mitreden.
+Dabei bleibt es. Die zwei treffe ich jetzt mindestens zwei Jahre nicht. Nächstes Weihnachten sind wir gar nicht daheim, da sind wir unterwegs. Lenas Vater würde das verstehen.
 
-Es geht ja auch nur um zwei Leute. Die anderen am Tisch können nichts dafür. Meine Frau hat zu mir gehalten, und irgendwer hat mir extra die Quiche ohne Speck hingestellt. Solchen Leuten sagt man nicht gleich mit ab. Mit denen trifft man sich eben an einem anderen Tag.
+Ganz vorne in diesem Buch steht, ich möchte zu Weihnachten weiterhin eingeladen werden. Das stimmt auch. Eingeladen. Eine Einladung ist eine Option, und die nächsten lasse ich verfallen.
+
+Es geht ja nur um zwei Leute. Die anderen am Tisch können nichts dafür. Meine Frau hat zu mir gehalten, und irgendwer hat mir extra die Quiche ohne Speck hingestellt. Mit solchen Leuten kann man sich auch an einem anderen Tag treffen. Es gibt noch dreihundertzweiundsechzig.
 
 ## Der Test vor dem Absagen
 

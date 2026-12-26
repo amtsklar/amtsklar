@@ -56,6 +56,8 @@ Drei Sätze danach:
 
 Und wenn du dich danach mit Peter verträgst, lass das Kind das ruhig sehen. Streiten lernen Kinder von allein. Das Vertragen müssen sie sich irgendwo abschauen.
 
+Eigentlich gehört an diese Stelle meine schlimme Kindheit. Ich kann nicht liefern. Als ich klein war, war Weihnachten bei uns entspannt. Für einen Autor in meinem Fach ist das ein Nachteil, ich musste mir alles erst anheiraten. Aber daher weiß ich, dass es geht.
+
 ## Teenager
 
 Verlang von einem Teenager keine Begeisterung. Verhandle die Zeit. „Zwei Stunden mit uns am Tisch, ohne Handy. Danach bist du frei.“ Und dann halt dich daran. „Frei“ heißt nicht: noch schnell der Oma den Drucker einrichten.

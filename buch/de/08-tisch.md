@@ -62,6 +62,12 @@ War er auch. Florian hätte danach nur kauen müssen. Nach einem guten Satz komm
 - **Schnaps:** „Nein danke, für mich nicht.“ Mehr nicht. Schwangerschaft, Medikamente, Entzug, keine Lust: geht niemanden etwas an.
 - **Gehalt:** „Wieso, hast du eine Stelle frei?“ Ich frage beruflich auch nach dem Gehalt. Aber ich habe dafür einen Termin, eine Tür und eine Stelle.
 
+Ich habe leicht reden. Mich hat am Tisch auch einmal jemand gefragt, warum ich nicht alles esse. „Danke, ich hab genug“ hätte gereicht. Gesagt habe ich:
+
+„Ich schau halt auf meine Ernährung und auf meinen Körper und hau mir nicht jeden Fraß rein, wo Gift drin ist.“
+
+Das war ehrlich. Es war nur keine Grenze, es war eine Lebensmittelkontrolle. Gefragt war mein Teller, und geantwortet habe ich für den ganzen Tisch.
+
 **Für alle anderen am Tisch:** Wird jemand bedrängt, schieb das Wasser rüber und wechsle das Thema. Und wenn du weißt, was jemand isst, dann stell es ihm hin und lass es dort stehen. Ich schreibe das aus gegebenem Anlass.
 
 ## 4 bis 6. Kinderwunsch, Erziehung, Geld

@@ -8,11 +8,13 @@ You're allowed. No law says grown adults have to spend holidays with people who 
 
 After the quiche Christmas, I told my wife, "I don't need them. I don't depend on them. I'm done with this crap."
 
-At the start of this book, I said I'd like to keep getting invited to Christmas. That's still true. I'd just like a say in the seating chart.
+And I am. I won't be seeing those two for at least two years. Next Christmas we won't even be home. We'll be traveling.
+
+At the start of this book, I said I'd like to keep getting invited to Christmas. That's still true. Invited. An invitation is an option, remember, and I'm letting the next couple expire.
 
 I've already taken the test you're about to take. Have I said clearly what bothers me? You could say that. Did anything change? He grinned.
 
-But this is about two people. The rest of the table didn't do anything. My wife stuck up for me, and somebody made a point of putting the quiche without bacon in front of me. You don't cancel on people like that. You just see them on a different day.
+But this is about two people. The rest of the table didn't do anything. My wife stuck up for me, and somebody made a point of putting the quiche without bacon in front of me. People like that, you can see on a different day. There are plenty of them that aren't Christmas.
 
 ## Before You Cancel
 
