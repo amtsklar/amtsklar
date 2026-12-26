@@ -42,7 +42,7 @@ Das klingt einfach, bis er grinst. Darum hat dieses Buch noch vierzehn Kapitel.
 
 ## Und wer ist Noel Truce?
 
-Ich. Es ist ein Künstlername, denn ich möchte zu Weihnachten weiterhin eingeladen werden. Mein richtiger steht im Impressum. Aber wer in der Familie liest schon das Impressum?
+Ich. Es ist ein Künstlername, denn ich möchte zu Weihnachten weiterhin eingeladen werden. Im Impressum steht eine Firma, und die führt direkt zu mir. Aber wer in der Familie liest schon das Impressum?
 
 *Noël* ist Französisch für Weihnachten, *truce* ist Englisch für Waffenstillstand. Den hat es wirklich gegeben. Im Dezember 1914 legten Soldaten an Teilen der Westfront über Weihnachten die Waffen nieder, sangen Lieder und tauschten Tabak. Lange gehalten hat es an den meisten Stellen nicht. Mir würde es bis zum Nachtisch reichen.
 

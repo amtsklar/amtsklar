@@ -35,8 +35,10 @@ Schwierige Verwandte zähmen leicht gemacht
 
 © 2026 {aut}. Alle Rechte vorbehalten.
 
-Medieninhaber, Herausgeber und Hersteller: {n}, {a}\\
-Verlags- und Herstellungsort: siehe Anschrift\\
+Medieninhaber, Herausgeber und Hersteller:\\
+{n}, {a}\\
+Registriert in England und Wales, Firmennummer 13583376\\
+Verlags- und Herstellungsort: Manchester\\
 Kontakt: {m}
 
 Text, Karikaturen und Covergestaltung wurden mit Unterstützung von KI (Claude von Anthropic) erstellt.
@@ -51,7 +53,9 @@ How to Tame Difficult Relatives, Survive Every Holiday, and Still Get Dessert
 
 © 2026 {aut}. All rights reserved.
 
-Published by {n}, {a}\\
+Published by {n}\\
+{a}\\
+Registered in England and Wales, company number 13583376\\
 Contact: {m}
 
 Text, cartoons, and cover design were created with the help of AI (Claude by Anthropic).

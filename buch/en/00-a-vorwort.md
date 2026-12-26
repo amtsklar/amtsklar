@@ -42,7 +42,7 @@ That sounds easy until he grins. Hence the next fifteen chapters.
 
 ## So Who's Noel Truce?
 
-Me. It's a pen name, because I'd like to keep getting invited to Christmas. My real name is on the copyright page, but who in the family ever reads the copyright page?
+Me. It's a pen name, because I'd like to keep getting invited to Christmas. The copyright page lists a company, and it leads straight to me. But who in the family ever reads the copyright page?
 
 It's also what I'm after: a Christmas truce. There really was one. In December 1914, soldiers along parts of the Western Front put down their weapons, sang carols, and traded tobacco.
 

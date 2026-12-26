@@ -32,13 +32,13 @@ Später möglich: **Apple Books** direkt (70 %, KI-Kennzeichnung nötig).
 ## Checkliste vor dem Hochladen
 
 - [ ] Beide Texte selbst ganz lesen und freigeben
-- [ ] `config.sh` ausfüllen (Autorname, Name, Adresse, E-Mail) und `./build.sh` starten, oder mir die Daten geben
-- [ ] Künstlername „Noel Truce“ bei KDP und tolino als Autorenname eintragen; Konto, Steuer und Impressum laufen auf deinen echten Namen (Name bleibt im Impressum sichtbar)
-- [ ] Impressum: echter Name und zustellbare Adresse, kein Postfach
-- [ ] ISBN: für KDP nicht nötig, bei tolino gratis. Eigene österreichische ISBN: 83 € für eine, 170 € für zehn (zzgl. USt), Agentur bis 7.1.2027 geschlossen. EPUB und PDF brauchen getrennte Nummern
+- [x] Impressum ausgefüllt: STAR:HORIZON LTD, Manchester (Anschrift laut Companies House)
+- [ ] Künstlername „Noel Truce“ bei KDP und tolino als Autorenname eintragen; Konten, Steuerangaben und Bankkonto auf die STAR:HORIZON LTD anlegen, damit sie zum Impressum passen
+- [ ] Testmail an business@star-horizon.uk schicken und prüfen, ob sie ankommt
+- [ ] ISBN: für KDP nicht nötig, bei tolino gratis. Für einen britischen Verlag ist die britische ISBN-Agentur (Nielsen) zuständig, die folgenden Preise gelten für österreichische Verlage. Eigene österreichische ISBN: 83 € für eine, 170 € für zehn (zzgl. USt), Agentur bis 7.1.2027 geschlossen. EPUB und PDF brauchen getrennte Nummern
 - [ ] Titel auf Amazon.de und Amazon.com suchen, dazu Marken bei DPMA, Österreichischem Patentamt und USPTO. Geprüft wurden nur Websuche, Deutsche Nationalbibliothek und Open Library, das ist keine Rechtsfreigabe
-- [ ] US-Steuerformular W-8BEN im KDP-Konto: mit Wohnsitz Österreich 0 % statt 30 % Quellensteuer auf Autorenhonorare
-- [ ] Mit Steuerberatung klären: Einkommensteuer, SVS, Umsatzsteuer auf Plattformhonorare
+- [ ] US-Steuerformular im KDP-Konto: für eine Firma gilt W-8BEN-E statt W-8BEN. Welcher Steuersatz gilt, mit der Steuerberatung klären
+- [ ] Mit Steuerberatung klären: Die Ltd. meldet bisher Abschlüsse als ruhende Firma (dormant). Mit Bucheinnahmen ist sie wohl nicht mehr ruhend. Dazu: Steuerpflicht in Großbritannien und Österreich, Umsatzsteuer
 - [ ] Ablieferung an die Österreichische Nationalbibliothek klären
 - [ ] Notrufnummern am Tag der Veröffentlichung noch einmal prüfen
 
