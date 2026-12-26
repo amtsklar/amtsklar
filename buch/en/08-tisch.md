@@ -19,7 +19,7 @@ If you'd rather have peace, remember the 72 percent from Chapter 1: most people 
 - *"You people always…":* "There's no 'you people' here. It's just me."
 - *The meme in the family chat:* Mute. Not a comment, not a thumbs-down. Mute.
 - *"So who did you vote for?":* "Secret ballot. Greatest thing about this country."
-- *"You just can't handle the truth":* "Probably. I can handle pie, though."
+- *"You just can't handle the truth":* "Not on an empty stomach."
 
 **When the formula fails.** Picture yourself across from Pete on a bad night:
 
@@ -45,7 +45,7 @@ And now Greg's in the ring, somebody's crying, and somebody else says "Constitut
 
 **If you really want to talk:** Ask a question you don't know the answer to. "When did this get so important to you?" gets you further than any fact-check. One-on-one, not in front of an audience.
 
-**The exception:** When someone gets put down for where they come from, their religion, their gender, or who they love, it's no longer a difference of opinion. Say something. "We don't talk about people that way here" is enough. To the person it's aimed at, your silence is louder than the remark.
+**The exception:** When someone gets put down for where they come from, their religion, their gender, or who they love, it's no longer a difference of opinion. Say something. "Not at this table" is enough. To the person it's aimed at, your silence is louder than the remark.
 
 **And religion?** Same rules. If you don't pray, sit quietly while others do; it takes thirty seconds and costs you nothing. If you do pray, keep grace a blessing and not a sermon aimed at the third chair on the left. And if someone won't come because your son is bringing his boyfriend: "He's invited. So are you. We eat at one."
 

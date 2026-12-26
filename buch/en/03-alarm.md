@@ -59,7 +59,7 @@ That's why the good line comes to you in the shower. The professor's back on dut
 
 Here's last year again, right before the storm door. Megan brings out the turkey. Pete says, "At 325 it'd still be juicy. But I guess nobody checks the oven between poems." Megan puts the platter down a little too hard and says, "You have no idea what you're talking about." Pete stands up. "Then do the whole damn thing without me!"
 
-**Inside Megan:** *Again. In front of everybody. I'm thirty-four, and I'm explaining myself like I'm fourteen. Linda's looking away. Of course she's looking away. My hands are shaking, please don't let anyone see. Say something. Say anything. "You have no idea what you're talking about." Now he's getting up. Now it's my fault again.*
+**Inside Megan:** *Again. In front of everybody. I'm thirty-four, and I'm on trial for a turkey. Linda's looking away. Of course she's looking away. My hands are shaking, please don't let anyone see. Say something. Say anything. "You have no idea what you're talking about." Now he's getting up. Now it's my fault again.*
 
 **Inside Pete:** *That was funny. Why is nobody laughing? They used to laugh. "No idea." She says that in front of the kids. Forty years I worked, and I have no idea. They're all staring at me. I need to get out of here. Hat. Door. Truck. Why is there a Subaru.*
 

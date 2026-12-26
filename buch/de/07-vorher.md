@@ -112,15 +112,29 @@ Wenn du weißt, dass so etwas im Raum steht, zieh es aus dem Fest heraus:
 
 > „Ich möchte mit dir über das Haus reden, aber nicht zu Weihnachten. Passt dir der 10. Januar?“
 
-## Regie: Fünf Schrauben, an denen man drehen kann
+## Die Sitzordnung: Ein Küchendrama
 
-Wenn du Gastgeber bist oder auf die Gastgeber Einfluss hast, versuch nicht, die Menschen zu ändern. Ändere den Rahmen.
+Wenn du Gastgeber bist, versuch nicht, die Menschen zu ändern. Ändere den Rahmen. Das klingt einfach, bis zwei Leute abends mit zehn Zetteln am Küchentisch sitzen.
 
-1. **Die Uhrzeit.** Mittagessen statt Abendessen.
-2. **Die Sitzordnung.** Streithähne nicht gegenüber, sondern auf dieselbe Seite mit Abstand. Sich anzufauchen ist mühsam, wenn man sich dafür über drei Leute beugen muss. Von Kindern gemalte Namenskärtchen sind unangreifbar.
-3. **Der Alkohol.** Verlangsamen statt verbieten: Essen von Anfang an, gutes Alkoholfreies sichtbar auf dem Tisch, Schnaps nicht. Dass Alkohol Aggression fördern kann, ist in Experimenten belegt.[^alk]
-4. **Die Beschäftigung.** Reines Sitzen ist gefährlich. Plätzchen verzieren, Karten spielen, alte Fotos sortieren, eine Runde um den Block.
-5. **Das Ende.** Steht auf der Einladung. „Von 12 bis 17 Uhr“ ist für viele eine Erlösung.
+> **Du:** „Peter neben Jürgen?“
+>
+> **Dein Schatz:** „Dann haben wir um zwei die Rente.“
+>
+> **Du:** „Peter gegenüber von Jürgen?“
+>
+> **Dein Schatz:** „Dann haben wir um zwei die Rente, aber lauter.“
+>
+> **Du:** „Gleiche Seite, drei Leute dazwischen. Da muss er sich zum Streiten über die Gans beugen.“
+>
+> **Dein Schatz:** „Und wer sitzt dazwischen?“
+>
+> *(Stille. Beide schauen auf den Zettel mit dem neuen Freund der Cousine.)*
+>
+> **Du:** „Er wollte uns doch kennenlernen.“
+
+Lass die Kärtchen von den Kindern malen. Mit einem Kärtchen, auf dem ein Einhorn ist, diskutiert niemand.
+
+Die anderen vier Schrauben gehen schneller. **Uhrzeit:** mittags statt abends. **Alkohol:** verlangsamen statt verbieten, also Essen von Anfang an, gutes Alkoholfreies auf den Tisch, Schnaps in den Schrank. Dass Alkohol Aggression fördern kann, ist in Experimenten belegt.[^alk] **Beschäftigung:** Plätzchen, Karten, alte Fotos, eine Runde um den Block. **Ende:** Es steht auf der Einladung. „Von 12 bis 17 Uhr“ ist für viele eine Erlösung.
 
 ## Am Tag selbst
 

@@ -28,7 +28,6 @@ The last one may make people cry. Usually the good kind of crying.
 - **The three o'clock walk:** Anyone who wants to can come. It's easier to talk side by side.
 - **The family recording:** One person asks, the phone records, Grandma tells the story. Get permission first. In twenty years you'll be fighting over who gets it.
 - **Leftovers day:** Sweatpants, no decorations, no expectations. In a lot of families, secretly the best day of all.
-- **The Fourth of July:** Same people, hot dogs, zero pressure. Once you've seen each other in July, December doesn't have to carry everything.
 
 If you only meet on holidays, the whole year has to fit on one table, and there's already a turkey on it. Call in March, too.
 

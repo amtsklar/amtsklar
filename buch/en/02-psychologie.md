@@ -45,7 +45,7 @@ So the fight about the gravy boat may really be about 1983.
 
 **How to spot it:** the words "always," "never," and "you got to."
 
-**What helps:** Don't audit who got more. Say what you see: "I think you got the short end of the stick a lot." Or: "You're right, I had it easier sometimes." Somebody may have been waiting forty years to hear it. Only say it if you mean it. And if you were the kid who got shortchanged, it's not your job to comfort anyone here.
+**What helps:** Don't audit who got more. Say what you see: "I think you got the short end of the stick a lot." Or: "You're right, I had it easier sometimes." Somebody may have been waiting since 1983 to hear it. Only say it if you mean it. And if you were the kid who got shortchanged, it's not your job to comfort anyone here.
 
 **If you're the parent:** Don't compare your kids, not even the grown ones, not even as a compliment. "Your sister calls every Sunday" won't get you a second caller. It'll get you two rivals.
 

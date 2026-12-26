@@ -134,7 +134,7 @@ Here's my scorecard:
 - **M:** present. Tone needs work. Also, this book defines "asshole" as a behavior, not a person. The behavior was sitting across from me, grinning.
 - **E:** missed it. I went into overtime.
 
-And remember that move with the getting waited on. A second ago, we were talking about her tone. One sentence later, we're talking about whether I'm lazy. The tables have been turned, and if you start listing your wineglasses now, you've already lost. (I know. I just listed mine.) Better: "Happy to talk about that. Right now we were talking about the tone."
+And remember that move with the getting waited on. A second ago, we were talking about her tone. One sentence later, we're talking about whether I'm lazy. She was on trial, now you are, and if you start listing your wineglasses, you've already lost. (I know. I just listed mine.) Better: "Happy to talk about that. Right now we were talking about the tone."
 
 With the formula, even the beginning would have sounded different: "Right, that makes two of us. Let's put it in the middle. And please talk to me like a normal person." Three sentences, and we both would've had quiche.
 

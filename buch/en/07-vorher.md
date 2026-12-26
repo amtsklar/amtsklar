@@ -105,7 +105,6 @@ Three-day visits are where good intentions go to die. A few rules from people wh
 
 - **Christmas:** Thanksgiving with an invoice. Settle the gift rules before Black Friday, not after.
 - **Easter:** Brunch. Short, sunny, kids outside. If your family can only handle one holiday a year, make it this one.
-- **The Fourth of July:** Outdoors, paper plates, nobody at the head of anything. It practically runs itself, as long as Uncle Pete isn't in charge of the fireworks.
 - **Weddings:** Assigned seats and an open bar. Find out your table number early, and get up for every slow song.
 
 ## The Conversation That Has to Happen First
@@ -116,15 +115,29 @@ If you know something like that is in the room, take it out of the holiday:
 
 > "I want to talk with you about the house, just not on Christmas. Does January 10 work?"
 
-## Set the Stage: Five Things You Can Change
+## The Seating Chart: A Kitchen Drama
 
-If you're hosting, or you have some pull with whoever is, don't try to change the people. Change the setup.
+If you're hosting, don't try to change the people. Change the setup. That sounds easy until it's ten at night and two of you are at the kitchen table with a stack of Post-its.
 
-1. **The time.** Lunch instead of dinner.
-2. **The seating.** Don't put the fighters across from each other. Same side, a few seats apart. Place cards made by the kids are final.
-3. **The alcohol.** Don't ban it, slow it down: food from the start, good nonalcoholic drinks right on the table, hard liquor nowhere in sight. That alcohol can fuel aggression has been shown in experiments.[^alc]
-4. **The activity.** Just sitting around is dangerous. Decorate cookies, play cards, sort old photos, walk around the block. People with full hands have less time to solve immigration.
-5. **The end.** It goes on the invitation. For many guests, "noon to five" is a relief.
+> **You:** "Pete next to Greg?"
+>
+> **Your better half:** "Then we've got immigration by two."
+>
+> **You:** "Pete across from Greg?"
+>
+> **Your better half:** "Then we've got immigration by two, but louder."
+>
+> **You:** "Same side, three people in between. He'd have to lean over the turkey to fight."
+>
+> **Your better half:** "And who sits in between?"
+>
+> *(Silence. You both look at the Post-it with your cousin's new boyfriend on it.)*
+>
+> **You:** "He did say he wanted to get to know us."
+
+Have the kids make the place cards. Nobody argues with a place card that has a unicorn on it.
+
+The other four fixes are quicker. **The time:** lunch instead of dinner. **The alcohol:** slow it down, don't ban it. Food from the start, good nonalcoholic drinks on the table, hard liquor out of sight. That alcohol can fuel aggression has been shown in experiments.[^alc] **The activity:** cookies, cards, old photos, a walk around the block. **The end:** It goes on the invitation. For many guests, "noon to five" is a relief.
 
 ## The Day Of
 

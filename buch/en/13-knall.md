@@ -35,7 +35,7 @@ These do **not** work:
 - "I'm sorry, **but** you started it." (Everything before the "but" is deleted.)
 - "I already said I was sorry!" (Apparently it didn't take.)
 
-And then you have to live with the fact that the other person doesn't say "It's fine" right away. An apology isn't a vending machine. You don't get to put in your dollar and start kicking.
+And then you have to live with the fact that the other person doesn't say "It's fine" right away. An apology is a delivery. You leave it at the door. You don't wait around for a signature.
 
 I'm a bad role model for this chapter. I don't regret a thing, as you know from Chapter 5. Go with Rachel instead.
 
@@ -93,7 +93,7 @@ In a performance review, nobody ever writes that a person was unbearable. You wr
 >
 > **Communication:** Clear. Also clear next door.
 >
-> **Teamwork:** Got three cars moved in eleven minutes without lifting a finger.
+> **Teamwork:** Got three cars moved without lifting a finger.
 >
 > **Attendance:** Left early. Was unable to leave.
 >

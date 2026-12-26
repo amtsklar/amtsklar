@@ -14,7 +14,7 @@ For most species you'll find what may be behind it, what it sets off in you, its
 
 He watched a video, and now he has a lecture. He knows how to fix the climate, the traffic, and your furnace. It's the same solution all three times.
 
-**What may be behind it:** Maybe people came to him for advice for forty years. Then he retired, and the phone went quiet. Being right is the replacement. So he doesn't hear disagreement as another opinion. He hears, "We don't need you anymore."
+**What may be behind it:** Maybe people used to line up at his desk for advice. Then he retired, and the phone went quiet. Being right is the replacement. So he doesn't hear disagreement as another opinion. He hears, "We don't need you anymore."
 
 **What it does to you:** You get small and stubborn, like you're twelve and it's about homework. Your pulse goes up with every "Now listen." And suddenly you're defending a number you couldn't have cared less about ten minutes ago.
 
