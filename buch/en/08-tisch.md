@@ -6,7 +6,7 @@ The topics barely change. Here are the eight classics, with lines you can steal.
 
 You're not going to convince anyone today. You didn't convince anyone last time, either. And yet every year two people get back in the ring while everyone else holds on to the gravy boat.
 
-If you'd rather have peace, remember the 72 percent from Chapter 1: most people at your table probably feel the same way. And when researchers looked at phone location data from Thanksgiving 2016, right after the presidential election, dinners that mixed guests from politically opposing precincts were 30 to 50 minutes shorter.[^turkey] You can find that sad. Or efficient.
+If you'd rather have peace, remember the 72 percent from Chapter 1: most people at your table probably feel the same way. And when researchers looked at phone location data from Thanksgiving 2016, right after the presidential election, dinners that mixed guests from politically opposing precincts were 30 to 50 minutes shorter.[^turkey] You can find that sad or you can find it efficient.
 
 **Beforehand:** "The table's a politics-free zone today. If you want to debate, the porch is ten degrees and all yours."
 
@@ -93,7 +93,7 @@ He won't run out of cracks. Eventually you'll run out of rolls. Next year, a pho
 
 ## 4 to 6. Babies, Parenting, Money: Minutes of a Main Course
 
-These three travel in a pack. A main course takes twenty-two minutes. That's all the time they need.
+These three travel in a pack. A main course takes twenty-two minutes, which is plenty.
 
 > **5:31.** "So when's baby number two?"
 >
@@ -173,7 +173,7 @@ You're not the fire department. You can help, but you don't have to. Three thing
 
 If it gets physical, don't step in between. Get the kids out and call 911.
 
-And one thing never works: taking sides when you've only heard one side of the backstory. Which is to say, practically always.
+And one thing never works: taking sides when you've only heard one side of the backstory, which is practically always.
 
 ## Getting Out the Door
 

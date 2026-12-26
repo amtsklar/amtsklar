@@ -2,7 +2,7 @@
 
 You chose your friends because you fit together. And when you stop fitting, you just stop calling. Family is a table full of lifetime hires nobody interviewed, and every one of them has read your file. They know where your buttons are because they were there when the buttons got installed.
 
-So why do they do what they do? Usually it isn't malice. Usually they're protecting something.
+So why do they do what they do? Usually it isn't malice so much as something they're protecting.
 
 **Two warnings before you read on:** You can't see inside anyone's head. These are possibilities, not diagnoses. And: understanding isn't excusing. You understand why a wasp stings. You still don't hold out your arm.
 
@@ -33,7 +33,7 @@ Envy also comes in two varieties.[^envy] One says, *I want to get there, too.* T
 - **Show the price, too.** "I'm happy about the promotion. I don't see my kids enough, though." But only if it's true.
 - **Ask about what they're good at.** For real, not as a consolation prize.
 
-**And what you should never say:** "You're just jealous." Even if it's true. Especially if it's true.
+**And what you should never say:** "You're just jealous." Especially if it's true.
 
 ## 3. The Favorite: "They Always Liked You Better"
 
@@ -47,7 +47,7 @@ So the fight about the gravy boat may really be about 1983.
 
 **What helps:** Don't audit who got more. Say what you see: "I think you got the short end of the stick a lot." Or: "You're right, I had it easier sometimes." Somebody may have been waiting since 1983 to hear it. Only say it if you mean it. And if you were the kid who got shortchanged, it's not your job to comfort anyone here.
 
-**If you're the parent:** Don't compare your kids, not even the grown ones, not even as a compliment. "Your sister calls every Sunday" won't get you a second caller. It'll get you two rivals.
+**If you're the parent:** Don't compare your kids, not even the grown ones, not even as a compliment. "Your sister calls every Sunday" won't get you a second caller, just two rivals.
 
 ## 4. The Pecking Order: Who's in Charge Here?
 
@@ -61,7 +61,7 @@ Everybody needs to belong somewhere.[^belong] People who are afraid of losing th
 
 ## 5. Defiance: "Oh Yeah? Watch Me."
 
-Tell people they can't, and they want to. Psychologists call it reactance: we push back when we feel somebody's taking away our freedom.[^reactance] In three-year-olds it's called a phase. In uncles it's called character.
+Tell people they can't, and they want to. Psychologists call it reactance: we push back when we feel somebody's taking away our freedom.[^reactance] Three-year-olds do it on the floor of a Target, and uncles do it at the head of the table.
 
 That's why "Would you shut up about politics!" so often makes everything worse.
 
@@ -115,7 +115,7 @@ No guarantees, but often worth a try:
 | "No, no, sit. I'll do it." | Do you see what I do? | "I see everything you're doing. Scoot over." |
 | "You've changed." | I'm afraid of losing you. | "I have. I'm still going to call you on Sundays, though." |
 
-And sometimes there's nothing behind it, and somebody just behaved badly. Then you don't need a translation, you need a boundary. That's in Chapter 5.
+And sometimes there's nothing behind it, and somebody just behaved badly. Then you don't need a translation, you need a boundary, and that's in Chapter 5.
 
 ## What About Your Own Envy?
 

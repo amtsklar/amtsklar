@@ -8,7 +8,7 @@ Du darfst. Es steht in keinem Gesetz, dass erwachsene Menschen Feiertage mit Leu
 
 Nach dem Weihnachten mit der Quiche habe ich zu meiner Frau gesagt: „Ich brauch die nicht. Ich bin nicht auf sie angewiesen. Den Scheiß mach ich nicht mehr mit.“
 
-Ganz vorne in diesem Buch steht, ich möchte zu Weihnachten weiterhin eingeladen werden. Das stimmt auch. Nur nicht neben jeden.
+Ganz vorne in diesem Buch steht, ich möchte zu Weihnachten weiterhin eingeladen werden. Das stimmt auch, nur bitte nicht neben jeden.
 
 Es geht ja auch nur um zwei Leute. Die anderen am Tisch können nichts dafür. Meine Frau hat zu mir gehalten, und irgendwer hat mir extra die Quiche ohne Speck hingestellt. Solchen Leuten sagt man nicht gleich mit ab. Mit denen trifft man sich eben an einem anderen Tag.
 
@@ -45,7 +45,7 @@ Schuldgefühle sind dabei normal. Sie kommen auch, wenn du alles richtig machst.
 
 ## Wenn der Kontakt ganz abbricht
 
-Das ist häufiger, als an Festtagen zugegeben wird. In einer deutschen Langzeitstudie hatte jedes fünfte erwachsene Kind im Lauf der Zeit eine Phase der Entfremdung vom Vater, etwa jedes elfte von der Mutter. Gemeint ist dabei nicht nur völlige Funkstille, sondern auch große innere Distanz. Viele näherten sich später wieder an: 62 Prozent an die Mutter, 44 Prozent an den Vater.[^entfremdung] Du bist damit also nicht allein, und es muss nicht für immer sein. Es darf aber.
+Das ist häufiger, als an Festtagen zugegeben wird. In einer deutschen Langzeitstudie hatte jedes fünfte erwachsene Kind im Lauf der Zeit eine Phase der Entfremdung vom Vater, etwa jedes elfte von der Mutter. Gemeint ist dabei nicht nur völlige Funkstille, sondern auch große innere Distanz. Viele näherten sich später wieder an: 62 Prozent an die Mutter, 44 Prozent an den Vater.[^entfremdung] Du bist damit also nicht allein, und es muss nicht für immer sein, auch wenn es das sein darf.
 
 Ein Kontaktabbruch ist manchmal der gesündeste Weg und manchmal eine Tür, die man lieber angelehnt hätte. Beides weiß man oft erst später. Wenn du darüber nachdenkst, sprich vorher mit jemandem, der nicht zur Familie gehört: einer Freundin, einer Beratungsstelle, einer Therapeutin.
 
@@ -79,7 +79,7 @@ Um halb fünf kommt die Nachricht ihres Bruders. *Mama weint. Bist du jetzt zufr
 
 Nora setzt sich hin. Es sticht, genau da, wo es immer sticht. Sie schreibt: *Ich weiß, dass das für dich gerade schwer ist. Ich komme heute nicht. Frohe Weihnachten.* Dann legt sie das Handy in die Schublade mit den Geschirrtüchern.
 
-Danach weint sie zehn Minuten. Ein bisschen wegen der Zwiebeln.
+Danach weint sie zehn Minuten.
 
 Um sechs klingelt ihre Nachbarin, die auch allein ist, mit einem Kuchen, der in der Mitte eingefallen ist. Sie essen ihn trotzdem. Niemand sagt etwas über Noras Pullover. Um neun fällt Nora auf, dass ihre Schultern unten sind. Sie hatte gar nicht gewusst, dass sie sonst oben sind.
 

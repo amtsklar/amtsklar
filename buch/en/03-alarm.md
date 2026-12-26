@@ -2,7 +2,7 @@
 
 Back to Linda's dining room, last year, 4:52 p.m. A minute ago the question was whether you roast a turkey at 325 or 350. Now there's a man in the driveway with his brights on.
 
-Nobody leaves like that over twenty-five degrees. Two alarm systems went off: one in Pete and one in Megan. You probably know them both.
+Nobody leaves like that over twenty-five degrees. Two alarm systems went off: one in Pete and one in Megan.
 
 ## In Him: The Guard Locks Up the Professor
 
@@ -28,7 +28,7 @@ And at the very bottom there's something old. You hear a remark about a turkey. 
 
 ## Why the Family Gets the Worst of It
 
-He doesn't yell at his boss. He doesn't yell at the cashier. Just at you people.
+He doesn't yell at his boss. He doesn't yell at the cashier, just at you people.
 
 A boss can fire you. A family, he hopes, can't. And from a stranger, a dumb remark is a dumb remark. From your own brother, it's a verdict.
 
@@ -104,7 +104,7 @@ So write it down once and put the paper away. Tell one person, not seven. (Unles
 
 Then you know how it goes: first it gets hot, then loud, then quiet. And then comes the shame.
 
-Find your **early sign.** Almost everyone has one. The jaw. The hot ears. The voice that slides up a notch. The words "okay, that's it" in your head. At that point you still have a choice. Ten seconds later, barely.
+Find your **early sign.** Almost everyone has one. The jaw. The hot ears. The voice that slides up a notch. The words "okay, that's it" in your head. At that point you still have a choice, and ten seconds later you barely do.
 
 So say it out loud: "I can tell I'm getting loud. I'm going to step out for a minute, and I'll be back." The second part matters. If you just leave, everybody else is still sitting there in your headlights.
 

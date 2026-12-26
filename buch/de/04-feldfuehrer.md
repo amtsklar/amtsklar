@@ -2,7 +2,7 @@
 
 Kein Mensch ist nur eine Art. Die meisten sind Mischlinge, und viele sind den Rest des Jahres ganz in Ordnung. Der Feldführer hilft dir beim Wichtigsten: das Muster zu erkennen, **bevor** du drinsteckst.
 
-Zu den meisten Arten findest du, was dahinterstecken kann, was sie in dir auslöst, das Futter (was das Verhalten größer macht) und den Zähmsatz (was es kleiner macht). Das Dahinter ist geraten, keine Diagnose und keine Entschuldigung. Den Zähmsatz sagst du ruhig, ohne Begründung, und dann nimmst du dir Kartoffelsalat.
+Zwei Dinge stehen bei jeder Art: das **Futter** (was das Verhalten größer macht) und der **Zähmsatz** (was es kleiner macht). Den Zähmsatz sagst du ruhig, ohne Begründung, und dann nimmst du dir Kartoffelsalat. Was hinter dem Verhalten steckt, ist geraten. Es ist keine Diagnose und auch keine Entschuldigung.
 
 ## 1. Der Welterklärer
 
@@ -12,7 +12,7 @@ Zu den meisten Arten findest du, was dahinterstecken kann, was sie in dir auslö
 
 **Lebensraum:** Kopfende des Tisches, Grillstation, WhatsApp.
 
-Er hat ein Video gesehen, und jetzt hat er einen Vortrag. Er kennt die Lösung für das Klima, die Bahn und deine Heizung. Es ist dreimal dieselbe.
+Er hat ein Video gesehen, und jetzt hat er einen Vortrag. Er kennt die Lösung für das Klima, die Bahn und deine Heizung, und mit der Heizung fängt er an, weil er gerade davorsteht.
 
 **Was dahinterstecken kann:** Vielleicht haben ihn vierzig Jahre lang Leute um Rat gefragt. Dann kam der Ruhestand, und das Telefon blieb still. Recht zu haben ist der Ersatz dafür. Widerspruch hört er deshalb nicht als andere Meinung, sondern als „Dich brauchen wir nicht mehr“.
 
@@ -22,7 +22,7 @@ Er hat ein Video gesehen, und jetzt hat er einen Vortrag. Er kennt die Lösung f
 
 **Zähmsatz:** „Politik halt ich heute nicht aus. Wie hättest du eigentlich das mit unserem Dach gemacht?“
 
-**Warum das wirkt:** Er bekommt Beachtung für etwas, das er wirklich kann. Stell die Frage nur, wenn du die Antwort hören willst. Gespieltes Interesse merkt er.
+**Warum das wirkt:** Er bekommt Beachtung für etwas, das er wirklich kann. Stell die Frage aber nur, wenn du die Antwort hören willst, denn gespieltes Interesse merkt er.
 
 Ein Geständnis: Ich handle in meiner Freizeit mit Optionen. Falls du dazu eine Frage hast: Bitte nicht. Ich würde antworten.
 
@@ -30,21 +30,18 @@ Ein Geständnis: Ich handle in meiner Freizeit mit Optionen. Falls du dazu eine 
 
 ![Eine lächelnde Frau mit Kaktusfrisur und einer Stecknadel in der Hand.](bilder/{L}/stichlerin.png)
 
-**Ruf:** „Mutig, dass du das anziehst.“
+**Mutig, dass du das anziehst® 20 mg**
+*Gebrauchsinformation. Bitte vor dem Kaffee sorgfältig lesen.*
 
-**Lebensraum:** Türrahmen, Küche, immer knapp außerhalb der Hörweite von Zeugen.
+**Was ist das?** Ein Kompliment mit Wirkstoff. Es wird im Türrahmen verabreicht, immer knapp außerhalb der Hörweite von Zeugen.
 
-Ihre Spezialität ist das vergiftete Kompliment. Wehrst du dich, bist du empfindlich. Wehrst du dich nicht, kommt das nächste.
+**Zusammensetzung:** Ein Teil Lob, drei Teile Vergleich. Vermutlich hat die Herstellerin nie gelernt, offen zu sagen, was sie stört, oder es hat nie etwas gebracht, und deshalb kommt es seitlich heraus.
 
-**Was dahinterstecken kann:** Offen zu sagen, was sie stört, hat sie vermutlich nie gelernt, oder es hat nie etwas gebracht. Also kommt es seitlich heraus. Oft steckt ein Vergleich dahinter, bei dem sie sich selbst zu kurz gekommen fühlt.
+**Nebenwirkungen:** *Sehr häufig:* ein kleiner Stich. *Häufig:* Zweifel („War das jetzt gemein, oder bin ich komisch?“). *Gelegentlich:* Man sucht die Nadel noch auf der Heimfahrt.
 
-**Was es in dir macht:** Erst ein kleiner Stich. Dann Zweifel: War das jetzt gemein, oder bin ich komisch? Genau dieses Grübeln macht so müde. Du suchst die Nadel noch auf der Heimfahrt.
+**Wechselwirkung (Futter):** Nicht zusammen mit langen Rechtfertigungen einnehmen. Du schuldest niemandem eine Erklärung für deine Bluse.
 
-**Futter:** Lange Rechtfertigungen. Du schuldest niemandem eine Erklärung für deine Bluse.
-
-**Zähmsatz:** „Wie meinst du das?“ Freundlich, neugierig, und dann still sein. Wirklich still.
-
-**Warum das wirkt:** Eine Stichelei lebt davon, dass sie nicht ausgesprochen wird. Wer sie erklären muss, muss entweder dazu stehen oder zurückrudern. Das klingt dann ungefähr so:
+**Gegenmittel (Zähmsatz):** „Wie meinst du das?“ Freundlich und neugierig sagen, danach still sein, bis die Wirkung eintritt:
 
 > **Sie:** „Mutig, dass du das anziehst.“
 >
@@ -56,7 +53,9 @@ Ihre Spezialität ist das vergiftete Kompliment. Wehrst du dich, bist du empfind
 >
 > **Sie:** „… Die Farbe steht dir.“
 
-**Und wenn „Sei doch nicht so empfindlich!“ kommt?** „Doch, bei dem Thema schon. Lass es bitte.“ Fertig. Verletzt zu sein ist kein Fehler, den du begründen musst.
+Eine Stichelei lebt davon, dass niemand sie ausspricht. Wer sie erklären muss, steht entweder dazu oder rudert zurück.
+
+**Bei Überdosierung** („Sei doch nicht so empfindlich!“): „Doch, bei dem Thema schon. Lass es bitte.“ Verletzt zu sein ist kein Fehler, den du begründen musst.
 
 ## 3. Der Verhörspezialist
 
@@ -70,9 +69,9 @@ Protokoll einer Vernehmung, erster Feiertag, 13.20 Uhr. Der Beamte sitzt neben d
 >
 > **Er:** „Na, mit Kindern. Ihr seid doch jetzt auch schon … wie alt bist du? Und das mit dem Haus?“
 
-Meistens ist es keine Bosheit. Wer dich zweimal im Jahr sieht, kennt nur noch die großen Fragen. Heirat, Haus, Kind: Daran hat er selbst abgehakt, ob ein Leben gelingt, und bei dir sind noch Kästchen frei. Das macht ihn nervös.
+Meistens ist es keine Bosheit. Wer dich zweimal im Jahr sieht, kennt nur noch die großen Fragen. Heirat, Haus, Kind: Daran hat er selbst abgehakt, ob ein Leben gelingt, und dass bei dir noch Kästchen frei sind, macht ihn nervös.
 
-Dich trifft es vielleicht mitten in etwas, das er nicht weiß. Das darfst du zeigen. Erklären musst du es nicht.
+Dich trifft es vielleicht mitten in etwas, das er nicht weiß. Das darfst du zeigen, ohne es zu erklären.
 
 > **Du:** „Wenn es was zu erzählen gibt, erzähl ich es. Und bei dir? Was war dein bestes Wochenende in diesem Jahr?“
 >
@@ -84,21 +83,25 @@ Lass ihn überlegen. Das hat ihn seit Jahren keiner gefragt.
 
 ![Eine Frau mit Heiligenschein balanciert einen turmhohen Stapel Teller.](bilder/{L}/maertyrerin.png)
 
-**Ruf:** „Lass nur, ich mach das schon.“ (Seufzen. Teller klappern.)
+In meinem Beruf würde man ihr zuerst den Stundenzettel abnehmen:
 
-**Lebensraum:** Küche. Auch dann, wenn alle sie bitten, sich zu setzen.
+| Stundenzettel | 25. Dezember |
+|---|---|
+| **Beginn** | 6.00 Uhr |
+| **Tätigkeit** | alles |
+| **Pause** | „Lass nur, ich mach das schon.“ |
+| **Hilfe angefordert** | nein |
+| **Hilfe vermisst** | seit 6.05 Uhr |
+| **Überstunden** | ja, seit 1994 |
+| **Beschwerde eingereicht** | mündlich, als Seufzen |
 
-Sie macht seit sechs Uhr früh alles allein, will keine Hilfe und verzeiht dir nie, dass du nicht geholfen hast. Bevor du die Augen verdrehst: Oft stimmt es. Oft macht sie wirklich alles allein.
+Bevor du die Augen verdrehst: Der Zettel stimmt meistens. Sie macht wirklich alles allein. Vermutlich hat sie irgendwann gelernt, dass man geliebt wird, wenn man nützlich ist. Darum kann sie nicht aufhören und auch nicht bitten, und das Seufzen ist das Nächste an einer Bitte, was du bekommen wirst.
 
-**Was dahinterstecken kann:** Sie hat gelernt, dass man geliebt wird, wenn man nützlich ist. Darum kann sie nicht aufhören und auch nicht bitten. Das Seufzen ist ihre Bitte. Sie hofft, dass es endlich jemand übersetzt.
-
-**Was es in dir macht:** Schuld. Sofort. Du sitzt da mit deinem Kaffee und fühlst dich wie ein Dieb. Aus der Schuld wird schnell Ärger, und dann schimpft ihr beide leise in verschiedenen Zimmern.
+Du sitzt inzwischen mit deinem Kaffee da und fühlst dich wie ein Dieb. Aus der Schuld wird schnell Ärger, und dann schimpft ihr beide leise in verschiedenen Zimmern.
 
 **Futter:** „Jetzt setz dich doch endlich mal hin!“ Von Leuten, die seit dem Mittagessen sitzen.
 
-**Zähmsatz:** Kein Satz, sondern eine Tat. Nicht „Kann ich helfen?“, sondern „Ich mach jetzt den Abwasch, du bekommst einen Kaffee“, und schon läuft das Wasser.
-
-**Warum das wirkt:** Eine Frage kann man ablehnen. Ein Mensch mit nassen Händen steht einfach da.
+**Zähmsatz:** Nicht „Kann ich helfen?“, denn eine Frage kann man ablehnen. Sag „Ich mach jetzt den Abwasch, du bekommst einen Kaffee“, und dreh dabei schon das Wasser auf. Gegen einen Menschen mit nassen Händen hat sie kein Formular.
 
 ## 5. Die Brandstifterin
 
@@ -132,7 +135,7 @@ Er führt Buch, auf den Cent genau und nur auf einer Seite:
 
 Schau auf die letzte Zeile. Um die geht es. Weil er sie nicht ausspricht, rechnet er dir Kuchen vor.
 
-**Futter:** Die Gegenrechnung. Die Getränke 2011 hast nämlich *du* bezahlt, das weißt du noch genau. Es hilft nichts.
+**Futter:** Die Gegenrechnung. Die Getränke 2011 hast nämlich *du* bezahlt, und das weißt du noch genau, aber es hilft dir nichts.
 
 **Zähmsatz:** „Das ärgert dich noch immer. Ich ruf dich am Donnerstag an, dann reden wir in Ruhe.“ Und dann ruf am Donnerstag auch an. Sonst stehst du in der nächsten Zeile.
 
@@ -152,7 +155,7 @@ Diesen Fahrplan hält er seit Jahren ein. Als Einziger in Deutschland:
 
 Die Wahrheit ist das um 21.15 Uhr übrigens nicht. Es ist das, was gerade am lautesten war. Die Bremse ist schon um 18.30 Uhr ausgestiegen.
 
-Und du? Zählst Gläser und hörst auf die Tonlage, während du so tust, als würdest du Salat essen. Wer mit so jemandem aufgewachsen ist, macht das oft, ohne es zu merken. Du darfst Feierabend machen.
+Und du? Zählst Gläser und hörst auf die Tonlage, während du so tust, als würdest du Salat essen. Wer mit so jemandem aufgewachsen ist, macht das oft, ohne es zu merken. Heute hat jemand anders Dienst, oder keiner.
 
 **Futter:** Diskutieren nach 20 Uhr.
 
@@ -166,15 +169,23 @@ Wenn das Trinken jedes Jahr den Abend bestimmt, hilft kein Satz mehr. Suchtberat
 
 ![Eine Frau ruft durch ein Megafon und hält eine meterlange Checkliste.](bilder/{L}/regisseurin.png)
 
-**Ruf:** „Erst wird gesungen. Dann gibt's Geschenke.“
+> **DREHPLAN „Heiligabend“, 38. Verfilmung**
+>
+> **16.00** Alle in heller Kleidung am Baum. Jürgen bitte hinten.
+>
+> **16.10** Echte Blockflöte. Einsatz mit Gefühl.
+>
+> **16.12** Blockflöte, zweiter Versuch. Bitte nicht lachen.
+>
+> **16.30** Spontane Freude der Kinder (geprobt am 23.).
+>
+> **17.00** Geschenke. Erst freuen, dann auspacken, dann noch mal freuen, fürs Foto.
+>
+> **17.45** Besinnlichkeit. Pünktlich!
 
-**Lebensraum:** eine Checkliste.
+Sie hat ein perfektes Fest im Kopf, und ihr seid alle falsch besetzt. (Den Onkel Regisseur gibt es übrigens auch. Er dirigiert die Autos in der Einfahrt.)
 
-Sie hat ein perfektes Fest im Kopf, mit echter Blockflöte, und ihr seid alle falsch besetzt. Den Onkel Regisseur gibt es übrigens auch: Er dirigiert die Autos in der Einfahrt.
-
-**Was dahinterstecken kann:** Wenn alles nach Plan läuft, kann nichts wehtun. Oft versucht sie, ein Fest von früher zurückzuholen, mit Menschen, die nicht mehr am Tisch sitzen. Und das geht mit keiner Checkliste der Welt.
-
-**Was es in dir macht:** Du fühlst dich wie eine Schachfigur und willst aus reinem Trotz die Serviette falsch falten.
+Du willst aus reinem Trotz die Serviette falsch falten. Schau vorher noch einmal auf den Drehplan. Oft ist es ein Fest von früher, das sie nachdrehen möchte, und jemand aus der Originalbesetzung sitzt nicht mehr am Tisch.
 
 **Futter:** Sabotage. Und der Satz „Jetzt entspann dich doch mal“.
 
@@ -184,37 +195,36 @@ Sie hat ein perfektes Fest im Kopf, mit echter Blockflöte, und ihr seid alle fa
 
 ![Ein junger Mann hängt wie ein Handtuch über der Sofalehne und starrt aufs Telefon.](bilder/{L}/handtuch.png)
 
-**Ruf:** (keiner)
+> **VERMISST**
+>
+> wird seit 16 Uhr ein Neffe, 19 Jahre, eins fünfundachtzig, zuletzt gesehen auf dem Sofa. Er ist noch auf dem Sofa.
+>
+> **Bekleidung:** Kapuze.
+>
+> **Besondere Kennzeichen:** bläuliches Licht im Gesicht.
+>
+> Er reagiert auf seinen Namen nicht, auf „WLAN ist weg“ sofort. Sachdienliche Hinweise bitte an die Küche, dort wird jemand zum Abtrocknen gesucht.
 
-**Lebensraum:** Sofa, hinter einem Handy. Der Platz ist seit 16 Uhr reserviert, wie die Liege am Pool.
-
-Kommt, liegt, hilft nicht, sagt nichts, geht früh. Kein Arschloch durch Tat, sondern durch Unterlassung. So sieht es jedenfalls von außen aus.
-
-**Was dahinterstecken kann:** Manche machen zu, wenn es zu viel wird: zu laut, zu eng, zu viele Fragen. Was wie Gleichgültigkeit aussieht, ist oft Selbstschutz. Und manchmal, ganz ehrlich, ist es Bequemlichkeit.
-
-**Was es in dir macht:** Du liest sein Schweigen als „Wir sind ihm egal“. Frag ihn, bevor du es glaubst.
+Von außen sieht es aus, als wären wir ihm alle egal. Frag ihn, bevor du es glaubst. Manche machen zu, wenn es zu laut wird, zu eng und zu viele Fragen auf einmal kommen. Manche sind auch einfach bequem, und bei einem Neunzehnjährigen weiß er es vielleicht selbst nicht so genau.
 
 **Futter:** Öffentliche Kommentare. „Schau, der Herr Sohn ist auch noch da!“
 
-**Zähmsatz:** Unter vier Augen und mit klarem Auftrag: „Ich brauch dich zehn Minuten. Holst du mit mir die Getränke aus dem Keller?“
-
-**Warum das wirkt:** Nebeneinander tragen ist leichter als gegenüber sitzen. Die besten Familiengespräche finden im Keller statt.
+**Zähmsatz:** Unter vier Augen und mit klarem Auftrag: „Ich brauch dich zehn Minuten. Holst du mit mir die Getränke aus dem Keller?“ Nebeneinander tragen ist leichter als gegenüber sitzen, und die besten Familiengespräche finden sowieso im Keller statt.
 
 ## 10. Der Witzbold auf fremde Kosten
 
 ![Ein Mann mit Narrenkappe lacht laut und zeigt mit dem Finger auf jemanden.](bilder/{L}/witzbold.png)
 
-**Ruf:** „War doch nur Spaß!“
+**Theaterkritik: „War doch nur Spaß!“**
+*Gastspiel im Wohnzimmer, seit 2006 unverändert im Programm*
 
-**Lebensraum:** Mitte des Raumes.
+Der Künstler tritt in der Mitte des Raumes auf und beherrscht vier Witze. In dreien kommst du vor. Die Zielscheibe wechselt gelegentlich, aber sie ist nie er selbst. Das Publikum lacht höflich, was er für einen Erfolg hält. Ein Ende der Spielzeit ist nicht bekannt.
 
-Sein Witz hat immer eine Zielscheibe, und die ist nie er selbst.
+*Hinter den Kulissen:* Lachen war vermutlich einmal seine Eintrittskarte. Wer witzig ist, darf dableiben, und wer das Ziel aussucht, wird selbst keines.
 
-**Was dahinterstecken kann:** Lachen war vermutlich einmal seine Eintrittskarte: Wer witzig ist, darf dableiben. Und wer das Ziel aussucht, wird selbst nicht zum Ziel. Ernst zu sein macht ihm mehr Angst als dir.
+*Aus der ersten Reihe:* Du hast mitgelacht, obwohl es wehtat, und schämst dich jetzt für beides. Das war kein Verrat an dir selbst, sondern dein Beschwichtigungsprogramm. Bei der nächsten Vorstellung reicht es, wenn du einfach nicht lachst.
 
-**Was es in dir macht:** Du lachst mit, obwohl es wehtut, und schämst dich danach für beides. Das ist kein Verrat an dir selbst. Das war dein Beschwichtigungsprogramm. Beim nächsten Mal reicht es, wenn du einfach nicht lachst.
-
-**Futter:** Höfliches Mitlachen. Das Mitlachen der anderen ist sein Applaus.
+**Futter:** Applaus. Dazu zählt auch höfliches Mitlachen.
 
 **Zähmsatz:** „Ich find's nicht lustig.“ Ohne Zittern, ohne Vortrag. Trifft es jemand anderen, noch besser: „Lass sie in Ruhe, Peter.“
 

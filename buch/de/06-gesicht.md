@@ -4,7 +4,7 @@ Du kennst den Moment. Der Spruch sitzt, alle schauen auf ihre Teller, und deine 
 
 Der Soziologe Erving Goffman hat dieses „Gesicht“ schon 1955 beschrieben: das Bild von uns, das wir vor anderen aufrechterhalten wollen. Zusammen am Tisch zu sitzen heißt, dass jeder ständig sein eigenes Gesicht schützt und meistens auch das der anderen.[^gesicht]
 
-Die wichtigste Regel dazu: **Wer sein Gesicht zu verlieren droht, gibt selten nach. Meistens legt er nach.** Das gilt für Peter. Und für dich.
+Die wichtigste Regel dazu: **Wer sein Gesicht zu verlieren droht, gibt selten nach. Meistens legt er nach.** Das gilt für Peter genauso wie für dich.
 
 ## Dein Gesicht: sieben Wege, würdevoll zu bleiben
 
@@ -14,7 +14,7 @@ Die wichtigste Regel dazu: **Wer sein Gesicht zu verlieren droht, gibt selten na
 
 **3. Gib den wahren Teil zu.** „Stimmt, ich komm immer zu spät.“ Damit ist die Luft raus. Über etwas, das du selbst schon gesagt hast, kann dich keiner mehr stolpern lassen.
 
-**4. Lach über dich, nicht über ihn.** „Kochen kann ich wirklich nicht. Aber ihr habt es bisher alle überlebt.“ Aber nur bei Dingen, die dir nicht wehtun. Du musst nicht der Hofnarr sein.
+**4. Lach über dich, nicht über ihn.** „Kochen kann ich wirklich nicht. Aber ihr habt es bisher alle überlebt.“ Mach das nur bei Dingen, die dir nicht wehtun, sonst wirst du zum Hofnarren.
 
 **5. Benenn es, wenn man es dir ansieht.** Rot geworden? Tränen? „Das hat mich jetzt erwischt. Ich hol mir ein Wasser.“ Du verlierst dein Gesicht nicht, weil du etwas fühlst.
 
@@ -22,7 +22,7 @@ Die wichtigste Regel dazu: **Wer sein Gesicht zu verlieren droht, gibt selten na
 
 **7. Geh, bevor du musst.** Also vor dem Brüllen.
 
-**Der Nächstes-Jahr-Test:** Stell dir vor, dein Satz wird beim nächsten Fest nacherzählt. Willst du dann der sein, der ihn gesagt hat? Falls ja: raus damit. Falls nein: Kartoffelsalat. (Mein Satz mit den Arschlöchern besteht den Test. Ich hatte allerdings auch nichts zu verlieren und die Quiche schon verloren.)
+**Der Nächstes-Jahr-Test:** Stell dir vor, dein Satz wird beim nächsten Fest nacherzählt. Willst du dann der sein, der ihn gesagt hat? Falls ja: raus damit. Falls nein: Kartoffelsalat.
 
 ## Und wenn du schon explodiert bist?
 

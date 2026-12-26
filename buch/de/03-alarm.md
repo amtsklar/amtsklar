@@ -2,7 +2,7 @@
 
 Zurück in Gerdas Esszimmer, letztes Jahr, 19.52 Uhr. Eben ging es noch um die Frage, ob in den Kartoffelsalat Brühe gehört. Jetzt liegt ein Stuhl am Boden.
 
-Wegen Mayonnaise steht niemand so auf. Da sind zwei Alarmanlagen losgegangen: eine in Peter und eine in Lena. Vermutlich kennst du beide.
+Wegen Mayonnaise steht niemand so auf. Da sind zwei Alarmanlagen losgegangen: eine in Peter und eine in Lena.
 
 ## In ihm: Der Wachmann sperrt die Professorin ein
 
@@ -28,7 +28,7 @@ Und ganz unten liegt etwas von früher. Du hörst einen Satz über Mayonnaise. E
 
 ## Warum es gerade die Familie abbekommt
 
-Den Chef schreit er nicht an. Die Kassiererin auch nicht. Nur euch.
+Den Chef schreit er nicht an. Die Kassiererin auch nicht, nur euch.
 
 Der Chef kann kündigen. Eine Familie, so hofft er, kann das nicht. Und von einem Fremden ist ein dummer Satz ein dummer Satz. Vom eigenen Bruder ist er ein Urteil.
 
@@ -65,7 +65,7 @@ So ging es letztes Jahr zu, kurz bevor der Stuhl fiel. Lena bringt den Kartoffel
 
 Zwei Leute, die sich beide klein fühlen. Und beide sind sicher, dass der andere gerade der Große ist.
 
-Damit ist nicht alles gleich verteilt. Peter hat angefangen, und sein Spruch war gemein. Aber wenn du weißt, dass in dem lauten Menschen vielleicht ein beschämter sitzt, hast du eine halbe Sekunde Vorsprung. Mehr braucht es oft nicht.
+Damit ist nicht alles gleich verteilt. Peter hat angefangen, und sein Spruch war gemein. Aber wenn du weißt, dass in dem lauten Menschen vielleicht ein beschämter sitzt, hast du eine halbe Sekunde Vorsprung, und die reicht oft.
 
 ## Was du tust, solange der Alarm läuft
 

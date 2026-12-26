@@ -174,7 +174,7 @@ Du bist nicht die Feuerwehr. Du darfst helfen, du musst nicht. Drei Dinge, die g
 
 Wird jemand handgreiflich, geh nicht dazwischen. Bring die Kinder hinaus und ruf die Polizei.
 
-Und eines geht nie: Partei ergreifen, wenn du die Vorgeschichte nur von einer Seite kennst. Also praktisch immer.
+Und eines geht nie: Partei ergreifen, wenn du die Vorgeschichte nur von einer Seite kennst, also praktisch immer.
 
 ## Rauskommen: Das deutsche „So“
 

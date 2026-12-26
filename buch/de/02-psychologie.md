@@ -4,7 +4,7 @@ Freunde sucht man sich aus. Verwandte stehen um halb drei vor der Tür, obwohl d
 
 Freunde hast du gewählt, weil ihr zusammenpasst. Und wenn es nicht mehr passt, meldet ihr euch einfach nicht mehr. Familie, das sind lauter unbefristete Verträge, und alle kennen deine Personalakte. Auch die wunden Punkte stehen drin. Die meisten waren dabei, als sie entstanden sind.
 
-Warum also tun sie, was sie tun? Meistens nicht aus Bosheit. Meistens beschützen sie etwas.
+Warum also tun sie, was sie tun? Meistens steckt keine Bosheit dahinter, sondern etwas, das sie beschützen.
 
 **Zwei Warnungen, bevor du weiterliest:** Du kannst niemandem in den Kopf schauen. Was hier steht, sind Möglichkeiten und keine Diagnosen. Und: Verstehen heißt nicht entschuldigen. Du verstehst auch, warum eine Wespe sticht. Du hältst ihr trotzdem nicht den Arm hin.
 
@@ -35,7 +35,7 @@ Neid gibt es außerdem in zwei Sorten.[^neid] Die eine sagt: *Das will ich auch 
 - **Zeig auch den Preis.** „Die Beförderung freut mich. Meine Kinder seh ich dafür zu selten.“ Aber nur, wenn es stimmt.
 - **Frag nach dem, was der andere kann.** Ehrlich, nicht als Trostpreis.
 
-**Und was du nie sagen solltest:** „Du bist ja nur neidisch.“ Selbst wenn es stimmt. Dann erst recht nicht.
+**Und was du nie sagen solltest:** „Du bist ja nur neidisch.“ Vor allem dann nicht, wenn es stimmt.
 
 ## 3. Das Lieblingskind: „Dich hatten sie immer lieber“
 
@@ -49,7 +49,7 @@ Der Streit um die Uhr handelt also vielleicht von 1983.
 
 **Was hilft:** Rechne nicht nach, wer mehr bekommen hat. Sag, was du siehst: „Ich glaub, du bist da oft zu kurz gekommen.“ Oder: „Stimmt, bei manchem hab ich's leichter gehabt.“ Vielleicht wartet jemand seit vierzig Jahren darauf. Sag es nur, wenn du es ehrlich meinst. Und warst du selbst das Kind, das zu kurz kam, musst du hier niemanden trösten.
 
-**Falls du selbst Mutter oder Vater bist:** Vergleiche deine Kinder nicht, auch nicht die erwachsenen, auch nicht lobend. „Deine Schwester ruft jeden Sonntag an“ bringt dir keinen zweiten Anruf. Nur zwei Rivalinnen.
+**Falls du selbst Mutter oder Vater bist:** Vergleiche deine Kinder nicht, auch nicht die erwachsenen, auch nicht lobend. „Deine Schwester ruft jeden Sonntag an“ bringt dir keinen zweiten Anruf, sondern zwei Rivalinnen.
 
 ## 4. Die Rangordnung: Wer ist hier der Chef?
 
@@ -67,7 +67,7 @@ Sag einem Menschen, dass er etwas nicht darf, und er will es. Psychologen nennen
 
 Darum macht „Hör endlich auf mit der Politik!“ oft alles schlimmer.
 
-**Was hilft:** Lass eine Wahl. „Reden wir nach dem Kaffee zu zweit darüber, oder lassen wir es heute ganz?“ Beides ist dir recht. Entschieden hat er.
+**Was hilft:** Lass eine Wahl. „Reden wir nach dem Kaffee zu zweit darüber, oder lassen wir es heute ganz?“ Dir ist beides recht, und er hat entschieden.
 
 ## Das Vorstellungsgespräch, das nie stattgefunden hat
 
@@ -117,7 +117,7 @@ Keine Garantie, aber oft einen Versuch wert:
 | „Lass nur, ich mach das schon.“ | Seht ihr, was ich tue? | „Ich seh, was du alles machst. Rutsch rüber.“ |
 | „Du hast dich verändert.“ | Ich habe Angst, dich zu verlieren. | „Stimmt. Und am Sonntag ruf ich dich trotzdem an.“ |
 
-Manchmal steckt auch nichts dahinter, und jemand hat sich einfach nur schlecht benommen. Dann brauchst du keine Übersetzung, sondern eine Grenze. Die kommt in Kapitel 5.
+Manchmal steckt auch nichts dahinter, und jemand hat sich einfach nur schlecht benommen. Dann brauchst du keine Übersetzung, sondern eine Grenze, und die kommt in Kapitel 5.
 
 ## Und dein eigener Neid?
 

@@ -1,10 +1,10 @@
 # Saving Face: Yours and Theirs
 
-You know the moment. The remark lands, everybody studies their plate, and your ears get hot. Now it's not about the topic anymore. Now it's about how you look.
+You know the moment. The remark lands, everybody studies their plate, and your ears get hot. Now it's not about the topic anymore, it's about how you look.
 
 The sociologist Erving Goffman described this "face" back in 1955: the image of ourselves we try to keep up in front of others. Sitting around a table together means everyone is constantly protecting their own face, and usually other people's, too.[^face]
 
-My most important rule for this chapter: **People who are about to lose face rarely back down. Mostly, they double down.** That goes for Pete. And for you.
+My most important rule for this chapter: **People who are about to lose face rarely back down. Mostly, they double down.** That goes for Pete and for you.
 
 ## Your Face: Seven Ways to Keep Your Dignity
 
@@ -22,7 +22,7 @@ My most important rule for this chapter: **People who are about to lose face rar
 
 **7. Leave before you have to.** Meaning before the yelling.
 
-**The next-year test:** Imagine your line being retold at next year's dinner. Do you want to be the one who said it? If yes, let it fly. If no: mashed potatoes. (My line about the assholes passes the test. Then again, I had nothing to lose, and I'd already lost the quiche.)
+**The next-year test:** Imagine your line being retold at next year's dinner. Do you want to be the one who said it? If yes, let it fly. If no: mashed potatoes.
 
 ## What If You Already Blew Up?
 

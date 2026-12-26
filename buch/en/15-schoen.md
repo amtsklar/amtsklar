@@ -20,7 +20,7 @@ Write them on slips of paper, put them in a bowl, everybody draws one:
 - What are you really good at that nobody ever asks you about?
 - Who do you wish the kids could have met?
 
-The last one may make people cry. Usually the good kind of crying.
+The last one may make people cry, usually the good kind of crying.
 
 ## New Traditions That Cost Next to Nothing
 
@@ -35,7 +35,7 @@ If you only meet on holidays, the whole year has to fit on one table, and there'
 
 He won't be around forever. That's no reason to put up with everything, and none of this applies to anyone who truly harmed you.
 
-Maybe he'll be a man who talks too loud right to the end. But maybe he's also the only one left who knows how your grandfather laughed. Ask him before dessert. He gets loud after.
+Maybe he'll be a man who talks too loud right to the end. But maybe he's also the only one left who knows how your grandfather laughed. Ask him before dessert, because he gets loud after.
 
 And if none of that ever happens at your house: it hasn't at mine, either. The two from the quiche story have yet to pleasantly surprise me even once. I'd settle for quiche. But some people you don't change.
 

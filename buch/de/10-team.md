@@ -54,7 +54,7 @@ Er hat den Stuhl umgeworfen, und du sollst leiser sitzen. Das ist kein Zufall. D
 
 Sag ihr: „Mama, ich hab nicht angefangen. Wenn du Ruhe willst, red mit ihm.“ Und wenn sie traurig schaut: „Ich weiß, du sitzt dazwischen. Ich will dich da raushaben.“
 
-Vielleicht redet sie nie mit ihm. Deine Aufgabe wird es dadurch nicht.
+Vielleicht redet sie nie mit ihm, und auch dann wird es nicht deine Aufgabe.
 
 ## Das Fünf-Minuten-Briefing
 
@@ -65,7 +65,7 @@ Klärt am Vorabend, notfalls noch im Auto vor der Haustür:
 3. Was soll ich dann tun? Eingreifen, ablenken oder mit dir rausgehen?
 4. Wann fahren wir? Und wer sagt es?
 
-Punkt 3 ist Gold wert. Viele Paare streiten auf der Heimfahrt nicht über die Schwiegermutter, sondern darüber, dass der andere nichts gesagt hat. Oder das Falsche.
+Punkt 3 ist Gold wert. Viele Paare streiten auf der Heimfahrt nicht über die Schwiegermutter, sondern darüber, dass der andere nichts gesagt hat oder das Falsche.
 
 ## Zu wem fahren wir?
 
@@ -92,6 +92,6 @@ Wenn jemand neu dazukommt, ob als neuer Partner, Stiefkind oder Freundin der Toc
 
 Übertreib es aber nicht gleich. Wir hatten einmal einen, der hat den Arbeitsvertrag unterschrieben und die komplette Ausstattung bekommen: Arbeitskleidung, nagelneue Schuhe, Helm, Kappe, Regenschirm, Sonnenbrille. Am nächsten Tag war er weg. Handy tot, das Bett in der Unterkunft unberührt. Vermutlich saß er noch am selben Abend im Zug nach Hause, für jedes Wetter gerüstet. Wir haben ihn nie wieder gesehen. Den Regenschirm auch nicht.
 
-Böse bin ich ihm nicht. Als Einkaufsbummel war das hervorragend organisiert. Seitdem finde ich: Selbst gestrickte Socken mit Namen gibt es für den neuen Freund der Tochter erst im zweiten Jahr.
+Seitdem finde ich: Selbst gestrickte Socken mit Namen gibt es für den neuen Freund der Tochter erst im zweiten Jahr.
 
-Und bitte kein Verhör zur Begrüßung. Das kommt früh genug. Siehe Art Nummer 3.
+Und bitte kein Verhör zur Begrüßung. Das übernimmt Art Nummer 3 schon früh genug.

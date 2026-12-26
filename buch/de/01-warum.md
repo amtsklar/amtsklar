@@ -24,7 +24,7 @@ Man kann das auch umgekehrt lesen: Bei der Mehrheit kracht es nicht jedes Jahr.
 
 **6. Seltenheit.** Wer sich nur zwei-, dreimal im Jahr sieht, kennt den anderen in einer veralteten Version. Tante Gerda redet mit der Person, die du 2014 warst. Und du mit der Gerda von damals.
 
-Jede dieser Zutaten ist für sich harmlos. Alle sechs zusammen heißen Heiligabend.
+Jede dieser Zutaten ist für sich harmlos, aber einzeln werden sie nie serviert.
 
 ## Der Teufelskreis mit Soße
 
@@ -54,7 +54,7 @@ Die linke Spalte ist die, über die wir auf der ganzen Anreise reden. Die rechte
 
 „Das muss einmal raus!“ klingt gesund. Die Forschung sieht es anders: Was den Körper **herunterfährt**, etwa Atmen und Entspannen, senkt die Wut. Was ihn aufdreht, hilft im Schnitt nicht.[^dampf]
 
-Wut ist eher ein Lagerfeuer als ein Dampfkessel. Leg nichts nach.
+Wut ist eher ein Lagerfeuer als ein Dampfkessel, und wer weiterschimpft, legt Holz nach.
 
 ## Der Stuhl: Elf Monate später
 

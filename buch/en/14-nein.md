@@ -8,7 +8,7 @@ You're allowed. No law says grown adults have to spend holidays with people who 
 
 After the Christmas with the quiche, I told my wife, "I don't need them. I don't depend on them. I'm done with this crap."
 
-At the very front of this book, it says I'd like to keep getting invited to Christmas. That's still true. Just not next to everybody.
+At the very front of this book, it says I'd like to keep getting invited to Christmas. That's still true, just not next to everybody.
 
 I've already taken the test you're about to take. Have I said clearly what bothers me? You could say that. Did anything change? He grinned.
 
@@ -45,7 +45,7 @@ Feeling guilty is normal. It shows up even when you're doing everything right.
 
 ## When Contact Ends Completely
 
-This is more common than anyone admits at the holidays. In a US survey of more than 1,300 adults, 27 percent said they had cut off contact with a relative.[^pillemer] In another large American study, which used a broader definition than zero contact, about 6 percent of adult children had been estranged from their mothers at some point and 26 percent from their fathers. Most of them later reconnected: 81 percent with their mothers, 69 percent with their fathers.[^reczek] So you're not alone in this, and it doesn't have to be forever. But it can be.
+This is more common than anyone admits at the holidays. In a US survey of more than 1,300 adults, 27 percent said they had cut off contact with a relative.[^pillemer] In another large American study, which used a broader definition than zero contact, about 6 percent of adult children had been estranged from their mothers at some point and 26 percent from their fathers. Most of them later reconnected: 81 percent with their mothers, 69 percent with their fathers.[^reczek] So you're not alone in this, and it doesn't have to be forever, though it can be.
 
 Sometimes going no-contact is the healthiest way out, and sometimes it's a door you wish you'd left open a crack. Often you don't find out which until later. If you're thinking about it, talk first with someone outside the family: a friend, a counselor, a therapist.
 
@@ -79,7 +79,7 @@ At four thirty, her brother texts. *Mom's crying. Happy now?*
 
 Nicole sits down. It stings, right where it always stings. She writes: *I know this is hard on you. I'm not coming today. Merry Christmas.* Then she puts her phone in the drawer with the dish towels.
 
-After that, she cries for ten minutes. Some of it's the onions.
+After that, she cries for ten minutes.
 
 At six, her neighbor rings the bell. She's alone tonight, too, and she's holding a cake that has collapsed in the middle. They eat it anyway. Nobody says a word about Nicole's sweater. Around nine, Nicole notices that her shoulders are down. She'd never realized they were usually up.
 

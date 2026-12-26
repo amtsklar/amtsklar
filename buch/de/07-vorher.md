@@ -12,7 +12,7 @@ Auf dem Boot bespricht man das Anlegen, bevor man im Hafen ist. Wer welche Leine
 
 Zu Frage 3: Kürzer ist oft besser. Vier gute Stunden schlagen drei zähe Tage. Niemand hat je gesagt: „Schön war's, aber wir hätten uns ruhig noch einen Tag länger anschweigen können.“
 
-Zu Frage 1 noch ein Wort von der Börse. Eine Option ist das Recht, etwas zu tun, aber nicht die Pflicht. Eine Einladung ist genau das. Nur in Familien wird sie gehandelt, als hättest du schon unterschrieben. Und noch etwas haben die beiden gemeinsam: Sie verlieren mit jeder Stunde an Wert. Um elf Uhr nachts hältst du nur noch, weil du auf eine Erholung hoffst. Es kommt keine. Es kommt Onkel Peter mit dem Eierlikör. Steig vorher aus.
+Zu Frage 1 noch ein Wort von der Börse. Eine Option ist das Recht, etwas zu tun, aber nicht die Pflicht. Eine Einladung ist genau das. Nur in Familien wird sie gehandelt, als hättest du schon unterschrieben. Und noch etwas haben die beiden gemeinsam: Sie verlieren mit jeder Stunde an Wert. Um elf Uhr nachts hältst du nur noch, weil du auf eine Erholung hoffst. Es kommt keine. Es kommt Onkel Peter mit dem Eierlikör.
 
 ## Drei Wochen vorher: Fakten verschicken
 
@@ -54,7 +54,7 @@ Beachte, was fehlt: eine Entschuldigung, eine Begründung und die Frage, ob das 
 
 **Peter:** Nein
 
-Einundvierzig Nachrichten, und keiner ist für die Getränke zuständig. Aus dem Personalwesen kann ich dazu nur sagen: Eine Aufgabe, die allen gehört, ist eine unbesetzte Stelle. Frag also nicht die Gruppe, wer was mitbringt. Schick eine Liste mit Namen. Und lass Jürgen die Chips.
+Einundvierzig Nachrichten, und keiner ist für die Getränke zuständig. Aus dem Personalwesen kann ich dazu nur sagen: Eine Aufgabe, die allen gehört, ist eine unbesetzte Stelle. Frag also nicht die Gruppe, wer was mitbringt. Schick eine Liste mit Namen, und lass Jürgen die Chips.
 
 ## Zwei Wochen vorher: Verbündete suchen
 

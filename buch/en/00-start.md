@@ -18,7 +18,7 @@ So here's the uncomfortable news up front: You're not taming your uncle. You're 
 
 In this book, "asshole" is a **behavior**: someone treats other people badly, notices or could notice, and keeps going.
 
-That definition has two advantages. First, a behavior can stop. A personality, not so much. Second, it can happen to anyone. Including you. That's what Chapter 12 is for.
+That definition has two advantages. First, a behavior can stop. A personality, not so much. Second, it can happen to anyone. Including you, which is what Chapter 12 is for.
 
 ## Where to Start
 
@@ -41,4 +41,4 @@ And what about Uncle Pete? His story continues between the chapters. Look for th
 
 This book is about digs, know-it-alls, old grudges, and bad manners. It is not about violence. If you're afraid of someone in your family, if someone hits, threatens, controls, or sexually harasses you, you need safety and people who know how to help. The numbers are in the back of the book. You don't have to prove anything to be allowed to call.
 
-**Words can be abuse, too.** If someone has been belittling or shaming you for years, or keeps telling you it's all in your head, that's not bad manners anymore. In that case, you don't have to tame anything. Read Chapter 14 first.
+**Words can be abuse, too.** If someone has been belittling or shaming you for years, or keeps telling you it's all in your head, that's not bad manners anymore. In that case, you don't have to tame anything, and Chapter 14 comes first.

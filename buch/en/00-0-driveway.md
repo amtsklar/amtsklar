@@ -26,4 +26,4 @@ Megan, Pete's niece, was still holding the carving knife. It was her turkey that
 
 So why does a grown man walk out on a turkey? What could Megan have done differently, and what could Pete? And how do you sit down at that table again a year later, when everybody can see the driveway from their chair?
 
-That's what this book is about. It also covers parking.
+That's what this book is about, along with parking.

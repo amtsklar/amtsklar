@@ -14,7 +14,7 @@ Four steps, about twenty seconds total.
 
 ## T: Take a Beat
 
-The first comeback that pops into your head is almost always the wrong one. Unfortunately, it's also the funniest.
+The first comeback that pops into your head is almost always the wrong one and, unfortunately, the funniest.
 
 So buy yourself some time. Take a sip of water. Put both feet on the floor. Breathe out slowly, longer than you breathe in. And tell yourself, silently, what's going on: *I'm angry.* Or: *That hurt.*
 
@@ -55,7 +55,7 @@ Don't give reasons. Every reason is something to argue with. "Because I'm on a d
 
 If they keep digging, say **the same line again.** Same words, same volume. After the third time it gets boring for everyone, and boredom is your ally.
 
-**A boundary is not a demand.** "Stop it!" is a demand, and whether it's met is up to the other person. "If this topic keeps going, I'm taking a walk" is a boundary, because it describes what **you** will do. Only announce what you'll really do. Then do it.
+**A boundary is not a demand.** "Stop it!" is a demand, and whether it's met is up to the other person. "If this topic keeps going, I'm taking a walk" is a boundary, because it describes what **you** will do. Only announce what you'll really do.
 
 ## E: Exit the Topic (or the Room)
 
@@ -140,7 +140,7 @@ With the formula, even the beginning would have sounded different: "Right, that 
 
 Do I regret what I said? No. Do I recommend it? Also no.
 
-You don't get to pick who else is invited. You do get to pick whether you show up next time. That's Chapter 14.
+You don't get to pick who else is invited. You do get to pick whether you show up next time, and Chapter 14 covers how.
 
 ## What If It Doesn't Work?
 

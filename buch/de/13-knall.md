@@ -2,13 +2,13 @@
 
 Es ist passiert. Jemand hat gebrüllt, jemand hat geweint, jemand ist gegangen und hat den Nachtisch mitgenommen. Vielleicht warst du es.
 
-Dieses Kapitel gilt für Streit auf Augenhöhe. Wenn jemand geschlagen oder bedroht wurde, wenn du vor dem anderen Angst hast oder nach jedem Knall du allein die Schuld bekommst, musst du hier nichts reparieren. Dann lies Kapitel 14.
+Dieses Kapitel gilt für Streit auf Augenhöhe. Wenn jemand geschlagen oder bedroht wurde, wenn du vor dem anderen Angst hast oder nach jedem Knall du allein die Schuld bekommst, musst du hier nichts reparieren, sondern liest Kapitel 14.
 
 ## Die erste halbe Stunde
 
 Rede jetzt nicht. Du bist randvoll mit Adrenalin und hast in diesem Zustand noch nie etwas Kluges gesagt. Geh raus, geh um den Block, spül Gläser.
 
-Sag aber dazu, **dass du wiederkommst:** „Ich brauch eine Pause. In einer halben Stunde bin ich wieder da.“ Eine Pause mit Rückkehr ist eine Pause. Ohne Ankündigung ist es Davonlaufen.
+Sag aber dazu, **dass du wiederkommst:** „Ich brauch eine Pause. In einer halben Stunde bin ich wieder da.“ Die Uhrzeit macht den Unterschied zwischen einer Pause und dem Davonlaufen.
 
 Und bitte: keine Sprachnachricht. Kein Familienchat. Nichts, was man nachts um drei an elf Leute weiterleiten kann.
 
@@ -36,8 +36,6 @@ Diese hier funktionieren **nicht:**
 - „Ich hab mich doch schon entschuldigt!“ (Offenbar nicht erfolgreich.)
 
 Und dann musst du aushalten, dass der andere nicht sofort sagt: „Schon gut.“ Eine Entschuldigung ist kein Pfandautomat. Nur weil du etwas eingeworfen hast, kommt noch lange kein Bon.
-
-Aus der Quiche-Geschichte kann ich an dieser Stelle leider nichts beisteuern. Nimm Katrin.
 
 ## Die Schiebetür
 
@@ -101,6 +99,4 @@ In meinem Beruf darf man über niemanden schreiben, dass er unerträglich war. M
 >
 > Wir wünschen ihm für die Zukunft alles Gute und vor allem Gesundheit.
 
-Für die zwei von der Quiche habe ich auch eines geschrieben. Es ist kürzer: „Sie waren stets von sich überzeugt. Bei den Kollegen ist ihnen das nicht gelungen.“
-
-Und falls du mutig bist, stell dir selbst eines aus. Meines beginnt mit: „Im Umgang mit Schafskäse zeigte er sich durchsetzungsstark.“
+Und falls du mutig bist, stell dir selbst eines aus.

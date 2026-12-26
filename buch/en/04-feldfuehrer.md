@@ -2,7 +2,7 @@
 
 Nobody is just one species. Most people are mutts, and many of them are perfectly fine the rest of the year. The field guide helps with the part that matters most: spotting the pattern **before** you're in it.
 
-For most species you'll find what may be behind it, what it sets off in you, its food (what makes the behavior bigger), and a taming line (what makes it smaller). The "behind it" part is a guess, not a diagnosis, and not an excuse. You say the taming line calmly, you don't explain it, and then you help yourself to some mashed potatoes.
+Every species comes with two things: its **food** (what makes the behavior bigger) and a **taming line** (what makes it smaller). You say the taming line calmly, you don't explain it, and then you help yourself to some mashed potatoes. Whatever I say about what's behind the behavior is a guess. It's not a diagnosis, and it's not an excuse.
 
 ## 1. The Explainer
 
@@ -22,27 +22,24 @@ He watched a video, and now he has a lecture. He knows how to fix the climate, t
 
 **Taming line:** "No politics today. Tell me instead: How would you fix our roof?"
 
-**Why it works:** He gets attention for something he's really good at. Only ask if you want to hear the answer. He can smell fake interest.
+**Why it works:** He gets attention for something he's really good at. Only ask if you want to hear the answer, because he can smell fake interest.
 
 ## 2. The Needler
 
 ![A smiling woman with cactus hair and a pin in her hand.](bilder/{L}/stichlerin.png)
 
-**Call:** "Wow, brave of you to wear that."
+**BraveOfYouToWearThat® (20 mg)**
+*Ask your doctor if Aunt Diane is right for you.*
 
-**Habitat:** doorways, the kitchen, always just out of earshot of witnesses.
+**What it is:** A compliment with an active ingredient. Administered in doorways, always just out of earshot of witnesses.
 
-Her specialty is the poisoned compliment. Push back, and you're too sensitive. Don't push back, and here comes the next one.
+**Ingredients:** One part praise, three parts comparison. The manufacturer probably never learned to say straight out what bothers her, or it never got her anywhere, so it comes out sideways.
 
-**What may be behind it:** She probably never learned to say straight out what bothers her, or it never got her anywhere. So it comes out sideways. There's often a comparison behind it, one where she feels she came up short.
+**Side effects** may include a small sting, sudden doubt ("Was that mean, or am I being weird?"), and searching for the needle all the way home.
 
-**What it does to you:** First a little sting. Then doubt: Was that mean, or am I being weird? That's the part that wears you out. Rule of thumb: if it stings, there was probably a needle.
+**Do not take with (food):** long explanations. You don't owe anyone a defense of your sweater.
 
-**Food:** long explanations. You don't owe anyone a defense of your sweater.
-
-**Taming line:** "What do you mean by that?" Friendly, curious, and then silent. Really silent.
-
-**Why it works:** A dig survives by never being said out loud. If she has to explain it, she has to either own it or back off. Which goes something like this:
+**Antidote (taming line):** "What do you mean by that?" Say it in a friendly, curious voice, then stay quiet until it takes effect:
 
 > **Her:** "Wow, brave of you to wear that."
 >
@@ -54,7 +51,9 @@ Her specialty is the poisoned compliment. Push back, and you're too sensitive. D
 >
 > **Her:** "…The color's nice on you."
 
-**And if you get "Oh, don't be so sensitive"?** "About this, I am. Please drop it." Done. Being hurt is not a mistake you have to justify.
+A dig survives by never being said out loud. If she has to explain it, she has to either own it or back off.
+
+**In case of overdose** ("Oh, don't be so sensitive!"): "About this, I am. Please drop it." Being hurt is not a mistake you have to justify.
 
 ## 3. The Interrogator
 
@@ -68,9 +67,9 @@ Transcript of an interview, Thanksgiving, 1:20 p.m. The detective is sitting nex
 >
 > **Him:** "Slow? What are you now, thirty-six? You still renting?"
 
-Most of the time he's not being mean. If you only see someone twice a year, the big questions are all you've got left. Marriage, house, kid: that's the form he filled out for his own life, and yours still has blanks. It makes him nervous.
+Most of the time he's not being mean. If you only see someone twice a year, the big questions are all you've got left. Marriage, house, kid: that's the form he filled out for his own life, and the blanks on yours make him nervous.
 
-He may be stepping right on something he knows nothing about. You're allowed to let it show. You don't have to explain it.
+He may be stepping right on something he knows nothing about. You're allowed to let it show without explaining it.
 
 > **You:** "If there's news, you'll hear it. What about you? What was your best weekend this year?"
 >
@@ -82,21 +81,25 @@ Let him think. Nobody's asked him in years.
 
 ![A woman with a halo balances a towering stack of plates.](bilder/{L}/maertyrerin.png)
 
-**Call:** "No, no, sit. I'll do it." (Sigh. Clattering plates.)
+In my line of work, the first thing you'd ask her for is her time sheet:
 
-**Habitat:** the kitchen, even when everyone begs her to sit down.
+| Time sheet | Thanksgiving |
+|---|---|
+| **Clocked in** | 6:00 a.m. |
+| **Duties** | all of them |
+| **Break** | "No, no, sit. I'll do it." |
+| **Help requested** | no |
+| **Help missed** | since 6:05 a.m. |
+| **Overtime** | yes, since 1994 |
+| **Complaint filed** | verbally, as a sigh |
 
-She's been doing everything alone since 6 a.m., she doesn't want help, and she will never forgive you for not helping. Before you roll your eyes: often, she's right. Often she really is doing everything alone.
+Before you roll your eyes: that time sheet is usually accurate. She really is doing everything alone. Somewhere along the way she probably learned that you're loved when you're useful. So she can't stop, and she can't ask, either, and the sigh is as close to a request as you're going to get.
 
-**What may be behind it:** She learned that you're loved when you're useful. So she can't stop, and she can't ask, either. The sigh is her way of asking. She's hoping somebody will finally translate it.
-
-**What it does to you:** Guilt. Instantly. You're sitting there with your coffee, feeling like a thief. Guilt turns into annoyance pretty fast, and then you're both grumbling in separate rooms.
+Meanwhile you're sitting there with your coffee, feeling like a thief. Guilt turns into annoyance pretty fast, and then you're both grumbling in separate rooms.
 
 **Food:** "Would you just sit down for once!" From people who are sitting down.
 
-**Taming line:** Not a line, an action. Not "Can I help?" but "I'm doing the dishes, you're getting a coffee," while the water is already running.
-
-**Why it works:** You can turn down a question. A person with wet hands is just standing there.
+**Taming line:** Not "Can I help?" because a question can be turned down. Say "I'm doing the dishes, you're getting a coffee," and have the water running before you finish the sentence. She has no form for a person with wet hands.
 
 ## 5. The Arsonist
 
@@ -130,7 +133,7 @@ He keeps a running tab, accurate to the penny and only on one side of the ledger
 
 Look at the last line. That's the one. He can't say it out loud, so he bills you for the pie.
 
-**Food:** your own list. *You* paid for the drinks in 2011, and you have the receipt. It won't help.
+**Food:** your own list. *You* paid for the drinks in 2011, and you have the receipt, and it won't help.
 
 **Taming line:** "I can tell that still bugs you. I'll call you Sunday and we'll really talk about it." Then actually call on Sunday. Otherwise you're the next line.
 
@@ -150,7 +153,7 @@ He's been flying this route for years, and he's never once been delayed:
 
 What you hear at 7:15 isn't the truth, by the way. It's whatever was loudest in there, minus the brakes.
 
-And you? You're counting glasses and listening for the change in tone while you pretend to eat salad. People who grew up with someone like that often do it without noticing. You're allowed to clock out.
+And you? You're counting glasses and listening for the change in tone while you pretend to eat salad. People who grew up with someone like that often do it without noticing. Tonight somebody else can take the shift, or nobody can.
 
 **Food:** arguing after six.
 
@@ -162,15 +165,23 @@ If the drinking runs the show every single year, no line will fix it. There's su
 
 ![A woman shouts through a megaphone and holds a checklist several feet long.](bilder/{L}/regisseurin.png)
 
-**Call:** "Matching pajamas by six, everybody. It's for the photo."
-
-**Habitat:** a checklist.
+> **CALL SHEET: "Christmas Eve," 38th remake**
+>
+> **4:00** Everyone in matching pajamas. Greg in the back, please.
+>
+> **4:10** Family photo. Natural smiles.
+>
+> **4:12** Family photo, take two. *Natural,* Greg.
+>
+> **4:30** The children are spontaneously delighted (rehearsed on the 23rd).
+>
+> **5:00** Presents. Gasp, unwrap, gasp again for the video.
+>
+> **5:45** Peace on earth. Do not be late for this.
 
 She has a perfect holiday in her head, and none of you got the script. There's an Uncle Director, too. He's out front in a reflective vest nobody has ever asked him about, waving in cars that were already parking.
 
-**What may be behind it:** If everything goes according to plan, nothing can hurt. Often she's trying to bring back a holiday from long ago, with people who aren't at the table anymore. And no checklist in the world can do that.
-
-**What it does to you:** You feel like a chess piece, and out of pure spite you want to fold the napkin wrong.
+Out of pure spite, you want to fold the napkin wrong. Take another look at the call sheet first. Often it's a holiday from long ago that she's trying to reshoot, and somebody from the original cast isn't at the table anymore.
 
 **Food:** sabotage. Also the sentence "Would you just relax?"
 
@@ -180,39 +191,42 @@ She has a perfect holiday in her head, and none of you got the script. There's a
 
 ![A beaming woman presents a table full of little bottles and a chart shaped like a pyramid.](bilder/{L}/neun.png)
 
-**Call:** "So I've been working on something really exciting."
+> **Cousin Tammy:** Hey girl!! 💕 Long time no talk!!
+>
+> **You:** Hi Tammy! Wow, it's been what, three years? Everything okay?
+>
+> **Cousin Tammy:** SO okay. Are you coming Thursday?? I've been working on something really exciting
+>
+> **Cousin Tammy:** Quick question do you ever feel tired
+>
+> **You:** I have two kids
+>
+> **Cousin Tammy:** OMG perfect
 
-**Habitat:** next to anyone who can't get up easily.
+Last year it was leggings. The year before that, essential oils. Her brother has the male version, which is crypto. Somewhere between the pie and the coffee, there will be an opportunity, and you're it. (I trade options myself, so I know what a pitch feels like from the inside. It feels like doing everybody a favor. That's the warning sign.)
 
-Last year it was leggings. The year before that, essential oils. Her brother has the male version, which is crypto. (I trade options myself, so I know what a pitch feels like from the inside. It feels like doing everybody a favor. That's the warning sign.) Somewhere between the pie and the coffee, there's an opportunity, and you're it.
+She may be in for more money than she's told anyone, with a garage full of inventory to prove it. The more exclamation points, the worse the month. She's selling to family because family is who's left. Knowing that makes you feel cheap for saying no, and feeling cheap is how people end up with forty dollars' worth of lavender.
 
-**What may be behind it:** She may be in for more money than she's told anyone, and there's a garage full of inventory to prove it. The more cheerful the pitch, the worse the month. She's selling to family because family is who's left.
+**Food:** buying one to be nice. That doesn't make you a customer, it makes you a downline.
 
-**What it does to you:** You feel like a wallet with a face. Then you feel cheap for feeling that way, and that's how people end up with forty dollars' worth of lavender.
-
-**Food:** buying one to be nice. You're not a customer now. You're a downline.
-
-**Taming line:** "I don't mix family and money. But how are *you* doing?" Then wait. The second half is the real question.
+**Taming line:** "I don't mix family and money. But how are *you* doing?" Then wait, because the second half is the real question.
 
 ## 10. The Comedian at Your Expense
 
 ![A man in a jester's hat laughs loudly and points his finger at someone.](bilder/{L}/witzbold.png)
 
-**Call:** "It was just a joke!"
+**Theater review: "It Was Just a Joke!"**
+*Live from the living room. Unchanged since 2006.*
 
-**Habitat:** the middle of the room.
+The artist performs in the middle of the room and has a repertoire of four jokes. You appear in three of them. The target rotates from time to time but is never the artist himself. The audience laughs politely, which he has mistaken for a hit. No closing date has been announced.
 
-His jokes always have a target, and it's never him. He's had the same four since 2006, and you're in three of them.
+*Backstage:* Getting laughs was probably his ticket in once. If you're funny, you get to stay, and the guy who picks the target never has to be it.
 
-**What may be behind it:** Getting laughs was probably his ticket in once: if you're funny, you get to stay. And the guy who picks the target never has to be it. Being serious scares him more than it scares you.
+*From the front row:* You laughed along even though it hurt, and now you're ashamed of both. You didn't betray yourself. That was your appease program. At the next performance, it's enough to just not laugh.
 
-**What it does to you:** You laugh along even though it hurts, and afterward you're ashamed of both. You didn't betray yourself. That was your appease program. Next time, it's enough to just not laugh.
+**Food:** applause. Polite laughter counts.
 
-**Food:** polite laughter. Everyone else's laughter is his applause.
-
-**Taming line:** "I don't think that's funny." No trembling, no lecture. If the target is someone else, even better: "Leave her alone, Pete."
-
-Four words. By the time he interrupts, you're done.
+**Taming line:** "I don't think that's funny." No trembling, no lecture. If the target is someone else, even better: "Leave her alone, Pete." It's four words, so by the time he interrupts, you're done.
 
 ## What If He Never Used to Be Like This?
 

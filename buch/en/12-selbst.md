@@ -23,7 +23,7 @@ For everybody else: Count how often you think, "Well, yeah, actually." This isn'
 
 **3 to 6:** Welcome to normal people. Pick one item and drop it this year.
 
-**7 to 10:** That was unpleasant, and you still counted honestly. Very few people can do that. Start with one single item.
+**7 to 10:** That was unpleasant, and you still counted honestly. Very few people can do that, so start with one single item.
 
 I didn't think of myself on number 10, either, by the way. I thought of two people. That probably counts double.
 
@@ -45,13 +45,13 @@ Somebody's missing from the field guide. Imagine Uncle Pete had written it.
 
 **Taming line:** "I'm glad you're here."
 
-Pete would never say that last one, of course. But you could go first.
+Pete would never say that last one, of course, so you'd have to go first.
 
 ## Why We Don't See Ourselves
 
 With other people, we see the behavior. With ourselves, we see the intention. When Greg is late, he's inconsiderate. When you're late, there was traffic. That's been studied, too: we give ourselves credit for good intentions more readily than we give it to others, and so we come out looking better than they do, at least in our own eyes.[^intent]
 
-Flip it around for once. Assume Greg hit traffic, too. And with yourself, don't ask how you meant it. Ask how it landed.
+Flip it around for once. Assume Greg hit traffic, too. And with yourself, skip how you meant it and ask how it landed.
 
 ## First Aid for Self-Awareness
 
@@ -66,7 +66,7 @@ No. That's just what you **do**. You can't help your shoe size. You can help int
 
 ## If Somebody Gave You This Book
 
-It was probably meant as a joke. And it probably stung a little. Both are allowed.
+It was probably meant as a joke. And it probably stung a little, which is fine.
 
 Maybe you're the Pete in your family. The one who makes everyone roll their eyes, coordinate beforehand, and exhale afterward. That's not a nice feeling, and most advice books have nothing to say about it, because they're only written for the others.
 

@@ -26,7 +26,7 @@ Falls du Gast bist und dir etwas aussuchen darfst: Nimm die Getränke. Ich mache
 
 ## „Ihr müsst nichts mitbringen“
 
-Diesen Satz sagst du jedes Jahr, und jedes Jahr meinst du ihn ungefähr zur Hälfte. Deine Gäste wissen das. Sie wissen nur nicht, welche Hälfte.
+Diesen Satz sagst du jedes Jahr, und jedes Jahr meinst du ihn ungefähr zur Hälfte. Deine Gäste wissen das auch, nur nicht, welche Hälfte.
 
 Sag stattdessen, was fehlt: „Bringt bitte Brot mit. Zwei Stück, vom Bäcker.“ Dann hast du zwei Brote statt sieben Flaschen Rotwein, und niemand steht mit schlechtem Gewissen und einer Amaryllis vor der Tür.
 

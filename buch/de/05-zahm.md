@@ -14,7 +14,7 @@ Vier Schritte, zusammen etwa zwanzig Sekunden.
 
 ## Z: Zeit nehmen
 
-Der erste Satz, der dir einfällt, ist fast immer der falsche. Er ist nur leider der lustigste.
+Der erste Satz, der dir einfällt, ist fast immer der falsche und leider auch der lustigste.
 
 Also kauf dir Zeit. Trink einen Schluck Wasser. Stell beide Füße auf den Boden. Atme langsam aus, länger als ein. Und sag dir im Kopf, was gerade los ist: *Ich bin wütend.* Oder: *Das hat wehgetan.*
 
@@ -41,7 +41,7 @@ Wer erkennbar auf die andere Seite eingeht, gilt als angenehmerer Gesprächspart
 
 Zwei Dinge gehören hier nicht hin: Sarkasmus („Ja, du Armer“) und das Wort „aber“. „Ich versteh dich, aber“ heißt übersetzt: Ich versteh dich nicht. Mach einen Punkt.
 
-Und wenn es nichts anzuerkennen gibt, weil der Satz schlicht gemein war? Dann überspring das A. Du musst eine Beleidigung nicht würdigen.
+Und wenn es nichts anzuerkennen gibt, weil der Satz schlicht gemein war? Dann überspring das A, denn eine Beleidigung musst du nicht würdigen.
 
 ## H: Haltung zeigen
 
@@ -55,7 +55,7 @@ Begründe ihn nicht. Jede Begründung ist ein Haken, an dem der andere seine Geg
 
 Wird trotzdem nachgebohrt, sag **denselben Satz noch einmal.** Gleiche Worte, gleiche Lautstärke. Nach dem dritten Mal wird es für alle langweilig, und Langeweile ist dein Verbündeter.
 
-**Eine Grenze ist keine Forderung.** „Hör auf damit!“ ist eine Forderung, und ob sie erfüllt wird, entscheidet der andere. „Wenn das Thema weitergeht, geh ich eine Runde raus“ ist eine Grenze, denn sie beschreibt, was **du** tust. Sag nur an, was du wirklich machst. Und dann mach es.
+**Eine Grenze ist keine Forderung.** „Hör auf damit!“ ist eine Forderung, und ob sie erfüllt wird, entscheidet der andere. „Wenn das Thema weitergeht, geh ich eine Runde raus“ ist eine Grenze, denn sie beschreibt, was **du** tust. Sag nur an, was du dann auch wirklich machst.
 
 ## M: Mach weiter
 
@@ -140,7 +140,7 @@ Mit Formel hätte schon der Anfang anders geklungen: „Stimmt, wir sind zu zwei
 
 Bereue ich meine Sätze? Nein. Empfehle ich sie? Auch nicht.
 
-Ob die zwei zur Familie gehören, hat mich keiner gefragt. Ob ich ihnen beim nächsten Mal wieder gegenübersitze, entscheide ich. Dazu kommen wir in Kapitel 14.
+Ob die zwei zur Familie gehören, hat mich keiner gefragt. Ob ich ihnen beim nächsten Mal wieder gegenübersitze, entscheide ich, und wie man das macht, steht in Kapitel 14.
 
 ## Und wenn es nicht klappt?
 

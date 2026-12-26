@@ -2,13 +2,13 @@
 
 It happened. Someone yelled, someone cried, someone left and took the pie. Maybe it was you.
 
-This chapter is for fights between equals. If someone got hit or threatened, if you're afraid of the other person, or if you're the one who gets all the blame every time, there's nothing here for you to repair. Go to Chapter 14 instead.
+This chapter is for fights between equals. If someone got hit or threatened, if you're afraid of the other person, or if you're the one who gets all the blame every time, there's nothing here for you to repair, and Chapter 14 is the one you want.
 
 ## The First Half Hour
 
 Don't talk now. You're running on pure adrenaline, and you've never said anything wise in that condition. Go outside, walk around the block, wash some glasses.
 
-But do say **that you're coming back:** "I need a break. I'll be back in half an hour." A break with a return time is a break. Without one, it's running away.
+But do say **that you're coming back:** "I need a break. I'll be back in half an hour." The return time is the difference between taking a break and running away.
 
 And please: no voice memos. No family group chat. Nothing that can be forwarded at three in the morning.
 
@@ -101,6 +101,4 @@ In a performance review, nobody ever writes that a person was unbearable. You wr
 >
 > **Overall:** Meets expectations. That's the problem.
 
-I wrote one for the two from the quiche story, too. It's shorter: "Very confident. Lots of room for growth."
-
-And if you're feeling brave, do your own. Mine starts with "Shows strong leadership around feta."
+And if you're feeling brave, do your own.

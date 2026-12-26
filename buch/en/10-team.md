@@ -65,7 +65,7 @@ Before you leave, in the car or, better, the night before, go over this:
 3. What should I do then? Step in, distract, or go outside with you?
 4. When are we leaving? And who says it?
 
-Number 3 is worth its weight in gold. On the drive home, a lot of couples aren't fighting about the mother-in-law. They're fighting because one of them said nothing. Or the wrong thing.
+Number 3 is worth its weight in gold. On the drive home, a lot of couples aren't fighting about the mother-in-law. They're fighting because one of them said nothing, or the wrong thing.
 
 ## Whose House This Year?
 
@@ -94,4 +94,4 @@ Just don't overdo it right away. We once had a new hire who signed the contract 
 
 Ever since, I've believed your daughter's new boyfriend shouldn't get a stocking with his name on it until year two.
 
-And please, no interrogation at the door. That'll come soon enough. See species number 3.
+And please, no interrogation at the door. Species number 3 will get to that soon enough.
