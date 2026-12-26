@@ -50,7 +50,7 @@ Sag nur nie: „Du bist ja nur neidisch.“ Vor allem dann nicht, wenn es stimmt
 
 **Und dein eigener Neid?**
 
-Erwischt. Vielleicht erzählt deine Schwester gar nicht zu viel von ihrem Urlaub. Vielleicht hattest du nur seit drei Jahren keinen.
+Vielleicht erzählt deine Schwester gar nicht zu viel von ihrem Urlaub. Vielleicht hattest du nur seit drei Jahren keinen.
 
 ## Das Vorstellungsgespräch, das nie stattgefunden hat
 
@@ -149,5 +149,3 @@ Also schreib etwas anderes aus. Wer den Braten schneidet, kann schlecht über de
 - **Du redest ihm nicht hinein.** Auch nicht, wenn die Scheiben zu dick werden.
 
 Das ist keine Belohnung für schlechtes Benehmen. Eine Gemeinheit bekommt eine Grenze, und die kommt in Kapitel 5. Aber bei vielen, die nerven, ist einfach die Stelle falsch.
-
-Die freien Stellen stehen im Feldführer.

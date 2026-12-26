@@ -54,9 +54,9 @@ Such dir dafür etwas, das man überlebt. Zum Beispiel Jürgens Getränke. Du er
 >
 > *(Es gibt Leitungswasser. Zehn Leute stoßen damit an. Alle schauen dabei Jürgen in die Augen, wie es sich gehört.)*
 
-Du sagst nichts dazu. Im Jahr darauf kommt Jürgen mit neun Kisten. Acht davon sind Wasser.
+Du sagst nichts dazu. Im Jahr darauf kommt Jürgen mit neun Kisten.
 
-**Mit dem Menschen, der mit dir wohnt,** redest du Anfang Dezember, im Sitzen: „Du übernimmst Einkauf und Abwasch, komplett, auch das Drandenken. Wenn dir das zu viel ist, machen wir ein kleineres Fest. Allein mach ich es nicht mehr.“ Kommt darauf nur „Ja, ja“, dann gibt es Suppe und Brot. Das ist auch ein Fest.
+**Mit dem Menschen, der mit dir wohnt,** redest du Anfang Dezember, im Sitzen: „Du übernimmst Einkauf und Abwasch, komplett, auch das Drandenken. Wenn dir das zu viel ist, machen wir ein kleineres Fest. Allein mach ich es nicht mehr.“ Kommt darauf nur „Ja, ja“, dann gibt es Suppe und Brot.
 
 Und eine Frage, die nur du beantworten kannst: Was wäre, wenn dich keiner mehr bräuchte und trotzdem alle kämen? Manche geben nichts ab, weil sie Angst vor der Antwort haben. Bleib einmal sitzen, dann weißt du es.
 
@@ -106,7 +106,7 @@ Der Stuhl steht da wie ein Stuhl. Dann nimmt Peter ein Geschirrtuch vom Haken, w
 
 „Hab ich geschmeckt“, sagt Peter. Und nach einer Weile: „Ich wusste ja, wo er steckt. Nach dem Mantel fragen wollt ich nicht.“
 
-Am neunten März werden es drei Jahre, dass seine Frau gestorben ist. Den Ehering trägt er noch. Gerda nimmt den Zettel vom Kühlschrank und legt ihn neben die Gläser. Ein Briefumschlag vom Finanzamt, hinten beschrieben. *Brühe heiß drüber, nicht warm. HEISS, Peter.*
+Am neunten März werden es drei Jahre, dass seine Frau gestorben ist. Gerda nimmt den Zettel vom Kühlschrank und legt ihn neben die Gläser. Ein Briefumschlag vom Finanzamt, hinten beschrieben. *Brühe heiß drüber, nicht warm. HEISS, Peter.*
 
 Gerda spült. Peter trocknet ab.
 

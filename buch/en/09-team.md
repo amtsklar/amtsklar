@@ -24,7 +24,7 @@ Two people laugh. Mark, her husband, studies his mashed potatoes.
 
 "Half days!" says her father-in-law, to the room. "My wife never would've gotten away with it."
 
-"I've got a job and two kids, Walt. That joke doesn't work for me." She passes the green beans. Her hand shakes a little.
+"I've got a job and two kids, Walt. You can retire that joke." She passes the green beans. Her hand shakes a little.
 
 It's quiet until the turnpike. Then Mark says, "You know how he is."
 
@@ -91,8 +91,6 @@ On Sunday night, Ivy's in the hallway, pulling off her boots.
 Laura has follow-up questions. Whether he was on his phone all weekend, for one. She hangs up the backpack.
 
 "That's all Dad asked, too," says Ivy. "You guys got really boring."
-
-"Thank you," says Laura.
 
 (They'd settled the time and place in writing back in October. This is for exes who are merely annoying. If you or your child is afraid of yours, get advice from a hotline or a lawyer before any handoff.)
 

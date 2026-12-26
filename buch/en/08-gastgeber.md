@@ -6,11 +6,18 @@ If you know this scene, this chapter is for you. If you're the one in the living
 
 ## Handing Out Jobs Without Begging
 
-"Could somebody maybe help out a little at some point?" is aimed at nobody, so nobody moves.
+> **You,** to the living room: "Could somebody maybe help out a little at some point?"
+>
+> *(Seven people agree that somebody should.)*
+>
+> **You:** "Greg. Ice. By four."
+>
+> **Greg:** "Why me?"
+>
+> *(He's already got his keys out.)*
 
-Better: **one name, one job, one time.**
+That's the whole trick: **one name, one job, one time.**
 
-- "Greg, you're on drinks. Here by eleven, please."
 - "Megan and Josh, you're on dishes after dinner."
 - "Mom, you're in charge of the stuffing. Yours is the only one that gets finished."
 
@@ -56,7 +63,7 @@ Pick something people will survive. Greg's drinks, for instance. Remind him once
 
 No sigh, no lecture. Next year, Greg shows up with four coolers.
 
-**With the person you live with,** have the talk weeks ahead, sitting down: "You take the shopping and the dishes, all of it, including the remembering. If that's too much, we'll have a smaller holiday. I'm not doing it alone anymore." And if all you get is "Yeah, yeah," it's frozen pizza this year. That's a holiday, too.
+**With the person you live with,** have the talk weeks ahead, sitting down: "You take the shopping and the dishes, all of it, including the remembering. If that's too much, we'll have a smaller holiday. I'm not doing it alone anymore." And if all you get is "Yeah, yeah," it's frozen pizza this year.
 
 And one question only you can answer: What if nobody needed you anymore and they all came anyway? Some people never hand anything over because they're afraid of the answer. Stay in your chair for once.
 

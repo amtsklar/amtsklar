@@ -6,7 +6,7 @@ So far, you've had somebody specific in mind on every page. Now for an unpleasan
 
 **First things first:** If you're the one who gets blamed for everything in your family anyway, skip this test. Setting boundaries, keeping your distance, and being hurt don't make anyone an asshole.
 
-For everybody else: Count every one that makes you think, "Okay, guilty." This isn't a scientific test. It's a gas station bathroom mirror: you can blame the lighting, but that's you.
+For everybody else: Count every one that makes you think, "Okay, guilty." This isn't a scientific test. It's a gas station bathroom mirror. Go ahead and blame the lighting.
 
 1. I've said "It was just a joke" while the other person wasn't laughing.
 2. I know exactly what at least two relatives are doing wrong, and I tell them.
@@ -17,7 +17,7 @@ For everybody else: Count every one that makes you think, "Okay, guilty." This i
 7. After two drinks I get "honest."
 8. I correct how other people set the table, park the car, or dress their kids.
 9. I tell a story about someone even though they've asked me not to.
-10. While reading this list, I thought of someone else three times.
+10. I've been scoring somebody else since number 1.
 
 **0 to 2:** You're either very pleasant or not quite honest. Ask someone who loves you and isn't in your will.
 

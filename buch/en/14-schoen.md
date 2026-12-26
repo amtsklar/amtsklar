@@ -1,6 +1,6 @@
 # And Now the Good Part: A Holiday You Look Forward To
 
-So far, this book has been damage control. Somebody has to do it. But nobody irons a shirt for "Nobody cried."
+So far, this book has been damage control. Somebody has to do it. But "Nobody cried" is a low bar for a day with pie.
 
 ## The Rule of One
 
@@ -66,7 +66,7 @@ And see each other when it's not a holiday. If you only meet on holidays, the wh
 
 Then he never changes. But he won't be around forever, either. That's no reason to put up with everything, and none of this applies to anyone who truly harmed you.
 
-Maybe he'll talk too loud right to the end. But maybe he's also the only one left who knows how your grandfather laughed. Ask him about it.
+He may talk too loud right to the end. He may also be the only one left who remembers how your grandfather laughed. Ask him.
 
 And maybe nothing happens at all. The two from the quiche story have never once pleasantly surprised me.
 
@@ -110,7 +110,7 @@ Ask him where he parked.
 
 Ninety-one degrees, and Megan's late. Linda's street is parked solid on both sides, all the way down to the stop sign. The driveway is a used-car lot. The Kia is back, at the same angle. It has learned nothing.
 
-Right in front of the house, there's one empty space. There's a lawn chair in it. Next to the lawn chair stands Uncle Pete with his arms crossed, like a man guarding a bank.
+Right in front of the house, there's one empty space. There's a lawn chair in it. Next to the lawn chair stands Uncle Pete with his arms crossed, like a man who's already turned down three offers.
 
 It was Megan's idea. "Put Pete on parking," she told Linda in June. "All of it. And nobody helps him."
 

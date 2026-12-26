@@ -27,7 +27,7 @@ Ask yourself:
 
 I've taken the test myself. Have I said clearly what bothers me? You could say that. Did anything change? He grinned.
 
-If you feel awful every time and talking changed nothing, try the smaller dose first. If that's no good, either, stay home. And if you never said what bothers you, start there, once. Apparently it can be done without the word "asshole."
+If you feel awful every time and talking changed nothing, try the smaller dose first. If that doesn't help, stay home. And if you never said what bothers you, start there, once.
 
 **What if you can't get away,** because you share a house, or you're somebody's caregiver? Then look for distance in hours instead of miles: a door that closes, one afternoon a week that's yours, and somebody who covers for you that day. If it's an older relative, ask your local Area Agency on Aging about respite care. That means somebody takes over for a while so you can get out of the house.
 

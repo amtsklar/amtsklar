@@ -162,7 +162,7 @@ Er braucht elf Minuten. Danach bleibt er neben ihr sitzen. Sie zeigt ihm Fotos v
 >
 > *(Jemand prustet los. Es ist das Handtuch.)*
 
-Mehr als ihren Satz braucht es nicht, ohne Zittern und ohne Vortrag. Der Witzbold lebt von Applaus, und dazu zählt auch höfliches Mitlachen. Mag er Kinder, dann setz ihn an den Kindertisch, in Hörweite und mit einer Bedingung: keine Witze über Kinder. Dort lacht keiner aus Höflichkeit.
+Mehr als ihren Satz braucht es nicht, ohne Zittern und ohne Vortrag. Der Witzbold lebt von Applaus, und dazu zählt auch höfliches Mitlachen. Mag er Kinder, dann setz ihn an den Kindertisch, in Hörweite und mit einer Bedingung: keine Witze über Kinder.
 
 Ich war übrigens auch schon einer. Einen Witz lang. Meine Frau hat das geregelt, nachzulesen in Kapitel 11.
 
@@ -206,8 +206,6 @@ Beim letzten Satz bleibt sie hängen. Wann waren sie eigentlich zuletzt allein?
 Da war sie elf, und es war in seiner Werkstatt. Er hat ihr einen Schreibtisch gebaut, aus einer alten Tür. „Weil du so viel schreibst“, hat er gesagt. Damals klang das wie etwas Gutes.
 
 Lena schaut auf das Holz unter ihrem Zettel. Links ist noch das Loch von der Türklinke. Von unten hat er ein Brettchen dagegengeschraubt, damit ihr die Stifte nicht durchfallen.
-
-Den Spruch macht das nicht besser.
 
 *Was macht es größer? Dass ich ihm erkläre, dass das ein richtiger Beruf ist. Was ich da schreibe, hat er noch nie gefragt.*
 

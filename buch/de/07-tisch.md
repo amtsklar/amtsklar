@@ -6,7 +6,7 @@ Das Essen ist jedes Jahr ein bisschen anders. Die Themen sind vom letzten Mal, a
 
 Du wirst heute niemanden überzeugen. Ihr habt schon beim letzten Mal niemanden überzeugt. Trotzdem steigen jedes Jahr zwei Leute in denselben Ring, und alle anderen halten sich an der Soße fest.
 
-In einer Umfrage von 2023 sagten 27 Prozent: „In meiner Familie können wir über alles reden.“[^chrismon] Der Rest hat vermutlich einen Dieter.
+In einer Umfrage von 2023 sagten 27 Prozent: „In meiner Familie können wir über alles reden.“[^chrismon]
 
 Sag es deshalb vorher: „Bei uns ist der Tisch heute politikfreie Zone. Wer diskutieren will: Der Balkon hat drei Grad und Nieselregen und ist frei.“ Bist du selbst nur Gast, reicht: „Heute ohne mich.“
 
@@ -32,13 +32,13 @@ Bei den meisten ist damit Ruhe. Bei Dieter nicht. Dieter hält jeden Wink für e
 
 Und schon steht Jürgen im Ring, und der neue Freund der Cousine sagt zum ersten Mal an diesem Tag etwas. Es ist das Wort „Verfassung“.
 
-Du hast nichts falsch gemacht. Dieter wollte nicht verstanden werden, er wollte gewinnen. Da hilft kein Anerkennen, da hilft ein anderes Zimmer. Nimm die Kinder, den Hund und den Nachtisch und feier nebenan weiter. Eine Viertelstunde später steht Jürgen in der Tür, noch rot im Gesicht, und will wissen, ob vom Kuchen noch was da ist. Dieter diskutiert weiter. Man hört ihn durch die Wand.
+Du hast nichts falsch gemacht. Dieter wollte nicht verstanden werden, er wollte gewinnen. Da hilft kein Anerkennen, da hilft ein anderes Zimmer. Nimm die Kinder, den Hund und den Nachtisch und feier nebenan weiter. Eine Viertelstunde später steht Jürgen in der Tür, noch rot im Gesicht, und will wissen, ob vom Kuchen noch was da ist. Dieter diskutiert weiter.
 
 **Den Satz über Dana lass aber nie aus.** Wird jemand wegen Herkunft, Religion, Geschlecht oder Liebe heruntergemacht, ist das keine Meinungsverschiedenheit mehr. Wer gemeint war, hört das Schweigen lauter als den Spruch. Und wenn es dein Fest ist und er sagt es noch einmal, dann holst du ihm nicht den Kuchen, sondern die Jacke.
 
 ## 2 und 3. Dein Teller und dein Gehalt
 
-Ostern bei Gerda. Jürgen hat sich vorbereitet. Er hat einen Satz, er hat ihn im Auto geübt, und jetzt steht Gerda mit der Bratenplatte neben ihm.
+Ostern bei Gerda, ohne Peter. Er muss angeblich die Dachrinne machen. Jürgen hat sich vorbereitet. Er hat einen Satz, er hat ihn im Auto geübt, und jetzt steht Gerda mit der Bratenplatte neben ihm.
 
 „Jürgen, du isst ja gar nichts.“
 
@@ -54,7 +54,7 @@ Nach zehn Minuten kennt der ganze Tisch Jürgens Cholesterin, beide Werte. Nach 
 
 „Brutto?“, sagt Oma.
 
-Auf der Heimfahrt sagt Tom: „Der Satz am Anfang war super.“
+Später, im Flur, sagt Tom: „Der Satz am Anfang war super.“
 
 War er auch. Jürgen hätte danach nur kauen müssen. Nach einem guten Satz kommt fast immer noch eine Frage, und die ist die eigentliche Prüfung. Ein paar Antworten, an denen nichts mehr hängt:
 
@@ -156,7 +156,7 @@ Der Teller steht jetzt hinten.
 
 ![Zwei Brüder stehen links und rechts von einem roten Auto.](bilder/{L}/brueder.png)
 
-Manchmal willst du mehr als deine Ruhe. Du willst den Abend retten, oder sogar den Menschen behalten. Dann hilft dir ein Soziologe: Erving Goffman hat schon 1955 beschrieben, dass unter Leuten jeder auf sein „Gesicht“ aufpasst, auf das Bild, das die anderen von ihm haben sollen.[^gesicht] **Wer es zu verlieren droht, gibt selten nach. Meistens legt er nach.** Also lass ihm eine Tür offen. Nicht ihm zuliebe. Wer in der Ecke steht, beißt.
+Manchmal willst du mehr als deine Ruhe. Du willst den Abend retten, oder sogar den Menschen behalten. Der Soziologe Erving Goffman hat schon 1955 beschrieben, dass unter Leuten jeder auf sein „Gesicht“ aufpasst.[^gesicht] **Wer es zu verlieren droht, gibt selten nach. Meistens legt er nach.** Also lass ihm eine Tür offen. Nicht ihm zuliebe. Wer in der Ecke steht, beißt.
 
 Noch einmal Ostern bei Gerda, diesmal vor dem Braten. Tom hat ein neues Auto. Jürgen, sein älterer Bruder, umrundet es vor dem Haus zweimal und tritt gegen einen Reifen. Warum, weiß er selbst nicht.
 
@@ -174,7 +174,7 @@ Stille. Jürgen hat mit einem Gegenschlag gerechnet und steht jetzt mit erhobene
 
 Hat er. Nach dem Schnaps sitzen zwei erwachsene Männer vor dem Haus im Auto, fahren nirgendwohin und vergleichen Stufe zwei mit Stufe drei.
 
-Erst der wahre Teil, dann die Bitte, dann ein Ausgang. Kommt derselbe Spruch nächstes Jahr wieder, sparst du dir das Kompliment und sagst gleich deinen Satz. Und wer dich Jahr für Jahr erniedrigt, dem schuldest du gar keinen Ausgang. „Nein, so nicht“, und dann gehst du.
+Erst der wahre Teil, dann die Bitte, dann ein Ausgang. Und wer dich Jahr für Jahr erniedrigt, dem schuldest du gar keinen Ausgang. „Nein, so nicht“, und dann gehst du.
 
 ## Wenn andere streiten
 
@@ -182,7 +182,7 @@ Du darfst helfen, du musst nicht. Drei Dinge, die gehen:
 
 - **Trennen:** „Papa, hilfst du mir kurz mit dem Auto?“
 - **Benennen:** „Das wird grad ziemlich laut. Oma hat schon die Gabel weggelegt.“
-- **Beenden:** Aufstehen, abräumen, Fenster auf. Nach zehn Sekunden fragt jemand, ob wir jetzt für draußen heizen, und dann streiten alle darüber.
+- **Beenden:** Aufstehen, abräumen, Fenster auf.
 
 Wird jemand handgreiflich, geh nicht dazwischen. Bring die Kinder hinaus und ruf die Polizei.
 

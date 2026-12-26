@@ -169,7 +169,7 @@ It's true. It's a very good story. Uncle Pete tells it better than Grandma, and 
 
 ![Two brothers stand on either side of a red car.](bilder/{L}/brueder.png)
 
-Sometimes you want more than peace and quiet. You'd like to save the evening, or even the relationship. Back in 1955, the sociologist Erving Goffman pointed out that everybody at a table is guarding their "face": the picture of themselves they want the others to see.[^face] **People who are about to lose face rarely back down. Mostly, they double down.** So leave them a way out. Not for their sake. A person in a corner bites.
+Sometimes you want more than peace and quiet. You'd like to save the evening, or even the relationship. Back in 1955, the sociologist Erving Goffman pointed out that everybody in company is guarding their "face."[^face] **People who are about to lose face rarely back down. Mostly, they double down.** So leave them a way out. Not for their sake. A person in a corner bites.
 
 Easter Sunday. Josh, Megan's husband, has a new car. His older brother, Greg, walks around it in the driveway like it's a rental and he's looking for the scratch.
 
@@ -187,7 +187,7 @@ Greg was braced for a counterpunch. Now he's sitting there with his fists up, fa
 
 It does. Half an hour later, two grown men are sitting in a parked car in the driveway, going nowhere, comparing level two to level three.
 
-The true part first, then the line, then somewhere to go. If he makes the same crack next year, skip the compliment and go straight to your line. And if somebody humiliates you year after year, you don't owe them a way out. "I'm not doing this again" is plenty, and then you leave.
+The true part first, then the line, then somewhere to go. And if somebody humiliates you year after year, you don't owe them a way out. "I'm not doing this again" is plenty, and then you leave.
 
 ## The Quiche Again, This Time with the Formula
 

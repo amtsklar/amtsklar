@@ -29,7 +29,7 @@ Ich habe den Test selbst gemacht. Habe ich klar gesagt, was mich stört? Das kan
 
 Geht es dir jedes Mal schlecht, und Reden hat nichts geändert, dann probier zuerst die kleinere Dosis. Reicht auch die nicht, bleib daheim. Und hast du es noch nie gesagt, dann fang damit an, einmal.
 
-**Und wenn du gar nicht wegkannst,** weil ihr im selben Haus wohnt oder du jemanden pflegst? Dann such keinen Abstand in Kilometern, sondern in Stunden: eine Tür, die zugeht, ein fester freier Nachmittag und jemand, der dich an dem Tag ablöst. Frag bei der Pflegeberatung nach. Die kennt das.
+**Und wenn du gar nicht wegkannst,** weil ihr im selben Haus wohnt oder du jemanden pflegst? Dann such keinen Abstand in Kilometern, sondern in Stunden: eine Tür, die zugeht, ein fester freier Nachmittag und jemand, der dich an dem Tag ablöst. Frag bei der Pflegeberatung nach.
 
 ## Wie man absagt
 
@@ -50,10 +50,6 @@ Bei Mama geht das nur am Telefon.
 > **Mama:** „Fünf Kilo.“
 >
 > **Du:** „Ich freu mich drauf.“
->
-> **Mama:** „Auf die Gans?“
->
-> **Du:** „Aufs Telefonieren.“
 >
 > *(Man hört, wie eine Gefriertruhe aufgeht.)*
 >
@@ -82,8 +78,6 @@ Nach einer Stunde steht der Sohn auf.
 „War's das?“, fragt der Vater.
 
 „Für heute.“
-
-Für einen Mittwoch ist das viel.
 
 Denkst du selbst über einen Kontaktabbruch nach, dann sprich vorher mit jemandem, der nicht zur Familie gehört: einer Freundin, einer Beratungsstelle, einer Therapeutin.
 

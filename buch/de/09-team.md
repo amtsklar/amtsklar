@@ -1,6 +1,6 @@
 # Schwiegereltern, Ex und Patchwork: Erst ihr zwei, dann der Rest
 
-Die eigene Familie ist seltsam, aber man kennt die Seltsamkeiten. Bei der Familie des Partners fehlt dir die Bedienungsanleitung. Du weißt nicht, dass man bei Schröders niemals das letzte Würstchen nimmt. Bis du es nimmst.
+Die eigene Familie ist seltsam, aber man ist damit aufgewachsen. In die Familie des Partners kommt man als Erwachsener. Bei Schröders zum Beispiel nimmt man niemals das letzte Würstchen. Das erfährst du, während du es kaust.
 
 ## Jeder zähmt die eigene Verwandtschaft
 
@@ -8,7 +8,7 @@ Wenn deine Mutter stichelt, redest **du** mit ihr. Nicht dein Partner. Aus dem M
 
 Der Satz dafür: „Mama, wenn du Jana kritisierst, kritisierst du mich. Bitte lass das.“
 
-In meiner Quiche-Geschichte war es meine Frau, die als Erste etwas gegen den Ton gesagt hat. Zu ihrer eigenen Verwandtschaft, vor allen. Sie hat es geregelt wie eine Erwachsene. Ich wie einer, dem man die Quiche weggenommen hat.
+In meiner Quiche-Geschichte war es meine Frau, die als Erste etwas gegen den Ton gesagt hat. Zu ihrer eigenen Verwandtschaft, vor allen. Sie hat es geregelt wie eine Erwachsene. Ich nicht.
 
 **Und wenn dein Partner das Problem nicht sieht?** Lass den Charakter seiner Eltern weg. Eine Szene, eine Bitte: „Letztes Jahr hat dein Vater mich vor allen aufgezogen. Du hast nichts gesagt, und das war schlimmer als der Spruch. Ruf ihn bitte vorher an.“ Will er nicht anrufen, dann sag vorher, was **du** tust: „Kommt der Spruch wieder, geh ich eine Runde raus. Bleib ruhig sitzen. Aber lach nicht mit.“
 
@@ -91,8 +91,6 @@ Zwei Tage später zieht Ida im Flur die Schuhe aus.
 Miriam hätte da noch ein paar Fragen. Zum Beispiel, ob er wieder den ganzen Tag telefoniert hat. Sie hängt den Rucksack auf.
 
 „Papa hat auch nur gefragt, ob's schön war“, sagt Ida. „Ihr seid ganz schön langweilig geworden.“
-
-„Danke“, sagt Miriam.
 
 (Zeit und Ort hatten die beiden schon im Oktober schriftlich geklärt. Das gilt für Ex-Partner, die nur anstrengend sind. Wenn du oder dein Kind Angst habt, dann mach keine Übergabe allein. Beratungsstellen wissen, wie es sicher geht.)
 

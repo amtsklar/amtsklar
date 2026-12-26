@@ -10,9 +10,9 @@ Auf dem Boot bespricht man das Anlegen, bevor man im Hafen ist. Wer welche Leine
 2. **Was wäre für mich ein gutes Fest?** Ein Satz. „Mit Papa spazieren gehen und keinen Streit mit Jürgen“ ist ein gutes Ziel. „Harmonie“ ist keines, da müssten zehn andere mitmachen.
 3. **Wie viele Stunden schaffe ich, ohne unausstehlich zu werden?** Diese Zahl ist deine Aufenthaltsdauer.
 
-Zu Frage 1: Eine Einladung ist ein Recht und keine Pflicht. An der Börse heißt so etwas Option. Auch die darf man verfallen lassen. Nur ruft danach nicht deine Mutter an.
+Zu Frage 1: Eine Einladung ist ein Recht und keine Pflicht. An der Börse heißt so etwas Option. Wer sie dort verfallen lässt, verliert nur Geld. Hier ruft deine Mutter an.
 
-Und zu Frage 3: Kürzer ist oft besser. Niemand hat je gesagt: „Schön war's, aber wir hätten uns ruhig noch einen Tag länger anschweigen können.“
+Und zu Frage 3: Kürzer ist oft besser. Überleg kurz, wann du auf der Heimfahrt zuletzt gesagt hast: „Wir hätten länger bleiben sollen.“
 
 Steht eine alte Sache im Raum, das Erbe, die Pflege der Eltern, der Kredit, dann zieh sie aus dem Fest heraus. „Ich möchte mit dir über das Haus reden, aber nicht zu Weihnachten. Passt dir der 10. Januar?“
 
@@ -96,11 +96,11 @@ Am Ende sind es einundvierzig Nachrichten, und keiner ist für die Getränke zus
 
 > „Dieter, ich freu mich auf dich. Eine Bitte: Politik halt ich dieses Jahr nicht aus. Bringst du dafür den Kindern Pokern bei?“
 
-Eine Freude, eine Bitte, eine Aufgabe. Dasselbe stand auf Lenas Zettel. Die Aufgabe ist das Wichtigste, denn das ist die Versetzung, noch vor Dienstantritt. Am Telefon verliert keiner das Gesicht, es schaut ja niemand zu. Kommt nur ein „Aha“, reicht das. Er hat es gehört. Und wenn er trotzdem stichelt, wie Peter bei Lena, hast du deinen Satz schon fertig. (Wer dir Angst macht, bekommt keinen Anruf.)
+Eine Freude, eine Bitte, eine Aufgabe. Dasselbe stand auf Lenas Zettel. Die Aufgabe ist das Wichtigste, denn das ist die Versetzung, noch vor Dienstantritt. Am Telefon verliert keiner das Gesicht, es schaut ja niemand zu. Und wenn er trotzdem stichelt, wie Peter bei Lena, hast du deinen Satz schon fertig. (Wer dir Angst macht, bekommt keinen Anruf.)
 
 ## Eine Woche vorher: ein Zettel
 
-„Dieses Jahr bleib ich ruhig“ hält ungefähr bis zur Vorspeise. Besser ist ein Plan mit Auslöser: **Wenn** Onkel Peter etwas über meine Arbeit sagt, **dann** sag ich meinen einen Satz und nehm mir Salat. **Wenn** meine Stimme lauter wird, **dann** geh ich zehn Minuten raus. Diese Bauart ist gut untersucht und schlägt den bloßen Vorsatz deutlich.[^wenndann] Zwei, höchstens drei davon passen auf einen Zettel, und der Zettel passt in die Hosentasche.
+„Dieses Jahr bleib ich ruhig“ hält ungefähr bis zur Vorspeise. Besser ist ein Plan mit Auslöser: **Wenn** Onkel Peter etwas über meine Arbeit sagt, **dann** sag ich meinen einen Satz und nehm mir Salat. **Wenn** meine Stimme lauter wird, **dann** geh ich zehn Minuten raus. Das schlägt den bloßen Vorsatz deutlich.[^wenndann] Zwei, drei davon auf einen Zettel, und der Zettel in die Hosentasche.
 
 ## Die Sitzordnung: Ein Küchendrama
 
@@ -127,14 +127,14 @@ Feiert mittags statt abends, stellt früh Essen hin und den Schnaps in den Schra
 ## Am Tag selbst
 
 - Iss etwas, bevor du losfährst.
-- Park so, dass du nicht zugeparkt wirst. Der beste Abschiedssatz nützt nichts, wenn hinter dir der Kombi vom Schwager steht. Mit der Bahn da oder für vier Tage bei den Eltern einquartiert? Dann such dir vorher deinen Ausgang: die Zugverbindung, das Taxi, die Cousine mit dem Sofa.
+- Park so, dass du nicht zugeparkt wirst. Mit der Bahn da oder für vier Tage bei den Eltern einquartiert? Dann such dir vorher deinen Ausgang: die Zugverbindung, das Taxi, die Cousine mit dem Sofa.
 - Bleib zwei Minuten im Auto sitzen. Lies deinen Zettel. Dann geh rein und umarm die, die du magst, zuerst.
 
 **Und wenn das Fest bei dir ist:** Zehn Minuten, bevor es klingelt, Schürze runter, hinsetzen, Tür zu. Was bis dahin nicht fertig ist, macht der Erste, der fragt, ob er helfen kann.
 
 ## Der Stuhl: Dieses Jahr, halb drei
 
-Noch einmal zurück zum Nachmittag. Warum es erst um Viertel vor fünf geklingelt hat, weiß am Tisch bis heute keiner. Peter war nämlich pünktlich. Um halb drei steht er in Gerdas Straße, wie immer. Nur auf der anderen Seite.
+Noch einmal zurück zum Nachmittag. Warum es erst um Viertel vor fünf geklingelt hat, weiß am Tisch bis heute keiner. Peter war nämlich längst da. Um halb drei steht er in Gerdas Straße, eine halbe Stunde zu früh, wie immer. Nur auf der anderen Seite.
 
 Unter dem Arm hat er den Stollen. Es ist sein dritter. Die ersten zwei liegen daheim auf dem Balkon, für die Vögel. Die Vögel waren noch nicht da.
 

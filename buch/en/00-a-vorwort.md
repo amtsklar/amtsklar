@@ -12,7 +12,7 @@ Then one of the two comes along, picks it up, and puts it somewhere else.
 
 "You're not the only one here! You're not the only one who doesn't eat bacon!"
 
-She's not even wrong. But she says it like she's looking down from a balcony, and what it means is: Pipe down, nobody asked you.
+She's not even wrong. But she says it from about two floors up, and what it means is: Pipe down, nobody asked you.
 
 My wife tells her there's a nicer way to put that, and that we're not in grade school.
 
@@ -20,7 +20,7 @@ And then me, future author of a book about staying calm:
 
 "Cut the crap."
 
-Now her husband, the other half of the two, jumps in to defend her. All I do, he says, is sit there and get waited on.
+Now the other one, her husband, jumps in to defend her. All I do, he says, is sit there and get waited on.
 
 For the record: at Easter, at my in-laws', I volunteered to handle all the drinks. Wine, beer, clean glasses out, dirty glasses back, and I cleared the table, too. And tonight I've been helping out again, even though I'm a guest. He's also a guest. He's sitting. Right across from me, in fact.
 
@@ -32,7 +32,7 @@ Then I went and wrote a whole book about them.
 
 ## The Whole Book in Two Sentences
 
-He grinned, and I delivered. One line, then a better one, then the word on the cover. He'd accused me of getting waited on, and nobody at that table got better service than he did. From me.
+He grinned, and I delivered. Two sentences, with the word on the cover at the end. He'd accused me of getting waited on, and nobody at that table got better service than he did. From me.
 
 So here's what I know now:
 

@@ -104,4 +104,4 @@ Nobody hearts it.
 
 At 5:41, Pete writes: *We'll see.*
 
-Megan reads those two words more often than two words deserve. Then she does what she's done for years: she runs through what he's going to say and what she'll say back. She wins every time. She doesn't sleep any better for it.
+Megan reads those two words more often than two words deserve. Then she does what she's done for years: she runs through what he's going to say and what she'll say back. She wins every time.

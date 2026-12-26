@@ -16,11 +16,11 @@ He watched twelve minutes of a forty-minute video, and now you're getting the ot
 
 **What may be behind it:** Maybe people used to line up at his desk for advice. Then he retired, and the phone went quiet. Being right is the replacement. So he doesn't hear disagreement as another opinion. He hears, "We don't need you anymore."
 
-**Food:** counterevidence. Bring him a fact, and he'll pull up a second chair for it.
+**Food:** counterevidence. Correct him once, and you get the director's cut.
 
 **Taming line:** "No politics today. But I've got a question about our roof."
 
-**New job:** roof inspector. The roof is outside. He can take as long as he likes.
+**New job:** roof inspector. The roof is outside.
 
 ## 2. The Needler
 
@@ -97,7 +97,7 @@ Here's her time sheet:
 | **Break** | "No, no, sit. I'll do it." |
 | **Help requested** | no |
 | **Help missed** | since 6:05 a.m. |
-| **Overtime** | yes, since 1994 |
+| **Overtime** | yes, since 1988 |
 | **Complaint filed** | verbally, as a sigh |
 
 Before you roll your eyes: that time sheet is usually accurate. She really is doing everything alone. She can't stop, and she can't ask, either. The sigh is as close to a request as you're going to get.
@@ -203,8 +203,6 @@ Your turn. Pick **one** person. Not eight. When do they start, what makes it big
 
 One more thing: **food is not fault.** The person responsible for a mean remark is the person who makes it. You're only looking for the part you control.
 
-(If one of the species made you think of yourself for a second, don't tell anybody. We'll deal with it in Chapter 11, just the two of us.)
-
 ## The Driveway: Megan's Field Notes
 
 One evening in November, Megan writes *Pete* at the top of a page.
@@ -218,8 +216,6 @@ She gets stuck on that last part. When was it last just them?
 She was sixteen, and it was the church parking lot, Sunday afternoons, in his old truck. Her dad had given up after one lesson. Pete set up two trash cans and taught her to parallel park between them. It took five Sundays. On the third one she flattened a trash can. He got out, looked at it for a while, and got back in.
 
 "Again," he said. That was all. He never raised his voice once.
-
-It doesn't make the crack any better.
 
 *What makes it bigger? Me saying it's a real job. He's never asked what it is.*
 

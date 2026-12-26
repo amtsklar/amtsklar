@@ -72,7 +72,7 @@ And sometimes nobody goes to get the slippers. You apologize anyway, and you go 
 
 ## If You're Waiting for an Apology
 
-Some people apologize with words, some with a casserole, and some never.
+Some people apologize with words. Some shovel your driveway and let you think it was the neighbor. And some never do.
 
 Say once, clearly, what you need: "What you said at the table hurt me. Please don't do that again." That's all you can do. Whether and when you forgive is up to you, even if "it's Christmas." And you can forgive someone and still not sit next to them anymore.
 
@@ -94,7 +94,7 @@ The second question was going to be what the worst part was. Rachel crosses it o
 
 "We put in a real door."
 
-In the end they settle on one word. Whoever notices she's getting loud says "slippers" and goes outside. That's the whole agreement.
+In the end they settle on one word. Whoever notices she's getting loud says "slippers" and goes outside.
 
 Pick a quiet day of your own, and call. Don't text.
 

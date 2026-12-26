@@ -42,7 +42,7 @@ You did nothing wrong. Ray didn't want to be understood, he wanted to win. Ackno
 
 ## 2 and 3. Your Plate and Your Paycheck
 
-Easter at Linda's. Greg came prepared. He has a line, he practiced it in the car, and now Linda's standing over him with the ham.
+Easter at Linda's. Pete's chair is empty, and nobody mentions it. Greg came prepared. He has a line, he practiced it in the car, and now Linda's standing over him with the ham.
 
 "Greg, you've hardly touched your plate!"
 
@@ -58,7 +58,7 @@ Ten minutes later, the whole table knows Greg's cholesterol, both numbers. After
 
 "Before taxes?" says Grandma.
 
-On the drive home, Josh says, "That first line was really good."
+Later, in the hallway, Josh says, "That first line was really good."
 
 It was. All Greg had to do after that was chew. A good line almost always gets one more question. Here are a few answers that leave nothing to grab:
 
@@ -92,7 +92,7 @@ Erin turns off the water.
 
 "They always asked me, too. I had a joke I used to tell." Peggy looks for a dry spot on the towel. "It was a pretty good joke. Yours is better, and it isn't even funny."
 
-When they get back to the table, there's a slice of pie at Erin's place. It's the size of a phone book. Nobody says who cut it.
+When they get back to the table, there's a slice of pie at Erin's place. It's the size of a phone book.
 
 **Parenting** is mostly about fingers.
 
@@ -170,7 +170,7 @@ There are two American ways to leave a family dinner, and one of them is Irish.
 
 **The Midwest goodbye.** You slap your knees and say "Welp." This starts a process. There's the goodbye in the living room, the goodbye in the hallway, the leftovers, the goodbye on the porch, and finally one through the car window, with the engine running. Allow forty-five minutes. A lot of fights start in the hallway, when everybody has their coat on and figures there's nothing left to lose. So hug the difficult one *first*, in the living room, while there are still witnesses and pie.
 
-**The Irish goodbye.** You're gone, and you text from the car: *Had to get the kids home. Thank you for everything. Best stuffing yet.* It's a little rude. It's a lot less rude than what you were about to say. Just remember the Ring doorbell. It heard what you said on the porch.
+**The Irish goodbye.** You're gone, and you text from the car: *Had to get the kids home. Thank you for everything. Best stuffing yet.* It's a little rude. It's a lot less rude than what you were about to say.
 
 ## The Driveway: This Year, 4:52 p.m.
 

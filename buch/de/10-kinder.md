@@ -1,6 +1,6 @@
 # Kinder am Tisch: Die Einzigen mit gutem Grund für einen Wutanfall
 
-Sie sind übermüdet, überzuckert, haben seit Stunden Schuhe an, die drücken, und sollen jetzt der Großtante ein Küsschen geben, die sie zuletzt gesehen haben, als sie noch keine Zähne hatten.
+Sie sind übermüdet und überzuckert, und die Schuhe drücken seit Stunden. Jetzt sollen sie auch noch der Großtante ein Küsschen geben. Beim letzten Treffen hatten sie noch keine Zähne. Die Großtante schon.
 
 ## Kein Pflichtküsschen
 

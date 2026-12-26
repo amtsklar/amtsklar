@@ -66,6 +66,7 @@
 - **Lena:** Peters Nichte. Ihr Vater ist auf Teneriffa.
 - **Tom, Emil, Jürgen:** Lenas Mann, ihr Sohn und Toms geschiedener Bruder. Jürgen sitzt in diesem Buch auch an Tischen, an die er nicht gehört. Er kommt halt immer mit.
 - **Cousine Birgit:** macht den Schichtsalat. Wessen Cousine sie ist, weiß keiner mehr genau.
+- **Onkel Dieter:** kommt nur in den Ratschlägen vor. Dort redet er genug.
 
 # Hier bekommst du Hilfe
 

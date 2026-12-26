@@ -22,7 +22,7 @@ A man who always has to be right looks like he's got too much confidence. Often 
 
 Back in the nineties, researchers went through the studies on aggression, and the trouble seemed to come less from low self-esteem than from **inflated self-esteem that somebody had just poked**.[^ego] They were looking at real violence, not geography. But the pattern sounds familiar.
 
-You don't have to flatter him. You just have to stop proving him wrong in front of everyone. Canberra can wait.
+You don't have to flatter him. You just have to stop proving him wrong in front of everyone.
 
 ## Envy: The Boat
 
@@ -48,7 +48,7 @@ Just never say, "You're just jealous." Nobody has ever answered, "You know what?
 
 **What about your own envy?**
 
-Maybe what bugs you about your sister isn't *how* she talks about her vacation. Maybe it's that you haven't had one in three years. That part you can fix without her.
+Maybe what bugs you about your sister isn't *how* she talks about her vacation. Maybe it's that you haven't had one in three years.
 
 ## The Reference Check
 

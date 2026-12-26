@@ -100,7 +100,7 @@ Forty-one messages, and the potatoes are still an open position. So don't ask th
 
 > "Ray, I'm looking forward to seeing you. One favor: I can't do politics this year. Would you teach the kids poker instead?"
 
-One nice thing, one request, one job. The job matters most, because that's the transfer from Chapter 2, and it goes through before he's even clocked in. It's the call Megan made to Pete in Chapter 4, only hers was about her job. It didn't stop the crack. It did get her a pie. (Someone who scares you doesn't get a call.)
+One nice thing, one request, one job. The job matters most, because that's the transfer from Chapter 2, and it goes through before he's even clocked in. It's the call Megan made to Pete in Chapter 4. It didn't stop the crack. It did get her a pie. (Someone who scares you doesn't get a call.)
 
 ## One Week Out: One Note
 
@@ -133,7 +133,7 @@ Serve at one instead of five, put out snacks and good nonalcoholic drinks from t
 ## The Day Of
 
 - Eat something before you leave.
-- Park where nobody can block you in. The best exit line in the world is worthless with a Subaru behind you. Ask Uncle Pete.
+- Park where nobody can block you in. The best exit line in the world is worthless with a Subaru behind you.
 - Sit in the car for two minutes. Read your note. Then go in and hug the people you like first.
 
 **If the party's at your place:** Ten minutes before the doorbell rings, apron off, sit down, door closed. Whatever isn't done by then goes to the first person who asks if they can help.

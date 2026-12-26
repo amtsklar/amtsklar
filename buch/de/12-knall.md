@@ -26,7 +26,7 @@ Ihre Schwester macht auf.
 
 „Nächstes Mal mit Schuhen“, sagt ihre Schwester und hält ihr ein Paar Hausschuhe hin.
 
-Nimm die Hausschuhe.
+Nimm die Hausschuhe. Und wenn dir keiner welche hinhält, stehst du eben noch eine Weile in Socken da.
 
 ## Der Kamerablick
 
@@ -67,8 +67,6 @@ Leicht ist das nicht. Jürgen hat an Silvester Birgits Schichtsalat „Sediment�
 Er ruft sie an. Er sagt alles richtig auf, in der richtigen Reihenfolge.
 
 „*Sediment* hast du gesagt?“, fragt Birgit. „Ich hab ‚exzellent‘ verstanden.“
-
-Und vielleicht holt dir keiner Hausschuhe. Dann stehst du eben noch eine Weile in Socken da.
 
 ## Wenn du auf eine Entschuldigung wartest
 
