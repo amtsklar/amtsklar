@@ -4,16 +4,6 @@ Zurück in Gerdas Esszimmer, letztes Jahr, 19.52 Uhr. Eben ging es noch um die F
 
 Wegen Mayonnaise steht niemand so auf. Da sind zwei Alarmanlagen losgegangen: eine in Peter und eine in Lena.
 
-## In ihm: Der Wachmann sperrt die Professorin ein
-
-Stell dir vor, in deinem Kopf arbeiten zwei Leute. Eine **Professorin**: klug, geduldig, etwas langsam. Sie kennt Folgen, Zusammenhänge und den Satz „Lass gut sein“. Und ein **Wachmann**: schnell, laut und immer im Dienst. Er kennt nur eine Frage: *Gefahr oder nicht?*
-
-Normalerweise hat die Professorin das Sagen. Unter Stress ändert sich das. Schon milder Stress, den man nicht im Griff hat, kann genau jenen Teil des Gehirns rasch ausbremsen, der für Überlegung und Selbstkontrolle zuständig ist.[^stirn] Der Wachmann schiebt die Professorin in die Besenkammer, dreht den Schlüssel um und greift zum Mikrofon.
-
-![Im Kopf übernimmt der Wachmann das Steuer, die Vernunft sitzt gefesselt daneben.](bilder/{L}/zentrale.png)
-
-Und was der Wachmann für Gefahr hält, muss keine Zähne haben. Der Körper reagiert in Versuchen dann besonders stark, wenn zwei Dinge zusammenkommen: Man wird **von anderen beurteilt** und man hat es **nicht unter Kontrolle.**[^bewertung] In meinem Beruf heißt das Vorstellungsgespräch. Bei dir heißt es Heiligabend. Der Unterschied: Im Vorstellungsgespräch darf keiner fragen, wann ihr Kinder bekommt.
-
 ## Dieselben vierzig Sekunden, zweimal erzählt
 
 So ging es letztes Jahr zu, kurz bevor der Stuhl fiel. Lena bringt den Kartoffelsalat. Peter sagt: „Mit Brühe wär's einer. Aber zwischen deinen Gedichten kommt man halt nicht zum Kochen.“ Lena stellt die Schüssel ab, etwas zu fest, und sagt: „Du hast doch überhaupt keine Ahnung.“ Peter steht auf. Der Stuhl fällt um. „Dann macht euren Mist doch allein!“
@@ -26,23 +16,29 @@ Zwei Leute, die sich beide klein fühlen. Und beide sind sicher, dass der andere
 
 Quitt sind sie deshalb nicht. Peter hat angefangen, und sein Spruch war gemein. Aber wer ahnt, dass in dem Lauten ein Beschämter sitzt, hat eine halbe Sekunde Vorsprung.
 
-Unter der Lautstärke liegt oft **Scham.** Wer sich bloßgestellt fühlt, will verschwinden. Und wenn das nicht geht, kann aus der Scham Groll werden, oft ein stiller, auf die, die zugeschaut haben.[^scham] Du hörst einen Satz über Mayonnaise. Er hört etwas ganz anderes, und er sagt dir nicht, was.
+## Wer da gerade spricht
+
+In jedem Kopf arbeiten zwei. Eine **Professorin,** klug, geduldig, etwas langsam. Und ein **Wachmann,** schnell, laut und nur an einer Frage interessiert: *Gefahr oder nicht?*
+
+An ruhigen Tagen leitet die Professorin den Betrieb. Unter Stress wird genau der Teil des Gehirns ausgebremst, der für Überlegung zuständig ist.[^stirn] Dann fesselt der Wachmann die Professorin, schiebt sie in die Besenkammer und greift zum Mikrofon.
+
+![Im Kopf übernimmt der Wachmann das Steuer, die Vernunft sitzt gefesselt daneben.](bilder/{L}/zentrale.png)
+
+Meinen kennst du schon. Er hat im Vorwort den Satz mit den Arschlöchern gesagt. Die Professorin hatte etwas über Weingläser vorbereitet.
+
+Besonders schnell ist er, wenn man **vor anderen beurteilt wird** und nichts dagegen tun kann.[^bewertung] In meinem Beruf heißt das Vorstellungsgespräch. Bei Peter heißt es Kartoffelsalat. Er hört nicht „keine Ahnung von Kartoffelsalat“. Er hört „keine Ahnung“, und der ganze Tisch hört mit. Er schämt sich, und Scham kommt bei vielen als Groll heraus.[^scham]
 
 **Wenn die Reaktion größer ist als der Anlass, geht es selten um den Anlass.**
 
-Seinen Chef hat Peter übrigens nie angeschrien. Wer sich beim Chef beherrschen kann, **kann** sich beherrschen. Merk dir das für den Moment, in dem jemand sagt: „Ich bin halt so.“
+Seinen Chef hat Peter übrigens nie angeschrien. Den Wachmann kann man also erziehen. Merk dir das für den Moment, in dem jemand sagt: „Ich bin halt so.“
 
-## In dir: Dein Alarm geht mit los
+## Und die anderen acht?
 
-Jetzt zu dir. Du hast nichts geworfen und niemanden angeschrien. Trotzdem klopft dein Herz bis in die Ohren.
+Du hast nichts geworfen und niemanden angeschrien. Trotzdem klopft dein Herz bis in die Ohren. Alarm steckt an, sogar beim Zuschauen.[^mitstress] An Gerdas Tisch hatte jeder einen Wachmann, und jeder machte etwas anderes: Lena griff an. Peter flüchtete, ohne Mantel. Gerda bot Würstchen an. Der Rest erstarrte und sah eine Garderobe an.
 
-Alarm steckt an. In einem Versuch sahen Menschen nur zu, wie jemand anders unter Druck gesetzt wurde. Bei gut einem Viertel stieg das Stresshormon mit, beim eigenen Partner sogar bei 40 Prozent.[^mitstress] Wenn dir beim Streit der anderen schlecht wird, bist du nicht überempfindlich. Du bist verwandt.
+Das Erstarren nehmen sich viele übel: „Warum hab ich nichts gesagt?“ Du hast das nicht beschlossen. Dein Körper stand auf der Bremse.[^starre]
 
-Was der Körper dann im Angebot hat, war an Gerdas Tisch vollständig zu besichtigen. Lena hat **angegriffen.** Peter ist **geflüchtet,** ohne Mantel. Gerda hat **beschwichtigt,** mit Würstchen. Und der Rest ist **erstarrt** und hat eine Garderobe angeschaut.
-
-Die erste Reaktion suchst du dir nicht aus. Die zweite schon, du genauso wie Peter. Gerade das Erstarren nehmen sich viele übel: „Warum hab ich nichts gesagt?“ Weil dein Körper auf der Bremse stand.[^starre]
-
-Der gute Satz fällt dir deshalb erst unter der Dusche ein. Da hat die Professorin den Schlüssel gefunden. Leider hört sie dann nicht mehr auf. Nachts um drei hältst du die perfekte Rede, Peter ist sprachlos, und sogar Oma nickt. Das fühlt sich an wie Verarbeiten, aber wer grübelt, wird danach schneller bei Kleinigkeiten wütend.[^gruebeln] Die Kleinigkeit ist am nächsten Morgen dein Partner, der die falschen Brötchen geholt hat. Erzähl die Sache lieber einmal einer Person statt siebenmal der Zimmerdecke.
+Der gute Satz kommt dann unter der Dusche. Da ist die Professorin wieder frei, und sie hört nicht mehr auf. Nachts um drei hältst du die perfekte Rede, Peter ist sprachlos, und sogar Oma nickt. Am nächsten Morgen schreist du jemanden an, der die falschen Brötchen geholt hat.[^gruebeln] Erzähl die Sache lieber einmal einer Person statt siebenmal der Zimmerdecke.
 
 ## Dieselben vierzig Sekunden, dritter Versuch
 
@@ -70,7 +66,9 @@ Spielen wir die Szene noch einmal. Peter steht, der Stuhl liegt, und diesmal wol
 >
 > *(Lassen. Nicht festhalten, nicht nachlaufen. Jürgen, du stehst im Weg.)*
 
-Vielleicht geht Peter trotzdem. Aber er geht langsamer, und er nimmt den Mantel mit.
+Die erste Reaktion sucht sich keiner aus. Die zweite schon, Peter genauso wie du.
+
+Vielleicht geht er trotzdem. Aber er geht langsamer, und er nimmt den Mantel mit.
 
 Und du? Frag dich, ob es wirklich brennt oder nur laut ist. Liegt der böse Satz schon auf der Zunge, geh aufs Klo. Auf dem Klo hat noch nie jemand etwas gesagt, das er an Ostern zurücknehmen musste.
 

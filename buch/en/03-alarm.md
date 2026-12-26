@@ -4,16 +4,6 @@ Back to Linda's dining room, last year, 4:52 p.m. A minute ago the question was 
 
 Nobody leaves like that over twenty-five degrees. Two alarm systems went off: one in Pete and one in Megan.
 
-## In Him: The Guard Locks Up the Professor
-
-Imagine two people working inside your head. There's a **professor**: smart, patient, a little slow. She knows about consequences, context, and the phrase "let it go." And there's a **security guard**: fast, loud, and always on duty. He only has one question: *Danger, or no danger?*
-
-Normally the professor runs the place. Under stress, that changes. Even mild stress that you can't control can quickly slow down the very part of the brain that handles thinking things through and self-control.[^prefrontal] The guard ties the professor to her chair and takes over the controls.
-
-![Inside the head, the security guard has taken the controls while reason sits tied up next to him.](bilder/{L}/zentrale.png)
-
-And what the guard considers danger doesn't have to have teeth. In experiments, the body reacts especially strongly when two things come together: you're being **judged by other people**, and it's **out of your control.**[^judged] In my business, that's called a job interview. But at least there, nobody's supposed to ask when you're having kids.
-
 ## The Same Forty Seconds, Told Twice
 
 Here's last year again, right before the storm door. Megan brings out the turkey. Pete says, "At 325 it'd still be juicy. But I guess nobody checks the oven between poems." Megan puts the platter down a little too hard, picks up the carving knife, and says, "You have no idea what you're talking about." Pete stands up. "Then do the whole damn thing without me!"
@@ -26,23 +16,29 @@ Two people, one turkey, and each of them is sure the other one's winning.
 
 That doesn't make it fifty-fifty. Pete started it, and his crack was mean. But if you know there may be an embarrassed person inside the loud one, you've got a half-second head start.
 
-Under all that noise, there's often **shame.** People who feel exposed want to disappear. If they can't, the shame easily turns into a grudge against whoever was watching.[^shame] You hear a remark about a turkey. He hears something else entirely, and he's not going to tell you what.
+## Who's Talking Right Now
+
+There are two people working in every head. A **professor,** smart, patient, a little slow. And a **security guard,** fast, loud, and interested in one question only: *Danger, or no danger?*
+
+On a quiet day, the professor runs the place. Under stress, the part of the brain that thinks things through is the very part that slows down.[^prefrontal] The guard ties the professor to her chair and takes over the microphone.
+
+![Inside the head, the security guard has taken the controls while reason sits tied up next to him.](bilder/{L}/zentrale.png)
+
+You've met mine. He had the line about the assholes in the foreword. The professor had prepared some remarks about wineglasses.
+
+He's quickest when you're being **judged in front of other people** and can't do a thing about it.[^judged] In my business, that's called a job interview. In Pete's case, it's called a turkey. He doesn't hear "no idea about turkey." He hears "no idea," and so does the whole table. That's shame, and in a lot of people, shame comes out as a grudge.[^shame]
 
 **When the reaction is bigger than the reason, it's rarely about the reason.**
 
-Pete never yelled at his boss, by the way. Anyone who can control himself around his boss **can** control himself. Hang on to that for the moment somebody says, "That's just how I am."
+Pete never yelled at his boss, by the way. So the guard can be trained. Hang on to that for the moment somebody says, "That's just how I am."
 
-## In You: Your Alarm Goes Off, Too
+## What About Everybody Else at the Table?
 
-Now for you. You didn't throw anything, and you didn't yell at anyone. Your heart is pounding in your ears anyway.
+You didn't throw anything, and you didn't yell at anyone. Your heart is pounding in your ears anyway. Alarm is contagious, even if you're only watching.[^contagion] At Linda's, everyone had a guard, and every guard did something different. Megan's attacked. Pete's ran, as far as Greg's Subaru. Linda's offered stuffing. The rest froze, forks in the air, in the headlights.
 
-Alarm is contagious. In one experiment, people simply watched somebody else being put under pressure. In about a quarter of them, the stress hormone went up, too. With their own partner, it was 40 percent.[^contagion] If other people's fights make you sick to your stomach, you're not oversensitive. You're related.
+Freezing is the one people hold against themselves: "Why didn't I say anything?" You didn't decide not to. Your body hit the brakes without asking.[^freeze]
 
-At Linda's last year, you could see every setting a body has for a moment like that. Megan went with **fight.** Pete went with **flight,** as far as Greg's Subaru. Linda tried to **appease** everybody with stuffing. And the rest of the table **froze,** forks in the air, in the headlights.
-
-You don't get to pick your first reaction. You do get to pick the second one, and so does Pete. Freezing is the one people hold against themselves: "Why didn't I say anything?" Because your body hit the brakes, and nobody asked you.[^freeze]
-
-That's why the good line comes to you in the shower. The professor's back on duty. Unfortunately, she doesn't clock out. At three in the morning you're giving the perfect speech, Pete is speechless, and even Grandma nods. It feels like processing, but people who brood get mad faster at the next little thing.[^brooding] The next little thing is your spouse, at breakfast, who bought the wrong coffee creamer. Better to tell one person once than the ceiling seven times.
+Then the good line shows up in the shower. The professor's loose, and now she won't stop. At three in the morning you're giving the perfect speech, Pete is speechless, and even Grandma nods. And at breakfast you yell at somebody who bought the wrong coffee creamer.[^brooding] Better to tell one person once than the ceiling seven times.
 
 ## The Same Forty Seconds, Take Three
 
@@ -70,7 +66,9 @@ Let's run it again. Pete's on his feet, and this time everybody wants to help.
 >
 > *(Let him. Don't grab his arm, don't follow him. Greg, go move your car.)*
 
-Maybe Pete still leaves. But he leaves slower, he takes his glasses, and he gets out of the driveway.
+Nobody gets to pick their first reaction. Everybody gets to pick the second one, Pete included.
+
+Maybe he still leaves. But he leaves slower, he takes his glasses, and he gets out of the driveway.
 
 And you? Ask yourself whether something's really on fire or just loud. If the mean line's already on the tip of your tongue, go to the garage fridge. No trip to the garage fridge has ever been questioned.
 
@@ -95,7 +93,7 @@ Dining rooms never had a scale.
 
 Up to a storm warning, keep eating. At Category 1, change the subject. At Category 2, no more jokes, just short sentences. At Category 3, go get some air. At Category 4, let them go, and find out who's blocking the driveway.
 
-And don't wait till everybody agrees it's a storm. By then you're the guy on the Weather Channel, in a parka, holding on to a stop sign.
+And don't wait till everybody agrees it's a storm. By then you're the guy on the Weather Channel, in a rain jacket, holding on to a stop sign.
 
 It works for couples, too. One of you mumbles "two," and the other one gets the coats.
 

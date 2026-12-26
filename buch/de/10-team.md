@@ -1,4 +1,4 @@
-# Schwiegereltern, Ex und Patchwork: Team vor Tribüne
+# Schwiegereltern, Ex und Patchwork: Erst ihr zwei, dann der Rest
 
 Die eigene Familie ist seltsam, aber man kennt die Seltsamkeiten. Bei der Familie des Partners fehlt dir die Bedienungsanleitung. Du weißt nicht, dass man bei Schröders niemals das letzte Würstchen nimmt. Bis du es nimmst.
 

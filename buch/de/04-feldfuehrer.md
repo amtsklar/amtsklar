@@ -120,7 +120,7 @@ Sie wirft ein Thema in die Runde, lehnt sich zurück und schaut, wer zuerst rot 
 
 **Zähmsatz:** „Heute nicht.“ Lächeln. „Wer möchte noch Würstchen?“
 
-**Neue Stelle:** Kerzen, Kamin, Wunderkerzen. Im Ernst.
+**Neue Stelle:** Der Kamin. Da darf sie nachlegen, so viel sie will.
 
 Mehr gibt es zu ihr nicht zu sagen. Sonst freut sie sich.
 
@@ -198,7 +198,7 @@ Eine neue Stelle habe ich für ihn nicht. Wenn das Trinken jedes Jahr den Abend 
 
 Sie hat ein perfektes Fest im Kopf, und ihr seid alle falsch besetzt. Du willst jetzt aus reinem Trotz die Serviette falsch falten.
 
-Warte noch. Oft will sie ein Fest von früher nachdrehen, und jemand aus der Originalbesetzung sitzt nicht mehr am Tisch. Frag sie: „Welche Szene ist dir die wichtigste?“ Die bekommt sie, ganz, mit Probe und Licht. Und Jürgen lächelt, und wenn es ihn umbringt.
+Warte noch. Oft will sie ein Fest von früher nachdrehen, und jemand aus der Originalbesetzung sitzt nicht mehr am Tisch. Frag sie: „Welche Szene ist dir die wichtigste?“ Die bekommt sie, ganz, mit Probe und Licht. Und Jürgen lächelt. *Natürlich.*
 
 Den übrigen Abend hat sie frei.
 
@@ -210,7 +210,7 @@ Seit vier liegt auf dem Sofa ein Neffe, neunzehn Jahre, eins fünfundachtzig, da
 
 Vielleicht sind wir ihm alle egal. Vielleicht ist es ihm nur zu laut. Mit neunzehn weiß man das oft selbst nicht, also frag ihn, bevor du es glaubst.
 
-Sag nur nicht: „Schau, der Herr Sohn ist auch noch da!“ Sonst war er das auch.
+Sag nur nicht: „Schau, der Herr Sohn ist auch noch da!“ Sonst war er das die längste Zeit.
 
 Bring ihm Omas Handy. „Bei ihr geht WhatsApp nicht mehr, kannst du mal?“ Er braucht elf Minuten. Um sieben sitzt er immer noch neben ihr, sie zeigt ihm Fotos von Leuten, die alle tot sind, und er fragt, wer das mit dem Moped ist.
 

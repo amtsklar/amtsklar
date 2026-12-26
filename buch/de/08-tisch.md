@@ -12,7 +12,7 @@ Sag es deshalb vorher: „Bei uns ist der Tisch heute politikfreie Zone. Wer dis
 
 Und wenn doch einer fragt, wen du gewählt hast: „Das ist geheim. Darum die Kabine.“
 
-Peter versteht irgendwann einen Wink. Dieter nicht:
+Peter versteht irgendwann einen Wink. Dieter nicht. Einen Dieter gibt es in vielen Familien, er heißt nur überall anders:
 
 > **Dieter:** „Leute wie du machen dieses Land kaputt.“
 >
@@ -104,7 +104,7 @@ Diese drei kommen im Rudel. Ein Hauptgang dauert zweiundzwanzig Minuten, das rei
 
 ## 7 und 8. „Weißt du noch?“ und der Streit um nichts
 
-In Nordrhein-Westfalen ist die Spülmaschine laut einer Umfrage der häufigste Haushaltsstreit unter Paaren.[^spuel] Mit Geschwistern geht es auch.
+Worüber streiten Paare im Haushalt am häufigsten? In Nordrhein-Westfalen laut einer Umfrage über das Einräumen der Spülmaschine.[^spuel] Mit Geschwistern geht es auch.
 
 > **Du:** *(stellst einen Teller hinein)*
 >

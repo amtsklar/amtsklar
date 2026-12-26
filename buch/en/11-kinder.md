@@ -70,7 +70,7 @@ It wobbles, it's in another room, and it's the best seat in the house. Nobody th
 
 ## Teenagers
 
-Treat a teenager like a new hire who already has a better offer: don't demand enthusiasm, negotiate the hours. "Two hours at the table with us, no phone. Then you're free."
+Don't demand enthusiasm from a teenager. Negotiate the hours. "Two hours at the table with us, no phone. Then you're free."
 
 ## The Driveway: Mail
 

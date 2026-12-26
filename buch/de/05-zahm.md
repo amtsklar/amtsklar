@@ -16,7 +16,7 @@ Am Nachmittag geht sie noch einmal los und kauft Kartoffeln. Sie hat schon Karto
 
 ## Vier Schritte, zwanzig Sekunden
 
-Du brauchst keine zwanzig Techniken. Du brauchst eine, die noch funktioniert, wenn dein Puls bei 120 ist und jemand gerade „in deinem Alter“ gesagt hat.
+Du brauchst kein Dutzend Techniken. Du brauchst eine, die noch funktioniert, wenn dein Puls bei 120 ist und jemand gerade „in deinem Alter“ gesagt hat.
 
 > **Z**eit nehmen
 >
@@ -34,7 +34,7 @@ Also kauf dir Zeit. Trink einen Schluck Wasser. Stell beide Füße auf den Boden
 
 Auf dem Boot heißt das Beidrehen. Man stellt das Vorsegel absichtlich falsch herum in den Wind, legt das Ruder dagegen, und das Boot steht fast still, mitten im Sturm. Man kann in Ruhe nachdenken oder ein Brot essen. Ich habe es auch schon falsch gemacht. Dann steht man nicht still. Dann hat man immer noch Sturm, und das Brot ist auch weg. Am Tisch ist es genauso: Üb es, solange die See ruhig ist.
 
-Klingt albern, hört aber keiner: Sprich dich dabei im Kopf mit deinem Namen an. Nicht „Warum trifft mich das immer?“, sondern „Ruhig, Markus.“ Oder: „Okay, Sabine, was ist jetzt klug?“ Du redest dann mit dir wie mit einem Freund, und zu Freunden ist man meistens klüger.
+Klingt albern, hört aber keiner: Sprich dich dabei im Kopf mit deinem Namen an. Nicht „Warum trifft mich das immer?“, sondern „Ruhig, Martin.“ Oder: „Okay, Sabine, was ist jetzt klug?“ Du redest dann mit dir wie mit einem Freund, und zu Freunden ist man meistens klüger.
 
 Beides ist im Labor untersucht: Gefühle zu benennen und sich selbst beim Namen zu nennen kann den inneren Alarm leiser stellen.[^label]^,^[^name]
 

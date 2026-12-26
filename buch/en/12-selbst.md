@@ -21,7 +21,7 @@ For everybody else: Count every one that makes you think, "Okay, guilty." This i
 
 **0 to 2:** You're either very pleasant or not quite honest. Ask someone who loves you and isn't in your will.
 
-**3 to 6:** Welcome to normal people. Pick one item and drop it this year.
+**3 to 6:** Welcome to the human race. Pick one item and drop it this year.
 
 **7 to 10:** You counted honestly, and most people with your score can't. Pick one item and start there.
 
@@ -123,7 +123,7 @@ Megan doesn't say anything. She's afraid he'll stop.
 
 She can hear his kitchen clock.
 
-So here it is, the sentence. It's been on the tip of her tongue for almost three years, and every time, she would have said it to win. She waits until it doesn't feel like that anymore.
+So here it is, the sentence. For almost three years, she would have said it to win. She waits until she wouldn't.
 
 "I wrote Carol's. The one Linda read. Linda asked me to. We were going to tell you right after. And then after kept moving."
 

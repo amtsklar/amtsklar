@@ -30,9 +30,9 @@ The first comeback that pops into your head is almost always the wrong one and, 
 
 So buy yourself some time. Take a sip of water. Put both feet on the floor. Breathe out slowly, longer than you breathe in. And tell yourself, silently, what's going on: *I'm angry.* Or: *That hurt.*
 
-Sailors call this heaving to. You set the front sail on the wrong side, on purpose, and turn the rudder against it. The boat all but stops, right in the middle of the storm. You can think. You can have a sandwich. I've also done it wrong. Then you don't stop. You've still got the storm, and now you've got no sandwich. It's the same at the table: practice before the weather turns.
+Sailors call this heaving to. You set the jib, the little sail up front, on the wrong side, on purpose, and turn the rudder against it. The boat all but stops, right in the middle of the storm. You can think. You can have a sandwich. I've also done it wrong. Then you don't stop. You've still got the storm, and now you've got no sandwich. It's the same at the table: practice before the weather turns.
 
-This next part sounds silly, but nobody can hear it: use your own name. Not "Why does this always get to me?" but "Easy, Mark." Or: "Okay, Sarah, what's the smart move here?" Now you're talking to yourself the way you'd talk to a friend, and most of us are wiser with our friends.
+This next part sounds silly, but nobody can hear it: use your own name. Not "Why does this always get to me?" but "Easy, Dave." Or: "Okay, Sarah, what's the smart move here?" Now you're talking to yourself the way you'd talk to a friend, and most of us are wiser with our friends.
 
 Both have been tested in the lab: putting feelings into words and calling yourself by name can turn the inner alarm down.[^label]^,^[^name] Granted, the lab wasn't a dinner table. But trying it costs you two seconds.
 
@@ -136,6 +136,6 @@ You don't get to pick who else is invited. You do get to pick whether you show u
 
 ## What If It Doesn't Work?
 
-Then the formula still did something: you didn't say anything you'll have to take back tomorrow. It won't change the other person.
+It won't change the other person. But you didn't say anything you'll have to take back tomorrow.
 
 Practice your line out loud beforehand. In the car, in the shower, to the cat. A line your mouth already knows will come out even when your head is on fire.

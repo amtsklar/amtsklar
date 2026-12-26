@@ -40,6 +40,10 @@ What if it's your boat? Then don't shrink. You don't have to apologize for thing
 
 Just never say, "You're just jealous." Especially if it's true.
 
+**What about your own envy?**
+
+Caught you. Maybe what bugs you about your sister isn't *how* she talks about her vacation. Maybe it's that you haven't had one in three years. That part you can fix without her.
+
 ## The Reference Check
 
 Before you hire somebody, you call a reference. Uncle Pete got his seat without one. So let's call his sister.
@@ -142,10 +146,6 @@ So post a different one. A man who's carving the turkey is in no position to com
 - **He has to be better at it than you are.** Otherwise it's detention.
 - **You stay out of it.** Even if the slices come out like paperbacks.
 
-This isn't a reward for bad behavior. A mean remark gets a boundary, and that's Chapter 5. Somebody who scares you doesn't get a new job, either. He gets Chapter 14. But an amazing number of annoying people are just in the wrong job.
+This isn't a reward for bad behavior. A mean remark gets a boundary, and that's Chapter 5. And you don't go job hunting for somebody who scares you. That's what Chapter 14 is for. But an amazing number of annoying people are just in the wrong job.
 
 So in the field guide, almost every species comes with a suggested transfer.
-
-## What About Your Own Envy?
-
-Caught you. Maybe what bugs you about your sister isn't *how* she talks about her vacation. Maybe it's that you haven't had one in three years. That part you can fix without her.

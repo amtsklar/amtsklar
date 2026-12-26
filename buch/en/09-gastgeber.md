@@ -34,7 +34,7 @@ Better: **one name, one job, one time.**
 - "Megan and Josh, you're on dishes after dinner."
 - "Mom, you're in charge of the stuffing. Nobody makes it like you."
 
-And now the hard part: **let them do it their way.** If you follow Greg around because he bought the wrong napkins, you've got the job back and you'll never get Greg back.
+And now the hard part: **let them do it their way.** If you follow Greg around because he bought the wrong ginger ale, you've got the job back and you'll never get Greg back.
 
 If you're a guest and you get to pick: take the drinks. I do it at Easter. Everybody's happy to see you coming, nobody keeps you long, and whenever things get touchy, there's an empty glass somewhere.
 

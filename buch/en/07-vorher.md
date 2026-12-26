@@ -10,7 +10,7 @@ On a boat, you talk through the docking before you're in the harbor. Who takes w
 2. **What would make this a good holiday for me?** One sentence. "Take a walk with Dad and not fight with Greg" is a good goal. "Everybody finally loves each other" is not. You've met everybody.
 3. **How many hours can I do before I become unbearable?** That number is the length of your visit.
 
-About question 1, a word from the stock market. An option is the right to do something, not the obligation. So is an invitation. And you're allowed to let either one expire. The difference is that the stock market doesn't call your mother.
+About question 1, a word from the stock market. An option is the right to do something, not the obligation. So is an invitation. And you're allowed to let either one expire.
 
 As for question 3: shorter is often better. Nobody has ever said, "That was lovely, but I wish we'd had one more day of not speaking to each other."
 
@@ -108,7 +108,7 @@ And if you're flying in, **rent the car.** Yes, your dad offered to pick you up.
 
 ## The Seating Chart: A Kitchen Drama
 
-If you're hosting, don't try to change the people. Change the setup. Then it's ten at night, and two of you are at the kitchen table with a stack of Post-its.
+If you're hosting, don't try to change the people. Change the setup. Which is how two of you end up at the kitchen table at ten at night with a stack of Post-its.
 
 > **You:** "Pete next to Greg?"
 >
@@ -140,7 +140,7 @@ Serve at one instead of five, put out snacks and good nonalcoholic drinks from t
 
 Back up a few hours, to before the pie got anywhere near the porch. Linda said two. It's eleven thirty, and Pete is four minutes from her house, in the Kroger parking lot, with the engine off.
 
-The pie is in the passenger seat. Nobody's sat there in a while. It's wearing the seat belt. It's his third. The first two are out behind his garage, for the raccoons. The raccoons have passed.
+The pie is in the passenger seat, wearing the seat belt. Nobody's sat there in a while. The road map's still in the door pocket on that side, upside down. It's his third pie. The first two are out behind his garage, for the raccoons. The raccoons have passed.
 
 "Happy Thanksgiving," Pete says to the windshield. It comes out like a complaint. He tries it again, a little higher.
 

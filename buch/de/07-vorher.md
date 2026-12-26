@@ -28,7 +28,7 @@ Beachte, was fehlt: eine Entschuldigung und eine Begründung. Die Geschenke sind
 
 Ein Hotelzimmer kostet Geld. Um Mitternacht auf der Luftmatratze neben dem Heizungskeller zu liegen und innerlich die Diskussion vom Abendessen zu gewinnen, kostet mehr. Man muss es nur vorher jemandem sagen.
 
-> **Du:** „Mama, wir schlafen dieses Jahr im Hotel. Dann haben alle mehr Platz.“
+> **Du:** „Mama, wir schlafen dieses Jahr im Hotel.“
 >
 > **Mama:** „Aha.“
 >
@@ -94,7 +94,7 @@ Einundvierzig Nachrichten, und keiner ist für die Getränke zuständig. Frag al
 
 > „Peter, ich freu mich auf dich. Eine Bitte: Politik halt ich dieses Jahr nicht aus. Bringst du dafür den Kindern Pokern bei?“
 
-Eine Freude, eine Bitte, eine Aufgabe. Die Aufgabe ist das Wichtigste, denn das ist die Versetzung aus Kapitel 2, und zwar noch vor Dienstantritt. So hat es auch Lena in Kapitel 4 gemacht. Gestichelt hat er trotzdem. Aber er stand mit einem Stollen vor der Tür, und sie hatte ihren Satz schon fertig. Am Telefon verliert auch keiner das Gesicht, es schaut ja keiner zu. Und wenn nur ein „Aha“ kommt: Das reicht. Er hat es gehört. (Wer dir Angst macht, bekommt keinen Anruf.)
+Eine Freude, eine Bitte, eine Aufgabe. Die Aufgabe ist das Wichtigste, denn das ist die Versetzung aus Kapitel 2, und zwar noch vor Dienstantritt. So hat es auch Lena in Kapitel 4 gemacht. Gestichelt hat er trotzdem, aber sie hatte ihren Satz schon fertig. Und am Telefon verliert keiner das Gesicht, es schaut ja keiner zu. Und wenn nur ein „Aha“ kommt: Das reicht. Er hat es gehört. (Wer dir Angst macht, bekommt keinen Anruf.)
 
 ## Eine Woche vorher: ein Zettel
 
@@ -142,7 +142,7 @@ Hinter Gerdas Fenster trägt jemand eine Schüssel vorbei. Das ist Lena. Peter s
 
 „Ich bin zu früh“, sagt Peter.
 
-Er geht einmal um den Block. Dann geht er in die andere Richtung um den Block, der Abwechslung halber. Vor einem geparkten Opel bleibt er stehen. „Frohe Weihnachten“, sagt er. Es klingt wie eine Beschwerde. Er probiert es noch einmal, etwas höher.
+Er geht einmal um den Block. Dann geht er in die andere Richtung um den Block, der Abwechslung halber. Vor einem geparkten Opel bleibt er stehen. Auf der Rückbank liegt ein Autoatlas, verkehrt herum. Peter schaut ihn länger an, als man einen Autoatlas anschaut. „Frohe Weihnachten“, sagt er. Es klingt wie eine Beschwerde. Er probiert es noch einmal, etwas höher.
 
 Um vier kommt der Dackel wieder vorbei. Er begrüßt Peter wie einen alten Bekannten.
 

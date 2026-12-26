@@ -6,13 +6,59 @@ So far we've been preventing the worst. That's necessary. But nobody irons a shi
 
 For every get-together, plan on **one** good conversation with **one** person. That's it. With the cousin you only ever talk to while saying goodbye. With your grandfather, before it's too late.
 
-If that one conversation happened, the holiday was a success. No matter what Pete said.
+If that one conversation happened, the holiday was a success, no matter what Pete said about the turkey.
 
-## If the Conversation Won't Start
+## Ben and the Powder-Blue Suit
 
-Then ask something nobody here has ever asked. What did you do with your first paycheck? What did you get away with as a kid that nobody knows about? Who do you wish the kids could have met? That last one may make people cry, usually the good kind of crying.
+Ben is twenty-six, and for years he and his grandfather have talked about exactly three things.
 
-If Grandma gets going, ask her if you can record it. In twenty years you'll be fighting over who gets it.
+"You take 70?"
+
+"Yep."
+
+"Any traffic?"
+
+"Not bad."
+
+"How's the car running?"
+
+"Good."
+
+That usually covers them through Easter. But this year it's just the two of them at the table. Everybody else is in the kitchen, looking for the pie server.
+
+"Grandpa," says Ben, "what'd you do with your first paycheck?"
+
+Grandpa looks at him like he'd asked for his PIN.
+
+"Bought a suit."
+
+"What kind of suit?"
+
+"Powder blue."
+
+"I thought you were a roofer."
+
+"It wasn't for the roof. It was for Darlene."
+
+In the kitchen, they've stopped looking for the pie server.
+
+"And?"
+
+"She went with Eddie. Eddie had a Camaro." Grandpa pushes some crumbs into a pile. "So I had a suit and no place to wear it. My cousin was getting married. And your grandmother was doing the punch."
+
+"The pants were too short!" Grandma calls from the kitchen.
+
+"That was the style!"
+
+"They were short, Frank!"
+
+Ben was going to leave at eight. He leaves at ten thirty.
+
+The next day, he gets a picture on his phone. It's a picture of a picture, crooked, with a thumb in it. A very skinny young man in a powder-blue suit. You can see his ankles.
+
+Underneath, it says: *Did you take 70*
+
+**So you don't need a big question,** just one nobody here has ever asked. What did you get away with as a kid that nobody knows about? Who do you wish the kids could have met? And once somebody gets going, ask if you can record it. In twenty years you'll be fighting over who gets it.
 
 And see each other when it's not a holiday. If you only meet on holidays, the whole year has to fit on one table, and there's already a turkey on it.
 

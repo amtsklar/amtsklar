@@ -8,11 +8,57 @@ Nimm dir für jedes Treffen **ein** gutes Gespräch mit **einem** Menschen vor. 
 
 Wenn dieses eine Gespräch gelungen ist, war das Fest ein Erfolg. Egal, was Peter gesagt hat.
 
-## Und wenn das Gespräch nicht in Gang kommt
+## Hannes und die weiße Hose
 
-Dann frag etwas, das hier noch keiner gefragt hat. Was hast du mit deinem ersten Lohn gemacht? Was hast du als Kind angestellt, das niemand weiß? Welche Person, die heute nicht mehr da ist, hätten die Jungen kennen sollen? Die letzte Frage kann Tränen bringen, meistens die guten.
+Hannes ist sechsundzwanzig und spricht mit seinem Opa seit Jahren über genau drei Dinge.
 
-Wenn Oma ins Erzählen kommt, frag sie, ob das Handy mitlaufen darf. In zwanzig Jahren streitet ihr darum, wer die Aufnahme hat.
+„Und, gut hergekommen?“
+
+„Ja.“
+
+„Viel Verkehr?“
+
+„Ging.“
+
+„Und das Auto?“
+
+„Läuft.“
+
+Normalerweise sind sie damit bis Ostern fertig. Aber dieses Jahr sitzen sie allein am Tisch, die anderen suchen in der Küche den Tortenheber.
+
+„Opa“, sagt Hannes, „was hast du eigentlich mit deinem ersten Lohn gemacht?“
+
+Opa schaut ihn an, als hätte er nach der PIN gefragt.
+
+„Eine Hose gekauft.“
+
+„Was für eine?“
+
+„Eine weiße.“
+
+„Du warst doch Dachdecker.“
+
+„Die war ja nicht fürs Dach. Die war für die Roswitha.“
+
+In der Küche sucht keiner mehr den Tortenheber.
+
+„Und?“
+
+„Die hat den Erich genommen. Der hatte ein Moped.“ Opa schiebt ein paar Krümel zusammen. „Dann hab ich sie halt beim nächsten Tanz noch mal angezogen. Und da stand deine Oma.“
+
+„Zu kurz war sie!“, ruft Oma aus der Küche.
+
+„Das war modern!“
+
+„Zu kurz!“
+
+Hannes wollte um acht fahren. Er fährt um halb elf.
+
+Am nächsten Tag bekommt er ein Foto aufs Handy. Es ist ein Foto von einem Foto, schief, mit einem Daumen drauf. Ein sehr dünner junger Mann in einer weißen Hose. Man sieht die Knöchel.
+
+Darunter steht: *Gut heimgekommen? Viel Verkehr?*
+
+**Du brauchst also keine große Frage,** nur eine, die hier noch keiner gestellt hat. Was hast du als Kind angestellt, das niemand weiß? Welche Person, die heute nicht mehr da ist, hätten die Jungen kennen sollen? Und wenn einer ins Erzählen kommt, frag, ob das Handy mitlaufen darf. In zwanzig Jahren streitet ihr darum, wer die Aufnahme hat.
 
 Und trefft euch im Juli. Gleiche Leute, Grillwürstchen, null Bedeutung. Wer sich nicht nur an den aufgeladensten Tagen des Jahres sieht, muss an denen auch nicht alles unterbringen.
 
@@ -36,7 +82,7 @@ Wenn du dir aus dem ganzen Buch nur fünf Dinge merkst, dann diese:
 4. **Frag einen, den sonst keiner fragt.** Und hör dir die Antwort an, auch wenn sie lang ist.
 5. **Fahr, solange es noch schön ist.**
 
-Und jetzt bitte ausfüllen. Mit Kugelschreiber, das wirkt ernster:
+Und jetzt bitte ausfüllen:
 
 > Beim nächsten Fest sage ich zu ______________ nicht mehr: „______________“
 >

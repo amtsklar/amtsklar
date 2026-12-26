@@ -84,7 +84,7 @@ In meinem Beruf darf man über niemanden schreiben, dass er unerträglich war. M
 >
 > Seine Meinung vertrat er jederzeit klar und bis über das Gartentor hinaus.
 >
-> Mit seiner geselligen Art trug er zur Leerung der Bestände bei.
+> Von seinem Platz erhob er sich mit Nachdruck.
 >
 > Beim Abwasch zeigte er Verständnis für die Arbeit der anderen.
 >

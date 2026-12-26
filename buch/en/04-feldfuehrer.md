@@ -120,7 +120,7 @@ She tosses a topic into the room the way other people toss a match, leans back, 
 
 **Taming line:** "Not today." Smile. "Who needs a refill?"
 
-**New job:** candles, fireplace, sparklers. I'm serious.
+**New job:** the fireplace. She can throw on all the fuel she wants.
 
 That's all I'm going to say about her. She'd enjoy it too much.
 
@@ -250,7 +250,7 @@ He's got four jokes. You're in three of them. He's in none.
 
 Getting laughs was probably his ticket in once, and the guy who picks the target never has to be it. If you've always laughed along even though it hurt, so does practically everybody. You were getting through dinner.
 
-He runs on applause, and polite laughter counts. "I don't think that's funny" is all you need, with no trembling and no lecture. If the target is someone else, even better: "Leave her alone, Pete."
+He runs on applause, and polite laughter counts. "I don't think that's funny" is all you need. Your voice is allowed to shake. Just skip the lecture. If the target is someone else, even better: "Leave her alone, Pete."
 
 If he's good with kids, give him the kids' table, within earshot, on one condition: no jokes about kids. It's the most honest audience in America. When something isn't funny, they say, "That wasn't funny."
 

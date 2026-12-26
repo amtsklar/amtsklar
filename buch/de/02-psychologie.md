@@ -42,9 +42,13 @@ Und wenn du die mit der Küche bist? Mach dich nicht klein, du musst dich für d
 
 Nur eines sag nie: „Du bist ja nur neidisch.“ Vor allem dann nicht, wenn es stimmt.
 
+**Und dein eigener Neid?**
+
+Erwischt. Vielleicht erzählt deine Schwester gar nicht zu viel von ihrem Urlaub. Vielleicht hattest du nur seit drei Jahren keinen.
+
 ## Das Vorstellungsgespräch, das nie stattgefunden hat
 
-Uns alle hat nie jemand gefragt, warum wir in dieser Familie arbeiten wollen. Von Berufs wegen kann ich das nicht so stehen lassen. Mit Onkel Peter holen wir es hiermit nach.
+Ein Mann sitzt seit Jahrzehnten am Kopfende, und keiner hat je ein Gespräch mit ihm geführt. Von Berufs wegen kann ich das nicht so stehen lassen. Holen wir es nach.
 
 > **Ich:** „Herr Peter, warum möchten Sie in unserer Familie arbeiten?“
 >
@@ -140,10 +144,6 @@ Also schreib etwas anderes aus. Wer den Braten schneidet, kann schlecht über de
 - **Er muss sie besser können als du.** Sonst ist es Nachsitzen.
 - **Du redest ihm nicht hinein.** Auch nicht, wenn die Scheiben zu dick werden.
 
-Das ist keine Belohnung für schlechtes Benehmen. Eine Gemeinheit bekommt eine Grenze, und die kommt in Kapitel 5. Wer dir Angst macht, bekommt auch keine neue Stelle, sondern Kapitel 14. Aber bei erstaunlich vielen, die nerven, ist einfach die Stelle falsch.
+Das ist keine Belohnung für schlechtes Benehmen. Eine Gemeinheit bekommt eine Grenze, und die kommt in Kapitel 5. Und wer dir Angst macht, für den suchst du keine Stelle. Dafür gibt es Kapitel 14. Aber bei erstaunlich vielen, die nerven, ist einfach die Stelle falsch.
 
 Im Feldführer steht deshalb bei fast jeder Art, wohin man sie versetzen könnte.
-
-## Und dein eigener Neid?
-
-Erwischt. Vielleicht erzählt deine Schwester gar nicht zu viel von ihrem Urlaub. Vielleicht hattest du nur seit drei Jahren keinen.
