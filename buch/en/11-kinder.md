@@ -2,17 +2,15 @@
 
 They're overtired, full of sugar, they've been wearing shoes that pinch for hours, and now they're supposed to kiss a great-aunt they last saw when they had no teeth.
 
-If they end up screaming under the table at some point, that's not bad behavior. It's a very honest summary of the evening.
-
 ## No Mandatory Kisses
 
-A child gets to decide who they hug. That isn't rude. It's something they're going to need: my body belongs to me, even if someone brought presents.
+A child gets to decide who they hug. Even if someone brought presents. They're going to need that rule later.
 
 **Line for relatives:** "Eli decides who he hugs. He does a great high five."
 
 **Alternatives for Eli:** a wave, a high five, a secret handshake. Most grandmas can be won over instantly with a secret handshake.
 
-If your child suddenly steers clear of one particular person, ask about it later, when it's quiet. And if they tell you something, believe them.
+If your child suddenly steers clear of one particular person, ask about it later, when it's quiet. If they tell you something, believe them, don't quiz them, and keep them away from that person. Then call the Childhelp hotline. The number is in the back.
 
 ## Needs Before Schedule
 

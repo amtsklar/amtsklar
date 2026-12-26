@@ -8,7 +8,7 @@ Noel Truce ist also ein Künstlername. *Noël* ist Französisch für Weihnachten
 
 Beruflich habe ich mit Menschen zu tun, genauer gesagt mit Personal. Dort geht es ständig um dieselbe Frage: Wer passt zu wem? Man schaut sich einen Menschen an, redet mit ihm, denkt nach. Und wenn es nicht passt, sagt man freundlich ab.
 
-In der Familie gibt es dieses Vorstellungsgespräch nicht. Niemand hat Onkel Peter gefragt, wo er sich in fünf Jahren sieht. Er sieht sich an deinem Tisch, am Kopfende.
+In der Familie gibt es kein Vorstellungsgespräch. Niemand hat Onkel Peter gefragt, wo er sich in fünf Jahren sieht. Er sieht sich an deinem Tisch, am Kopfende.
 
 In der Freizeit segle ich gern. Auf einem Boot lernt man zwei Dinge, die auch unterm Weihnachtsbaum gelten. Erstens: Wer den Sturm anschreit, hat trotzdem Sturm. Zweitens: Es ist eng, keiner kann weg, und irgendwer weiß immer besser, wie man anlegt.
 

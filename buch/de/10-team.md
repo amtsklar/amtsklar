@@ -26,7 +26,7 @@ Zwei lachen. Markus, ihr Mann, schaut in seine Suppe, als stünde da etwas.
 
 „Halbtags!“, sagt der Schwiegervater zur Runde. „Das hätte meine Frau sich nicht getraut.“
 
-„Ich hab einen Job und zwei Kinder, Werner. Der Witz passt mir nicht.“ Dann reicht sie den Rotkohl weiter. Ihre Hand zittert ein bisschen. Der Rotkohl merkt es.
+„Ich hab einen Job und zwei Kinder, Werner. Der Witz passt mir nicht.“ Dann reicht sie den Brotkorb weiter. Ihre Hand zittert ein bisschen. Der Brotkorb merkt es.
 
 Auf der Autobahn sagt lange keiner was. Dann sagt Markus: „Du kennst ihn doch.“
 
@@ -52,7 +52,7 @@ Er hat den Stuhl umgeworfen, und du sollst leiser sitzen. Das ist kein Zufall. D
 
 Sag ihr: „Mama, ich hab nicht angefangen. Wenn du Ruhe willst, red mit ihm.“ Und wenn sie traurig schaut: „Ich weiß, du sitzt dazwischen. Ich will dich da raushaben.“
 
-Vielleicht redet sie nie mit ihm. Aber du hörst auf, ihren Teil mitzuerledigen.
+Vielleicht redet sie nie mit ihm. Deine Aufgabe wird es dadurch nicht.
 
 ## Das Fünf-Minuten-Briefing
 
@@ -67,7 +67,7 @@ Punkt 3 ist Gold wert. Viele Paare streiten auf der Heimfahrt nicht über die Sc
 
 ## Zu wem fahren wir?
 
-Man kann nicht gerecht sein, aber man kann klar sein. Drei Modelle, die funktionieren:
+Gerecht wird es nie. Drei Modelle, die trotzdem funktionieren:
 
 - **Abwechseln:** gerade Jahre dort, ungerade Jahre hier. Der Vorteil: Man muss nie wieder verhandeln.
 - **Aufteilen:** Heiligabend hier, am zweiten Feiertag dort. Nur wenn die Strecke kurz ist. Weihnachten auf der Autobahn ist keine Tradition, sondern eine Verkehrsmeldung.
@@ -82,7 +82,7 @@ Der Feiertag gehört dem Kind, nicht der Rechnung zwischen euch. (Das gilt für 
 - Regelt Übergabezeit und Ort **schriftlich** und früh. Weit weg vom Dezember ist man großzügiger.
 - Haltet Übergaben kurz und freundlich. „Hallo, hier ist der Rucksack, schöne Feiertage“ reicht.
 - Frag das Kind nicht aus. „War's schön?“ genügt. „Und, hat er wieder den ganzen Tag telefoniert?“ macht aus einem Kind einen Zeugen.
-- Sag deinem Kind, dass es sich auf den anderen Elternteil freuen darf. Den merkt es sich.
+- Sag deinem Kind, dass es sich auf den anderen Elternteil freuen darf. Das merkt es sich.
 
 ## Neue im Rudel
 

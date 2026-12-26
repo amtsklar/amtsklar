@@ -34,7 +34,7 @@ Und was ist mit Peter, Lena und dem Stuhl? Ihre Geschichte geht zwischen den Kap
 - **Oma:** Mutter von Gerda und Peter. Hört alles, außer man will was von ihr.
 - **Tante Gerda:** Gastgeberin seit 1994.
 - **Onkel Peter:** ihr Bruder. Seit ein paar Jahren allein.
-- **Lena:** seine Nichte. Ihr Vater ist der dritte Bruder und verbringt Weihnachten auf Teneriffa. Der Mann weiß, was er tut.
+- **Lena:** seine Nichte. Ihr Vater ist Peters Bruder und verbringt Weihnachten auf Teneriffa. Der Mann weiß, was er tut.
 - **Tom, Emil, Jürgen:** Lenas Mann, ihr Sohn und Toms geschiedener Bruder.
 
 ## Wann dieses Buch das falsche ist

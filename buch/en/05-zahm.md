@@ -35,7 +35,7 @@ Talk like yourself. The minute you sound like a training video, you've lost.
 
 This feels wrong, because you happen to be right. Do it anyway. People who don't feel heard get louder. People who feel heard don't have to shout.
 
-People who visibly engage with the other side come across as better conversation partners, and are even more persuasive.[^open]
+It even helps your case: people who show they're taking the other side seriously are easier to talk to, and more persuasive.[^open]
 
 Two things don't belong here: sarcasm ("Oh, poor you") and the word "but." "I hear you, but" translates to: I don't hear you. Stop at the period.
 
@@ -93,10 +93,10 @@ It would be nice if everyone gave up after two sentences. It could also have gon
 
 **Megan:** *(stands up, takes two plates)* "I'll be in the kitchen. Who wants coffee?"
 
-Three times is enough. After that you don't talk anymore, you **move**. If he keeps going, he keeps going without you. And if it starts all over after coffee: coat, thank you, home. Your partner wants to stay? Then one of you goes now and the other one follows. Work that out beforehand. Let him have the last word. You have the car keys. (That's why you didn't drink. Or picked a driver.)
+Three times is enough. After that you don't talk anymore, you **move**. If he keeps going, he keeps going without you. And if it starts all over after coffee: coat, thank you, home. Your partner wants to stay? Then one of you goes now and the other one follows. Work that out beforehand. Let Pete have the last word. You have the car keys. (That's why you didn't drink. Or picked a driver.)
 
 ## What If It Doesn't Work?
 
-Then the formula still did something: you didn't say anything you'll have to take back tomorrow. It won't change the other person. But the evening is yours again.
+Then the formula still did something: you didn't say anything you'll have to take back tomorrow. It won't change the other person.
 
 Practice your line out loud beforehand. In the car, in the shower, to the cat. A line your mouth already knows will come out even when your head is on fire.

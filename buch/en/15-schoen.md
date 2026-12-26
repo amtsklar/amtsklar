@@ -30,7 +30,7 @@ The last one may make people cry. Usually the good kind of crying.
 - **Leftovers day:** Sweatpants, no decorations, no expectations. In a lot of families, secretly the best day of all.
 - **The Fourth of July:** Same people, hot dogs, zero pressure. Once you've seen each other in July, December doesn't have to carry everything.
 
-That last one may be the most important in this book. If you only meet on holidays, you put the whole year on one table: the longing, the anger, the news, the old grudges. No table can hold that. A phone call in March can save December.
+That last one may be the most important in this book. If you only meet on holidays, the whole year has to fit on one table, and there's already a turkey on it. Call in March, too.
 
 ## One Last Word About Uncle Pete
 
@@ -44,7 +44,7 @@ Ninety-one degrees, and Megan's late. Linda's street is parked solid on both sid
 
 Right in front of the house, there's one empty space. There's a lawn chair in it. Next to the lawn chair stands Uncle Pete with his arms crossed, like a man guarding a bank.
 
-"He's been out there since noon," Linda calls from the porch. "He made the UPS guy go around."
+"He's been out there since noon," Linda calls from the porch. "He made an ice cream truck go around."
 
 Pete folds up the chair and steps onto the curb. He raises one hand to wave her in. Then he thinks better of it and puts the hand in his pocket.
 
@@ -64,7 +64,7 @@ She stays till the fireworks.
 
 ## Now It's Your Turn
 
-Your Pete will start in again, probably before the rolls. But you can sit down without your left eyelid twitching, and you can get up whenever you want.
+Your Pete will start in again, probably before the rolls. But you can sit down without your left eyelid twitching.
 
 ![The cactus from the cover is smiling and wearing a flower.](bilder/{L}/kaktus.png)
 

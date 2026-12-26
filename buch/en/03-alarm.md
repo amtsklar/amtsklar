@@ -18,7 +18,7 @@ And what the guard considers danger doesn't have to have teeth. In experiments, 
 
 ![A small casserole floats above the waterline, with a gigantic iceberg hanging below it.](bilder/{L}/eisberg.png)
 
-The remark is just the last straw. The pile was there when he walked in: not enough sleep, not enough lunch, too much bourbon.[^sleep]^,^[^hunger]^,^[^myopia] A two o'clock dinner that's served at five is a safety hazard.
+The remark is just the last straw. The pile was there before anybody sat down: not enough sleep, not enough lunch, and in plenty of families, too much bourbon.[^sleep]^,^[^hunger]^,^[^myopia] (Pete, for the record, was on coffee. Greg wouldn't have moved the cars otherwise.) A two o'clock dinner that's served at five is a safety hazard.
 
 Then there's the fuse nobody talks about: **shame.** People who feel exposed want to disappear. If they can't, they'd like everybody else to. Anger feels better. At least it makes you big.[^shame]
 
@@ -65,7 +65,7 @@ Here's last year again, right before the storm door. Megan brings out the turkey
 
 Two people, one turkey, and each of them is sure the other one's winning.
 
-That doesn't make it fifty-fifty. Pete started it, and his crack was mean. But if you know there may be an embarrassed person inside the loud one, you've got a half-second head start. Often that's all it takes.
+That doesn't make it fifty-fifty. Pete started it, and his crack was mean. But if you know there may be an embarrassed person inside the loud one, you've got a half-second head start.
 
 ## What to Do While the Alarm Is On
 

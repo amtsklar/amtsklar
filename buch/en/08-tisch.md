@@ -183,7 +183,7 @@ Grandma laughs first.
 
 At eight o'clock, Greg's Subaru won't start. Linda had vetoed the lawn, so he'd backed in at the very end of the driveway, pointed at the street for a quick getaway. Now nobody else is going anywhere, either. Eight people stand on the porch with foil-covered plates and look at it.
 
-One person can leave. Pete, who's been nursing ginger ale all day and letting people think it was bourbon, zips up his jacket and walks down to the street, and everybody hears the truck start on the first try. The headlights swing around. Then they come up the driveway, slowly, and stop nose to nose with the Subaru.
+One person can leave. Pete, who's been nursing ginger ale all day and letting people think it was bourbon, zips up his jacket and walks down to the street, and everybody hears the truck start on the first try. The headlights swing around. Then they turn in at the driveway, slowly, and stop nose to nose with the Subaru.
 
 Of course he has jumper cables.
 

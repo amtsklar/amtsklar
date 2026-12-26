@@ -116,6 +116,7 @@
 - Telefonseelsorge: **0800 111 0 111**, **0800 111 0 222** oder **116 123** (rund um die Uhr, kostenlos)
 - Nummer gegen Kummer für Kinder und Jugendliche: **116 111** (kostenlos, nicht rund um die Uhr)
 - Elterntelefon: **0800 111 0 550** (kostenlos, nicht rund um die Uhr)
+- Hilfe-Telefon Sexueller Missbrauch, auch wenn du dir um ein Kind Sorgen machst: **0800 22 55 530** (kostenlos, anonym, nicht rund um die Uhr)
 
 **Österreich**
 
@@ -132,7 +133,7 @@
 - Die Dargebotene Hand: **143** (rund um die Uhr)
 - Pro Juventute für Kinder und Jugendliche: **147** (rund um die Uhr)
 
-**Für Angehörige von Menschen, die trinken:** Al-Anon Familiengruppen, al-anon.at, al-anon.de und al-anon.ch
+**Für Angehörige von Menschen, die trinken:** Al-Anon Familiengruppen, al-anon.de, al-anon.at und al-anon.ch
 
 *Achtung: Die 142 ist in Österreich die Telefonseelsorge und in der Schweiz die Opferhilfe.*
 

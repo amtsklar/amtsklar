@@ -2,8 +2,6 @@
 
 Du hast bis hierher bei jeder Seite an jemand Bestimmten gedacht. Jetzt eine kurze, unangenehme Überlegung: Vielleicht liest gerade jemand anders aus deiner Familie dieses Buch. An wen denkt der?
 
-Keine Panik. Wer sich diese Frage ehrlich stellt, hat schon den ersten Schritt getan, denn aufhören kann man nur mit dem, was man bemerkt.
-
 ## Der ehrliche Selbsttest
 
 **Vorweg:** Wenn in deiner Familie ohnehin immer du an allem schuld bist, überspring diesen Test. Grenzen setzen, Abstand halten und verletzt sein macht niemanden zum Arschloch.
@@ -88,7 +86,7 @@ Im Hintergrund hört man seine Küchenuhr.
 
 Jetzt wäre er da, der Satz. Seit zwei Jahren hat sie ihn auf der Zunge, und immer hätte sie ihn gesagt, um zu gewinnen. Sie wartet, bis er sich nicht mehr so anfühlt.
 
-„Die für Renate war von mir. Gerda hatte mich gebeten. Ich dachte, du weißt das.“
+„Die für Renate war von mir. Gerda hatte mich gebeten. Ich hätt's dir längst sagen sollen.“
 
 Lange nichts. Nur die Uhr.
 

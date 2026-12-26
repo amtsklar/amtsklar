@@ -2,7 +2,7 @@
 
 Nobody is just one species. Most people are mutts, and many of them are perfectly fine the rest of the year. The field guide helps with the part that matters most: spotting the pattern **before** you're in it.
 
-For each species you'll find what may be behind it, what it sets off in you, its food (what makes the behavior bigger), and a taming line (what makes it smaller). The "behind it" part is a guess, not a diagnosis, and not an excuse. You say the taming line calmly, you don't explain it, and then you help yourself to some mashed potatoes.
+For most species you'll find what may be behind it, what it sets off in you, its food (what makes the behavior bigger), and a taming line (what makes it smaller). The "behind it" part is a guess, not a diagnosis, and not an excuse. You say the taming line calmly, you don't explain it, and then you help yourself to some mashed potatoes.
 
 ## 1. The Explainer
 
@@ -128,7 +128,7 @@ He keeps a running tab, accurate to the penny and only on one side of the ledger
 | Summer 2011 | Paid for the drinks. All of them. | Open |
 | Fall 2014 | In the hospital. No visit. | – |
 
-Look at the last line. That's the one. He can't say it out loud, so he bills you for wine.
+Look at the last line. That's the one. He can't say it out loud, so he bills you for the pie.
 
 **Food:** your own list. *You* paid for the drinks in 2011, and you have the receipt. It won't help.
 
@@ -176,8 +176,6 @@ She has a perfect holiday in her head, and none of you got the script. There's a
 
 **Taming line:** "What matters most to you today? Let's make that happen. The rest we'll play by ear."
 
-When you have one thing for certain, it's easier to let go of ten others.
-
 ## 9. The Side Hustler
 
 ![A beaming woman presents a table full of little bottles and a chart shaped like a pyramid.](bilder/{L}/neun.png)
@@ -206,7 +204,7 @@ Last year it was leggings. The year before that, essential oils. Her brother has
 
 His jokes always have a target, and it's never him.
 
-**What may be behind it:** Getting laughs was probably his ticket in once: if you're funny, you get to stay. And whoever picks the target doesn't become one. Being serious scares him more than it scares you.
+**What may be behind it:** Getting laughs was probably his ticket in once: if you're funny, you get to stay. And the guy who picks the target never has to be it. Being serious scares him more than it scares you.
 
 **What it does to you:** You laugh along even though it hurts, and afterward you're ashamed of both. You didn't betray yourself. That was your appease program. Next time, it's enough to just not laugh.
 
@@ -214,9 +212,9 @@ His jokes always have a target, and it's never him.
 
 **Taming line:** "I don't think that's funny." No trembling, no lecture. If the target is someone else, even better: "Leave her alone, Pete."
 
-Five words. By the time he interrupts, you're done.
+Four words. By the time he interrupts, you're done.
 
-**And if everyone keeps laughing?** Don't laugh along. And people never forget the person who stood up for them.
+**And if everyone keeps laughing?** Don't laugh along. The person he was aiming at will notice who didn't.
 
 ## What If He Never Used to Be Like This?
 

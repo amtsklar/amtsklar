@@ -2,8 +2,6 @@
 
 Es ist passiert. Jemand hat gebrüllt, jemand hat geweint, jemand hat versucht, eine Schiebetür zuzuknallen. Vielleicht warst du es.
 
-Streit ist kein Beweis, dass eine Familie kaputt ist. Interessant ist, was danach kommt.
-
 Dieses Kapitel gilt für Streit auf Augenhöhe. Wenn jemand geschlagen oder bedroht wurde, wenn du vor dem anderen Angst hast oder nach jedem Knall du allein die Schuld bekommst, musst du hier nichts reparieren. Dann lies Kapitel 14.
 
 ## Die erste halbe Stunde
@@ -49,9 +47,9 @@ Ihre Schwester macht auf.
 
 „Ich hab dich vor den Kindern angeschrien“, sagt Katrin. „Das war falsch. Nächstes Mal geh ich raus, bevor ich schreie.“
 
-„Nächstes Mal mit Schuhen“, sagt ihre Schwester.
+„Nächstes Mal mit Schuhen“, sagt ihre Schwester und hält ihr ein Paar Hausschuhe hin.
 
-Verziehen ist damit noch nichts. Aber sie hält ihr ein Paar Hausschuhe hin. Nimm die Hausschuhe.
+Nimm die Hausschuhe.
 
 ## Wenn du auf eine Entschuldigung wartest
 

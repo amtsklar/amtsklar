@@ -102,11 +102,11 @@ Er schaut. Der Stuhl steht da wie ein Stuhl. Dann nimmt Peter ein Geschirrtuch v
 
 „Der mit Brühe“, sagt er irgendwann zu dem Glas.
 
-„Ich hab ihn nach Renates Zettel gemacht.“
+„Ich hab ihn nach Renates Zettel gemacht. Der steckte in deinem Mantel.“
 
 „Hab ich geschmeckt.“
 
-Drei Jahre sind es im März. Der Zettel ist hinten auf einen Briefumschlag vom Finanzamt geschrieben. *Brühe heiß drüber, nicht warm. HEISS, Peter.*
+Drei Jahre sind es im März. Gerda nimmt den Zettel vom Kühlschrank und legt ihn neben die Gläser. Ein Briefumschlag vom Finanzamt, hinten beschrieben. *Brühe heiß drüber, nicht warm. HEISS, Peter.*
 
 Gerda spült. Peter trocknet ab.
 

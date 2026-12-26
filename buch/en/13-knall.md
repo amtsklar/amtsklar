@@ -2,8 +2,6 @@
 
 It happened. Someone yelled, someone cried, someone tried to slam a sliding door. Maybe it was you.
 
-A fight doesn't prove a family is broken. The interesting part is what comes next.
-
 This chapter is for fights between equals. If someone got hit or threatened, if you're afraid of the other person, or if you're the one who gets all the blame every time, there's nothing here for you to repair. Go to Chapter 14 instead.
 
 ## The First Half Hour
@@ -43,15 +41,15 @@ Christmas night. Rachel is so mad at her sister that she wants to slam a door. T
 
 So now she's standing on the deck in her socks, in December, and through the gap she can hear everybody not laughing.
 
-After ten minutes she's cold. After fifteen, she's right about everything and very cold. After twenty she knocks, because it has now locked itself.
+After ten minutes she's cold. After fifteen, she's right about everything and very cold. After twenty she knocks, because the door that wouldn't close now won't open.
 
-Her sister opens it. They look at each other through the screen, which is also stuck.
+Her sister opens it. The screen sticks, too. It takes both of them.
 
 "I yelled at you in front of the kids," says Rachel. "That was wrong. Next time I'll go out before I yell."
 
-"Next time take shoes," says her sister.
+"Next time take shoes," says her sister, and holds out a pair of slippers.
 
-That's not forgiveness. It's a pair of slippers, held out through a gap. Take them.
+Take the slippers.
 
 ## If You're Waiting for an Apology
 

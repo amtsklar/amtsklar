@@ -63,8 +63,8 @@ Every family has at least one person who rolls their eyes at the same moment you
 Agree on three things:
 
 - **A code phrase** for "rescue me." Subtle but unmistakable. "Have you seen my keys?" is good. "Mayday" is not. Neither is "Have you seen my keys?" while you're holding them.
-- **Who steps in** when you're the target? It's much easier to defend someone else than yourself.
-- **Which bait do you both ignore,** no matter what?
+- **Who steps in** when you're the target. It's much easier to defend someone else than yourself.
+- **Which bait you both ignore,** no matter what.
 
 Important: this is a rescue squad, not a war council. If you spend two hours trashing Aunt Linda, you'll arrive angrier than you started.
 
@@ -101,7 +101,7 @@ Three-day visits are where good intentions go to die. A few rules from people wh
 
 - **Christmas:** Thanksgiving with an invoice. Settle the gift rules before Black Friday, not after.
 - **Easter:** Brunch. Short, sunny, kids outside. If your family can only handle one holiday a year, make it this one.
-- **The Fourth of July:** Outdoors, paper plates, nobody at the head of anything. The easiest holiday there is, as long as Uncle Pete isn't in charge of the fireworks.
+- **The Fourth of July:** Outdoors, paper plates, nobody at the head of anything. It practically runs itself, as long as Uncle Pete isn't in charge of the fireworks.
 - **Weddings:** Assigned seats and an open bar. Find out your table number early, and get up for every slow song.
 - **Funerals:** Nobody's at their best. Whatever gets said there, let half of it go.
 
@@ -112,8 +112,6 @@ Some things belong neither on the table nor under the rug. The inheritance. Cari
 If you know something like that is in the room, take it out of the holiday:
 
 > "I want to talk with you about the house, just not on Christmas. Does January 10 work?"
-
-A date takes a weight off the holiday. And it shows you're not dodging.
 
 ## Set the Stage: Five Things You Can Change
 

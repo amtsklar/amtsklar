@@ -86,7 +86,7 @@ Nimm höchstens drei. Schreib sie auf und steck den Zettel ein.
 
 ## Drei Tage, drei Gefahrenstufen
 
-Andere Länder haben einen Weihnachtstag. Wir haben zweieinhalb, und jeder ist auf seine Art gefährlich.
+In Amerika ist Weihnachten nach einem Tag vorbei. Wir haben zweieinhalb, und jeder ist auf seine Art gefährlich.
 
 - **Heiligabend:** höchste Erwartung, dünnste Nerven. Am Vormittag war noch jemand im Supermarkt. Klärt vorher eine einzige Frage: erst essen oder erst Bescherung? Daran sind schon Ehen gereift.
 - **Erster Feiertag:** Gans, Rotkohl, gute Bluse. Viel Sitzen. Plant den Spaziergang fest ein, und zwar bevor es dunkel wird, also ungefähr um elf.
@@ -94,7 +94,7 @@ Andere Länder haben einen Weihnachtstag. Wir haben zweieinhalb, und jeder ist a
 
 **Und sonst im Jahr:**
 
-- **Silvester:** Raclette. Vier Stunden lang bewacht jeder sein Pfännchen, und trotzdem isst es ein anderer. Klärt vor dem Sekt, wer die Raketen anzündet: der Nüchternste, nicht der Lauteste.
+- **Silvester:** Raclette. Vier Stunden lang bewacht jeder sein Pfännchen, und trotzdem isst es ein anderer. Klärt vor dem Sekt, wer die Raketen anzündet. Der bekommt keinen Sekt.
 - **Ostern:** Weihnachten ohne Druck, dafür mit Garten. Wer nur ein Fest schafft, nimmt dieses.
 - **Omas Achtzigster:** Restaurant, lange Tafel, eine Rede. Setz dich in die Nähe der Tür und weit weg vom Beamer.
 - **Konfirmation und Kommunion:** Es geht einen Tag lang um ein Kind. Merk dir das, falls du über das Erbe reden willst.
@@ -108,8 +108,6 @@ Manche Dinge gehören weder an den Tisch noch unter den Teppich. Das Erbe. Die P
 Wenn du weißt, dass so etwas im Raum steht, zieh es aus dem Fest heraus:
 
 > „Ich möchte mit dir über das Haus reden, aber nicht zu Weihnachten. Passt dir der 10. Januar?“
-
-Ein Termin nimmt dem Fest eine Last ab, die es nicht tragen kann. Und er zeigt, dass du nicht ausweichst.
 
 ## Regie: Fünf Schrauben, an denen man drehen kann
 

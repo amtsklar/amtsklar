@@ -28,9 +28,9 @@ Die letzte Frage kann Tränen bringen. Es sind meistens die guten.
 - **Der Spaziergang um drei:** Wer will, geht mit. Zu zweit nebeneinander redet es sich leichter.
 - **Die Familienaufnahme:** Einer fragt, das Handy nimmt auf, Oma erzählt. Vorher um Erlaubnis bitten. In zwanzig Jahren streitet ihr darum, wer sie hat.
 - **Das Resteessen am 27.:** Jogginghose, keine Deko, keine Erwartungen. In vielen Familien heimlich der schönste Tag.
-- **Das Fest im Juli:** Gleiche Leute, Grillwürstchen, null Bedeutung. Wer sich nicht nur an den aufgeladensten Tagen des Jahres sieht, muss dort auch nicht alles unterbringen.
+- **Das Fest im Juli:** Gleiche Leute, Grillwürstchen, null Bedeutung. Wer sich nicht nur an den aufgeladensten Tagen des Jahres sieht, muss an denen auch nicht alles unterbringen.
 
-Der letzte Punkt ist vielleicht der wichtigste in diesem Buch. Wer sich nur an Feiertagen trifft, legt das ganze Jahr auf einen einzigen Tisch: die Sehnsucht, den Ärger, die Neuigkeiten, die alten Rechnungen. Kein Tisch hält das aus. Ein Anruf im März kann den Dezember retten.
+Und wem es bis Juli zu lang ist: Im März funktioniert das Telefon auch.
 
 ## Ein letztes Wort über Onkel Peter
 

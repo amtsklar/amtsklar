@@ -2,8 +2,6 @@
 
 So far, you've had somebody specific in mind on every page. Now for a short, unpleasant thought: maybe someone else in your family is reading this book right now. Who are they picturing?
 
-Don't panic. If you can ask yourself that question honestly, you've taken the first step. You can only stop doing what you've noticed.
-
 ## The Honest Self-Test
 
 **First things first:** If you're the one who gets blamed for everything in your family anyway, skip this test. Setting boundaries, keeping your distance, and being hurt don't make anyone an asshole.
@@ -42,7 +40,7 @@ Flip it around for once. Assume Greg hit traffic, too. And with yourself, don't 
 
 ## "That's Just Who I Am"
 
-No. That's just what you **do**. A shoe size is something you are. Interrupting is something you do.
+No. That's just what you **do**. You can't help your shoe size. You can help interrupting.
 
 ## If Somebody Gave You This Book
 
@@ -88,7 +86,7 @@ She can hear his kitchen clock.
 
 So here it is, the sentence. It's been on the tip of her tongue for two years, and every time, she would have said it to win. She waits until it doesn't feel like that anymore.
 
-"I wrote Carol's. Linda asked me to. I thought you knew."
+"I wrote Carol's. Linda asked me to. We should have told you."
 
 Nothing, for a long time. Just the clock.
 

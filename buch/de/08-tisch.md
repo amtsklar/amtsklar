@@ -96,7 +96,7 @@ Und wenn er nachlegt?
 >
 > **Du:** „Bei dem Thema schon. Ich hol noch Brot.“
 
-Du gewinnst hier nicht, wenn ihm die Sprüche ausgehen. Du gewinnst, wenn der Abend ohne deine Verteidigungsrede weitergeht. Den Rest erledigt nächstes Jahr ein Anruf: siehe Kapitel 10.
+Die Sprüche gehen ihm nicht aus. Dir geht nur irgendwann das Brot aus. Nächstes Jahr hilft ein Anruf vorher: siehe Kapitel 10.
 
 ## 5. Erziehung
 
@@ -142,7 +142,7 @@ Du bist nicht die Feuerwehr. Du darfst helfen, du musst nicht. Drei Dinge, die g
 
 - **Trennen:** „Papa, hilfst du mir kurz mit dem Auto?“
 - **Benennen:** „Das wird grad ziemlich laut. Die Kinder sind nebenan.“
-- **Beenden:** Aufstehen, abräumen, Fenster auf. Wer „Ich lüfte mal kurz durch“ sagt, bekommt in Deutschland keinen Widerspruch. Es ist das Einzige, worin sich alle einig sind.
+- **Beenden:** Aufstehen, abräumen, Fenster auf. Wer „Ich lüfte mal kurz durch“ sagt, bekommt in Deutschland keinen Widerspruch.
 
 Wird jemand handgreiflich, geh nicht dazwischen. Bring die Kinder hinaus und ruf die Polizei.
 

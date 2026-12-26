@@ -93,10 +93,10 @@ Schön wär's, wenn alle nach zwei Sätzen Ruhe gäben. Es hätte auch so weiter
 
 **Lena:** *(steht auf, nimmt zwei Teller)* „Ich bin kurz in der Küche. Wer mag Kaffee?“
 
-Dreimal reicht. Danach redest du nicht mehr, du **bewegst** dich. Wer weitermacht, macht es ohne dich. Und wenn es nach dem Kaffee von vorn losgeht: Jacke, danke, tschüss. Will dein Partner noch bleiben? Dann fährt einer, und der andere kommt nach. Das macht ihr vorher aus. Lass ihm das letzte Wort. Du hast den Autoschlüssel. (Darum hast du nichts getrunken. Oder jemand anders fährt.)
+Dreimal reicht. Danach redest du nicht mehr, du **bewegst** dich. Wer weitermacht, macht es ohne dich. Und wenn es nach dem Kaffee von vorn losgeht: Jacke, danke, tschüss. Will dein Partner noch bleiben? Dann fährt einer, und der andere kommt nach. Das macht ihr vorher aus. Lass Peter das letzte Wort. Du hast den Autoschlüssel. (Darum hast du nichts getrunken. Oder jemand anders fährt.)
 
 ## Und wenn es nicht klappt?
 
-Dann hat die Formel trotzdem etwas gebracht: Du hast nichts gesagt, was du am 27. Dezember zurücknehmen musst. Den anderen verändert sie nicht. Aber der Abend gehört wieder dir.
+Dann hat die Formel trotzdem etwas gebracht: Du hast nichts gesagt, was du am 27. Dezember zurücknehmen musst.
 
 Üb den Satz vorher laut. Im Auto, unter der Dusche, vor der Katze. Ein Satz, den dein Mund schon kennt, kommt auch heraus, wenn der Kopf gerade brennt.

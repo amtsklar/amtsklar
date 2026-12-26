@@ -2,7 +2,7 @@
 
 Kein Mensch ist nur eine Art. Die meisten sind Mischlinge, und viele sind den Rest des Jahres ganz in Ordnung. Der Feldführer hilft dir beim Wichtigsten: das Muster zu erkennen, **bevor** du drinsteckst.
 
-Zu jeder Art findest du, was dahinterstecken kann, was sie in dir auslöst, das Futter (was das Verhalten größer macht) und den Zähmsatz (was es kleiner macht). Das Dahinter ist geraten, keine Diagnose und keine Entschuldigung. Den Zähmsatz sagst du ruhig, ohne Begründung, und dann nimmst du dir Kartoffelsalat.
+Zu den meisten Arten findest du, was dahinterstecken kann, was sie in dir auslöst, das Futter (was das Verhalten größer macht) und den Zähmsatz (was es kleiner macht). Das Dahinter ist geraten, keine Diagnose und keine Entschuldigung. Den Zähmsatz sagst du ruhig, ohne Begründung, und dann nimmst du dir Kartoffelsalat.
 
 ## 1. Der Welterklärer
 
@@ -128,7 +128,7 @@ Er führt Buch, auf den Cent genau und nur auf einer Seite:
 | Sommer 2011 | Getränke bezahlt (alle!) | ja |
 | Herbst 2014 | Im Krankenhaus gelegen. Kein Besuch. | – |
 
-Schau auf die letzte Zeile. Um die geht es. Weil er sie nicht ausspricht, rechnet er dir Weinflaschen vor.
+Schau auf die letzte Zeile. Um die geht es. Weil er sie nicht ausspricht, rechnet er dir Kuchen vor.
 
 **Futter:** Die Gegenrechnung. Die Getränke 2011 hast nämlich *du* bezahlt, das weißt du noch genau. Es hilft nichts.
 

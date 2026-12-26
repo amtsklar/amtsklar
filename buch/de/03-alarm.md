@@ -14,13 +14,13 @@ Normalerweise hat die Professorin das Sagen. Unter Stress ändert sich das. Scho
 
 Und was der Wachmann für Gefahr hält, muss keine Zähne haben. Der Körper reagiert in Versuchen dann besonders stark, wenn zwei Dinge zusammenkommen: Man wird **von anderen beurteilt** und man hat es **nicht unter Kontrolle.**[^bewertung] Lies das noch einmal und denk dabei an einen Esstisch mit elf Verwandten.
 
-## Was vorher schon im Fass war
+## Was unter dem Kartoffelsalat liegt
 
 ![Über dem Wasser schwimmt ein kleiner Kartoffelsalat, darunter hängt ein riesiger Eisberg.](bilder/{L}/eisberg.png)
 
-Der Spruch ist nur der Tropfen. Im Fass schwappt vorher schon einiges: zu wenig Schlaf, zu wenig im Magen, zu viel im Glas.[^schlaf]^,^[^hunger]^,^[^tunnel] Wenn vor den Würstchen noch vier Strophen gesungen werden, ist das ein Sicherheitsrisiko.
+Der Spruch ist nur das, was oben herausschaut. Darunter liegt schon einiges: zu wenig Schlaf, zu wenig im Magen, zu viel im Glas.[^schlaf]^,^[^hunger]^,^[^tunnel] Wenn vor den Würstchen noch vier Strophen gesungen werden, ist das ein Sicherheitsrisiko.
 
-Dazu kommt der Zünder, über den keiner redet: **Scham.** Wer sich bloßgestellt fühlt, will verschwinden. Und wenn das nicht geht, sollen die anderen verschwinden. Wut fühlt sich besser an, denn sie macht einen wenigstens groß.[^scham]
+Dazu kommt etwas, über das keiner redet: **Scham.** Wer sich bloßgestellt fühlt, will verschwinden. Und wenn das nicht geht, sollen die anderen verschwinden. Wut kann sich da besser anfühlen, denn sie macht einen wenigstens groß.[^scham]
 
 Und ganz unten liegt etwas von früher. Du hörst einen Satz über Mayonnaise. Er hört einen Satz von 1983.
 

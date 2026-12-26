@@ -8,7 +8,7 @@ My most important rule for this chapter: **People who are about to lose face rar
 
 ## Your Face: Seven Ways to Keep Your Dignity
 
-**1. Get slower, not louder.** Someone who can stand a pause looks confident. Even if there's a five-alarm fire inside.
+**1. Get slower, not louder.** If you can sit through a pause, you look confident. Even if there's a five-alarm fire inside.
 
 **2. Say less.** By the third sentence, you're defending yourself.
 
@@ -37,7 +37,7 @@ Apologizing for your tone isn't backing down on the substance. Someone who can c
 It sounds unfair. *They* were mean, and *you're* supposed to go easy on them? Not for their sake. For yours. A person who can still get out of something semi-gracefully will get out. A person in a corner bites.
 
 - **Leave them an exit.** "Maybe you didn't mean it that way." Watch how fast he takes it. "No, no, I just meant the *color*." You don't have to believe it. You're just leaving the door open. If the same crack comes back, the door's closed.
-- **Go after the remark, not the person.** "That comment was out of line" can be swallowed. "You're impossible" can't.
+- **Go after the remark, not the person.** People can swallow "That comment was out of line." They can't swallow "You're impossible."
 - **In private.** The same criticism is a heads-up in the hallway and a public execution at the table.
 - **No victory lap.** If they back off, say "Thanks" and pass the salad. Not: "There, was that so hard?"
 
@@ -59,7 +59,7 @@ Silence. Greg was braced for a counterpunch, and now he's sitting there with his
 
 **Greg:** "…Does it have heated seats?"
 
-It does. Half an hour later, two grown men are sitting in a parked car in the driveway, going nowhere, comparing level two to level three. For those two, that's a hug.
+It does. Half an hour later, two grown men are sitting in a parked car in the driveway, going nowhere, comparing level two to level three.
 
 ## Saving Face Doesn't Mean Swallowing Everything
 

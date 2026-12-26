@@ -12,6 +12,6 @@
 
 **When nothing works anymore:** "I need some air. I'll be back in ten minutes."
 
-**When you're scared:** No formula. Get out, get safe, call 911.
+**When you're scared:** No formula. Get somewhere safe and call 911. Not sure it's safe to leave? National Domestic Violence Hotline: 800-799-7233.
 
 **When you've had it:** "I'm done for today. Thank you for dinner. I'll be in touch."

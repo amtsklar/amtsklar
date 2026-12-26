@@ -12,7 +12,7 @@ Meine wichtigste Regel für dieses Kapitel: **Wer sein Gesicht zu verlieren droh
 
 **2. Sag weniger.** Nach dem dritten Satz verteidigst du dich.
 
-**3. Gib den wahren Teil zu.** „Stimmt, ich komm immer zu spät.“ Damit ist die Luft draußen. Über etwas, das du selbst schon gesagt hast, kann dich keiner mehr stolpern lassen.
+**3. Gib den wahren Teil zu.** „Stimmt, ich komm immer zu spät.“ Damit ist die Luft raus. Über etwas, das du selbst schon gesagt hast, kann dich keiner mehr stolpern lassen.
 
 **4. Lach über dich, nicht über ihn.** „Kochen kann ich wirklich nicht. Frag die Feuerwehr.“ Aber nur bei Dingen, die dir nicht wehtun. Du musst nicht der Hofnarr sein.
 
@@ -59,7 +59,7 @@ Stille. Jürgen hat mit einem Gegenschlag gerechnet und steht jetzt mit erhobene
 
 **Jürgen:** „… Hat der Sitzheizung?“
 
-Hat er. Eine halbe Stunde später sitzen zwei erwachsene Männer in der Einfahrt im Auto, fahren nirgendwohin und vergleichen Stufe zwei mit Stufe drei. Bei den beiden ist das eine Umarmung.
+Hat er. Eine halbe Stunde später sitzen zwei erwachsene Männer in der Einfahrt im Auto, fahren nirgendwohin und vergleichen Stufe zwei mit Stufe drei.
 
 ## Gesicht wahren heißt nicht, alles zu schlucken
 

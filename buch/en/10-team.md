@@ -52,7 +52,7 @@ He stormed out, and you're the one who's supposed to be quieter. There's a reaso
 
 Tell her: "Mom, I didn't start it. If you want peace, talk to him." And if she looks sad: "I know you're stuck in the middle. I'd like to get you out of there."
 
-Maybe she never talks to him. But you can stop doing her part for her.
+Maybe she never talks to him. That still doesn't make it your job.
 
 ## The Five-Minute Briefing
 

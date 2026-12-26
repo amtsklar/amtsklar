@@ -12,6 +12,6 @@
 
 **Wenn gar nichts mehr geht:** „Ich brauch frische Luft. Ich bin in zehn Minuten wieder da.“
 
-**Wenn du Angst hast:** Keine Formel. Geh raus, bring dich in Sicherheit, ruf die 110 (in Österreich 133, in der Schweiz 117). Die 112 geht überall.
+**Wenn du Angst hast:** Keine Formel. Geh raus, bring dich in Sicherheit, ruf die 110 (in Österreich 133, in der Schweiz 117). Die 112 geht überall. Unsicher, ob du gefahrlos gehen kannst? Hilfetelefon: 116 016 für Frauen, weitere Nummern stehen hinten.
 
 **Wenn es wirklich reicht:** „Für mich ist es für heute genug. Danke fürs Essen. Ich melde mich.“

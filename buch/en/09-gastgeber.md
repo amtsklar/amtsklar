@@ -42,7 +42,7 @@ You've been saying what you need for years. Nobody hears it. So you do it yourse
 
 The cycle only breaks in one place: **just once, something has to actually not get done.**
 
-Pick something people will survive. Greg's bringing the drinks? Remind him once, and don't buy a backup. If he shows up empty-handed, there's tap water, and you say pleasantly, "Greg's got the drinks." No sigh, no speech. The tap water does the talking.
+Pick something people will survive. Greg's bringing the drinks? Remind him once, and don't buy a backup. If he shows up empty-handed, there's tap water, and you say pleasantly, "Greg's got the drinks." Then you drink your tap water.
 
 It's hard. You'll barely be able to stand it. But one screwup everybody notices explains more than thirty years of asking.
 
